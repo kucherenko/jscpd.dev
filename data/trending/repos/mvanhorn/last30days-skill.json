@@ -241,37 +241,53 @@
    "codeSources": 197,
    "healthScore": 61.9,
    "healthGrade": "C"
+  },
+  {
+   "date": "2026-12-02",
+   "rank": 6,
+   "stars": 79080,
+   "starsToday": 757,
+   "headSha": "d82c139d808e7bf707c77253cc3b90a040f3764a",
+   "sources": 923,
+   "lines": 400725,
+   "clones": 1050,
+   "duplicatedLines": 12876,
+   "percentage": 3.21,
+   "codePercentage": 1.54,
+   "codeSources": 197,
+   "healthScore": 62,
+   "healthGrade": "C"
   }
  ],
  "latest": {
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T05:29:39.925Z",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T05:28:49.344Z",
   "name": "mvanhorn/last30days-skill",
   "url": "https://github.com/mvanhorn/last30days-skill",
   "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
   "language": "Python",
-  "stars": 78370,
-  "starsToday": 763,
+  "stars": 79080,
+  "starsToday": 757,
   "defaultBranch": "main",
-  "headSha": "28fc8d4f40f8a9b53278e562075b78fe333ee417",
-  "durationMs": 2976,
+  "headSha": "d82c139d808e7bf707c77253cc3b90a040f3764a",
+  "durationMs": 2785,
   "total": {
-   "sources": 910,
-   "lines": 399009,
-   "tokens": 2587756,
-   "clones": 1043,
-   "duplicatedLines": 12809,
-   "duplicatedTokens": 77228,
+   "sources": 923,
+   "lines": 400725,
+   "tokens": 2605161,
+   "clones": 1050,
+   "duplicatedLines": 12876,
+   "duplicatedTokens": 77812,
    "percentage": 3.21,
-   "percentageTokens": 2.98
+   "percentageTokens": 2.99
   },
   "formats": [
    {
     "format": "python",
-    "sources": 606,
-    "lines": 323903,
-    "clones": 775,
-    "duplicatedLines": 8521,
+    "sources": 616,
+    "lines": 325148,
+    "clones": 777,
+    "duplicatedLines": 8537,
     "percentage": 2.63
    },
    {
@@ -293,42 +309,42 @@
    {
     "format": "go",
     "sources": 33,
-    "lines": 7281,
-    "clones": 43,
-    "duplicatedLines": 504,
-    "percentage": 6.92
+    "lines": 7303,
+    "clones": 44,
+    "duplicatedLines": 512,
+    "percentage": 7.01
    },
    {
     "format": "markdown",
-    "sources": 79,
-    "lines": 15727,
-    "clones": 22,
-    "duplicatedLines": 310,
-    "percentage": 1.97
+    "sources": 80,
+    "lines": 16118,
+    "clones": 24,
+    "duplicatedLines": 334,
+    "percentage": 2.07
    },
    {
     "format": "bash",
-    "sources": 38,
-    "lines": 1610,
-    "clones": 21,
-    "duplicatedLines": 279,
-    "percentage": 17.33
+    "sources": 39,
+    "lines": 1631,
+    "clones": 22,
+    "duplicatedLines": 292,
+    "percentage": 17.9
    },
    {
     "format": "text",
-    "sources": 26,
-    "lines": 273,
-    "clones": 12,
-    "duplicatedLines": 71,
-    "percentage": 26.01
+    "sources": 27,
+    "lines": 279,
+    "clones": 13,
+    "duplicatedLines": 77,
+    "percentage": 27.6
    },
    {
     "format": "rust",
     "sources": 10,
-    "lines": 4832,
+    "lines": 4863,
     "clones": 8,
     "duplicatedLines": 92,
-    "percentage": 1.9
+    "percentage": 1.89
    },
    {
     "format": "yaml",
@@ -349,9 +365,93 @@
   ],
   "topClones": [
    {
+    "format": "bash",
+    "lines": 94,
+    "tokens": 133,
+    "first": {
+     "name": "README.ar.md",
+     "start": 191,
+     "end": 284
+    },
+    "others": [
+     {
+      "name": "README.de.md",
+      "start": 182,
+      "end": 276
+     },
+     {
+      "name": "README.es.md",
+      "start": 182,
+      "end": 276
+     },
+     {
+      "name": "README.fa.md",
+      "start": 182,
+      "end": 271
+     },
+     {
+      "name": "README.fr.md",
+      "start": 182,
+      "end": 276
+     },
+     {
+      "name": "README.ja.md",
+      "start": 182,
+      "end": 275
+     },
+     {
+      "name": "README.md",
+      "start": 182,
+      "end": 275
+     },
+     {
+      "name": "README.pt-BR.md",
+      "start": 182,
+      "end": 276
+     },
+     {
+      "name": "README.ru.md",
+      "start": 182,
+      "end": 275
+     }
+    ],
+    "copies": 13,
+    "excerpt": {
+     "lines": [
+      "grok plugin install mvanhorn/last30days-skill",
+      "```",
+      "",
+      "أو إضافة المستودع كمصدر للـMarketplace ثم تثبيت الإضافة بالاسم:",
+      "",
+      "```bash",
+      "grok plugin marketplace add mvanhorn/last30days-skill",
+      "grok plugin install last30days",
+      "```",
+      ""
+     ],
+     "total": 94
+    },
+    "excerptSecond": {
+     "lines": [
+      "grok plugin install mvanhorn/last30days-skill",
+      "```",
+      "",
+      "Oder füge dieses Repository als Marketplace-Quelle hinzu und installiere anschließend über den Plugin-Namen:",
+      "",
+      "```bash",
+      "grok plugin marketplace add mvanhorn/last30days-skill",
+      "grok plugin install last30days",
+      "```",
+      ""
+     ],
+     "total": 95
+    },
+    "kind": "docs"
+   },
+   {
     "format": "markdown",
     "lines": 21,
-    "tokens": 211,
+    "tokens": 222,
     "first": {
      "name": "README.de.md",
      "start": 3,
@@ -409,90 +509,6 @@
       "  </a>"
      ],
      "total": 21
-    },
-    "kind": "docs"
-   },
-   {
-    "format": "bash",
-    "lines": 94,
-    "tokens": 133,
-    "first": {
-     "name": "README.ar.md",
-     "start": 191,
-     "end": 284
-    },
-    "others": [
-     {
-      "name": "README.de.md",
-      "start": 182,
-      "end": 276
-     },
-     {
-      "name": "README.es.md",
-      "start": 182,
-      "end": 276
-     },
-     {
-      "name": "README.fa.md",
-      "start": 182,
-      "end": 271
-     },
-     {
-      "name": "README.fr.md",
-      "start": 182,
-      "end": 276
-     },
-     {
-      "name": "README.ja.md",
-      "start": 182,
-      "end": 275
-     },
-     {
-      "name": "README.md",
-      "start": 182,
-      "end": 275
-     },
-     {
-      "name": "README.pt-BR.md",
-      "start": 182,
-      "end": 276
-     },
-     {
-      "name": "README.ru.md",
-      "start": 182,
-      "end": 275
-     }
-    ],
-    "copies": 12,
-    "excerpt": {
-     "lines": [
-      "grok plugin install mvanhorn/last30days-skill",
-      "```",
-      "",
-      "أو إضافة المستودع كمصدر للـMarketplace ثم تثبيت الإضافة بالاسم:",
-      "",
-      "```bash",
-      "grok plugin marketplace add mvanhorn/last30days-skill",
-      "grok plugin install last30days",
-      "```",
-      ""
-     ],
-     "total": 94
-    },
-    "excerptSecond": {
-     "lines": [
-      "grok plugin install mvanhorn/last30days-skill",
-      "```",
-      "",
-      "Oder füge dieses Repository als Marketplace-Quelle hinzu und installiere anschließend über den Plugin-Namen:",
-      "",
-      "```bash",
-      "grok plugin marketplace add mvanhorn/last30days-skill",
-      "grok plugin install last30days",
-      "```",
-      ""
-     ],
-     "total": 95
     },
     "kind": "docs"
    },
@@ -739,7 +755,7 @@
       "end": 168
      }
     ],
-    "copies": 12,
+    "copies": 13,
     "kind": "docs"
    },
    {
@@ -906,37 +922,37 @@
   ],
   "code": {
    "sources": 197,
-   "lines": 132667,
-   "tokens": 809897,
-   "clones": 189,
-   "duplicatedLines": 2056,
-   "duplicatedTokens": 13360,
-   "percentage": 1.55,
-   "percentageTokens": 1.65,
+   "lines": 132904,
+   "tokens": 811760,
+   "clones": 188,
+   "duplicatedLines": 2045,
+   "duplicatedTokens": 13291,
+   "percentage": 1.54,
+   "percentageTokens": 1.64,
    "formats": [
     {
      "format": "python",
      "sources": 163,
-     "lines": 124825,
-     "clones": 167,
-     "duplicatedLines": 1778,
-     "percentage": 1.42
+     "lines": 125041,
+     "clones": 166,
+     "duplicatedLines": 1767,
+     "percentage": 1.41
     },
     {
      "format": "go",
      "sources": 19,
-     "lines": 2947,
+     "lines": 2960,
      "clones": 12,
      "duplicatedLines": 154,
-     "percentage": 5.23
+     "percentage": 5.2
     },
     {
      "format": "rust",
      "sources": 9,
-     "lines": 4113,
+     "lines": 4121,
      "clones": 8,
      "duplicatedLines": 92,
-     "percentage": 2.24
+     "percentage": 2.23
     },
     {
      "format": "bash",
@@ -1235,11 +1251,11 @@
    }
   },
   "health": {
-   "score": 61.9,
+   "score": 62,
    "grade": "C",
    "size": {
-    "lines": 336885,
-    "files": 647,
+    "lines": 338183,
+    "files": 657,
     "class": "L"
    },
    "dimensions": [
@@ -1248,7 +1264,7 @@
      "source": "jscpd",
      "value": 2.7,
      "adjusted": 2.7,
-     "lines": 9086,
+     "lines": 9110,
      "halfLife": 8.5,
      "formats": [
       "python",
@@ -1274,29 +1290,29 @@
      "halfLife": 7.5,
      "coverage": 96.2,
      "weight": 0.962,
-     "score": 92
+     "score": 92.1
     },
     {
      "id": "complexity",
      "source": "jscpd",
-     "value": 81.1,
-     "adjusted": 80.8,
-     "lines": 273262,
+     "value": 81,
+     "adjusted": 80.7,
+     "lines": 274003,
      "halfLife": 50,
      "weight": 1,
-     "score": 32.6
+     "score": 32.7
     }
    ]
   },
   "complexity": {
-   "total": 52362,
-   "mean": 80.9,
+   "total": 52596,
+   "mean": 80.1,
    "files": [
     {
      "path": "skills/last30days/scripts/lib/pipeline.py",
-     "complexity": 2051,
-     "lines": 9750,
-     "bytes": 432682
+     "complexity": 2055,
+     "lines": 9765,
+     "bytes": 433654
     },
     {
      "path": "skills/last30days/scripts/last30days.py",
@@ -1326,7 +1342,7 @@
      "path": "skills/last30days/scripts/lib/env.py",
      "complexity": 586,
      "lines": 2838,
-     "bytes": 119446
+     "bytes": 119464
     },
     {
      "path": "skills/last30days/scripts/lib/polymarket.py",
@@ -1350,14 +1366,14 @@
      "path": "skills/last30days/scripts/lib/setup_wizard.py",
      "complexity": 478,
      "lines": 2220,
-     "bytes": 90928
+     "bytes": 90934
     }
    ]
   },
   "deadCode": {
    "percentage": 0.88,
    "findings": 65,
-   "files": 602,
+   "files": 612,
    "byCategory": [
     {
      "category": "unused-file",
