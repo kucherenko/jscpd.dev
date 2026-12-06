@@ -1,0 +1,815 @@
+{
+ "name": "figma/mcp-server-guide",
+ "url": "https://github.com/figma/mcp-server-guide",
+ "appearances": [
+  {
+   "date": "2026-12-06",
+   "rank": 5,
+   "stars": 2429,
+   "starsToday": 14,
+   "headSha": "32148902b8b40873145127839ed5bd8df8d48e4f",
+   "sources": 444,
+   "lines": 92051,
+   "clones": 282,
+   "duplicatedLines": 39444,
+   "percentage": 42.85,
+   "codePercentage": 19.19,
+   "codeSources": 21,
+   "healthScore": 26,
+   "healthGrade": "E"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T05:21:28.617Z",
+  "name": "figma/mcp-server-guide",
+  "url": "https://github.com/figma/mcp-server-guide",
+  "description": "A guide on how to use the Figma MCP server",
+  "language": "Python",
+  "stars": 2429,
+  "starsToday": 14,
+  "defaultBranch": "main",
+  "headSha": "32148902b8b40873145127839ed5bd8df8d48e4f",
+  "durationMs": 1045,
+  "total": {
+   "sources": 444,
+   "lines": 92051,
+   "tokens": 725416,
+   "clones": 282,
+   "duplicatedLines": 39444,
+   "duplicatedTokens": 241350,
+   "percentage": 42.85,
+   "percentageTokens": 33.27
+  },
+  "formats": [
+   {
+    "format": "markdown",
+    "sources": 206,
+    "lines": 50261,
+    "clones": 126,
+    "duplicatedLines": 20940,
+    "percentage": 41.66
+   },
+   {
+    "format": "javascript",
+    "sources": 133,
+    "lines": 14744,
+    "clones": 113,
+    "duplicatedLines": 6347,
+    "percentage": 43.05
+   },
+   {
+    "format": "text",
+    "sources": 40,
+    "lines": 1340,
+    "clones": 16,
+    "duplicatedLines": 622,
+    "percentage": 46.42
+   },
+   {
+    "format": "typescript",
+    "sources": 10,
+    "lines": 22728,
+    "clones": 8,
+    "duplicatedLines": 10961,
+    "percentage": 48.23
+   },
+   {
+    "format": "mermaid",
+    "sources": 12,
+    "lines": 322,
+    "clones": 6,
+    "duplicatedLines": 161,
+    "percentage": 50
+   },
+   {
+    "format": "tsx",
+    "sources": 4,
+    "lines": 366,
+    "clones": 5,
+    "duplicatedLines": 202,
+    "percentage": 55.19
+   },
+   {
+    "format": "json",
+    "sources": 13,
+    "lines": 411,
+    "clones": 4,
+    "duplicatedLines": 132,
+    "percentage": 32.12
+   },
+   {
+    "format": "markup",
+    "sources": 6,
+    "lines": 136,
+    "clones": 2,
+    "duplicatedLines": 61,
+    "percentage": 44.85
+   },
+   {
+    "format": "python",
+    "sources": 5,
+    "lines": 1613,
+    "clones": 1,
+    "duplicatedLines": 7,
+    "percentage": 0.43
+   },
+   {
+    "format": "bash",
+    "sources": 4,
+    "lines": 60,
+    "clones": 1,
+    "duplicatedLines": 11,
+    "percentage": 18.33
+   }
+  ],
+  "topClones": [
+   {
+    "format": "typescript",
+    "lines": 10168,
+    "tokens": 12278,
+    "first": {
+     "name": "skills-figquery/figma-use/references/plugin-api-standalone.d.ts",
+     "start": 4,
+     "end": 10171
+    },
+    "others": [
+     {
+      "name": "skills/figma-use/references/plugin-api-standalone.d.ts",
+      "start": 4,
+      "end": 10171
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "interface PluginAPI {",
+      "  /**",
+      "   * The version of the Figma API this plugin is running on, as defined in your `manifest.json` in the `\"api\"` field.",
+      "   */",
+      "  readonly apiVersion: '1.0.0'",
+      "  /**",
+      "   * The currently executing command from the `manifest.json` file. It is the command string in the `ManifestMenuItem` (more details in the [manifest guide](ht…",
+      "   */",
+      "  readonly command: string",
+      "  /**"
+     ],
+     "total": 10168
+    },
+    "kind": "generated"
+   },
+   {
+    "format": "markdown",
+    "lines": 273,
+    "tokens": 7180,
+    "first": {
+     "name": "skills-figquery/figma-swiftui/references/design-to-code.md",
+     "start": 1,
+     "end": 273
+    },
+    "others": [
+     {
+      "name": "skills/figma-swiftui/references/design-to-code.md",
+      "start": 1,
+      "end": 273
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "# Figma → SwiftUI (design → code)",
+      "",
+      "Translate a Figma design into idiomatic SwiftUI. Assumes the shared context in [SKILL.md](../SKILL.md) is loaded (URL parsing, `clientLanguages`/`clientFramewo…",
+      "",
+      "The tables in this doc are illustrative samples, not exhaustive references — use them to infer the right mapping for similar inputs you encounter. If you find …",
+      "",
+      "## 1. Pull the design",
+      "",
+      "Call `get_design_context` with `nodeId` and `fileKey` extracted from the Figma URL (see [SKILL.md](../SKILL.md) shared context #1), passing:",
+      ""
+     ],
+     "total": 273
+    },
+    "kind": "docs"
+   },
+   {
+    "format": "markdown",
+    "lines": 1023,
+    "tokens": 6415,
+    "first": {
+     "name": "skills-figquery/figma-use/references/gotchas.md",
+     "start": 1,
+     "end": 1023
+    },
+    "others": [
+     {
+      "name": "skills/figma-use/references/gotchas.md",
+      "start": 1,
+      "end": 1023
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "# Gotchas & Common Mistakes",
+      "",
+      "> Part of the [use_figma skill](../SKILL.md). Every known pitfall with WRONG/CORRECT code examples.",
+      "",
+      "## Contents",
+      "",
+      "- Component properties and variant creation pitfalls",
+      "- Paint, color, and variable binding pitfalls",
+      "- Page context and plugin lifecycle pitfalls (set current page once per `use_figma` call; split multi-page work across calls)",
+      "- Auto Layout and sizing order pitfalls (including HUG/FILL interactions, and TEXT nodes that ignore FILL and collapse to a zero-width thread)"
+     ],
+     "total": 1023
+    },
+    "kind": "docs"
+   },
+   {
+    "format": "markdown",
+    "lines": 522,
+    "tokens": 4928,
+    "first": {
+     "name": "skills-figquery/figma-code-connect/SKILL.md",
+     "start": 7,
+     "end": 528
+    },
+    "others": [
+     {
+      "name": "skills/figma-code-connect/SKILL.md",
+      "start": 7,
+      "end": 528
+     }
+    ],
+    "copies": 2,
+    "kind": "docs"
+   },
+   {
+    "format": "javascript",
+    "lines": 765,
+    "tokens": 4583,
+    "first": {
+     "name": "skills-figquery/figma-generate-library/references/token-creation.md",
+     "start": 69,
+     "end": 833
+    },
+    "others": [
+     {
+      "name": "skills/figma-generate-library/references/token-creation.md",
+      "start": 69,
+      "end": 833
+     }
+    ],
+    "copies": 2,
+    "kind": "docs"
+   },
+   {
+    "format": "javascript",
+    "lines": 781,
+    "tokens": 4428,
+    "first": {
+     "name": "skills-figquery/figma-generate-library/references/documentation-creation.md",
+     "start": 31,
+     "end": 811
+    },
+    "others": [
+     {
+      "name": "skills/figma-generate-library/references/documentation-creation.md",
+      "start": 31,
+      "end": 811
+     }
+    ],
+    "copies": 2,
+    "kind": "docs"
+   },
+   {
+    "format": "markdown",
+    "lines": 142,
+    "tokens": 4141,
+    "first": {
+     "name": "skills-figquery/figma-implement-motion/SKILL.md",
+     "start": 7,
+     "end": 148
+    },
+    "others": [
+     {
+      "name": "skills/figma-implement-motion/SKILL.md",
+      "start": 7,
+      "end": 148
+     }
+    ],
+    "copies": 2,
+    "kind": "docs"
+   },
+   {
+    "format": "markdown",
+    "lines": 167,
+    "tokens": 4031,
+    "first": {
+     "name": "skills-figquery/figma-swiftui/references/code-to-design.md",
+     "start": 1,
+     "end": 167
+    },
+    "others": [
+     {
+      "name": "skills/figma-swiftui/references/code-to-design.md",
+      "start": 1,
+      "end": 167
+     }
+    ],
+    "copies": 2,
+    "kind": "docs"
+   },
+   {
+    "format": "markdown",
+    "lines": 407,
+    "tokens": 3832,
+    "first": {
+     "name": "skills-figquery/figma-generate-diagram/references/flowchart.md",
+     "start": 1,
+     "end": 407
+    },
+    "others": [
+     {
+      "name": "skills/figma-generate-diagram/references/flowchart.md",
+      "start": 1,
+      "end": 407
+     }
+    ],
+    "copies": 2,
+    "kind": "docs"
+   },
+   {
+    "format": "javascript",
+    "lines": 840,
+    "tokens": 3745,
+    "first": {
+     "name": "skills-figquery/figma-generate-library/references/component-creation.md",
+     "start": 65,
+     "end": 904
+    },
+    "others": [
+     {
+      "name": "skills/figma-generate-library/references/component-creation.md",
+      "start": 65,
+      "end": 902
+     }
+    ],
+    "copies": 2,
+    "kind": "docs"
+   }
+  ],
+  "code": {
+   "sources": 21,
+   "lines": 3267,
+   "tokens": 17200,
+   "clones": 9,
+   "duplicatedLines": 627,
+   "duplicatedTokens": 3440,
+   "percentage": 19.19,
+   "percentageTokens": 20,
+   "formats": [
+    {
+     "format": "javascript",
+     "sources": 16,
+     "lines": 1654,
+     "clones": 8,
+     "duplicatedLines": 620,
+     "percentage": 37.48
+    },
+    {
+     "format": "python",
+     "sources": 5,
+     "lines": 1613,
+     "clones": 1,
+     "duplicatedLines": 7,
+     "percentage": 0.43
+    }
+   ],
+   "topClones": [
+    {
+     "format": "javascript",
+     "lines": 98,
+     "tokens": 657,
+     "first": {
+      "name": "skills-figquery/figma-generate-library/scripts/createDocumentationPage.js",
+      "start": 34,
+      "end": 131
+     },
+     "others": [
+      {
+       "name": "skills/figma-generate-library/scripts/createDocumentationPage.js",
+       "start": 34,
+       "end": 131
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "async function createDocumentationPage(pageName, config) {",
+       "  // Verify required fonts are available before loading",
+       "  const allFonts = await figma.listAvailableFontsAsync()",
+       "  const requiredStyles = ['Bold', 'Regular', 'Medium']",
+       "  for (const style of requiredStyles) {",
+       "    const found = allFonts.some((f) => f.fontName.family === 'Inter' && f.fontName.style === style)",
+       "    if (!found) {",
+       "      const interFonts = allFonts.filter((f) => f.fontName.family === 'Inter')",
+       "      throw new Error(",
+       "        `Font \"Inter ${style}\" not available. Available Inter styles: ${interFonts.map((f) => f.fontName.style).join(', ') || 'none'}`,"
+      ],
+      "total": 98
+     },
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 105,
+     "tokens": 556,
+     "first": {
+      "name": "skills-figquery/figma-generate-library/scripts/createComponentWithVariants.js",
+      "start": 37,
+      "end": 141
+     },
+     "others": [
+      {
+       "name": "skills/figma-generate-library/scripts/createComponentWithVariants.js",
+       "start": 37,
+       "end": 141
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "async function createComponentWithVariants(config) {",
+       "  const { name, variantAxes, baseProps, page } = config",
+       "",
+       "  // Ensure we are on the correct page",
+       "  await figma.setCurrentPageAsync(page)",
+       "",
+       "  // Compute Cartesian product of variant axes",
+       "  const axisNames = Object.keys(variantAxes)",
+       "  const axisValues = axisNames.map((k) => variantAxes[k])",
+       "  const combinations = cartesianProduct(axisValues)"
+      ],
+      "total": 105
+     },
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 92,
+     "tokens": 513,
+     "first": {
+      "name": "skills-figquery/figma-generate-library/scripts/bindVariablesToComponent.js",
+      "start": 28,
+      "end": 119
+     },
+     "others": [
+      {
+       "name": "skills/figma-generate-library/scripts/bindVariablesToComponent.js",
+       "start": 28,
+       "end": 119
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "async function bindVariablesToComponent(component, bindings) {",
+       "  const mutatedNodeIds = []",
+       "",
+       "  if (!component) {",
+       "    return { mutatedNodeIds }",
+       "  }",
+       "",
+       "  // Batch every getVariableByIdAsync call upfront in a single Promise.all rather",
+       "  // than awaiting per-property — the lookups are independent and IPC-bound.",
+       "  const floatBindings = ["
+      ],
+      "total": 92
+     },
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 94,
+     "tokens": 480,
+     "first": {
+      "name": "skills-figquery/figma-generate-library/scripts/inspectFileStructure.js",
+      "start": 27,
+      "end": 120
+     },
+     "others": [
+      {
+       "name": "skills/figma-generate-library/scripts/inspectFileStructure.js",
+       "start": 27,
+       "end": 120
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 79,
+     "tokens": 415,
+     "first": {
+      "name": "skills-figquery/figma-generate-library/scripts/cleanupOrphans.js",
+      "start": 15,
+      "end": 93
+     },
+     "others": [
+      {
+       "name": "skills/figma-generate-library/scripts/cleanupOrphans.js",
+       "start": 15,
+       "end": 93
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 74,
+     "tokens": 384,
+     "first": {
+      "name": "skills-figquery/figma-generate-library/scripts/createSemanticTokens.js",
+      "start": 28,
+      "end": 101
+     },
+     "others": [
+      {
+       "name": "skills/figma-generate-library/scripts/createSemanticTokens.js",
+       "start": 28,
+       "end": 101
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 54,
+     "tokens": 249,
+     "first": {
+      "name": "skills-figquery/figma-generate-library/scripts/validateCreation.js",
+      "start": 30,
+      "end": 83
+     },
+     "others": [
+      {
+       "name": "skills/figma-generate-library/scripts/validateCreation.js",
+       "start": 30,
+       "end": 83
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 24,
+     "tokens": 123,
+     "first": {
+      "name": "skills-figquery/figma-generate-library/scripts/createVariableCollection.js",
+      "start": 16,
+      "end": 39
+     },
+     "others": [
+      {
+       "name": "skills/figma-generate-library/scripts/createVariableCollection.js",
+       "start": 16,
+       "end": 39
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 7,
+     "tokens": 63,
+     "first": {
+      "name": "workflow-skills/video-interaction-mapper/scripts/prepare_upload_frames.py",
+      "start": 72,
+      "end": 78
+     },
+     "others": [
+      {
+       "name": "workflow-skills/video-interaction-mapper/scripts/resolve_moment_frames.py",
+       "start": 24,
+       "end": 30
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 0,
+    "minified": 0,
+    "sample": []
+   }
+  },
+  "health": {
+   "score": 26,
+   "grade": "E",
+   "size": {
+    "lines": 25569,
+    "files": 23,
+    "class": "M"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 44.4,
+     "adjusted": 41.5,
+     "lines": 11363,
+     "halfLife": 8.5,
+     "formats": [
+      "typescript",
+      "javascript",
+      "python"
+     ],
+     "excluded": [
+      "markup",
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 3.4
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 6.5,
+     "adjusted": 6.2,
+     "lines": 1654,
+     "halfLife": 7.5,
+     "weight": 1,
+     "score": 56.3
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 4.8,
+     "adjusted": 6,
+     "lines": 1231,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 92
+    }
+   ]
+  },
+  "complexity": {
+   "total": 518,
+   "mean": 22.5,
+   "files": [
+    {
+     "path": "workflow-skills/video-interaction-mapper/scripts/extract_key_frames.py",
+     "complexity": 58,
+     "lines": 378,
+     "bytes": 13692
+    },
+    {
+     "path": "workflow-skills/video-interaction-mapper/scripts/generate_figma_calls.py",
+     "complexity": 57,
+     "lines": 683,
+     "bytes": 24564
+    },
+    {
+     "path": "workflow-skills/video-interaction-mapper/scripts/update_run_manifest.py",
+     "complexity": 53,
+     "lines": 170,
+     "bytes": 7145
+    },
+    {
+     "path": "skills-figquery/figma-use/references/plugin-api-standalone.d.ts",
+     "complexity": 48,
+     "lines": 11613,
+     "bytes": 451735
+    },
+    {
+     "path": "workflow-skills/video-interaction-mapper/scripts/resolve_moment_frames.py",
+     "complexity": 37,
+     "lines": 176,
+     "bytes": 6465
+    },
+    {
+     "path": "workflow-skills/video-interaction-mapper/scripts/prepare_upload_frames.py",
+     "complexity": 32,
+     "lines": 206,
+     "bytes": 7284
+    },
+    {
+     "path": "skills-figquery/figma-generate-library/scripts/createComponentWithVariants.js",
+     "complexity": 21,
+     "lines": 141,
+     "bytes": 4679
+    },
+    {
+     "path": "skills/figma-generate-library/scripts/createComponentWithVariants.js",
+     "complexity": 21,
+     "lines": 141,
+     "bytes": 4679
+    },
+    {
+     "path": "skills-figquery/figma-generate-library/scripts/bindVariablesToComponent.js",
+     "complexity": 18,
+     "lines": 119,
+     "bytes": 4026
+    },
+    {
+     "path": "skills-figquery/figma-generate-library/scripts/cleanupOrphans.js",
+     "complexity": 18,
+     "lines": 93,
+     "bytes": 2204
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 6.47,
+   "findings": 16,
+   "files": 23,
+   "byCategory": [
+    {
+     "category": "unused-file",
+     "count": 16
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-file",
+     "path": "skills-figquery/figma-generate-library/scripts/createComponentWithVariants.js",
+     "name": "",
+     "line": 1,
+     "lines": 141
+    },
+    {
+     "category": "unused-file",
+     "path": "skills/figma-generate-library/scripts/createComponentWithVariants.js",
+     "name": "",
+     "line": 1,
+     "lines": 141
+    },
+    {
+     "category": "unused-file",
+     "path": "skills-figquery/figma-generate-library/scripts/createDocumentationPage.js",
+     "name": "",
+     "line": 1,
+     "lines": 131
+    },
+    {
+     "category": "unused-file",
+     "path": "skills/figma-generate-library/scripts/createDocumentationPage.js",
+     "name": "",
+     "line": 1,
+     "lines": 131
+    },
+    {
+     "category": "unused-file",
+     "path": "skills-figquery/figma-generate-library/scripts/inspectFileStructure.js",
+     "name": "",
+     "line": 1,
+     "lines": 120
+    },
+    {
+     "category": "unused-file",
+     "path": "skills/figma-generate-library/scripts/inspectFileStructure.js",
+     "name": "",
+     "line": 1,
+     "lines": 120
+    },
+    {
+     "category": "unused-file",
+     "path": "skills-figquery/figma-generate-library/scripts/bindVariablesToComponent.js",
+     "name": "",
+     "line": 1,
+     "lines": 119
+    },
+    {
+     "category": "unused-file",
+     "path": "skills/figma-generate-library/scripts/bindVariablesToComponent.js",
+     "name": "",
+     "line": 1,
+     "lines": 119
+    },
+    {
+     "category": "unused-file",
+     "path": "skills-figquery/figma-generate-library/scripts/createSemanticTokens.js",
+     "name": "",
+     "line": 1,
+     "lines": 101
+    },
+    {
+     "category": "unused-file",
+     "path": "skills/figma-generate-library/scripts/createSemanticTokens.js",
+     "name": "",
+     "line": 1,
+     "lines": 101
+    }
+   ]
+  }
+ }
+}

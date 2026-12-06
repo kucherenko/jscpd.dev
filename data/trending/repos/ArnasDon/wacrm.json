@@ -1,0 +1,993 @@
+{
+ "name": "ArnasDon/wacrm",
+ "url": "https://github.com/ArnasDon/wacrm",
+ "appearances": [
+  {
+   "date": "2026-12-06",
+   "rank": 7,
+   "stars": 3315,
+   "starsToday": 167,
+   "headSha": "97f74e0313d2ba6ec81d12f33058e614c6b11377",
+   "sources": 628,
+   "lines": 119588,
+   "clones": 239,
+   "duplicatedLines": 3241,
+   "percentage": 2.71,
+   "codePercentage": 2.39,
+   "codeSources": 366,
+   "healthScore": 73.2,
+   "healthGrade": "B"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T05:21:28.617Z",
+  "name": "ArnasDon/wacrm",
+  "url": "https://github.com/ArnasDon/wacrm",
+  "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+  "language": "TypeScript",
+  "stars": 3315,
+  "starsToday": 167,
+  "defaultBranch": "main",
+  "headSha": "97f74e0313d2ba6ec81d12f33058e614c6b11377",
+  "durationMs": 1003,
+  "total": {
+   "sources": 628,
+   "lines": 119588,
+   "tokens": 605795,
+   "clones": 239,
+   "duplicatedLines": 3241,
+   "duplicatedTokens": 16771,
+   "percentage": 2.71,
+   "percentageTokens": 2.77
+  },
+  "formats": [
+   {
+    "format": "typescript",
+    "sources": 385,
+    "lines": 59077,
+    "clones": 151,
+    "duplicatedLines": 1939,
+    "percentage": 3.28
+   },
+   {
+    "format": "tsx",
+    "sources": 144,
+    "lines": 37543,
+    "clones": 49,
+    "duplicatedLines": 600,
+    "percentage": 1.6
+   },
+   {
+    "format": "sql",
+    "sources": 57,
+    "lines": 7533,
+    "clones": 39,
+    "duplicatedLines": 702,
+    "percentage": 9.32
+   },
+   {
+    "format": "json",
+    "sources": 12,
+    "lines": 12310,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "markdown",
+    "sources": 14,
+    "lines": 2244,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "yaml",
+    "sources": 7,
+    "lines": 372,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "css",
+    "sources": 1,
+    "lines": 245,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "markup",
+    "sources": 1,
+    "lines": 139,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "docker",
+    "sources": 1,
+    "lines": 55,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "bash",
+    "sources": 3,
+    "lines": 41,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   }
+  ],
+  "topClones": [
+   {
+    "format": "typescript",
+    "lines": 34,
+    "tokens": 143,
+    "first": {
+     "name": "src/lib/automations/meta-send.ts",
+     "start": 193,
+     "end": 226
+    },
+    "others": [
+     {
+      "name": "src/lib/flows/meta-send.ts",
+      "start": 131,
+      "end": 158
+     },
+     {
+      "name": "src/lib/flows/meta-send.ts",
+      "start": 248,
+      "end": 279
+     },
+     {
+      "name": "src/lib/flows/meta-send.ts",
+      "start": 417,
+      "end": 458
+     }
+    ],
+    "copies": 4,
+    "excerpt": {
+     "lines": [
+      "    text: input.text,",
+      "  })",
+      "  return r.messageId",
+      "}",
+      "",
+      "// Same phone-variant retry as /api/whatsapp/send — Meta sandbox and",
+      "// numbers registered with/without a trunk 0 both require this to",
+      "// reliably land a message.",
+      "const variants = sendTarget.isPhone ? phoneVariants(sanitized) : [sanitized]",
+      "let workingPhone = sanitized"
+     ],
+     "total": 34
+    },
+    "excerptSecond": {
+     "lines": [
+      "    text: args.text,",
+      "  })",
+      "  return r.messageId",
+      "}",
+      "",
+      "const variants = sendTarget.isPhone ? phoneVariants(sanitized) : [sanitized]",
+      "let workingPhone = sanitized",
+      "let waMessageId = ''",
+      "let lastError: unknown = null",
+      "for (const v of variants) {"
+     ],
+     "total": 28
+    },
+    "kind": "code"
+   },
+   {
+    "format": "sql",
+    "lines": 77,
+    "tokens": 284,
+    "first": {
+     "name": "supabase/migrations/047_account_membership_integrity.sql",
+     "start": 101,
+     "end": 177
+    },
+    "others": [
+     {
+      "name": "supabase/migrations/055_authz_membership_holes.sql",
+      "start": 258,
+      "end": 334
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "GRANT EXECUTE ON FUNCTION public.set_member_role(UUID, account_role_enum) TO authenticated;",
+      "",
+      "CREATE OR REPLACE FUNCTION public.remove_account_member(",
+      "  p_user_id UUID",
+      ") RETURNS UUID",
+      "LANGUAGE plpgsql",
+      "SECURITY DEFINER",
+      "SET search_path = public",
+      "AS $$",
+      "DECLARE"
+     ],
+     "total": 77
+    },
+    "kind": "generated"
+   },
+   {
+    "format": "typescript",
+    "lines": 13,
+    "tokens": 67,
+    "first": {
+     "name": "src/app/api/ai/config/route.test.ts",
+     "start": 6,
+     "end": 18
+    },
+    "others": [
+     {
+      "name": "src/app/api/ai/knowledge/reindex/route.test.ts",
+      "start": 6,
+      "end": 18
+     },
+     {
+      "name": "src/app/api/ai/test/route.test.ts",
+      "start": 5,
+      "end": 17
+     },
+     {
+      "name": "src/app/api/ai/usage/route.test.ts",
+      "start": 6,
+      "end": 18
+     },
+     {
+      "name": "src/app/api/automations/[id]/route.test.ts",
+      "start": 36,
+      "end": 52
+     }
+    ],
+    "copies": 5,
+    "excerpt": {
+     "lines": [
+      "  updates: [] as Record<string, unknown>[],",
+      "}))",
+      "",
+      "vi.mock('next/server', () => ({",
+      "  NextResponse: {",
+      "    json: (body: unknown, init?: { status?: number }) => ({",
+      "      body,",
+      "      status: init?.status ?? 200,",
+      "    }),",
+      "  },"
+     ],
+     "total": 13
+    },
+    "kind": "tests"
+   },
+   {
+    "format": "typescript",
+    "lines": 11,
+    "tokens": 53,
+    "first": {
+     "name": "src/app/api/v1/broadcasts/route.ts",
+     "start": 48,
+     "end": 58
+    },
+    "others": [
+     {
+      "name": "src/app/api/v1/contacts/[id]/route.ts",
+      "start": 41,
+      "end": 52
+     },
+     {
+      "name": "src/app/api/v1/contacts/route.ts",
+      "start": 97,
+      "end": 107
+     },
+     {
+      "name": "src/app/api/v1/messages/route.ts",
+      "start": 49,
+      "end": 59
+     },
+     {
+      "name": "src/app/api/v1/webhooks/[id]/route.ts",
+      "start": 55,
+      "end": 65
+     },
+     {
+      "name": "src/app/api/v1/webhooks/route.ts",
+      "start": 51,
+      "end": 61
+     }
+    ],
+    "copies": 6,
+    "kind": "code"
+   },
+   {
+    "format": "typescript",
+    "lines": 11,
+    "tokens": 71,
+    "first": {
+     "name": "src/lib/whatsapp/registration.test.ts",
+     "start": 22,
+     "end": 32
+    },
+    "others": [
+     {
+      "name": "src/lib/whatsapp/registration.test.ts",
+      "start": 105,
+      "end": 115
+     },
+     {
+      "name": "src/lib/whatsapp/template-lifecycle.test.ts",
+      "start": 99,
+      "end": 109
+     },
+     {
+      "name": "src/lib/whatsapp/template-lifecycle.test.ts",
+      "start": 160,
+      "end": 170
+     }
+    ],
+    "copies": 4,
+    "kind": "tests"
+   },
+   {
+    "format": "sql",
+    "lines": 23,
+    "tokens": 174,
+    "first": {
+     "name": "supabase/migrations/003_broadcast_recipient_wamid.sql",
+     "start": 41,
+     "end": 63
+    },
+    "others": [
+     {
+      "name": "supabase/migrations/005_broadcast_counts_incremental.sql",
+      "start": 107,
+      "end": 129
+     }
+    ],
+    "copies": 2,
+    "kind": "generated"
+   },
+   {
+    "format": "typescript",
+    "lines": 35,
+    "tokens": 173,
+    "first": {
+     "name": "src/lib/flows/meta-send.ts",
+     "start": 93,
+     "end": 127
+    },
+    "others": [
+     {
+      "name": "src/lib/flows/meta-send.ts",
+      "start": 207,
+      "end": 241
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "typescript",
+    "lines": 30,
+    "tokens": 169,
+    "first": {
+     "name": "src/lib/whatsapp/meta-api.ts",
+     "start": 1011,
+     "end": 1040
+    },
+    "others": [
+     {
+      "name": "src/lib/whatsapp/meta-api.ts",
+      "start": 1142,
+      "end": 1171
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "typescript",
+    "lines": 19,
+    "tokens": 167,
+    "first": {
+     "name": "src/app/api/flows/[id]/activate/route.test.ts",
+     "start": 5,
+     "end": 23
+    },
+    "others": [
+     {
+      "name": "src/app/api/flows/[id]/route.test.ts",
+      "start": 6,
+      "end": 24
+     }
+    ],
+    "copies": 2,
+    "kind": "tests"
+   },
+   {
+    "format": "tsx",
+    "lines": 35,
+    "tokens": 164,
+    "first": {
+     "name": "src/app/(auth)/forgot-password/page.tsx",
+     "start": 38,
+     "end": 72
+    },
+    "others": [
+     {
+      "name": "src/app/(auth)/signup/page.tsx",
+      "start": 88,
+      "end": 123
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   }
+  ],
+  "code": {
+   "sources": 366,
+   "lines": 70993,
+   "tokens": 335005,
+   "clones": 124,
+   "duplicatedLines": 1698,
+   "duplicatedTokens": 8375,
+   "percentage": 2.39,
+   "percentageTokens": 2.5,
+   "formats": [
+    {
+     "format": "typescript",
+     "sources": 222,
+     "lines": 33471,
+     "clones": 75,
+     "duplicatedLines": 1098,
+     "percentage": 3.28
+    },
+    {
+     "format": "tsx",
+     "sources": 142,
+     "lines": 37319,
+     "clones": 49,
+     "duplicatedLines": 600,
+     "percentage": 1.61
+    },
+    {
+     "format": "sql",
+     "sources": 1,
+     "lines": 183,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "javascript",
+     "sources": 1,
+     "lines": 20,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    }
+   ],
+   "topClones": [
+    {
+     "format": "typescript",
+     "lines": 34,
+     "tokens": 143,
+     "first": {
+      "name": "src/lib/automations/meta-send.ts",
+      "start": 193,
+      "end": 226
+     },
+     "others": [
+      {
+       "name": "src/lib/flows/meta-send.ts",
+       "start": 131,
+       "end": 158
+      },
+      {
+       "name": "src/lib/flows/meta-send.ts",
+       "start": 248,
+       "end": 279
+      },
+      {
+       "name": "src/lib/flows/meta-send.ts",
+       "start": 417,
+       "end": 458
+      }
+     ],
+     "copies": 4,
+     "excerpt": {
+      "lines": [
+       "    text: input.text,",
+       "  })",
+       "  return r.messageId",
+       "}",
+       "",
+       "// Same phone-variant retry as /api/whatsapp/send — Meta sandbox and",
+       "// numbers registered with/without a trunk 0 both require this to",
+       "// reliably land a message.",
+       "const variants = sendTarget.isPhone ? phoneVariants(sanitized) : [sanitized]",
+       "let workingPhone = sanitized"
+      ],
+      "total": 34
+     },
+     "excerptSecond": {
+      "lines": [
+       "    text: args.text,",
+       "  })",
+       "  return r.messageId",
+       "}",
+       "",
+       "const variants = sendTarget.isPhone ? phoneVariants(sanitized) : [sanitized]",
+       "let workingPhone = sanitized",
+       "let waMessageId = ''",
+       "let lastError: unknown = null",
+       "for (const v of variants) {"
+      ],
+      "total": 28
+     },
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 11,
+     "tokens": 53,
+     "first": {
+      "name": "src/app/api/v1/broadcasts/route.ts",
+      "start": 48,
+      "end": 58
+     },
+     "others": [
+      {
+       "name": "src/app/api/v1/contacts/[id]/route.ts",
+       "start": 41,
+       "end": 52
+      },
+      {
+       "name": "src/app/api/v1/contacts/route.ts",
+       "start": 97,
+       "end": 107
+      },
+      {
+       "name": "src/app/api/v1/messages/route.ts",
+       "start": 49,
+       "end": 59
+      },
+      {
+       "name": "src/app/api/v1/webhooks/[id]/route.ts",
+       "start": 55,
+       "end": 65
+      },
+      {
+       "name": "src/app/api/v1/webhooks/route.ts",
+       "start": 51,
+       "end": 61
+      }
+     ],
+     "copies": 6,
+     "excerpt": {
+      "lines": [
+       "const ctx = await requireApiKey(request, 'broadcasts:send');",
+       "",
+       "const body = (await request.json().catch(() => null)) as Record<",
+       "  string,",
+       "  unknown",
+       "> | null;",
+       "if (!body || typeof body !== 'object') {",
+       "  return fail('bad_request', 'Request body must be a JSON object', 400);",
+       "}",
+       ""
+      ],
+      "total": 11
+     },
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 35,
+     "tokens": 173,
+     "first": {
+      "name": "src/lib/flows/meta-send.ts",
+      "start": 93,
+      "end": 127
+     },
+     "others": [
+      {
+       "name": "src/lib/flows/meta-send.ts",
+       "start": 207,
+       "end": 241
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "  args: SendTextEngineArgs,",
+       "): Promise<{ whatsapp_message_id: string }> {",
+       "  const db = supabaseAdmin()",
+       "",
+       "  const { data: contact, error: contactErr } = await db",
+       "    .from('contacts')",
+       "    .select('id, phone, wa_user_id')",
+       "    .eq('id', args.contactId)",
+       "    .eq('account_id', args.accountId)",
+       "    .maybeSingle()"
+      ],
+      "total": 35
+     },
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 30,
+     "tokens": 169,
+     "first": {
+      "name": "src/lib/whatsapp/meta-api.ts",
+      "start": 1011,
+      "end": 1040
+     },
+     "others": [
+      {
+       "name": "src/lib/whatsapp/meta-api.ts",
+       "start": 1142,
+       "end": 1171
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "tsx",
+     "lines": 35,
+     "tokens": 164,
+     "first": {
+      "name": "src/app/(auth)/forgot-password/page.tsx",
+      "start": 38,
+      "end": 72
+     },
+     "others": [
+      {
+       "name": "src/app/(auth)/signup/page.tsx",
+       "start": 88,
+       "end": 123
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 17,
+     "tokens": 76,
+     "first": {
+      "name": "src/lib/flows/engine.ts",
+      "start": 746,
+      "end": 762
+     },
+     "others": [
+      {
+       "name": "src/lib/flows/engine.ts",
+       "start": 832,
+       "end": 849
+      },
+      {
+       "name": "src/lib/flows/engine.ts",
+       "start": 857,
+       "end": 873
+      }
+     ],
+     "copies": 3,
+     "kind": "code"
+    },
+    {
+     "format": "tsx",
+     "lines": 15,
+     "tokens": 75,
+     "first": {
+      "name": "src/app/(dashboard)/flows/[id]/page.tsx",
+      "start": 52,
+      "end": 66
+     },
+     "others": [
+      {
+       "name": "src/app/(dashboard)/flows/[id]/runs/page.tsx",
+       "start": 131,
+       "end": 145
+      },
+      {
+       "name": "src/app/(dashboard)/flows/page.tsx",
+       "start": 116,
+       "end": 130
+      }
+     ],
+     "copies": 3,
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 36,
+     "tokens": 137,
+     "first": {
+      "name": "src/lib/automations/meta-send.ts",
+      "start": 116,
+      "end": 151
+     },
+     "others": [
+      {
+       "name": "src/lib/flows/meta-send.ts",
+       "start": 361,
+       "end": 391
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "tsx",
+     "lines": 15,
+     "tokens": 61,
+     "first": {
+      "name": "src/app/(auth)/forgot-password/page.tsx",
+      "start": 3,
+      "end": 17
+     },
+     "others": [
+      {
+       "name": "src/app/(auth)/login/page.tsx",
+       "start": 4,
+       "end": 18
+      },
+      {
+       "name": "src/app/(auth)/reset-password/page.tsx",
+       "start": 18,
+       "end": 32
+      }
+     ],
+     "copies": 3,
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 19,
+     "tokens": 111,
+     "first": {
+      "name": "src/app/api/automations/cron/route.ts",
+      "start": 23,
+      "end": 41
+     },
+     "others": [
+      {
+       "name": "src/app/api/flows/cron/route.ts",
+       "start": 38,
+       "end": 57
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 1,
+    "minified": 1,
+    "sample": [
+     "public/opus/encoderWorker.min.js"
+    ]
+   }
+  },
+  "health": {
+   "score": 73.2,
+   "grade": "B",
+   "size": {
+    "lines": 104228,
+    "files": 588,
+    "class": "L"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 3.1,
+     "adjusted": 3.1,
+     "lines": 3241,
+     "halfLife": 8.5,
+     "formats": [
+      "typescript",
+      "tsx",
+      "sql",
+      "docker",
+      "javascript"
+     ],
+     "excluded": [
+      "markup",
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 77.6
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 0.5,
+     "adjusted": 0.5,
+     "lines": 473,
+     "halfLife": 7.5,
+     "coverage": 92.8,
+     "weight": 0.928,
+     "score": 95.1
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 44.7,
+     "adjusted": 44.3,
+     "lines": 46591,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 54.1
+    }
+   ]
+  },
+  "complexity": {
+   "total": 15568,
+   "mean": 26.5,
+   "files": [
+    {
+     "path": "src/components/automations/automation-builder.tsx",
+     "complexity": 312,
+     "lines": 1702,
+     "bytes": 56664
+    },
+    {
+     "path": "src/components/inbox/message-thread.tsx",
+     "complexity": 223,
+     "lines": 1327,
+     "bytes": 48011
+    },
+    {
+     "path": "src/lib/automations/engine.ts",
+     "complexity": 209,
+     "lines": 1242,
+     "bytes": 45625
+    },
+    {
+     "path": "src/lib/flows/engine.ts",
+     "complexity": 206,
+     "lines": 1321,
+     "bytes": 46872
+    },
+    {
+     "path": "src/components/settings/template-manager.tsx",
+     "complexity": 204,
+     "lines": 1174,
+     "bytes": 45893
+    },
+    {
+     "path": "supabase/migrations/017_account_sharing.sql",
+     "complexity": 204,
+     "lines": 689,
+     "bytes": 36524
+    },
+    {
+     "path": "src/lib/automations/engine.test.ts",
+     "complexity": 183,
+     "lines": 1226,
+     "bytes": 43095
+    },
+    {
+     "path": "src/app/api/whatsapp/webhook/route.ts",
+     "complexity": 179,
+     "lines": 1459,
+     "bytes": 53849
+    },
+    {
+     "path": "src/components/flows/forms/node-config-form.tsx",
+     "complexity": 169,
+     "lines": 1067,
+     "bytes": 32581
+    },
+    {
+     "path": "src/lib/flows/validate.ts",
+     "complexity": 161,
+     "lines": 915,
+     "bytes": 27083
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 0.49,
+   "findings": 44,
+   "files": 537,
+   "byCategory": [
+    {
+     "category": "unused-file",
+     "count": 3
+    },
+    {
+     "category": "unused-export",
+     "count": 29
+    },
+    {
+     "category": "unused-import",
+     "count": 12
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-file",
+     "path": "src/lib/flows/fake-db.test-helper.ts",
+     "name": "",
+     "line": 1,
+     "lines": 110
+    },
+    {
+     "category": "unused-file",
+     "path": "src/components/ui/radio-group.tsx",
+     "name": "",
+     "line": 1,
+     "lines": 38
+    },
+    {
+     "category": "unused-export",
+     "path": "src/components/ui/dropdown-menu.tsx",
+     "name": "DropdownMenuRadioItem",
+     "line": 191,
+     "lines": 31
+    },
+    {
+     "category": "unused-file",
+     "path": "src/components/ui/separator.tsx",
+     "name": "",
+     "line": 1,
+     "lines": 25
+    },
+    {
+     "category": "unused-export",
+     "path": "src/components/ui/dropdown-menu.tsx",
+     "name": "DropdownMenuSubTrigger",
+     "line": 103,
+     "lines": 23
+    },
+    {
+     "category": "unused-export",
+     "path": "src/components/ui/dropdown-menu.tsx",
+     "name": "DropdownMenuSubContent",
+     "line": 127,
+     "lines": 20
+    },
+    {
+     "category": "unused-export",
+     "path": "src/components/ui/avatar.tsx",
+     "name": "AvatarGroupCount",
+     "line": 86,
+     "lines": 15
+    },
+    {
+     "category": "unused-export",
+     "path": "src/components/ui/dropdown-menu.tsx",
+     "name": "DropdownMenuShortcut",
+     "line": 236,
+     "lines": 15
+    },
+    {
+     "category": "unused-export",
+     "path": "src/lib/whatsapp/template-row-guard.ts",
+     "name": "assertMessageTemplate",
+     "line": 37,
+     "lines": 15
+    },
+    {
+     "category": "unused-export",
+     "path": "src/components/dashboard/skeleton.tsx",
+     "name": "SkeletonCard",
+     "line": 12,
+     "lines": 14
+    }
+   ]
+  }
+ }
+}
