@@ -1,0 +1,268 @@
+{
+ "name": "RinDig/icm-architect",
+ "url": "https://github.com/RinDig/icm-architect",
+ "appearances": [
+  {
+   "date": "2026-12-07",
+   "rank": 5,
+   "stars": 7554,
+   "starsToday": 2723,
+   "headSha": "8bc2f5610d3843b3ffa31a142effe6b6337fef3c",
+   "sources": 30,
+   "lines": 2109,
+   "clones": 1,
+   "duplicatedLines": 24,
+   "percentage": 1.14,
+   "codePercentage": null,
+   "codeSources": 4,
+   "healthScore": 69.9,
+   "healthGrade": "C"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T05:24:50.624Z",
+  "name": "RinDig/icm-architect",
+  "url": "https://github.com/RinDig/icm-architect",
+  "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+  "language": "Python",
+  "stars": 7554,
+  "starsToday": 2723,
+  "defaultBranch": "main",
+  "headSha": "8bc2f5610d3843b3ffa31a142effe6b6337fef3c",
+  "durationMs": 1033,
+  "total": {
+   "sources": 30,
+   "lines": 2109,
+   "tokens": 23220,
+   "clones": 1,
+   "duplicatedLines": 24,
+   "duplicatedTokens": 195,
+   "percentage": 1.14,
+   "percentageTokens": 0.84
+  },
+  "formats": [
+   {
+    "format": "python",
+    "sources": 4,
+    "lines": 1064,
+    "clones": 1,
+    "duplicatedLines": 24,
+    "percentage": 2.26
+   },
+   {
+    "format": "markdown",
+    "sources": 19,
+    "lines": 954,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "text",
+    "sources": 3,
+    "lines": 66,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "yaml",
+    "sources": 3,
+    "lines": 17,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "txt",
+    "sources": 1,
+    "lines": 8,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   }
+  ],
+  "topClones": [
+   {
+    "format": "python",
+    "lines": 24,
+    "tokens": 195,
+    "first": {
+     "name": "scripts/index.py",
+     "start": 26,
+     "end": 49
+    },
+    "others": [
+     {
+      "name": "scripts/links.py",
+      "start": 42,
+      "end": 65
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "def split(text):",
+      "    if text.startswith(\"---\"):",
+      "        end = text.find(\"\\n---\", 3)",
+      "        if end != -1:",
+      "            return text[3:end], text[end + 4:]",
+      "    return \"\", text",
+      "",
+      "",
+      "def field(front, name):",
+      "    m = re.search(rf\"^{name}:\\s*(.+)$\", front, re.M)"
+     ],
+     "total": 24
+    },
+    "kind": "code"
+   }
+  ],
+  "code": {
+   "sources": 4,
+   "lines": 1064,
+   "tokens": 8660,
+   "clones": 1,
+   "duplicatedLines": 24,
+   "duplicatedTokens": 195,
+   "percentage": 2.26,
+   "percentageTokens": 2.25,
+   "formats": [
+    {
+     "format": "python",
+     "sources": 4,
+     "lines": 1064,
+     "clones": 1,
+     "duplicatedLines": 24,
+     "percentage": 2.26
+    }
+   ],
+   "topClones": [
+    {
+     "format": "python",
+     "lines": 24,
+     "tokens": 195,
+     "first": {
+      "name": "scripts/index.py",
+      "start": 26,
+      "end": 49
+     },
+     "others": [
+      {
+       "name": "scripts/links.py",
+       "start": 42,
+       "end": 65
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "def split(text):",
+       "    if text.startswith(\"---\"):",
+       "        end = text.find(\"\\n---\", 3)",
+       "        if end != -1:",
+       "            return text[3:end], text[end + 4:]",
+       "    return \"\", text",
+       "",
+       "",
+       "def field(front, name):",
+       "    m = re.search(rf\"^{name}:\\s*(.+)$\", front, re.M)"
+      ],
+      "total": 24
+     },
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 0,
+    "minified": 0,
+    "sample": []
+   }
+  },
+  "health": {
+   "score": 69.9,
+   "grade": "C",
+   "size": {
+    "lines": 1064,
+    "files": 4,
+    "class": "S"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 2.3,
+     "adjusted": 3.1,
+     "lines": 24,
+     "halfLife": 8.5,
+     "formats": [
+      "python"
+     ],
+     "excluded": [
+      "text"
+     ],
+     "weight": 1,
+     "score": 77.9
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 0,
+     "adjusted": 2,
+     "lines": 0,
+     "halfLife": 7.5,
+     "weight": 1,
+     "score": 82.9
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 92.9,
+     "adjusted": 45.9,
+     "lines": 988,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 52.9
+    }
+   ]
+  },
+  "complexity": {
+   "total": 242,
+   "mean": 60.5,
+   "files": [
+    {
+     "path": "scripts/quotes.py",
+     "complexity": 96,
+     "lines": 235,
+     "bytes": 10234
+    },
+    {
+     "path": "scripts/links.py",
+     "complexity": 67,
+     "lines": 164,
+     "bytes": 6521
+    },
+    {
+     "path": "scripts/viz.py",
+     "complexity": 53,
+     "lines": 589,
+     "bytes": 18245
+    },
+    {
+     "path": "scripts/index.py",
+     "complexity": 26,
+     "lines": 76,
+     "bytes": 3063
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 0,
+   "findings": 0,
+   "files": 4,
+   "byCategory": [],
+   "largest": []
+  }
+ }
+}
