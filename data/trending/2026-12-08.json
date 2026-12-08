@@ -1,0 +1,6021 @@
+{
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T05:22:42.438Z",
+ "source": "github-trending-daily",
+ "jscpdVersion": "5.4.3",
+ "summary": {
+  "repos": 7,
+  "sources": 12546,
+  "lines": 4242586,
+  "tokens": 32372714,
+  "clones": 22262,
+  "duplicatedLines": 304143,
+  "duplicatedTokens": 2326085,
+  "percentage": 7.17,
+  "percentageTokens": 7.19,
+  "avgPercentage": 6.86,
+  "medianPercentage": 6.28,
+  "mostDuplicated": {
+   "name": "bitcoin/bitcoin",
+   "clones": 8679,
+   "percentage": 13.49
+  },
+  "cleanest": {
+   "name": "RinDig/icm-architect",
+   "clones": 1,
+   "percentage": 1.14
+  },
+  "mostClones": {
+   "name": "bitcoin/bitcoin",
+   "clones": 8679,
+   "percentage": 13.49
+  },
+  "codeRepos": 5,
+  "codeSources": 5909,
+  "codeLines": 2458481,
+  "codeClones": 8173,
+  "codeDuplicatedLines": 92495,
+  "codePercentage": 3.76,
+  "codeMedianPercentage": 3.88,
+  "codeMostDuplicated": {
+   "name": "magnitudedev/magnitude",
+   "clones": 5182,
+   "percentage": 3.91
+  },
+  "codeCleanest": {
+   "name": "ChromeDevTools/chrome-devtools-mcp",
+   "clones": 31,
+   "percentage": 1.05
+  },
+  "generatedFiles": 37,
+  "avgHealth": 55.93,
+  "healthiest": {
+   "name": "RinDig/icm-architect",
+   "score": 69.9,
+   "grade": "C"
+  },
+  "leastHealthy": {
+   "name": "bitcoin/bitcoin",
+   "score": 45.4,
+   "grade": "D"
+  },
+  "languages": [
+   {
+    "language": "Python",
+    "repos": 3,
+    "clones": 4889,
+    "lines": 1374722,
+    "duplicatedLines": 78645,
+    "percentage": 5.72
+   },
+   {
+    "language": "C++",
+    "repos": 1,
+    "clones": 8679,
+    "lines": 919733,
+    "duplicatedLines": 124075,
+    "percentage": 13.49
+   },
+   {
+    "language": "Rust",
+    "repos": 1,
+    "clones": 8107,
+    "lines": 1835387,
+    "duplicatedLines": 93697,
+    "percentage": 5.11
+   },
+   {
+    "language": "TypeScript",
+    "repos": 1,
+    "clones": 577,
+    "lines": 109629,
+    "duplicatedLines": 7422,
+    "percentage": 6.77
+   },
+   {
+    "language": "Other",
+    "repos": 1,
+    "clones": 10,
+    "lines": 3115,
+    "duplicatedLines": 304,
+    "percentage": 9.76
+   }
+  ]
+ },
+ "repos": [
+  {
+   "name": "RinDig/icm-architect",
+   "url": "https://github.com/RinDig/icm-architect",
+   "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "language": "Python",
+   "stars": 9144,
+   "starsToday": 1293,
+   "defaultBranch": "main",
+   "headSha": "8bc2f5610d3843b3ffa31a142effe6b6337fef3c",
+   "durationMs": 936,
+   "total": {
+    "sources": 30,
+    "lines": 2109,
+    "tokens": 23220,
+    "clones": 1,
+    "duplicatedLines": 24,
+    "duplicatedTokens": 195,
+    "percentage": 1.14,
+    "percentageTokens": 0.84
+   },
+   "formats": [
+    {
+     "format": "python",
+     "sources": 4,
+     "lines": 1064,
+     "clones": 1,
+     "duplicatedLines": 24,
+     "percentage": 2.26
+    },
+    {
+     "format": "markdown",
+     "sources": 19,
+     "lines": 954,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "text",
+     "sources": 3,
+     "lines": 66,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "yaml",
+     "sources": 3,
+     "lines": 17,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "txt",
+     "sources": 1,
+     "lines": 8,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    }
+   ],
+   "topClones": [
+    {
+     "format": "python",
+     "lines": 24,
+     "tokens": 195,
+     "copies": 2,
+     "first": {
+      "name": "scripts/index.py",
+      "start": 26,
+      "end": 49
+     },
+     "others": [
+      {
+       "name": "scripts/links.py",
+       "start": 42,
+       "end": 65
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "def split(text):",
+       "    if text.startswith(\"---\"):",
+       "        end = text.find(\"\\n---\", 3)",
+       "        if end != -1:",
+       "            return text[3:end], text[end + 4:]",
+       "    return \"\", text",
+       "",
+       "",
+       "def field(front, name):",
+       "    m = re.search(rf\"^{name}:\\s*(.+)$\", front, re.M)"
+      ],
+      "total": 24
+     }
+    }
+   ],
+   "code": {
+    "sources": 4,
+    "lines": 1064,
+    "tokens": 8660,
+    "clones": 1,
+    "duplicatedLines": 24,
+    "duplicatedTokens": 195,
+    "percentage": 2.26,
+    "percentageTokens": 2.25,
+    "formats": [
+     {
+      "format": "python",
+      "sources": 4,
+      "lines": 1064,
+      "clones": 1,
+      "duplicatedLines": 24,
+      "percentage": 2.26
+     }
+    ],
+    "topClones": [
+     {
+      "format": "python",
+      "lines": 24,
+      "tokens": 195,
+      "copies": 2,
+      "first": {
+       "name": "scripts/index.py",
+       "start": 26,
+       "end": 49
+      },
+      "others": [
+       {
+        "name": "scripts/links.py",
+        "start": 42,
+        "end": 65
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "def split(text):",
+        "    if text.startswith(\"---\"):",
+        "        end = text.find(\"\\n---\", 3)",
+        "        if end != -1:",
+        "            return text[3:end], text[end + 4:]",
+        "    return \"\", text",
+        "",
+        "",
+        "def field(front, name):",
+        "    m = re.search(rf\"^{name}:\\s*(.+)$\", front, re.M)"
+       ],
+       "total": 24
+      }
+     }
+    ],
+    "generated": {
+     "files": 0,
+     "minified": 0,
+     "sample": []
+    }
+   },
+   "health": {
+    "score": 69.9,
+    "grade": "C",
+    "size": {
+     "lines": 1064,
+     "files": 4,
+     "class": "S"
+    },
+    "dimensions": [
+     {
+      "id": "duplication",
+      "source": "jscpd",
+      "value": 2.3,
+      "adjusted": 3.1,
+      "lines": 24,
+      "halfLife": 8.5,
+      "formats": [
+       "python"
+      ],
+      "excluded": [
+       "text"
+      ],
+      "weight": 1,
+      "score": 77.9
+     },
+     {
+      "id": "dead-code",
+      "source": "jscpd",
+      "value": 0,
+      "adjusted": 2,
+      "lines": 0,
+      "halfLife": 7.5,
+      "weight": 1,
+      "score": 82.9
+     },
+     {
+      "id": "complexity",
+      "source": "jscpd",
+      "value": 92.9,
+      "adjusted": 45.9,
+      "lines": 988,
+      "halfLife": 50,
+      "weight": 1,
+      "score": 52.9
+     }
+    ]
+   },
+   "complexity": {
+    "total": 242,
+    "mean": 60.5,
+    "files": [
+     {
+      "path": "scripts/quotes.py",
+      "complexity": 96,
+      "lines": 235,
+      "bytes": 10234
+     },
+     {
+      "path": "scripts/links.py",
+      "complexity": 67,
+      "lines": 164,
+      "bytes": 6521
+     },
+     {
+      "path": "scripts/viz.py",
+      "complexity": 53,
+      "lines": 589,
+      "bytes": 18245
+     },
+     {
+      "path": "scripts/index.py",
+      "complexity": 26,
+      "lines": 76,
+      "bytes": 3063
+     }
+    ]
+   },
+   "deadCode": {
+    "percentage": 0,
+    "findings": 0,
+    "files": 4,
+    "byCategory": [],
+    "largest": []
+   }
+  },
+  {
+   "name": "bitcoin/bitcoin",
+   "url": "https://github.com/bitcoin/bitcoin",
+   "description": "Bitcoin Core integration/staging tree",
+   "language": "C++",
+   "stars": 92119,
+   "starsToday": 573,
+   "defaultBranch": "master",
+   "headSha": "eae1f9b168cb67fbf7c023e42efa944813ece25a",
+   "durationMs": 6188,
+   "total": {
+    "sources": 2688,
+    "lines": 919733,
+    "tokens": 9319396,
+    "clones": 8679,
+    "duplicatedLines": 124075,
+    "duplicatedTokens": 1103477,
+    "percentage": 13.49,
+    "percentageTokens": 11.84
+   },
+   "formats": [
+    {
+     "format": "typescript",
+     "sources": 101,
+     "lines": 286829,
+     "clones": 6380,
+     "duplicatedLines": 91318,
+     "percentage": 31.84
+    },
+    {
+     "format": "cpp",
+     "sources": 858,
+     "lines": 274322,
+     "clones": 1008,
+     "duplicatedLines": 10253,
+     "percentage": 3.74
+    },
+    {
+     "format": "c-header",
+     "sources": 642,
+     "lines": 125375,
+     "clones": 549,
+     "duplicatedLines": 6064,
+     "percentage": 4.84
+    },
+    {
+     "format": "markdown",
+     "sources": 261,
+     "lines": 43480,
+     "clones": 355,
+     "duplicatedLines": 5255,
+     "percentage": 12.09
+    },
+    {
+     "format": "python",
+     "sources": 390,
+     "lines": 100768,
+     "clones": 153,
+     "duplicatedLines": 1490,
+     "percentage": 1.48
+    },
+    {
+     "format": "c",
+     "sources": 26,
+     "lines": 16684,
+     "clones": 84,
+     "duplicatedLines": 734,
+     "percentage": 4.4
+    },
+    {
+     "format": "json",
+     "sources": 51,
+     "lines": 39786,
+     "clones": 56,
+     "duplicatedLines": 7579,
+     "percentage": 19.05
+    },
+    {
+     "format": "bash",
+     "sources": 100,
+     "lines": 10647,
+     "clones": 31,
+     "duplicatedLines": 483,
+     "percentage": 4.54
+    },
+    {
+     "format": "makefile",
+     "sources": 40,
+     "lines": 2265,
+     "clones": 25,
+     "duplicatedLines": 408,
+     "percentage": 18.01
+    },
+    {
+     "format": "markup",
+     "sources": 21,
+     "lines": 1179,
+     "clones": 19,
+     "duplicatedLines": 277,
+     "percentage": 23.49
+    }
+   ],
+   "topClones": [
+    {
+     "format": "typescript",
+     "lines": 3176,
+     "tokens": 31911,
+     "copies": 2,
+     "first": {
+      "name": "src/qt/locale/bitcoin_ga.ts",
+      "start": 1471,
+      "end": 4646
+     },
+     "others": [
+      {
+       "name": "src/qt/locale/bitcoin_ga_IE.ts",
+       "start": 1475,
+       "end": 4651
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "    <translation>Oscail calafort cliant Bitcoin go huathoibríoch ar an ródaire. Ní oibríonn sé seo ach amháin nuair a thacaíonn do ródaire le PCP nó NAT-PMP ag…",
+       "</message>",
+       "<message>",
+       "    <source>Automatically start %1 after logging in to the system.</source>",
+       "    <translation>Tosaigh %1 go huathoibríoch tar éis logáil isteach sa chóras.</translation>",
+       "</message>",
+       "<message>",
+       "    <source>Cancel</source>",
+       "    <translation>Cealaigh</translation>",
+       "</message>"
+      ],
+      "total": 3176
+     }
+    },
+    {
+     "format": "typescript",
+     "lines": 2668,
+     "tokens": 23887,
+     "copies": 2,
+     "first": {
+      "name": "src/qt/locale/bitcoin_hak.ts",
+      "start": 196,
+      "end": 2863
+     },
+     "others": [
+      {
+       "name": "src/qt/locale/bitcoin_zh-Hant.ts",
+       "start": 196,
+       "end": 2863
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "    <translation>提供的密码不匹配。</translation>",
+       "</message>",
+       "<message>",
+       "    <source>This operation needs your wallet passphrase to unlock the wallet.</source>",
+       "    <translation>此操作需要您的钱包密码来解锁钱包</translation>",
+       "</message>",
+       "<message>",
+       "    <source>Unlock wallet</source>",
+       "    <translation>解锁钱包</translation>",
+       "</message>"
+      ],
+      "total": 2668
+     }
+    },
+    {
+     "format": "typescript",
+     "lines": 1812,
+     "tokens": 15551,
+     "copies": 2,
+     "first": {
+      "name": "src/qt/locale/bitcoin_hak.ts",
+      "start": 196,
+      "end": 2007
+     },
+     "others": [
+      {
+       "name": "src/qt/locale/bitcoin_yue.ts",
+       "start": 196,
+       "end": 2007
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "    <translation>提供的密码不匹配。</translation>",
+       "</message>",
+       "<message>",
+       "    <source>This operation needs your wallet passphrase to unlock the wallet.</source>",
+       "    <translation>此操作需要您的钱包密码来解锁钱包</translation>",
+       "</message>",
+       "<message>",
+       "    <source>Unlock wallet</source>",
+       "    <translation>解锁钱包</translation>",
+       "</message>"
+      ],
+      "total": 1812
+     }
+    },
+    {
+     "format": "json",
+     "lines": 5729,
+     "tokens": 13061,
+     "copies": 2,
+     "first": {
+      "name": "src/secp256k1/src/modules/silentpayments/bip352_send_and_receive_test_vectors.json",
+      "start": 1,
+      "end": 5729
+     },
+     "others": [
+      {
+       "name": "src/test/data/bip352_send_and_receive_vectors.json",
+       "start": 1,
+       "end": 5729
+      }
+     ]
+    },
+    {
+     "format": "typescript",
+     "lines": 984,
+     "tokens": 8948,
+     "copies": 2,
+     "first": {
+      "name": "src/qt/locale/bitcoin_uz@Cyrl.ts",
+      "start": 1188,
+      "end": 2171
+     },
+     "others": [
+      {
+       "name": "src/qt/locale/bitcoin_uz@Latn.ts",
+       "start": 1188,
+       "end": 2171
+      }
+     ]
+    },
+    {
+     "format": "typescript",
+     "lines": 929,
+     "tokens": 8611,
+     "copies": 2,
+     "first": {
+      "name": "src/qt/locale/bitcoin_cmn.ts",
+      "start": 1161,
+      "end": 2089
+     },
+     "others": [
+      {
+       "name": "src/qt/locale/bitcoin_hak.ts",
+       "start": 1143,
+       "end": 2071
+      }
+     ]
+    },
+    {
+     "format": "typescript",
+     "lines": 951,
+     "tokens": 8410,
+     "copies": 2,
+     "first": {
+      "name": "src/qt/locale/bitcoin_uz.ts",
+      "start": 248,
+      "end": 1198
+     },
+     "others": [
+      {
+       "name": "src/qt/locale/bitcoin_uz@Cyrl.ts",
+       "start": 241,
+       "end": 1191
+      }
+     ]
+    },
+    {
+     "format": "typescript",
+     "lines": 800,
+     "tokens": 7664,
+     "copies": 2,
+     "first": {
+      "name": "src/qt/locale/bitcoin_hak.ts",
+      "start": 2064,
+      "end": 2863
+     },
+     "others": [
+      {
+       "name": "src/qt/locale/bitcoin_yue.ts",
+       "start": 2064,
+       "end": 2863
+      }
+     ]
+    },
+    {
+     "format": "typescript",
+     "lines": 769,
+     "tokens": 7452,
+     "copies": 2,
+     "first": {
+      "name": "src/qt/locale/bitcoin_sr@ijekavianlatin.ts",
+      "start": 1091,
+      "end": 1859
+     },
+     "others": [
+      {
+       "name": "src/qt/locale/bitcoin_sr@latin.ts",
+       "start": 1087,
+       "end": 1855
+      }
+     ]
+    },
+    {
+     "format": "typescript",
+     "lines": 767,
+     "tokens": 7400,
+     "copies": 2,
+     "first": {
+      "name": "src/qt/locale/bitcoin_cmn.ts",
+      "start": 2107,
+      "end": 2873
+     },
+     "others": [
+      {
+       "name": "src/qt/locale/bitcoin_hak.ts",
+       "start": 2097,
+       "end": 2863
+      }
+     ]
+    }
+   ],
+   "code": {
+    "sources": 1190,
+    "lines": 319509,
+    "tokens": 3368060,
+    "clones": 920,
+    "duplicatedLines": 10071,
+    "duplicatedTokens": 137595,
+    "percentage": 3.15,
+    "percentageTokens": 4.09,
+    "formats": [
+     {
+      "format": "cpp",
+      "sources": 491,
+      "lines": 179232,
+      "clones": 445,
+      "duplicatedLines": 5231,
+      "percentage": 2.92
+     },
+     {
+      "format": "c-header",
+      "sources": 587,
+      "lines": 107888,
+      "clones": 376,
+      "duplicatedLines": 3769,
+      "percentage": 3.49
+     },
+     {
+      "format": "c",
+      "sources": 17,
+      "lines": 13556,
+      "clones": 58,
+      "duplicatedLines": 450,
+      "percentage": 3.32
+     },
+     {
+      "format": "bash",
+      "sources": 46,
+      "lines": 8588,
+      "clones": 26,
+      "duplicatedLines": 428,
+      "percentage": 4.98
+     },
+     {
+      "format": "python",
+      "sources": 39,
+      "lines": 8994,
+      "clones": 10,
+      "duplicatedLines": 121,
+      "percentage": 1.35
+     },
+     {
+      "format": "rust",
+      "sources": 2,
+      "lines": 463,
+      "clones": 5,
+      "duplicatedLines": 72,
+      "percentage": 15.55
+     },
+     {
+      "format": "scheme",
+      "sources": 5,
+      "lines": 600,
+      "clones": 0,
+      "duplicatedLines": 0,
+      "percentage": 0
+     },
+     {
+      "format": "objectivec",
+      "sources": 3,
+      "lines": 188,
+      "clones": 0,
+      "duplicatedLines": 0,
+      "percentage": 0
+     }
+    ],
+    "topClones": [
+     {
+      "format": "c-header",
+      "lines": 7,
+      "tokens": 319,
+      "copies": 15,
+      "first": {
+       "name": "src/secp256k1/src/ecdsa.h",
+       "start": 1,
+       "end": 7
+      },
+      "others": [
+       {
+        "name": "src/secp256k1/src/eckey.h",
+        "start": 1,
+        "end": 7
+       },
+       {
+        "name": "src/secp256k1/src/eckey_impl.h",
+        "start": 1,
+        "end": 7
+       },
+       {
+        "name": "src/secp256k1/src/field.h",
+        "start": 1,
+        "end": 7
+       },
+       {
+        "name": "src/secp256k1/src/field_10x26.h",
+        "start": 1,
+        "end": 7
+       },
+       {
+        "name": "src/secp256k1/src/field_10x26_impl.h",
+        "start": 1,
+        "end": 7
+       },
+       {
+        "name": "src/secp256k1/src/field_5x52.h",
+        "start": 1,
+        "end": 7
+       },
+       {
+        "name": "src/secp256k1/src/field_5x52_impl.h",
+        "start": 1,
+        "end": 7
+       },
+       {
+        "name": "src/secp256k1/src/field_5x52_int128_impl.h",
+        "start": 1,
+        "end": 7
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "/***********************************************************************",
+        " * Copyright (c) 2013, 2014 Pieter Wuille                              *",
+        " * Distributed under the MIT software license, see the accompanying    *",
+        " * file COPYING or https://www.opensource.org/licenses/mit-license.php.*",
+        " ***********************************************************************/",
+        "",
+        "#ifndef SECP256K1_ECDSA_H"
+       ],
+       "total": 7
+      },
+      "excerptSecond": {
+       "lines": [
+        "/***********************************************************************",
+        " * Copyright (c) 2013, 2014 Pieter Wuille                              *",
+        " * Distributed under the MIT software license, see the accompanying    *",
+        " * file COPYING or https://www.opensource.org/licenses/mit-license.php.*",
+        " ***********************************************************************/",
+        "",
+        "#ifndef SECP256K1_ECKEY_H"
+       ],
+       "total": 7
+      }
+     },
+     {
+      "format": "cpp",
+      "lines": 153,
+      "tokens": 4335,
+      "copies": 2,
+      "first": {
+       "name": "src/crypto/sha256_avx2.cpp",
+       "start": 164,
+       "end": 316
+      },
+      "others": [
+       {
+        "name": "src/crypto/sha256_sse41.cpp",
+        "start": 156,
+        "end": 308
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "__m256i t0 = a, t1 = b, t2 = c, t3 = d, t4 = e, t5 = f, t6 = g, t7 = h;",
+        "",
+        "// Transform 2",
+        "Round(a, b, c, d, e, f, g, h, K(0xc28a2f98ul));",
+        "Round(h, a, b, c, d, e, f, g, K(0x71374491ul));",
+        "Round(g, h, a, b, c, d, e, f, K(0xb5c0fbcful));",
+        "Round(f, g, h, a, b, c, d, e, K(0xe9b5dba5ul));",
+        "Round(e, f, g, h, a, b, c, d, K(0x3956c25bul));",
+        "Round(d, e, f, g, h, a, b, c, K(0x59f111f1ul));",
+        "Round(c, d, e, f, g, h, a, b, K(0x923f82a4ul));"
+       ],
+       "total": 153
+      }
+     },
+     {
+      "format": "cpp",
+      "lines": 226,
+      "tokens": 3887,
+      "copies": 2,
+      "first": {
+       "name": "src/crc32c/src/crc32c_portable.cc",
+       "start": 14,
+       "end": 239
+      },
+      "others": [
+       {
+        "name": "src/leveldb/util/crc32c.cc",
+        "start": 18,
+        "end": 243
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "namespace {",
+        "",
+        "const uint32_t kByteExtensionTable[256] = {",
+        "    0x00000000, 0xf26b8303, 0xe13b70f7, 0x1350f3f4, 0xc79a971f, 0x35f1141c,",
+        "    0x26a1e7e8, 0xd4ca64eb, 0x8ad958cf, 0x78b2dbcc, 0x6be22838, 0x9989ab3b,",
+        "    0x4d43cfd0, 0xbf284cd3, 0xac78bf27, 0x5e133c24, 0x105ec76f, 0xe235446c,",
+        "    0xf165b798, 0x030e349b, 0xd7c45070, 0x25afd373, 0x36ff2087, 0xc494a384,",
+        "    0x9a879fa0, 0x68ec1ca3, 0x7bbcef57, 0x89d76c54, 0x5d1d08bf, 0xaf768bbc,",
+        "    0xbc267848, 0x4e4dfb4b, 0x20bd8ede, 0xd2d60ddd, 0xc186fe29, 0x33ed7d2a,",
+        "    0xe72719c1, 0x154c9ac2, 0x061c6936, 0xf477ea35, 0xaa64d611, 0x580f5512,"
+       ],
+       "total": 226
+      }
+     },
+     {
+      "format": "c-header",
+      "lines": 6,
+      "tokens": 264,
+      "copies": 15,
+      "first": {
+       "name": "src/secp256k1/src/modules/ecdh/tests_exhaustive_impl.h",
+       "start": 1,
+       "end": 6
+      },
+      "others": [
+       {
+        "name": "src/secp256k1/src/modules/ellswift/bench_impl.h",
+        "start": 1,
+        "end": 6
+       },
+       {
+        "name": "src/secp256k1/src/modules/ellswift/main_impl.h",
+        "start": 1,
+        "end": 6
+       },
+       {
+        "name": "src/secp256k1/src/modules/ellswift/tests_exhaustive_impl.h",
+        "start": 1,
+        "end": 6
+       },
+       {
+        "name": "src/secp256k1/src/modules/ellswift/tests_impl.h",
+        "start": 1,
+        "end": 6
+       },
+       {
+        "name": "src/secp256k1/src/modules/musig/keyagg.h",
+        "start": 1,
+        "end": 6
+       },
+       {
+        "name": "src/secp256k1/src/modules/musig/keyagg_impl.h",
+        "start": 1,
+        "end": 6
+       },
+       {
+        "name": "src/secp256k1/src/modules/musig/session.h",
+        "start": 1,
+        "end": 6
+       },
+       {
+        "name": "src/secp256k1/src/modules/musig/session_impl.h",
+        "start": 1,
+        "end": 6
+       }
+      ]
+     },
+     {
+      "format": "c-header",
+      "lines": 65,
+      "tokens": 2912,
+      "copies": 2,
+      "first": {
+       "name": "src/secp256k1/src/field_10x26_impl.h",
+       "start": 641,
+       "end": 705
+      },
+      "others": [
+       {
+        "name": "src/secp256k1/src/field_10x26_impl.h",
+        "start": 915,
+        "end": 979
+       }
+      ]
+     },
+     {
+      "format": "cpp",
+      "lines": 58,
+      "tokens": 2272,
+      "copies": 2,
+      "first": {
+       "name": "src/crypto/sha256_avx2.cpp",
+       "start": 105,
+       "end": 162
+      },
+      "others": [
+       {
+        "name": "src/crypto/sha256_sse41.cpp",
+        "start": 97,
+        "end": 154
+       }
+      ]
+     },
+     {
+      "format": "c-header",
+      "lines": 7,
+      "tokens": 318,
+      "copies": 8,
+      "first": {
+       "name": "src/secp256k1/src/bench.h",
+       "start": 1,
+       "end": 7
+      },
+      "others": [
+       {
+        "name": "src/secp256k1/src/hash.h",
+        "start": 1,
+        "end": 7
+       },
+       {
+        "name": "src/secp256k1/src/hash_impl.h",
+        "start": 1,
+        "end": 7
+       },
+       {
+        "name": "src/secp256k1/src/scalar.h",
+        "start": 1,
+        "end": 7
+       },
+       {
+        "name": "src/secp256k1/src/scalar_4x64.h",
+        "start": 1,
+        "end": 7
+       },
+       {
+        "name": "src/secp256k1/src/scalar_8x32.h",
+        "start": 1,
+        "end": 7
+       },
+       {
+        "name": "src/secp256k1/src/scalar_8x32_impl.h",
+        "start": 1,
+        "end": 7
+       },
+       {
+        "name": "src/secp256k1/src/scalar_impl.h",
+        "start": 1,
+        "end": 7
+       }
+      ]
+     },
+     {
+      "format": "c-header",
+      "lines": 7,
+      "tokens": 315,
+      "copies": 7,
+      "first": {
+       "name": "src/minisketch/src/fields/clmul_common_impl.h",
+       "start": 1,
+       "end": 7
+      },
+      "others": [
+       {
+        "name": "src/minisketch/src/fields/generic_common_impl.h",
+        "start": 1,
+        "end": 7
+       },
+       {
+        "name": "src/minisketch/src/int_utils.h",
+        "start": 1,
+        "end": 7
+       },
+       {
+        "name": "src/minisketch/src/lintrans.h",
+        "start": 1,
+        "end": 7
+       },
+       {
+        "name": "src/minisketch/src/sketch.h",
+        "start": 1,
+        "end": 7
+       },
+       {
+        "name": "src/minisketch/src/sketch_impl.h",
+        "start": 1,
+        "end": 7
+       },
+       {
+        "name": "src/minisketch/src/util.h",
+        "start": 1,
+        "end": 7
+       }
+      ]
+     },
+     {
+      "format": "c-header",
+      "lines": 15,
+      "tokens": 224,
+      "copies": 8,
+      "first": {
+       "name": "src/secp256k1/src/modules/schnorrsig/tests_impl.h",
+       "start": 406,
+       "end": 420
+      },
+      "others": [
+       {
+        "name": "src/secp256k1/src/modules/schnorrsig/tests_impl.h",
+        "start": 432,
+        "end": 446
+       },
+       {
+        "name": "src/secp256k1/src/modules/schnorrsig/tests_impl.h",
+        "start": 458,
+        "end": 472
+       },
+       {
+        "name": "src/secp256k1/src/modules/schnorrsig/tests_impl.h",
+        "start": 484,
+        "end": 498
+       },
+       {
+        "name": "src/secp256k1/src/modules/schnorrsig/tests_impl.h",
+        "start": 510,
+        "end": 524
+       },
+       {
+        "name": "src/secp256k1/src/modules/schnorrsig/tests_impl.h",
+        "start": 536,
+        "end": 550
+       },
+       {
+        "name": "src/secp256k1/src/modules/schnorrsig/tests_impl.h",
+        "start": 562,
+        "end": 576
+       },
+       {
+        "name": "src/secp256k1/src/modules/schnorrsig/tests_impl.h",
+        "start": 588,
+        "end": 602
+       }
+      ]
+     },
+     {
+      "format": "cpp",
+      "lines": 32,
+      "tokens": 1392,
+      "copies": 2,
+      "first": {
+       "name": "src/crypto/sha256_avx2.cpp",
+       "start": 121,
+       "end": 152
+      },
+      "others": [
+       {
+        "name": "src/crypto/sha256_avx2.cpp",
+        "start": 282,
+        "end": 313
+       }
+      ]
+     }
+    ],
+    "generated": {
+     "files": 25,
+     "minified": 0,
+     "sample": [
+      "src/chainparamsseeds.h",
+      "src/minisketch/src/fields/clmul_1byte.cpp",
+      "src/minisketch/src/fields/clmul_2bytes.cpp",
+      "src/minisketch/src/fields/clmul_3bytes.cpp",
+      "src/minisketch/src/fields/clmul_4bytes.cpp",
+      "src/minisketch/src/fields/clmul_5bytes.cpp",
+      "src/minisketch/src/fields/clmul_6bytes.cpp",
+      "src/minisketch/src/fields/clmul_7bytes.cpp",
+      "src/minisketch/src/fields/clmul_8bytes.cpp",
+      "src/minisketch/src/fields/generic_1byte.cpp",
+      "src/minisketch/src/fields/generic_2bytes.cpp",
+      "src/minisketch/src/fields/generic_3bytes.cpp",
+      "src/minisketch/src/fields/generic_4bytes.cpp",
+      "src/minisketch/src/fields/generic_5bytes.cpp",
+      "src/minisketch/src/fields/generic_6bytes.cpp",
+      "src/minisketch/src/fields/generic_7bytes.cpp",
+      "src/minisketch/src/fields/generic_8bytes.cpp",
+      "src/qt/bitcoinstrings.cpp",
+      "src/secp256k1/src/modules/musig/vectors.h",
+      "src/secp256k1/src/modules/silentpayments/vectors.h"
+     ]
+    }
+   },
+   "health": {
+    "score": 45.4,
+    "grade": "D",
+    "size": {
+     "lines": 825911,
+     "files": 2223,
+     "class": "L"
+    },
+    "dimensions": [
+     {
+      "id": "duplication",
+      "source": "jscpd",
+      "value": 13.4,
+      "adjusted": 13.4,
+      "lines": 110792,
+      "halfLife": 8.5,
+      "formats": [
+       "typescript",
+       "cpp",
+       "c-header",
+       "python",
+       "c",
+       "bash",
+       "cmake",
+       "makefile",
+       "rust",
+       "scheme",
+       "objectivec",
+       "nix",
+       "docker"
+      ],
+      "excluded": [
+       "markup",
+       "text",
+       "data"
+      ],
+      "weight": 1,
+      "score": 33.6
+     },
+     {
+      "id": "dead-code",
+      "source": "jscpd",
+      "value": 0,
+      "adjusted": 0.1,
+      "lines": 142,
+      "halfLife": 7.5,
+      "coverage": 46.9,
+      "weight": 0.469,
+      "score": 99.5
+     },
+     {
+      "id": "complexity",
+      "source": "jscpd",
+      "value": 61.8,
+      "adjusted": 61.7,
+      "lines": 510665,
+      "halfLife": 50,
+      "weight": 1,
+      "score": 42.5
+     }
+    ]
+   },
+   "complexity": {
+    "total": 71116,
+    "mean": 32,
+    "files": [
+     {
+      "path": "src/net_processing.cpp",
+      "complexity": 1107,
+      "lines": 6596,
+      "bytes": 314794
+     },
+     {
+      "path": "src/validation.cpp",
+      "complexity": 1082,
+      "lines": 6509,
+      "bytes": 317182
+     },
+     {
+      "path": "src/secp256k1/src/tests.c",
+      "complexity": 777,
+      "lines": 8400,
+      "bytes": 387827
+     },
+     {
+      "path": "src/net.cpp",
+      "complexity": 763,
+      "lines": 4416,
+      "bytes": 173232
+     },
+     {
+      "path": "src/script/miniscript.h",
+      "complexity": 707,
+      "lines": 2706,
+      "bytes": 139749
+     },
+     {
+      "path": "src/wallet/wallet.cpp",
+      "complexity": 697,
+      "lines": 3772,
+      "bytes": 142885
+     },
+     {
+      "path": "src/script/descriptor.cpp",
+      "complexity": 612,
+      "lines": 3156,
+      "bytes": 135875
+     },
+     {
+      "path": "src/script/interpreter.cpp",
+      "complexity": 572,
+      "lines": 2239,
+      "bytes": 92614
+     },
+     {
+      "path": "src/init.cpp",
+      "complexity": 425,
+      "lines": 2544,
+      "bytes": 140148
+     },
+     {
+      "path": "src/rpc/blockchain.cpp",
+      "complexity": 395,
+      "lines": 3693,
+      "bytes": 172826
+     }
+    ]
+   },
+   "deadCode": {
+    "percentage": 0.04,
+    "findings": 1,
+    "files": 493,
+    "byCategory": [
+     {
+      "category": "unused-file",
+      "count": 1
+     }
+    ],
+    "largest": [
+     {
+      "category": "unused-file",
+      "path": "src/crc32c/.ycm_extra_conf.py",
+      "name": "",
+      "line": 1,
+      "lines": 142
+     }
+    ]
+   }
+  },
+  {
+   "name": "magnitudedev/magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "language": "Rust",
+   "stars": 12044,
+   "starsToday": 1026,
+   "defaultBranch": "main",
+   "headSha": "7e00001e61cbd4c9ed42d17fe598a3d451301646",
+   "durationMs": 11273,
+   "total": {
+    "sources": 4462,
+    "lines": 1835387,
+    "tokens": 13544519,
+    "clones": 8107,
+    "duplicatedLines": 93697,
+    "duplicatedTokens": 688973,
+    "percentage": 5.11,
+    "percentageTokens": 5.09
+   },
+   "formats": [
+    {
+     "format": "rust",
+     "sources": 1537,
+     "lines": 1336364,
+     "clones": 6146,
+     "duplicatedLines": 68582,
+     "percentage": 5.13
+    },
+    {
+     "format": "typescript",
+     "sources": 1646,
+     "lines": 246898,
+     "clones": 1110,
+     "duplicatedLines": 13223,
+     "percentage": 5.36
+    },
+    {
+     "format": "c-header",
+     "sources": 85,
+     "lines": 35918,
+     "clones": 201,
+     "duplicatedLines": 1858,
+     "percentage": 5.17
+    },
+    {
+     "format": "glsl",
+     "sources": 211,
+     "lines": 31252,
+     "clones": 172,
+     "duplicatedLines": 1719,
+     "percentage": 5.5
+    },
+    {
+     "format": "cpp",
+     "sources": 42,
+     "lines": 21668,
+     "clones": 117,
+     "duplicatedLines": 1117,
+     "percentage": 5.16
+    },
+    {
+     "format": "json",
+     "sources": 70,
+     "lines": 31268,
+     "clones": 95,
+     "duplicatedLines": 4281,
+     "percentage": 13.69
+    },
+    {
+     "format": "python",
+     "sources": 265,
+     "lines": 62280,
+     "clones": 67,
+     "duplicatedLines": 608,
+     "percentage": 0.98
+    },
+    {
+     "format": "diff",
+     "sources": 43,
+     "lines": 10332,
+     "clones": 48,
+     "duplicatedLines": 424,
+     "percentage": 4.1
+    },
+    {
+     "format": "django",
+     "sources": 25,
+     "lines": 3509,
+     "clones": 46,
+     "duplicatedLines": 713,
+     "percentage": 20.32
+    },
+    {
+     "format": "yaml",
+     "sources": 20,
+     "lines": 2891,
+     "clones": 25,
+     "duplicatedLines": 267,
+     "percentage": 9.24
+    }
+   ],
+   "topClones": [
+    {
+     "format": "swift",
+     "lines": 103,
+     "tokens": 2271,
+     "copies": 2,
+     "first": {
+      "name": "inference/seismic/hardware/metal-execution-model/runner.swift",
+      "start": 1,
+      "end": 103
+     },
+     "others": [
+      {
+       "name": "inference/seismic/hardware/metal-interactions/runner.swift",
+       "start": 1,
+       "end": 103
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "import Foundation",
+       "import Metal",
+       "import Darwin",
+       "",
+       "let root=URL(fileURLWithPath:CommandLine.arguments[1])",
+       "let phase=CommandLine.arguments[2]",
+       "let label=CommandLine.arguments[3]",
+       "let warmed=CommandLine.arguments.contains(\"--warm\")",
+       "func now()->Double { ProcessInfo.processInfo.systemUptime }",
+       "func log(_ row:[String:Any]) { let d=try! JSONSerialization.data(withJSONObject:row,options:[.sortedKeys]); print(String(data:d,encoding:.utf8)!); fflush(stdou…"
+      ],
+      "total": 103
+     }
+    },
+    {
+     "format": "typescript",
+     "lines": 34,
+     "tokens": 221,
+     "copies": 8,
+     "first": {
+      "name": "packages/icn-protocol/src/generated/operations.ts",
+      "start": 50,
+      "end": 83
+     },
+     "others": [
+      {
+       "name": "packages/icn-protocol/src/generated/operations.ts",
+       "start": 99,
+       "end": 131
+      },
+      {
+       "name": "packages/icn-protocol/src/generated/operations.ts",
+       "start": 175,
+       "end": 208
+      },
+      {
+       "name": "packages/icn-protocol/src/generated/operations.ts",
+       "start": 903,
+       "end": 936
+      },
+      {
+       "name": "packages/icn-protocol/src/generated/operations.ts",
+       "start": 954,
+       "end": 987
+      },
+      {
+       "name": "packages/icn-protocol/src/generated/operations.ts",
+       "start": 1005,
+       "end": 1038
+      },
+      {
+       "name": "packages/icn-protocol/src/generated/operations.ts",
+       "start": 1258,
+       "end": 1291
+      },
+      {
+       "name": "packages/icn-protocol/src/generated/operations.ts",
+       "start": 1309,
+       "end": 1342
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "        Schemas.ApplyTemplateResponse,",
+       "    ),",
+       "    mediaType: \"application/json\",",
+       "  },",
+       "],",
+       "errors: [",
+       "  {",
+       "    status: 400,",
+       "    schema: S.suspend((): S.Schema<Schemas.ErrorResponse, Schemas.ErrorResponseEncoded> => Schemas.ErrorResponse),",
+       "    mediaType: \"application/json\","
+      ],
+      "total": 34
+     }
+    },
+    {
+     "format": "typescript",
+     "lines": 26,
+     "tokens": 187,
+     "copies": 7,
+     "first": {
+      "name": "packages/icn-protocol/src/generated/api.ts",
+      "start": 40,
+      "end": 65
+     },
+     "others": [
+      {
+       "name": "packages/icn-protocol/src/generated/api.ts",
+       "start": 120,
+       "end": 145
+      },
+      {
+       "name": "packages/icn-protocol/src/generated/api.ts",
+       "start": 423,
+       "end": 448
+      },
+      {
+       "name": "packages/icn-protocol/src/generated/api.ts",
+       "start": 458,
+       "end": 483
+      },
+      {
+       "name": "packages/icn-protocol/src/generated/api.ts",
+       "start": 493,
+       "end": 518
+      },
+      {
+       "name": "packages/icn-protocol/src/generated/api.ts",
+       "start": 643,
+       "end": 668
+      },
+      {
+       "name": "packages/icn-protocol/src/generated/api.ts",
+       "start": 681,
+       "end": 706
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "      Schemas.ApplyTemplateResponse,",
+       "  ),",
+       "  { status: 200 },",
+       ")",
+       ".addError(",
+       "  S.suspend((): S.Schema<Schemas.ErrorResponse, Schemas.ErrorResponseEncoded> => Schemas.ErrorResponse),",
+       "  { status: 400 },",
+       ")",
+       ".addError(",
+       "  S.suspend((): S.Schema<Schemas.ErrorResponse, Schemas.ErrorResponseEncoded> => Schemas.ErrorResponse),"
+      ],
+      "total": 26
+     }
+    },
+    {
+     "format": "rust",
+     "lines": 99,
+     "tokens": 1085,
+     "copies": 2,
+     "first": {
+      "name": "inference/engine/executor/src/experts/transport.rs",
+      "start": 5893,
+      "end": 5991
+     },
+     "others": [
+      {
+       "name": "inference/engine/executor/src/experts/transport.rs",
+       "start": 6222,
+       "end": 6320
+      }
+     ]
+    },
+    {
+     "format": "markdown",
+     "lines": 33,
+     "tokens": 958,
+     "copies": 2,
+     "first": {
+      "name": "packages/launcher/CHANGELOG.md",
+      "start": 370,
+      "end": 402
+     },
+     "others": [
+      {
+       "name": "packages/launcher/CHANGELOG.md",
+       "start": 433,
+       "end": 465
+      }
+     ]
+    },
+    {
+     "format": "rust",
+     "lines": 23,
+     "tokens": 317,
+     "copies": 4,
+     "first": {
+      "name": "inference/seismic/runtime/src/pool.rs",
+      "start": 2318,
+      "end": 2340
+     },
+     "others": [
+      {
+       "name": "inference/seismic/runtime/src/pool.rs",
+       "start": 2429,
+       "end": 2451
+      },
+      {
+       "name": "inference/seismic/runtime/src/pool.rs",
+       "start": 2476,
+       "end": 2498
+      },
+      {
+       "name": "inference/seismic/runtime/src/pool.rs",
+       "start": 2923,
+       "end": 2945
+      }
+     ]
+    },
+    {
+     "format": "rust",
+     "lines": 61,
+     "tokens": 934,
+     "copies": 2,
+     "first": {
+      "name": "inference/engine/kernels/tests/routed.rs",
+      "start": 9711,
+      "end": 9771
+     },
+     "others": [
+      {
+       "name": "inference/engine/kernels/tests/routed.rs",
+       "start": 9934,
+       "end": 9996
+      }
+     ]
+    },
+    {
+     "format": "rust",
+     "lines": 31,
+     "tokens": 294,
+     "copies": 4,
+     "first": {
+      "name": "inference/engine/kernels/tests/routed.rs",
+      "start": 15154,
+      "end": 15184
+     },
+     "others": [
+      {
+       "name": "inference/engine/kernels/tests/routed.rs",
+       "start": 16645,
+       "end": 16675
+      },
+      {
+       "name": "inference/engine/kernels/tests/routed.rs",
+       "start": 16863,
+       "end": 16893
+      },
+      {
+       "name": "inference/engine/kernels/tests/routed.rs",
+       "start": 17094,
+       "end": 17124
+      }
+     ]
+    },
+    {
+     "format": "rust",
+     "lines": 12,
+     "tokens": 79,
+     "copies": 12,
+     "first": {
+      "name": "inference/engine/executor/src/native/tuning/tests.rs",
+      "start": 928,
+      "end": 939
+     },
+     "others": [
+      {
+       "name": "inference/engine/executor/src/native/tuning/tests.rs",
+       "start": 1576,
+       "end": 1587
+      },
+      {
+       "name": "inference/engine/executor/src/native/tuning/tests.rs",
+       "start": 1847,
+       "end": 1858
+      },
+      {
+       "name": "inference/engine/executor/src/native/tuning/tests.rs",
+       "start": 2172,
+       "end": 2183
+      },
+      {
+       "name": "inference/engine/executor/src/native/tuning/tests.rs",
+       "start": 2615,
+       "end": 2626
+      },
+      {
+       "name": "inference/engine/executor/src/native/tuning/tests.rs",
+       "start": 2768,
+       "end": 2779
+      },
+      {
+       "name": "inference/engine/executor/src/native/tuning/tests.rs",
+       "start": 2869,
+       "end": 2880
+      },
+      {
+       "name": "inference/engine/executor/src/native/tuning/tests.rs",
+       "start": 2973,
+       "end": 2984
+      },
+      {
+       "name": "inference/engine/executor/src/native/tuning/tests.rs",
+       "start": 3087,
+       "end": 3098
+      }
+     ]
+    },
+    {
+     "format": "swift",
+     "lines": 37,
+     "tokens": 857,
+     "copies": 2,
+     "first": {
+      "name": "inference/seismic/hardware/metal-execution-model/runner.swift",
+      "start": 119,
+      "end": 155
+     },
+     "others": [
+      {
+       "name": "inference/seismic/hardware/metal-interactions/runner.swift",
+       "start": 105,
+       "end": 141
+      }
+     ]
+    }
+   ],
+   "code": {
+    "sources": 2851,
+    "lines": 1448603,
+    "tokens": 10291525,
+    "clones": 5182,
+    "duplicatedLines": 56711,
+    "duplicatedTokens": 427722,
+    "percentage": 3.91,
+    "percentageTokens": 4.16,
+    "formats": [
+     {
+      "format": "rust",
+      "sources": 1256,
+      "lines": 1170301,
+      "clones": 4502,
+      "duplicatedLines": 49459,
+      "percentage": 4.23
+     },
+     {
+      "format": "typescript",
+      "sources": 1113,
+      "lines": 152744,
+      "clones": 270,
+      "duplicatedLines": 3302,
+      "percentage": 2.16
+     },
+     {
+      "format": "c-header",
+      "sources": 85,
+      "lines": 35918,
+      "clones": 201,
+      "duplicatedLines": 1858,
+      "percentage": 5.17
+     },
+     {
+      "format": "cpp",
+      "sources": 42,
+      "lines": 21668,
+      "clones": 117,
+      "duplicatedLines": 1117,
+      "percentage": 5.16
+     },
+     {
+      "format": "python",
+      "sources": 170,
+      "lines": 42328,
+      "clones": 48,
+      "duplicatedLines": 439,
+      "percentage": 1.04
+     },
+     {
+      "format": "c",
+      "sources": 24,
+      "lines": 4551,
+      "clones": 15,
+      "duplicatedLines": 118,
+      "percentage": 2.59
+     },
+     {
+      "format": "swift",
+      "sources": 12,
+      "lines": 1793,
+      "clones": 15,
+      "duplicatedLines": 285,
+      "percentage": 15.9
+     },
+     {
+      "format": "tsx",
+      "sources": 72,
+      "lines": 10015,
+      "clones": 5,
+      "duplicatedLines": 62,
+      "percentage": 0.62
+     },
+     {
+      "format": "powershell",
+      "sources": 21,
+      "lines": 1866,
+      "clones": 5,
+      "duplicatedLines": 34,
+      "percentage": 1.82
+     },
+     {
+      "format": "html",
+      "sources": 10,
+      "lines": 998,
+      "clones": 2,
+      "duplicatedLines": 17,
+      "percentage": 1.7
+     }
+    ],
+    "topClones": [
+     {
+      "format": "swift",
+      "lines": 103,
+      "tokens": 2271,
+      "copies": 2,
+      "first": {
+       "name": "inference/seismic/hardware/metal-execution-model/runner.swift",
+       "start": 1,
+       "end": 103
+      },
+      "others": [
+       {
+        "name": "inference/seismic/hardware/metal-interactions/runner.swift",
+        "start": 1,
+        "end": 103
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "import Foundation",
+        "import Metal",
+        "import Darwin",
+        "",
+        "let root=URL(fileURLWithPath:CommandLine.arguments[1])",
+        "let phase=CommandLine.arguments[2]",
+        "let label=CommandLine.arguments[3]",
+        "let warmed=CommandLine.arguments.contains(\"--warm\")",
+        "func now()->Double { ProcessInfo.processInfo.systemUptime }",
+        "func log(_ row:[String:Any]) { let d=try! JSONSerialization.data(withJSONObject:row,options:[.sortedKeys]); print(String(data:d,encoding:.utf8)!); fflush(stdou…"
+       ],
+       "total": 103
+      }
+     },
+     {
+      "format": "rust",
+      "lines": 99,
+      "tokens": 1085,
+      "copies": 2,
+      "first": {
+       "name": "inference/engine/executor/src/experts/transport.rs",
+       "start": 5893,
+       "end": 5991
+      },
+      "others": [
+       {
+        "name": "inference/engine/executor/src/experts/transport.rs",
+        "start": 6222,
+        "end": 6320
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "fn land_decode_misses_overlaps_phase_a_dma_with_phase_b_file_answer() {",
+        "    use crate::experts::events::Events;",
+        "    use crate::experts::exchange::{ExchangeTable, Pulse};",
+        "    use magnitude_kernels::constants;",
+        "",
+        "    let device = crate::test_support::open_backend(",
+        "        &seismic::Devices::discover(&[]).expect(\"discover devices\"),",
+        "        seismic::BackendName::Cpu,",
+        "    )",
+        "    .expect(\"CPU device\");"
+       ],
+       "total": 99
+      }
+     },
+     {
+      "format": "rust",
+      "lines": 23,
+      "tokens": 317,
+      "copies": 4,
+      "first": {
+       "name": "inference/seismic/runtime/src/pool.rs",
+       "start": 2318,
+       "end": 2340
+      },
+      "others": [
+       {
+        "name": "inference/seismic/runtime/src/pool.rs",
+        "start": 2429,
+        "end": 2451
+       },
+       {
+        "name": "inference/seismic/runtime/src/pool.rs",
+        "start": 2476,
+        "end": 2498
+       },
+       {
+        "name": "inference/seismic/runtime/src/pool.rs",
+        "start": 2923,
+        "end": 2945
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "let catalog = crate::devices::Devices::discover(&[]).unwrap();",
+        "let id = catalog.resolve(seismic_topology::ExecutorSelector::HostCpu).unwrap();",
+        "let device = catalog.open(id).unwrap();",
+        "let topology = catalog.topology();",
+        "let store = topology.first_store(topology.executor(id).unwrap(), Contract::DeviceOnly).unwrap();",
+        "let tally = crate::memory::Tally::unbounded(topology.store_identity(store).unwrap());",
+        "let (granule, block) = (1 << 16, 1 << 18);",
+        "let charges = PoolCharges::one(&Charges::in_store(&device, Contract::DeviceOnly, Arc::new(tally.clone())));",
+        "let pool = Pool::open(&charges, Contract::DeviceOnly, granule, block).unwrap();",
+        "let absent = tally.held();"
+       ],
+       "total": 23
+      }
+     },
+     {
+      "format": "rust",
+      "lines": 12,
+      "tokens": 79,
+      "copies": 12,
+      "first": {
+       "name": "inference/engine/executor/src/native/tuning/tests.rs",
+       "start": 928,
+       "end": 939
+      },
+      "others": [
+       {
+        "name": "inference/engine/executor/src/native/tuning/tests.rs",
+        "start": 1576,
+        "end": 1587
+       },
+       {
+        "name": "inference/engine/executor/src/native/tuning/tests.rs",
+        "start": 1847,
+        "end": 1858
+       },
+       {
+        "name": "inference/engine/executor/src/native/tuning/tests.rs",
+        "start": 2172,
+        "end": 2183
+       },
+       {
+        "name": "inference/engine/executor/src/native/tuning/tests.rs",
+        "start": 2615,
+        "end": 2626
+       },
+       {
+        "name": "inference/engine/executor/src/native/tuning/tests.rs",
+        "start": 2768,
+        "end": 2779
+       },
+       {
+        "name": "inference/engine/executor/src/native/tuning/tests.rs",
+        "start": 2869,
+        "end": 2880
+       },
+       {
+        "name": "inference/engine/executor/src/native/tuning/tests.rs",
+        "start": 2973,
+        "end": 2984
+       },
+       {
+        "name": "inference/engine/executor/src/native/tuning/tests.rs",
+        "start": 3087,
+        "end": 3098
+       }
+      ]
+     },
+     {
+      "format": "swift",
+      "lines": 37,
+      "tokens": 857,
+      "copies": 2,
+      "first": {
+       "name": "inference/seismic/hardware/metal-execution-model/runner.swift",
+       "start": 119,
+       "end": 155
+      },
+      "others": [
+       {
+        "name": "inference/seismic/hardware/metal-interactions/runner.swift",
+        "start": 105,
+        "end": 141
+       }
+      ]
+     },
+     {
+      "format": "rust",
+      "lines": 8,
+      "tokens": 70,
+      "copies": 12,
+      "first": {
+       "name": "inference/seismic/runtime/src/api.rs",
+       "start": 4711,
+       "end": 4718
+      },
+      "others": [
+       {
+        "name": "inference/seismic/runtime/src/pool.rs",
+        "start": 2317,
+        "end": 2322
+       },
+       {
+        "name": "inference/seismic/runtime/src/pool.rs",
+        "start": 2387,
+        "end": 2392
+       },
+       {
+        "name": "inference/seismic/runtime/src/pool.rs",
+        "start": 2428,
+        "end": 2433
+       },
+       {
+        "name": "inference/seismic/runtime/src/pool.rs",
+        "start": 2475,
+        "end": 2480
+       },
+       {
+        "name": "inference/seismic/runtime/src/pool.rs",
+        "start": 2538,
+        "end": 2543
+       },
+       {
+        "name": "inference/seismic/runtime/src/pool.rs",
+        "start": 2592,
+        "end": 2597
+       },
+       {
+        "name": "inference/seismic/runtime/src/pool.rs",
+        "start": 2637,
+        "end": 2642
+       },
+       {
+        "name": "inference/seismic/runtime/src/pool.rs",
+        "start": 2733,
+        "end": 2738
+       }
+      ]
+     },
+     {
+      "format": "rust",
+      "lines": 78,
+      "tokens": 685,
+      "copies": 2,
+      "first": {
+       "name": "inference/seismic/backends/cpu/src/plane_tests.rs",
+       "start": 55,
+       "end": 132
+      },
+      "others": [
+       {
+        "name": "inference/seismic/backends/metal/src/plane_tests.rs",
+        "start": 62,
+        "end": 140
+       }
+      ]
+     },
+     {
+      "format": "c-header",
+      "lines": 56,
+      "tokens": 629,
+      "copies": 2,
+      "first": {
+       "name": "inference/engine/kernels/kernels/metal/lib/projection/operator.h",
+       "start": 1681,
+       "end": 1736
+      },
+      "others": [
+       {
+        "name": "inference/engine/kernels/kernels/metal/lib/projection/operator.h",
+        "start": 1958,
+        "end": 2013
+       }
+      ]
+     },
+     {
+      "format": "rust",
+      "lines": 50,
+      "tokens": 580,
+      "copies": 2,
+      "first": {
+       "name": "inference/engine/executor/src/experts/transport.rs",
+       "start": 5893,
+       "end": 5942
+      },
+      "others": [
+       {
+        "name": "inference/engine/executor/src/experts/transport.rs",
+        "start": 7962,
+        "end": 8010
+       }
+      ]
+     },
+     {
+      "format": "rust",
+      "lines": 48,
+      "tokens": 569,
+      "copies": 2,
+      "first": {
+       "name": "inference/engine/executor/src/experts/transport.rs",
+       "start": 5894,
+       "end": 5941
+      },
+      "others": [
+       {
+        "name": "inference/engine/executor/src/experts/transport.rs",
+        "start": 8917,
+        "end": 8964
+       }
+      ]
+     }
+    ],
+    "generated": {
+     "files": 7,
+     "minified": 0,
+     "sample": [
+      "packages/icn-protocol/src/generated/api.ts",
+      "packages/icn-protocol/src/generated/client.ts",
+      "packages/icn-protocol/src/generated/index.ts",
+      "packages/icn-protocol/src/generated/operations.ts",
+      "packages/icn-protocol/src/generated/schemas.ts",
+      "packages/providers/src/magnitude/generated-contract/errors.ts",
+      "packages/providers/src/magnitude/generated-contract/usage.ts"
+     ]
+    }
+   },
+   "health": {
+    "score": 48.7,
+    "grade": "D",
+    "size": {
+     "lines": 1762816,
+     "files": 3996,
+     "class": "XL"
+    },
+    "dimensions": [
+     {
+      "id": "duplication",
+      "source": "jscpd",
+      "value": 5,
+      "adjusted": 5,
+      "lines": 87691,
+      "halfLife": 8.5,
+      "formats": [
+       "rust",
+       "typescript",
+       "python",
+       "c-header",
+       "glsl",
+       "cpp",
+       "tsx",
+       "c",
+       "svelte",
+       "cpp-header",
+       "swift",
+       "powershell",
+       "bash",
+       "javascript",
+       "objectivec",
+       "nsis",
+       "docker",
+       "cmake",
+       "applescript"
+      ],
+      "excluded": [
+       "markup",
+       "text",
+       "data"
+      ],
+      "weight": 1,
+      "score": 66.7
+     },
+     {
+      "id": "dead-code",
+      "source": "jscpd",
+      "value": 2.3,
+      "adjusted": 2.3,
+      "lines": 7579,
+      "halfLife": 7.5,
+      "coverage": 18.5,
+      "weight": 0.185,
+      "score": 80.6
+     },
+     {
+      "id": "complexity",
+      "source": "jscpd",
+      "value": 81.3,
+      "adjusted": 81.2,
+      "lines": 1432837,
+      "halfLife": 50,
+      "weight": 1,
+      "score": 32.4
+     }
+    ]
+   },
+   "complexity": {
+    "total": 251545,
+    "mean": 62.9,
+    "files": [
+     {
+      "path": "inference/engine/kernels/tests/routed.rs",
+      "complexity": 1576,
+      "lines": 19684,
+      "bytes": 911044
+     },
+     {
+      "path": "inference/seismic/runtime/src/native/graph.rs",
+      "complexity": 1483,
+      "lines": 12694,
+      "bytes": 533422
+     },
+     {
+      "path": "inference/seismic/collectives/src/group.rs",
+      "complexity": 1396,
+      "lines": 10483,
+      "bytes": 420068
+     },
+     {
+      "path": "inference/engine/executor/src/programs/native_target_graph/block_attn_res_graph.rs",
+      "complexity": 1368,
+      "lines": 7908,
+      "bytes": 322344
+     },
+     {
+      "path": "inference/seismic/backends/vulkan/src/uniformity.rs",
+      "complexity": 1196,
+      "lines": 5849,
+      "bytes": 268784
+     },
+     {
+      "path": "inference/seismic/runtime/src/native/tune.rs",
+      "complexity": 1162,
+      "lines": 12918,
+      "bytes": 533183
+     },
+     {
+      "path": "inference/seismic/lang/src/expr/internals.rs",
+      "complexity": 1100,
+      "lines": 4776,
+      "bytes": 178561
+     },
+     {
+      "path": "inference/engine/executor/src/planning/execution_plan.rs",
+      "complexity": 1057,
+      "lines": 9388,
+      "bytes": 437058
+     },
+     {
+      "path": "inference/service/server/src/assessment/candidates.rs",
+      "complexity": 1031,
+      "lines": 8322,
+      "bytes": 341079
+     },
+     {
+      "path": "inference/engine/kernels/kernels/metal/lib/attention/attention.h",
+      "complexity": 1029,
+      "lines": 5128,
+      "bytes": 265716
+     }
+    ]
+   },
+   "deadCode": {
+    "percentage": 2.32,
+    "findings": 317,
+    "files": 2171,
+    "byCategory": [
+     {
+      "category": "unused-file",
+      "count": 68
+     },
+     {
+      "category": "unused-export",
+      "count": 70
+     },
+     {
+      "category": "unused-symbol",
+      "count": 20
+     },
+     {
+      "category": "unused-import",
+      "count": 159
+     }
+    ],
+    "largest": [
+     {
+      "category": "unused-file",
+      "path": "inference/evaluation/references/src/magnitude_references/synthetic.py",
+      "name": "",
+      "line": 1,
+      "lines": 884
+     },
+     {
+      "category": "unused-file",
+      "path": "packages/event-core/src/flow/define.ts",
+      "name": "",
+      "line": 1,
+      "lines": 591
+     },
+     {
+      "category": "unused-file",
+      "path": "inference/evaluation/references/src/magnitude_references/families/dflash.py",
+      "name": "",
+      "line": 1,
+      "lines": 452
+     },
+     {
+      "category": "unused-file",
+      "path": "packages/event-core/src/projection/fsmCollection.ts",
+      "name": "",
+      "line": 1,
+      "lines": 322
+     },
+     {
+      "category": "unused-file",
+      "path": "packages/acn/src/chat/chat.test-support.ts",
+      "name": "",
+      "line": 1,
+      "lines": 306
+     },
+     {
+      "category": "unused-file",
+      "path": "packages/event-core/src/flow/types.ts",
+      "name": "",
+      "line": 1,
+      "lines": 278
+     },
+     {
+      "category": "unused-file",
+      "path": "inference/seismic/frontends/python/python/seismic/__init__.pyi",
+      "name": "",
+      "line": 1,
+      "lines": 246
+     },
+     {
+      "category": "unused-file",
+      "path": "packages/event-core/src/projection/fsmSingleton.ts",
+      "name": "",
+      "line": 1,
+      "lines": 223
+     },
+     {
+      "category": "unused-file",
+      "path": "packages/agent/src/test-harness/virtual-fs.ts",
+      "name": "",
+      "line": 1,
+      "lines": 201
+     },
+     {
+      "category": "unused-file",
+      "path": "packages/agent/src/memory/memory-file.ts",
+      "name": "",
+      "line": 1,
+      "lines": 190
+     }
+    ]
+   }
+  },
+  {
+   "name": "jundot/omlx",
+   "url": "https://github.com/jundot/omlx",
+   "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+   "language": "Python",
+   "stars": 25059,
+   "starsToday": 305,
+   "defaultBranch": "main",
+   "headSha": "98d291e52c3b2edd6007a5a35a2b8c1c986968b5",
+   "durationMs": 5540,
+   "total": {
+    "sources": 1600,
+    "lines": 898595,
+    "tokens": 5536489,
+    "clones": 3297,
+    "duplicatedLines": 48845,
+    "duplicatedTokens": 293708,
+    "percentage": 5.44,
+    "percentageTokens": 5.3
+   },
+   "formats": [
+    {
+     "format": "python",
+     "sources": 1174,
+     "lines": 732781,
+     "clones": 2345,
+     "duplicatedLines": 30009,
+     "percentage": 4.1
+    },
+    {
+     "format": "cpp",
+     "sources": 27,
+     "lines": 9985,
+     "clones": 241,
+     "duplicatedLines": 2330,
+     "percentage": 23.34
+    },
+    {
+     "format": "json",
+     "sources": 55,
+     "lines": 32828,
+     "clones": 223,
+     "duplicatedLines": 10406,
+     "percentage": 31.7
+    },
+    {
+     "format": "c-header",
+     "sources": 35,
+     "lines": 8896,
+     "clones": 168,
+     "duplicatedLines": 2315,
+     "percentage": 26.02
+    },
+    {
+     "format": "markup",
+     "sources": 42,
+     "lines": 22101,
+     "clones": 92,
+     "duplicatedLines": 1252,
+     "percentage": 5.66
+    },
+    {
+     "format": "objectivec",
+     "sources": 1,
+     "lines": 4213,
+     "clones": 83,
+     "duplicatedLines": 899,
+     "percentage": 21.34
+    },
+    {
+     "format": "swift",
+     "sources": 151,
+     "lines": 57793,
+     "clones": 64,
+     "duplicatedLines": 836,
+     "percentage": 1.45
+    },
+    {
+     "format": "javascript",
+     "sources": 24,
+     "lines": 19566,
+     "clones": 40,
+     "duplicatedLines": 367,
+     "percentage": 1.88
+    },
+    {
+     "format": "markdown",
+     "sources": 30,
+     "lines": 5827,
+     "clones": 24,
+     "duplicatedLines": 261,
+     "percentage": 4.48
+    },
+    {
+     "format": "text",
+     "sources": 9,
+     "lines": 183,
+     "clones": 8,
+     "duplicatedLines": 54,
+     "percentage": 29.51
+    }
+   ],
+   "topClones": [
+    {
+     "format": "json",
+     "lines": 457,
+     "tokens": 1823,
+     "copies": 4,
+     "first": {
+      "name": "apps/omlx-web/omlx_web/i18n/en.json",
+      "start": 768,
+      "end": 1224
+     },
+     "others": [
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/es.json",
+       "start": 768,
+       "end": 1224
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/fr.json",
+       "start": 768,
+       "end": 1224
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/ja.json",
+       "start": 768,
+       "end": 1224
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "\"settings.advanced.distributed_inference_hint\": \"Enable the Cluster tab, cluster API routes, and Bonjour advertising after restart. Disabled by default while t…",
+       "\"cluster.badge.label\": \"Clustered\",",
+       "\"cluster.badge.tensor\": \"Tensor\",",
+       "\"cluster.badge.pipeline\": \"Pipeline\",",
+       "\"cluster.badge.stale\": \"stats stale\",",
+       "\"cluster.badge.rank_cache\": \"Rank prompt cache\",",
+       "\"cluster.badge.rank_cache_entries\": \"entries\",",
+       "\"cluster.strategy.title\": \"How the model is split\",",
+       "\"cluster.strategy.auto\": \"Auto\",",
+       "\"cluster.strategy.tensor\": \"Tensor\","
+      ],
+      "total": 457
+     }
+    },
+    {
+     "format": "json",
+     "lines": 449,
+     "tokens": 1791,
+     "copies": 3,
+     "first": {
+      "name": "apps/omlx-web/omlx_web/i18n/en.json",
+      "start": 768,
+      "end": 1216
+     },
+     "others": [
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/ru.json",
+       "start": 768,
+       "end": 1216
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/zh-TW.json",
+       "start": 768,
+       "end": 1216
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "\"settings.advanced.distributed_inference_hint\": \"Enable the Cluster tab, cluster API routes, and Bonjour advertising after restart. Disabled by default while t…",
+       "\"cluster.badge.label\": \"Clustered\",",
+       "\"cluster.badge.tensor\": \"Tensor\",",
+       "\"cluster.badge.pipeline\": \"Pipeline\",",
+       "\"cluster.badge.stale\": \"stats stale\",",
+       "\"cluster.badge.rank_cache\": \"Rank prompt cache\",",
+       "\"cluster.badge.rank_cache_entries\": \"entries\",",
+       "\"cluster.strategy.title\": \"How the model is split\",",
+       "\"cluster.strategy.auto\": \"Auto\",",
+       "\"cluster.strategy.tensor\": \"Tensor\","
+      ],
+      "total": 449
+     }
+    },
+    {
+     "format": "json",
+     "lines": 71,
+     "tokens": 279,
+     "copies": 9,
+     "first": {
+      "name": "apps/omlx-web/omlx_web/i18n/cs.json",
+      "start": 2423,
+      "end": 2493
+     },
+     "others": [
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/de.json",
+       "start": 2423,
+       "end": 2493
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/es.json",
+       "start": 2423,
+       "end": 2493
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/fr.json",
+       "start": 2423,
+       "end": 2493
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/ja.json",
+       "start": 2423,
+       "end": 2493
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/ko.json",
+       "start": 2423,
+       "end": 2493
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/pt-BR.json",
+       "start": 2423,
+       "end": 2493
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/ru.json",
+       "start": 2423,
+       "end": 2493
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/zh-TW.json",
+       "start": 2423,
+       "end": 2493
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "\"settings.theme.section_label\": \"Nastavení motivu\",",
+       "\"settings.theme.heading\": \"Theme Colors\",",
+       "\"settings.theme.description\": \"Change the main colors of the light and dark themes. Enter a hex color such as #1a1a1d; both previews update as you type. The th…",
+       "\"settings.theme.active_badge\": \"Custom\",",
+       "\"settings.theme.light\": \"Light\",",
+       "\"settings.theme.dark\": \"Dark\",",
+       "\"settings.theme.group.surfaces\": \"Surfaces\",",
+       "\"settings.theme.group.text\": \"Text\",",
+       "\"settings.theme.group.borders\": \"Borders\",",
+       "\"settings.theme.group.controls\": \"Controls\","
+      ],
+      "total": 71
+     }
+    },
+    {
+     "format": "json",
+     "lines": 91,
+     "tokens": 359,
+     "copies": 7,
+     "first": {
+      "name": "apps/omlx-web/omlx_web/i18n/en.json",
+      "start": 284,
+      "end": 374
+     },
+     "others": [
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/es.json",
+       "start": 284,
+       "end": 374
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/fr.json",
+       "start": 284,
+       "end": 374
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/ja.json",
+       "start": 284,
+       "end": 374
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/pt-BR.json",
+       "start": 284,
+       "end": 374
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/ru.json",
+       "start": 284,
+       "end": 374
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/zh-TW.json",
+       "start": 284,
+       "end": 374
+      }
+     ]
+    },
+    {
+     "format": "json",
+     "lines": 450,
+     "tokens": 1795,
+     "copies": 2,
+     "first": {
+      "name": "apps/omlx-web/omlx_web/i18n/en.json",
+      "start": 768,
+      "end": 1217
+     },
+     "others": [
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/pt-BR.json",
+       "start": 768,
+       "end": 1217
+      }
+     ]
+    },
+    {
+     "format": "json",
+     "lines": 64,
+     "tokens": 251,
+     "copies": 7,
+     "first": {
+      "name": "apps/omlx-web/omlx_web/i18n/en.json",
+      "start": 2293,
+      "end": 2356
+     },
+     "others": [
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/es.json",
+       "start": 2293,
+       "end": 2356
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/fr.json",
+       "start": 2293,
+       "end": 2356
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/ja.json",
+       "start": 2293,
+       "end": 2356
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/pt-BR.json",
+       "start": 2293,
+       "end": 2356
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/ru.json",
+       "start": 2293,
+       "end": 2356
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/zh-TW.json",
+       "start": 2293,
+       "end": 2356
+      }
+     ]
+    },
+    {
+     "format": "python",
+     "lines": 68,
+     "tokens": 297,
+     "copies": 6,
+     "first": {
+      "name": "tests/integration/test_e2e_streaming.py",
+      "start": 2684,
+      "end": 2751
+     },
+     "others": [
+      {
+       "name": "tests/integration/test_e2e_streaming.py",
+       "start": 3241,
+       "end": 3308
+      },
+      {
+       "name": "tests/integration/test_e2e_streaming.py",
+       "start": 3327,
+       "end": 3394
+      },
+      {
+       "name": "tests/integration/test_e2e_streaming.py",
+       "start": 3514,
+       "end": 3581
+      },
+      {
+       "name": "tests/integration/test_e2e_streaming.py",
+       "start": 3599,
+       "end": 3666
+      },
+      {
+       "name": "tests/integration/test_e2e_streaming.py",
+       "start": 3680,
+       "end": 3747
+      }
+     ]
+    },
+    {
+     "format": "json",
+     "lines": 48,
+     "tokens": 187,
+     "copies": 8,
+     "first": {
+      "name": "apps/omlx-web/omlx_web/i18n/cs.json",
+      "start": 1362,
+      "end": 1409
+     },
+     "others": [
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/en.json",
+       "start": 1362,
+       "end": 1409
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/es.json",
+       "start": 1362,
+       "end": 1409
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/fr.json",
+       "start": 1362,
+       "end": 1409
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/ja.json",
+       "start": 1362,
+       "end": 1409
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/pt-BR.json",
+       "start": 1362,
+       "end": 1409
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/ru.json",
+       "start": 1362,
+       "end": 1409
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/zh-TW.json",
+       "start": 1362,
+       "end": 1409
+      }
+     ]
+    },
+    {
+     "format": "json",
+     "lines": 78,
+     "tokens": 307,
+     "copies": 5,
+     "first": {
+      "name": "apps/omlx-web/omlx_web/i18n/en.json",
+      "start": 2180,
+      "end": 2257
+     },
+     "others": [
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/es.json",
+       "start": 2180,
+       "end": 2257
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/fr.json",
+       "start": 2180,
+       "end": 2257
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/ja.json",
+       "start": 2180,
+       "end": 2257
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/pt-BR.json",
+       "start": 2180,
+       "end": 2257
+      }
+     ]
+    },
+    {
+     "format": "json",
+     "lines": 43,
+     "tokens": 167,
+     "copies": 8,
+     "first": {
+      "name": "apps/omlx-web/omlx_web/i18n/en.json",
+      "start": 1443,
+      "end": 1485
+     },
+     "others": [
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/es.json",
+       "start": 1443,
+       "end": 1485
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/fr.json",
+       "start": 1443,
+       "end": 1485
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/ja.json",
+       "start": 1443,
+       "end": 1485
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/ko.json",
+       "start": 1443,
+       "end": 1485
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/pt-BR.json",
+       "start": 1443,
+       "end": 1485
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/ru.json",
+       "start": 1443,
+       "end": 1485
+      },
+      {
+       "name": "apps/omlx-web/omlx_web/i18n/zh-TW.json",
+       "start": 1443,
+       "end": 1485
+      }
+     ]
+    }
+   ],
+   "code": {
+    "sources": 862,
+    "lines": 469343,
+    "tokens": 2890618,
+    "clones": 1523,
+    "duplicatedLines": 18188,
+    "duplicatedTokens": 132293,
+    "percentage": 3.88,
+    "percentageTokens": 4.58,
+    "formats": [
+     {
+      "format": "python",
+      "sources": 633,
+      "lines": 371324,
+      "clones": 941,
+      "duplicatedLines": 11582,
+      "percentage": 3.12
+     },
+     {
+      "format": "cpp",
+      "sources": 27,
+      "lines": 9985,
+      "clones": 241,
+      "duplicatedLines": 2330,
+      "percentage": 23.34
+     },
+     {
+      "format": "c-header",
+      "sources": 35,
+      "lines": 8896,
+      "clones": 168,
+      "duplicatedLines": 2315,
+      "percentage": 26.02
+     },
+     {
+      "format": "objectivec",
+      "sources": 1,
+      "lines": 4213,
+      "clones": 83,
+      "duplicatedLines": 899,
+      "percentage": 21.34
+     },
+     {
+      "format": "swift",
+      "sources": 151,
+      "lines": 57793,
+      "clones": 64,
+      "duplicatedLines": 836,
+      "percentage": 1.45
+     },
+     {
+      "format": "javascript",
+      "sources": 11,
+      "lines": 16018,
+      "clones": 25,
+      "duplicatedLines": 204,
+      "percentage": 1.27
+     },
+     {
+      "format": "bash",
+      "sources": 3,
+      "lines": 850,
+      "clones": 1,
+      "duplicatedLines": 22,
+      "percentage": 2.59
+     },
+     {
+      "format": "ruby",
+      "sources": 1,
+      "lines": 264,
+      "clones": 0,
+      "duplicatedLines": 0,
+      "percentage": 0
+     }
+    ],
+    "topClones": [
+     {
+      "format": "cpp",
+      "lines": 8,
+      "tokens": 51,
+      "copies": 22,
+      "first": {
+       "name": "omlx/custom_kernels/attention/csrc/block_mask_attention.cpp",
+       "start": 108,
+       "end": 115
+      },
+      "others": [
+       {
+        "name": "omlx/custom_kernels/attention/csrc/sdpa_decode.cpp",
+        "start": 338,
+        "end": 345
+       },
+       {
+        "name": "omlx/custom_kernels/lowbit/csrc/lowbit_qmv.cpp",
+        "start": 223,
+        "end": 230
+       },
+       {
+        "name": "omlx/custom_kernels/lowbit/csrc/lowbit_qmv.cpp",
+        "start": 300,
+        "end": 307
+       },
+       {
+        "name": "omlx/custom_kernels/oqh/csrc/oqh.cpp",
+        "start": 89,
+        "end": 94
+       },
+       {
+        "name": "omlx/custom_kernels/oqh/csrc/oqh.cpp",
+        "start": 165,
+        "end": 170
+       },
+       {
+        "name": "omlx/custom_kernels/quant_matmul/csrc/affine_qmm.cpp",
+        "start": 217,
+        "end": 224
+       },
+       {
+        "name": "omlx/custom_kernels/quant_matmul/csrc/gather_qmm.cpp",
+        "start": 170,
+        "end": 177
+       },
+       {
+        "name": "omlx/custom_kernels/quant_matmul/csrc/gather_qmm.cpp",
+        "start": 313,
+        "end": 320
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "  throw std::runtime_error(\"BlockMaskAttentionPrimitive has no CPU path.\");",
+        "}",
+        "",
+        "void eval_gpu(",
+        "    const std::vector<array>& inputs,",
+        "    std::vector<array>& outputs) override {",
+        "  auto& s = stream();",
+        "  auto& d = metal::device(s.device);"
+       ],
+       "total": 8
+      }
+     },
+     {
+      "format": "cpp",
+      "lines": 9,
+      "tokens": 51,
+      "copies": 19,
+      "first": {
+       "name": "omlx/custom_kernels/attention/csrc/sdpa_decode.cpp",
+       "start": 339,
+       "end": 347
+      },
+      "others": [
+       {
+        "name": "omlx/custom_kernels/lowbit/csrc/lowbit_qmv.cpp",
+        "start": 224,
+        "end": 231
+       },
+       {
+        "name": "omlx/custom_kernels/lowbit/csrc/lowbit_qmv.cpp",
+        "start": 301,
+        "end": 308
+       },
+       {
+        "name": "omlx/custom_kernels/oqh/csrc/oqh.cpp",
+        "start": 90,
+        "end": 95
+       },
+       {
+        "name": "omlx/custom_kernels/quant_matmul/csrc/affine_qmm.cpp",
+        "start": 218,
+        "end": 225
+       },
+       {
+        "name": "omlx/custom_kernels/quant_matmul/csrc/gather_qmm.cpp",
+        "start": 171,
+        "end": 178
+       },
+       {
+        "name": "omlx/custom_kernels/quant_matmul/csrc/gather_qmm.cpp",
+        "start": 314,
+        "end": 321
+       },
+       {
+        "name": "omlx/custom_kernels/quant_matmul/csrc/gather_qmm.cpp",
+        "start": 469,
+        "end": 476
+       },
+       {
+        "name": "omlx/custom_kernels/quant_matmul/csrc/gather_qmm.cpp",
+        "start": 635,
+        "end": 642
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "}",
+        "",
+        "void eval_gpu(",
+        "    const std::vector<array>& inputs,",
+        "    std::vector<array>& outputs) override {",
+        "  auto& s = stream();",
+        "  auto& d = metal::device(s.device);",
+        "",
+        "  auto& q = inputs[0];"
+       ],
+       "total": 9
+      },
+      "excerptSecond": {
+       "lines": [
+        "}",
+        "",
+        "void eval_gpu(",
+        "    const std::vector<array>& inputs,",
+        "    std::vector<array>& outputs) override {",
+        "    auto& s = stream();",
+        "    auto& d = metal::device(s.device);",
+        "    auto& out = outputs[0];"
+       ],
+       "total": 8
+      }
+     },
+     {
+      "format": "cpp",
+      "lines": 6,
+      "tokens": 56,
+      "copies": 16,
+      "first": {
+       "name": "omlx/custom_kernels/lowbit/csrc/lowbit_qmv.cpp",
+       "start": 226,
+       "end": 231
+      },
+      "others": [
+       {
+        "name": "omlx/custom_kernels/quant_matmul/csrc/affine_qmm.cpp",
+        "start": 220,
+        "end": 225
+       },
+       {
+        "name": "omlx/custom_kernels/quant_matmul/csrc/gather_qmm.cpp",
+        "start": 173,
+        "end": 178
+       },
+       {
+        "name": "omlx/custom_kernels/quant_matmul/csrc/gather_qmm.cpp",
+        "start": 316,
+        "end": 321
+       },
+       {
+        "name": "omlx/custom_kernels/quant_matmul/csrc/gather_qmm.cpp",
+        "start": 471,
+        "end": 476
+       },
+       {
+        "name": "omlx/custom_kernels/quant_matmul/csrc/gather_qmm.cpp",
+        "start": 637,
+        "end": 642
+       },
+       {
+        "name": "omlx/custom_kernels/quant_matmul/csrc/head_flat_qmm.cpp",
+        "start": 92,
+        "end": 97
+       },
+       {
+        "name": "omlx/custom_kernels/quant_matmul/csrc/moe_weighted_sum.cpp",
+        "start": 86,
+        "end": 91
+       },
+       {
+        "name": "omlx/custom_kernels/quant_matmul/csrc/oq_a8.cpp",
+        "start": 240,
+        "end": 244
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "void eval_gpu(",
+        "    const std::vector<array>& inputs,",
+        "    std::vector<array>& outputs) override {",
+        "    auto& s = stream();",
+        "    auto& d = metal::device(s.device);",
+        "    auto& out = outputs[0];"
+       ],
+       "total": 6
+      }
+     },
+     {
+      "format": "c-header",
+      "lines": 47,
+      "tokens": 369,
+      "copies": 3,
+      "first": {
+       "name": "omlx/custom_kernels/quant_matmul/csrc/affine_quantized.h",
+       "start": 2030,
+       "end": 2076
+      },
+      "others": [
+       {
+        "name": "omlx/custom_kernels/quant_matmul/csrc/affine_quantized.h",
+        "start": 2092,
+        "end": 2138
+       },
+       {
+        "name": "omlx/custom_kernels/quant_matmul/csrc/affine_quantized.h",
+        "start": 2154,
+        "end": 2200
+       }
+      ]
+     },
+     {
+      "format": "c-header",
+      "lines": 18,
+      "tokens": 219,
+      "copies": 4,
+      "first": {
+       "name": "omlx/custom_kernels/quant_matmul/csrc/affine_quantized.h",
+       "start": 1444,
+       "end": 1461
+      },
+      "others": [
+       {
+        "name": "omlx/custom_kernels/quant_matmul/csrc/affine_quantized.h",
+        "start": 1496,
+        "end": 1513
+       },
+       {
+        "name": "omlx/custom_kernels/quant_matmul/csrc/affine_quantized.h",
+        "start": 1548,
+        "end": 1565
+       },
+       {
+        "name": "omlx/custom_kernels/quant_matmul/csrc/affine_quantized.h",
+        "start": 1600,
+        "end": 1617
+       }
+      ]
+     },
+     {
+      "format": "python",
+      "lines": 41,
+      "tokens": 625,
+      "copies": 2,
+      "first": {
+       "name": "omlx/patches/deepseek_v41/decode_moe.py",
+       "start": 718,
+       "end": 758
+      },
+      "others": [
+       {
+        "name": "omlx/patches/deepseek_v41/decode_moe.py",
+        "start": 777,
+        "end": 817
+       }
+      ]
+     },
+     {
+      "format": "c-header",
+      "lines": 42,
+      "tokens": 276,
+      "copies": 3,
+      "first": {
+       "name": "omlx/custom_kernels/attention/csrc/steel_compressed_sparse_attention.h",
+       "start": 217,
+       "end": 258
+      },
+      "others": [
+       {
+        "name": "omlx/custom_kernels/attention/csrc/steel_packed_sparse_attention.h",
+        "start": 277,
+        "end": 318
+       },
+       {
+        "name": "omlx/custom_kernels/attention/csrc/steel_sparse_mla.h",
+        "start": 296,
+        "end": 337
+       }
+      ]
+     },
+     {
+      "format": "objectivec",
+      "lines": 7,
+      "tokens": 137,
+      "copies": 5,
+      "first": {
+       "name": "omlx/custom_kernels/quant_matmul/csrc/ane/ane_hybrid.mm",
+       "start": 3528,
+       "end": 3534
+      },
+      "others": [
+       {
+        "name": "omlx/custom_kernels/quant_matmul/csrc/ane/ane_hybrid.mm",
+        "start": 3604,
+        "end": 3610
+       },
+       {
+        "name": "omlx/custom_kernels/quant_matmul/csrc/ane/ane_hybrid.mm",
+        "start": 3703,
+        "end": 3709
+       },
+       {
+        "name": "omlx/custom_kernels/quant_matmul/csrc/ane/ane_hybrid.mm",
+        "start": 3821,
+        "end": 3827
+       },
+       {
+        "name": "omlx/custom_kernels/quant_matmul/csrc/ane/ane_hybrid.mm",
+        "start": 3869,
+        "end": 3875
+       }
+      ]
+     },
+     {
+      "format": "python",
+      "lines": 44,
+      "tokens": 527,
+      "copies": 2,
+      "first": {
+       "name": "omlx/patches/deepseek_v4/moe_offload.py",
+       "start": 111,
+       "end": 154
+      },
+      "others": [
+       {
+        "name": "omlx/patches/glm_moe_dsa/moe_offload.py",
+        "start": 293,
+        "end": 336
+       }
+      ]
+     },
+     {
+      "format": "cpp",
+      "lines": 7,
+      "tokens": 52,
+      "copies": 10,
+      "first": {
+       "name": "omlx/custom_kernels/quant_matmul/csrc/affine_qmm.cpp",
+       "start": 221,
+       "end": 227
+      },
+      "others": [
+       {
+        "name": "omlx/custom_kernels/quant_matmul/csrc/moe_weighted_sum.cpp",
+        "start": 87,
+        "end": 93
+       },
+       {
+        "name": "omlx/custom_kernels/quant_matmul/csrc/oq_a8.cpp",
+        "start": 240,
+        "end": 246
+       },
+       {
+        "name": "omlx/custom_kernels/quant_matmul/csrc/oq_a8.cpp",
+        "start": 340,
+        "end": 345
+       },
+       {
+        "name": "omlx/custom_kernels/sparse_index/csrc/dsa_indexer.cpp",
+        "start": 152,
+        "end": 158
+       },
+       {
+        "name": "omlx/custom_kernels/sparse_index/csrc/dsa_indexer.cpp",
+        "start": 328,
+        "end": 333
+       },
+       {
+        "name": "omlx/custom_kernels/sparse_index/csrc/dsa_indexer.cpp",
+        "start": 478,
+        "end": 484
+       },
+       {
+        "name": "omlx/custom_kernels/sparse_index/csrc/dsa_indexer.cpp",
+        "start": 590,
+        "end": 596
+       },
+       {
+        "name": "omlx/custom_kernels/sparse_index/csrc/dsa_indexer.cpp",
+        "start": 686,
+        "end": 691
+       }
+      ]
+     }
+    ],
+    "generated": {
+     "files": 3,
+     "minified": 2,
+     "sample": [
+      "apps/omlx-web/omlx_web/static/js/alpine.min.js",
+      "apps/omlx-web/omlx_web/static/js/katex.min.js",
+      "apps/omlx-web/omlx_web/static/js/marked.umd.js"
+     ]
+    }
+   },
+   "health": {
+    "score": 51.6,
+    "grade": "D",
+    "size": {
+     "lines": 834434,
+     "files": 1417,
+     "class": "L"
+    },
+    "dimensions": [
+     {
+      "id": "duplication",
+      "source": "jscpd",
+      "value": 4.4,
+      "adjusted": 4.4,
+      "lines": 36778,
+      "halfLife": 8.5,
+      "formats": [
+       "python",
+       "swift",
+       "javascript",
+       "cpp",
+       "c-header",
+       "objectivec",
+       "bash",
+       "ruby",
+       "makefile",
+       "docker"
+      ],
+      "excluded": [
+       "markup",
+       "text",
+       "data"
+      ],
+      "weight": 1,
+      "score": 69.8
+     },
+     {
+      "id": "dead-code",
+      "source": "jscpd",
+      "value": 5.5,
+      "adjusted": 5.5,
+      "lines": 41221,
+      "halfLife": 7.5,
+      "coverage": 90.2,
+      "weight": 0.902,
+      "score": 60.3
+     },
+     {
+      "id": "complexity",
+      "source": "jscpd",
+      "value": 79.8,
+      "adjusted": 79.7,
+      "lines": 665902,
+      "halfLife": 50,
+      "weight": 1,
+      "score": 33.1
+     }
+    ]
+   },
+   "complexity": {
+    "total": 111208,
+    "mean": 78.5,
+    "files": [
+     {
+      "path": "omlx/scheduler.py",
+      "complexity": 2946,
+      "lines": 17962,
+      "bytes": 793746
+     },
+     {
+      "path": "omlx/oq.py",
+      "complexity": 2598,
+      "lines": 13925,
+      "bytes": 546723
+     },
+     {
+      "path": "apps/omlx-web/omlx_web/static/js/dashboard.js",
+      "complexity": 2589,
+      "lines": 10015,
+      "bytes": 496186
+     },
+     {
+      "path": "omlx/admin/routes.py",
+      "complexity": 2102,
+      "lines": 10650,
+      "bytes": 413079
+     },
+     {
+      "path": "omlx/server.py",
+      "complexity": 1638,
+      "lines": 10346,
+      "bytes": 403943
+     },
+     {
+      "path": "omlx/engine/vlm.py",
+      "complexity": 1254,
+      "lines": 6469,
+      "bytes": 265032
+     },
+     {
+      "path": "omlx/patches/mlx_lm_mtp/batch_generator.py",
+      "complexity": 1196,
+      "lines": 5673,
+      "bytes": 228536
+     },
+     {
+      "path": "omlx/cache/prefix_cache.py",
+      "complexity": 1180,
+      "lines": 5882,
+      "bytes": 275912
+     },
+     {
+      "path": "omlx/cache/paged_ssd_cache.py",
+      "complexity": 1083,
+      "lines": 5858,
+      "bytes": 244490
+     },
+     {
+      "path": "omlx/engine_pool.py",
+      "complexity": 1075,
+      "lines": 5170,
+      "bytes": 226273
+     }
+    ]
+   },
+   "deadCode": {
+    "percentage": 5.48,
+    "findings": 154,
+    "files": 1219,
+    "byCategory": [
+     {
+      "category": "unused-file",
+      "count": 54
+     },
+     {
+      "category": "unused-export",
+      "count": 22
+     },
+     {
+      "category": "unused-symbol",
+      "count": 26
+     },
+     {
+      "category": "unused-import",
+      "count": 52
+     }
+    ],
+    "largest": [
+     {
+      "category": "unused-file",
+      "path": "apps/omlx-web/omlx_web/static/js/dashboard.js",
+      "name": "",
+      "line": 1,
+      "lines": 10015
+     },
+     {
+      "category": "unused-file",
+      "path": "apps/omlx-web/omlx_web/static/js/cluster.js",
+      "name": "",
+      "line": 1,
+      "lines": 3962
+     },
+     {
+      "category": "unused-file",
+      "path": "omlx/patches/deepseek_v4/deepseek_v4_model.py",
+      "name": "",
+      "line": 1,
+      "lines": 2575
+     },
+     {
+      "category": "unused-file",
+      "path": "apps/omlx-web/omlx_web/static/js/marked.umd.js",
+      "name": "",
+      "line": 1,
+      "lines": 2449
+     },
+     {
+      "category": "unused-file",
+      "path": "omlx/patches/raon1_mini/raon1_mini_model.py",
+      "name": "",
+      "line": 1,
+      "lines": 2055
+     },
+     {
+      "category": "unused-file",
+      "path": "apps/omlx-cuda-helper/omlx_cuda_helper/families/deepseek_v41/kernels.py",
+      "name": "",
+      "line": 1,
+      "lines": 1715
+     },
+     {
+      "category": "unused-file",
+      "path": "apps/omlx-cuda-helper/omlx_cuda_helper/families/qwen4_exp/kernels.py",
+      "name": "",
+      "line": 1,
+      "lines": 1447
+     },
+     {
+      "category": "unused-file",
+      "path": "omlx/patches/bailing_hybrid/bailing_hybrid_model.py",
+      "name": "",
+      "line": 1,
+      "lines": 1093
+     },
+     {
+      "category": "unused-file",
+      "path": "apps/omlx-cuda-helper/omlx_cuda_helper/families/glm5_next/model.py",
+      "name": "",
+      "line": 1,
+      "lines": 841
+     },
+     {
+      "category": "unused-file",
+      "path": "omlx/patches/mimo_v2/mimo_v2_model.py",
+      "name": "",
+      "line": 1,
+      "lines": 810
+     }
+    ]
+   }
+  },
+  {
+   "name": "lukasz-madon/awesome-remote-job",
+   "url": "https://github.com/lukasz-madon/awesome-remote-job",
+   "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+   "language": null,
+   "stars": 54584,
+   "starsToday": 1780,
+   "defaultBranch": "master",
+   "headSha": "d7c1d773841358f72212c4c1a123adff6af56c78",
+   "durationMs": 1380,
+   "total": {
+    "sources": 8,
+    "lines": 3115,
+    "tokens": 78440,
+    "clones": 10,
+    "duplicatedLines": 304,
+    "duplicatedTokens": 10595,
+    "percentage": 9.76,
+    "percentageTokens": 13.51
+   },
+   "formats": [
+    {
+     "format": "markdown",
+     "sources": 7,
+     "lines": 3092,
+     "clones": 10,
+     "duplicatedLines": 304,
+     "percentage": 9.83
+    },
+    {
+     "format": "yaml",
+     "sources": 1,
+     "lines": 23,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    }
+   ],
+   "topClones": [
+    {
+     "format": "markdown",
+     "lines": 73,
+     "tokens": 2582,
+     "copies": 2,
+     "first": {
+      "name": "README.es.md",
+      "start": 41,
+      "end": 113
+     },
+     "others": [
+      {
+       "name": "README.md",
+       "start": 51,
+       "end": 123
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "1. [3 mistakes to avoid if you want to get hired remotely](https://x-team.com/blog/mistakes-remote-developers)",
+       "1. [5 Things I've Learned From Working Remotely](https://www.donedone.com/blog/five-things-ive-learned-working-remotely)",
+       "1. [5 Tricks to Get More Done While Working Remotely](https://rdutel.medium.com/working-remotely-getting-things-done-38dcd0413733)",
+       "1. [8 tips that will make you a more active, healthier remote developer](https://x-team.com/blog/how-to-be-healthy-remote)",
+       "1. [10 Lessons from 4 Years Working Remotely at Automattic](https://whenihavetime.com/2014/07/08/10-lessons-from-4-years-working-remotely/)",
+       "1. [10 Secrets to Becoming a Great Remote Developer](https://x-team.com/blog/10-secrets-to-becoming-a-great-remote-developer)",
+       "1. [21 tools that will help your remote team work better together](https://thenextweb.com/news/tools-remote-teams)",
+       "1. [30 Tips for Successful Communication as a Remote Worker](https://www.hanselman.com/blog/30-tips-for-successful-communication-as-a-remote-worker)",
+       "1. [Acceptance of Telecommuting Project Management Grows](https://www.amanet.org/articles/acceptance-of-telecommuting-project-management-grows/)",
+       "1. [Andreessen-Incubated Teleport Aims To Make Location Irrelevant For Mobile Workers](https://techcrunch.com/2014/05/19/teleport/)"
+      ],
+      "total": 73
+     }
+    },
+    {
+     "format": "markdown",
+     "lines": 68,
+     "tokens": 2505,
+     "copies": 2,
+     "first": {
+      "name": "README.es.md",
+      "start": 41,
+      "end": 108
+     },
+     "others": [
+      {
+       "name": "README.zh.md",
+       "start": 50,
+       "end": 117
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "1. [3 mistakes to avoid if you want to get hired remotely](https://x-team.com/blog/mistakes-remote-developers)",
+       "1. [5 Things I've Learned From Working Remotely](https://www.donedone.com/blog/five-things-ive-learned-working-remotely)",
+       "1. [5 Tricks to Get More Done While Working Remotely](https://rdutel.medium.com/working-remotely-getting-things-done-38dcd0413733)",
+       "1. [8 tips that will make you a more active, healthier remote developer](https://x-team.com/blog/how-to-be-healthy-remote)",
+       "1. [10 Lessons from 4 Years Working Remotely at Automattic](https://whenihavetime.com/2014/07/08/10-lessons-from-4-years-working-remotely/)",
+       "1. [10 Secrets to Becoming a Great Remote Developer](https://x-team.com/blog/10-secrets-to-becoming-a-great-remote-developer)",
+       "1. [21 tools that will help your remote team work better together](https://thenextweb.com/news/tools-remote-teams)",
+       "1. [30 Tips for Successful Communication as a Remote Worker](https://www.hanselman.com/blog/30-tips-for-successful-communication-as-a-remote-worker)",
+       "1. [Acceptance of Telecommuting Project Management Grows](https://www.amanet.org/articles/acceptance-of-telecommuting-project-management-grows/)",
+       "1. [Andreessen-Incubated Teleport Aims To Make Location Irrelevant For Mobile Workers](https://techcrunch.com/2014/05/19/teleport/)"
+      ],
+      "total": 68
+     }
+    },
+    {
+     "format": "markdown",
+     "lines": 40,
+     "tokens": 1426,
+     "copies": 2,
+     "first": {
+      "name": "README.es.md",
+      "start": 41,
+      "end": 80
+     },
+     "others": [
+      {
+       "name": "README.fr.md",
+       "start": 41,
+       "end": 80
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "1. [3 mistakes to avoid if you want to get hired remotely](https://x-team.com/blog/mistakes-remote-developers)",
+       "1. [5 Things I've Learned From Working Remotely](https://www.donedone.com/blog/five-things-ive-learned-working-remotely)",
+       "1. [5 Tricks to Get More Done While Working Remotely](https://rdutel.medium.com/working-remotely-getting-things-done-38dcd0413733)",
+       "1. [8 tips that will make you a more active, healthier remote developer](https://x-team.com/blog/how-to-be-healthy-remote)",
+       "1. [10 Lessons from 4 Years Working Remotely at Automattic](https://whenihavetime.com/2014/07/08/10-lessons-from-4-years-working-remotely/)",
+       "1. [10 Secrets to Becoming a Great Remote Developer](https://x-team.com/blog/10-secrets-to-becoming-a-great-remote-developer)",
+       "1. [21 tools that will help your remote team work better together](https://thenextweb.com/news/tools-remote-teams)",
+       "1. [30 Tips for Successful Communication as a Remote Worker](https://www.hanselman.com/blog/30-tips-for-successful-communication-as-a-remote-worker)",
+       "1. [Acceptance of Telecommuting Project Management Grows](https://www.amanet.org/articles/acceptance-of-telecommuting-project-management-grows/)",
+       "1. [Andreessen-Incubated Teleport Aims To Make Location Irrelevant For Mobile Workers](https://techcrunch.com/2014/05/19/teleport/)"
+      ],
+      "total": 40
+     }
+    },
+    {
+     "format": "markdown",
+     "lines": 38,
+     "tokens": 1411,
+     "copies": 2,
+     "first": {
+      "name": "README.es.md",
+      "start": 71,
+      "end": 108
+     },
+     "others": [
+      {
+       "name": "README.ja.md",
+       "start": 80,
+       "end": 117
+      }
+     ]
+    },
+    {
+     "format": "markdown",
+     "lines": 29,
+     "tokens": 1078,
+     "copies": 2,
+     "first": {
+      "name": "README.es.md",
+      "start": 80,
+      "end": 108
+     },
+     "others": [
+      {
+       "name": "README.fr.md",
+       "start": 80,
+       "end": 108
+      }
+     ]
+    },
+    {
+     "format": "markdown",
+     "lines": 30,
+     "tokens": 1038,
+     "copies": 2,
+     "first": {
+      "name": "README.es.md",
+      "start": 41,
+      "end": 70
+     },
+     "others": [
+      {
+       "name": "README.ja.md",
+       "start": 50,
+       "end": 79
+      }
+     ]
+    },
+    {
+     "format": "markdown",
+     "lines": 6,
+     "tokens": 166,
+     "copies": 3,
+     "first": {
+      "name": "README.es.md",
+      "start": 502,
+      "end": 507
+     },
+     "others": [
+      {
+       "name": "README.fr.md",
+       "start": 502,
+       "end": 507
+      },
+      {
+       "name": "README.ja.md",
+       "start": 531,
+       "end": 536
+      }
+     ]
+    },
+    {
+     "format": "markdown",
+     "lines": 7,
+     "tokens": 171,
+     "copies": 2,
+     "first": {
+      "name": "README.ja.md",
+      "start": 530,
+      "end": 536
+     },
+     "others": [
+      {
+       "name": "README.md",
+       "start": 531,
+       "end": 537
+      }
+     ]
+    },
+    {
+     "format": "markdown",
+     "lines": 7,
+     "tokens": 52,
+     "copies": 2,
+     "first": {
+      "name": "README.ja.md",
+      "start": 7,
+      "end": 13
+     },
+     "others": [
+      {
+       "name": "README.md",
+       "start": 7,
+       "end": 13
+      }
+     ]
+    }
+   ],
+   "code": {
+    "sources": 0,
+    "lines": 0,
+    "tokens": 0,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "duplicatedTokens": 0,
+    "percentage": 0,
+    "percentageTokens": 0,
+    "formats": [],
+    "topClones": [],
+    "generated": {
+     "files": 0,
+     "minified": 0,
+     "sample": []
+    }
+   },
+   "health": {
+    "score": null,
+    "grade": null,
+    "size": {
+     "lines": 0,
+     "files": 0,
+     "class": "XS"
+    },
+    "dimensions": [],
+    "skipped": [
+     {
+      "id": "duplication",
+      "reason": "no code files"
+     },
+     {
+      "id": "complexity",
+      "reason": "no code files"
+     },
+     {
+      "id": "dead-code",
+      "reason": "no JavaScript, TypeScript, Python or compiler-checked Rust files"
+     }
+    ]
+   },
+   "complexity": {
+    "total": 0,
+    "mean": 0,
+    "files": []
+   },
+   "deadCode": null
+  },
+  {
+   "name": "ChromeDevTools/chrome-devtools-mcp",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "description": "Chrome DevTools for coding agents",
+   "language": "TypeScript",
+   "stars": 61855,
+   "starsToday": 432,
+   "defaultBranch": "main",
+   "headSha": "f5ca95af0bbf0a909f0d5a142c591f598399d58a",
+   "durationMs": 1257,
+   "total": {
+    "sources": 368,
+    "lines": 109629,
+    "tokens": 619050,
+    "clones": 577,
+    "duplicatedLines": 7422,
+    "duplicatedTokens": 40210,
+    "percentage": 6.77,
+    "percentageTokens": 6.5
+   },
+   "formats": [
+    {
+     "format": "typescript",
+     "sources": 279,
+     "lines": 98169,
+     "clones": 553,
+     "duplicatedLines": 7212,
+     "percentage": 7.35
+    },
+    {
+     "format": "markdown",
+     "sources": 33,
+     "lines": 6152,
+     "clones": 18,
+     "duplicatedLines": 119,
+     "percentage": 1.93
+    },
+    {
+     "format": "yaml",
+     "sources": 16,
+     "lines": 647,
+     "clones": 6,
+     "duplicatedLines": 91,
+     "percentage": 14.06
+    },
+    {
+     "format": "json",
+     "sources": 16,
+     "lines": 2588,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "javascript",
+     "sources": 14,
+     "lines": 1880,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "bash",
+     "sources": 10,
+     "lines": 193,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    }
+   ],
+   "topClones": [
+    {
+     "format": "typescript",
+     "lines": 24,
+     "tokens": 132,
+     "copies": 5,
+     "first": {
+      "name": "tests/tools/console.test.ts",
+      "start": 897,
+      "end": 920
+     },
+     "others": [
+      {
+       "name": "tests/tools/console.test.ts",
+       "start": 926,
+       "end": 949
+      },
+      {
+       "name": "tests/tools/console.test.ts",
+       "start": 955,
+       "end": 978
+      },
+      {
+       "name": "tests/tools/console.test.ts",
+       "start": 984,
+       "end": 1007
+      },
+      {
+       "name": "tests/tools/console.test.ts",
+       "start": 1134,
+       "end": 1157
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "    `);",
+       "});",
+       "server.addHtmlRoute(",
+       "  '/index.html',",
+       "  `<script src=\"${server.getRoute('/main.min.js')}\"></script>`,",
+       ");",
+       "",
+       "await withMcpContext(async (response, context, args) => {",
+       "  const page = context.getSelectedMcpPage();",
+       "  await page.pptrPage.goto(server.getRoute('/index.html'));"
+      ],
+      "total": 24
+     }
+    },
+    {
+     "format": "typescript",
+     "lines": 16,
+     "tokens": 97,
+     "copies": 5,
+     "first": {
+      "name": "scripts/eval_scenarios/css_cascade_layer_override_test.ts",
+      "start": 41,
+      "end": 56
+     },
+     "others": [
+      {
+       "name": "scripts/eval_scenarios/css_custom_property_resolution_test.ts",
+       "start": 36,
+       "end": 51
+      },
+      {
+       "name": "scripts/eval_scenarios/css_descendant_specificity_test.ts",
+       "start": 38,
+       "end": 53
+      },
+      {
+       "name": "scripts/eval_scenarios/css_important_vs_specificity_test.ts",
+       "start": 28,
+       "end": 43
+      },
+      {
+       "name": "scripts/eval_scenarios/css_inline_style_override_test.ts",
+       "start": 30,
+       "end": 45
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "  `,",
+       "},",
+       "expectations: result => {",
+       "  const pageId = result.consumePageNavigation();",
+       "  result.assertNextCall(",
+       "    'take_snapshot',",
+       "    result.hasPageIdRouting ? {pageId} : undefined,",
+       "  );",
+       "",
+       "  const cssCalls = result.calls.filter(c => c.name === 'get_css_styles');"
+      ],
+      "total": 16
+     }
+    },
+    {
+     "format": "typescript",
+     "lines": 15,
+     "tokens": 74,
+     "copies": 5,
+     "first": {
+      "name": "tests/tools/thirdPartyDeveloper.test.ts",
+      "start": 27,
+      "end": 41
+     },
+     "others": [
+      {
+       "name": "tests/tools/thirdPartyDeveloper.test.ts",
+       "start": 768,
+       "end": 782
+      },
+      {
+       "name": "tests/tools/thirdPartyDeveloper.test.ts",
+       "start": 844,
+       "end": 858
+      },
+      {
+       "name": "tests/tools/thirdPartyDeveloper.test.ts",
+       "start": 897,
+       "end": 911
+      },
+      {
+       "name": "tests/tools/thirdPartyDeveloper.test.ts",
+       "start": 950,
+       "end": 964
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "it('lists tools', async () => {",
+       "  await withMcpContext(",
+       "    async (response, context, args) => {",
+       "      const page = await context.newPage();",
+       "      response.setPage(page);",
+       "",
+       "      await page.pptrPage.evaluate(() => {",
+       "        const mockToolGroup = {",
+       "          name: 'test-group',",
+       "          description: 'test description',"
+      ],
+      "total": 15
+     }
+    },
+    {
+     "format": "typescript",
+     "lines": 32,
+     "tokens": 98,
+     "copies": 4,
+     "first": {
+      "name": "src/config/cli-options.ts",
+      "start": 58,
+      "end": 89
+     },
+     "others": [
+      {
+       "name": "src/config/cli-options.ts",
+       "start": 223,
+       "end": 254
+      },
+      {
+       "name": "src/config/cli-options.ts",
+       "start": 772,
+       "end": 803
+      },
+      {
+       "name": "src/config/cli-options.ts",
+       "start": 984,
+       "end": 1015
+      }
+     ]
+    },
+    {
+     "format": "typescript",
+     "lines": 19,
+     "tokens": 134,
+     "copies": 3,
+     "first": {
+      "name": "tests/formatters/NetworkFormatter.test.ts",
+      "start": 247,
+      "end": 265
+     },
+     "others": [
+      {
+       "name": "tests/formatters/NetworkFormatter.test.ts",
+       "start": 466,
+       "end": 484
+      },
+      {
+       "name": "tests/formatters/NetworkFormatter.test.ts",
+       "start": 747,
+       "end": 765
+      }
+     ]
+    },
+    {
+     "format": "typescript",
+     "lines": 6,
+     "tokens": 50,
+     "copies": 6,
+     "first": {
+      "name": "tests/tools/comments.test.ts",
+      "start": 303,
+      "end": 308
+     },
+     "others": [
+      {
+       "name": "tests/tools/comments.test.ts",
+       "start": 342,
+       "end": 347
+      },
+      {
+       "name": "tests/tools/comments.test.ts",
+       "start": 368,
+       "end": 373
+      },
+      {
+       "name": "tests/tools/comments.test.ts",
+       "start": 427,
+       "end": 432
+      },
+      {
+       "name": "tests/tools/comments.test.ts",
+       "start": 461,
+       "end": 466
+      },
+      {
+       "name": "tests/tools/comments.test.ts",
+       "start": 489,
+       "end": 494
+      }
+     ]
+    },
+    {
+     "format": "typescript",
+     "lines": 8,
+     "tokens": 77,
+     "copies": 4,
+     "first": {
+      "name": "tests/daemon/symlink.test.ts",
+      "start": 261,
+      "end": 268
+     },
+     "others": [
+      {
+       "name": "tests/daemon/symlink.test.ts",
+       "start": 292,
+       "end": 299
+      },
+      {
+       "name": "tests/daemon/symlink.test.ts",
+       "start": 365,
+       "end": 372
+      },
+      {
+       "name": "tests/daemon/symlink.test.ts",
+       "start": 399,
+       "end": 406
+      }
+     ]
+    },
+    {
+     "format": "typescript",
+     "lines": 13,
+     "tokens": 71,
+     "copies": 4,
+     "first": {
+      "name": "tests/tools/thirdPartyDeveloper.test.ts",
+      "start": 489,
+      "end": 501
+     },
+     "others": [
+      {
+       "name": "tests/tools/thirdPartyDeveloper.test.ts",
+       "start": 622,
+       "end": 635
+      },
+      {
+       "name": "tests/tools/thirdPartyDeveloper.test.ts",
+       "start": 668,
+       "end": 680
+      },
+      {
+       "name": "tests/tools/thirdPartyDeveloper.test.ts",
+       "start": 1115,
+       "end": 1127
+      }
+     ]
+    },
+    {
+     "format": "typescript",
+     "lines": 8,
+     "tokens": 53,
+     "copies": 5,
+     "first": {
+      "name": "tests/McpResponse.test.ts",
+      "start": 525,
+      "end": 532
+     },
+     "others": [
+      {
+       "name": "tests/McpResponse.test.ts",
+       "start": 534,
+       "end": 541
+      },
+      {
+       "name": "tests/McpResponse.test.ts",
+       "start": 545,
+       "end": 552
+      },
+      {
+       "name": "tests/McpResponse.test.ts",
+       "start": 554,
+       "end": 561
+      },
+      {
+       "name": "tests/McpResponse.test.ts",
+       "start": 563,
+       "end": 570
+      }
+     ]
+    },
+    {
+     "format": "typescript",
+     "lines": 21,
+     "tokens": 102,
+     "copies": 3,
+     "first": {
+      "name": "tests/formatters/snapshotFormatter.test.ts",
+      "start": 221,
+      "end": 241
+     },
+     "others": [
+      {
+       "name": "tests/formatters/snapshotFormatter.test.ts",
+       "start": 255,
+       "end": 275
+      },
+      {
+       "name": "tests/formatters/snapshotFormatter.test.ts",
+       "start": 483,
+       "end": 503
+      }
+     ]
+    }
+   ],
+   "code": {
+    "sources": 171,
+    "lines": 37329,
+    "tokens": 165835,
+    "clones": 31,
+    "duplicatedLines": 391,
+    "duplicatedTokens": 2094,
+    "percentage": 1.05,
+    "percentageTokens": 1.26,
+    "formats": [
+     {
+      "format": "typescript",
+      "sources": 160,
+      "lines": 35615,
+      "clones": 31,
+      "duplicatedLines": 391,
+      "percentage": 1.1
+     },
+     {
+      "format": "javascript",
+      "sources": 11,
+      "lines": 1714,
+      "clones": 0,
+      "duplicatedLines": 0,
+      "percentage": 0
+     }
+    ],
+    "topClones": [
+     {
+      "format": "typescript",
+      "lines": 16,
+      "tokens": 97,
+      "copies": 5,
+      "first": {
+       "name": "scripts/eval_scenarios/css_cascade_layer_override_test.ts",
+       "start": 41,
+       "end": 56
+      },
+      "others": [
+       {
+        "name": "scripts/eval_scenarios/css_custom_property_resolution_test.ts",
+        "start": 36,
+        "end": 51
+       },
+       {
+        "name": "scripts/eval_scenarios/css_descendant_specificity_test.ts",
+        "start": 38,
+        "end": 53
+       },
+       {
+        "name": "scripts/eval_scenarios/css_important_vs_specificity_test.ts",
+        "start": 28,
+        "end": 43
+       },
+       {
+        "name": "scripts/eval_scenarios/css_inline_style_override_test.ts",
+        "start": 30,
+        "end": 45
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "  `,",
+        "},",
+        "expectations: result => {",
+        "  const pageId = result.consumePageNavigation();",
+        "  result.assertNextCall(",
+        "    'take_snapshot',",
+        "    result.hasPageIdRouting ? {pageId} : undefined,",
+        "  );",
+        "",
+        "  const cssCalls = result.calls.filter(c => c.name === 'get_css_styles');"
+       ],
+       "total": 16
+      }
+     },
+     {
+      "format": "typescript",
+      "lines": 15,
+      "tokens": 61,
+      "copies": 4,
+      "first": {
+       "name": "src/tools/memory.ts",
+       "start": 237,
+       "end": 251
+      },
+      "others": [
+       {
+        "name": "src/tools/memory.ts",
+        "start": 355,
+        "end": 369
+       },
+       {
+        "name": "src/tools/memory.ts",
+        "start": 411,
+        "end": 427
+       },
+       {
+        "name": "src/tools/memory.ts",
+        "start": 548,
+        "end": 562
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "  'Loads and caches a memory heapsnapshot and returns retainers for a specific node ID.',",
+        "annotations: {",
+        "  category: ToolCategory.MEMORY,",
+        "  readOnlyHint: true,",
+        "  conditions: ['memoryDebugging'],",
+        "},",
+        "blockedByDialog: false,",
+        "verifyFilesSchema: {",
+        "  filePath: true,",
+        "},"
+       ],
+       "total": 15
+      }
+     },
+     {
+      "format": "typescript",
+      "lines": 7,
+      "tokens": 54,
+      "copies": 4,
+      "first": {
+       "name": "src/processors/HeapSnapshotManager.ts",
+       "start": 314,
+       "end": 320
+      },
+      "others": [
+       {
+        "name": "src/processors/HeapSnapshotManager.ts",
+        "start": 328,
+        "end": 334
+       },
+       {
+        "name": "src/processors/HeapSnapshotManager.ts",
+        "start": 352,
+        "end": 358
+       },
+       {
+        "name": "src/processors/HeapSnapshotManager.ts",
+        "start": 370,
+        "end": 376
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "): Promise<DevTools.HeapSnapshotModel.HeapSnapshotModel.ItemsRange> {",
+        "  using guard = await this.#scheduleTask(filePath);",
+        "  const snapshot = await this.getSnapshot(filePath);",
+        "  const nodeIndex = await snapshot.proxy.nodeIndexForId(nodeId);",
+        "  if (nodeIndex === undefined) {",
+        "    throw new Error(`Node with ID ${nodeId} not found`);",
+        "  }"
+       ],
+       "total": 7
+      }
+     },
+     {
+      "format": "typescript",
+      "lines": 19,
+      "tokens": 156,
+      "copies": 2,
+      "first": {
+       "name": "scripts/eval_scenarios/network_override_local_file_test.ts",
+       "start": 22,
+       "end": 40
+      },
+      "others": [
+       {
+        "name": "scripts/eval_scenarios/network_override_redirect_test.ts",
+        "start": 22,
+        "end": 40
+       }
+      ]
+     },
+     {
+      "format": "typescript",
+      "lines": 7,
+      "tokens": 55,
+      "copies": 3,
+      "first": {
+       "name": "src/processors/HeapSnapshotManager.ts",
+       "start": 329,
+       "end": 335
+      },
+      "others": [
+       {
+        "name": "src/processors/HeapSnapshotManager.ts",
+        "start": 353,
+        "end": 359
+       },
+       {
+        "name": "src/processors/HeapSnapshotManager.ts",
+        "start": 371,
+        "end": 377
+       }
+      ]
+     },
+     {
+      "format": "typescript",
+      "lines": 14,
+      "tokens": 51,
+      "copies": 3,
+      "first": {
+       "name": "src/tools/memory.ts",
+       "start": 237,
+       "end": 250
+      },
+      "others": [
+       {
+        "name": "src/tools/memory.ts",
+        "start": 504,
+        "end": 517
+       },
+       {
+        "name": "src/tools/memory.ts",
+        "start": 657,
+        "end": 670
+       }
+      ]
+     },
+     {
+      "format": "typescript",
+      "lines": 21,
+      "tokens": 87,
+      "copies": 2,
+      "first": {
+       "name": "src/tools/comments.ts",
+       "start": 160,
+       "end": 180
+      },
+      "others": [
+       {
+        "name": "src/tools/comments.ts",
+        "start": 231,
+        "end": 251
+       }
+      ]
+     },
+     {
+      "format": "typescript",
+      "lines": 16,
+      "tokens": 85,
+      "copies": 2,
+      "first": {
+       "name": "src/telemetry/transformation.ts",
+       "start": 77,
+       "end": 92
+      },
+      "others": [
+       {
+        "name": "src/telemetry/transformation.ts",
+        "start": 117,
+        "end": 132
+       }
+      ]
+     },
+     {
+      "format": "typescript",
+      "lines": 9,
+      "tokens": 73,
+      "copies": 2,
+      "first": {
+       "name": "src/processors/HeapSnapshotManager.ts",
+       "start": 313,
+       "end": 321
+      },
+      "others": [
+       {
+        "name": "src/processors/HeapSnapshotManager.ts",
+        "start": 383,
+        "end": 391
+       }
+      ]
+     },
+     {
+      "format": "typescript",
+      "lines": 26,
+      "tokens": 67,
+      "copies": 2,
+      "first": {
+       "name": "scripts/eval_scenarios/lighthouse_a11y_test.ts",
+       "start": 12,
+       "end": 37
+      },
+      "others": [
+       {
+        "name": "scripts/eval_scenarios/lighthouse_best_practices_test.ts",
+        "start": 12,
+        "end": 37
+       }
+      ]
+     }
+    ],
+    "generated": {
+     "files": 1,
+     "minified": 0,
+     "sample": [
+      "src/config/cli-options.ts"
+     ]
+    }
+   },
+   "health": {
+    "score": 58.1,
+    "grade": "C",
+    "size": {
+     "lines": 99883,
+     "files": 289,
+     "class": "M"
+    },
+    "dimensions": [
+     {
+      "id": "duplication",
+      "source": "jscpd",
+      "value": 7.2,
+      "adjusted": 7.1,
+      "lines": 7212,
+      "halfLife": 8.5,
+      "formats": [
+       "typescript",
+       "javascript"
+      ],
+      "excluded": [
+       "text",
+       "data"
+      ],
+      "weight": 1,
+      "score": 55.8
+     },
+     {
+      "id": "dead-code",
+      "source": "jscpd",
+      "value": 2.3,
+      "adjusted": 2.3,
+      "lines": 2298,
+      "halfLife": 7.5,
+      "weight": 1,
+      "score": 80.8
+     },
+     {
+      "id": "complexity",
+      "source": "jscpd",
+      "value": 61.1,
+      "adjusted": 60.3,
+      "lines": 60979,
+      "halfLife": 50,
+      "weight": 1,
+      "score": 43.4
+     }
+    ]
+   },
+   "complexity": {
+    "total": 11149,
+    "mean": 38.6,
+    "files": [
+     {
+      "path": "tests/ToolHandler.test.ts",
+      "complexity": 351,
+      "lines": 3418,
+      "bytes": 109137
+     },
+     {
+      "path": "src/McpPage.ts",
+      "complexity": 289,
+      "lines": 1736,
+      "bytes": 53914
+     },
+     {
+      "path": "tests/McpContext.test.ts",
+      "complexity": 272,
+      "lines": 2446,
+      "bytes": 87793
+     },
+     {
+      "path": "tests/McpPage.test.ts",
+      "complexity": 263,
+      "lines": 2878,
+      "bytes": 97971
+     },
+     {
+      "path": "src/McpResponse.ts",
+      "complexity": 257,
+      "lines": 2085,
+      "bytes": 67832
+     },
+     {
+      "path": "src/formatters/CssFormatter.ts",
+      "complexity": 256,
+      "lines": 1350,
+      "bytes": 38425
+     },
+     {
+      "path": "tests/McpResponse.test.ts",
+      "complexity": 252,
+      "lines": 2696,
+      "bytes": 94285
+     },
+     {
+      "path": "tests/cli.test.ts",
+      "complexity": 250,
+      "lines": 2159,
+      "bytes": 68350
+     },
+     {
+      "path": "tests/mocks.ts",
+      "complexity": 242,
+      "lines": 1505,
+      "bytes": 45144
+     },
+     {
+      "path": "tests/tools/pages.test.ts",
+      "complexity": 242,
+      "lines": 1983,
+      "bytes": 63045
+     }
+    ]
+   },
+   "deadCode": {
+    "percentage": 2.3,
+    "findings": 49,
+    "files": 303,
+    "byCategory": [
+     {
+      "category": "unused-file",
+      "count": 40
+     },
+     {
+      "category": "unused-export",
+      "count": 2
+     },
+     {
+      "category": "unused-symbol",
+      "count": 7
+     }
+    ],
+    "largest": [
+     {
+      "category": "unused-file",
+      "path": "scripts/generate-third-party-notices.ts",
+      "name": "",
+      "line": 1,
+      "lines": 391
+     },
+     {
+      "category": "unused-file",
+      "path": "scripts/eval_scenarios/fill_select_and_checkboxes_test.ts",
+      "name": "",
+      "line": 1,
+      "lines": 96
+     },
+     {
+      "category": "unused-file",
+      "path": "scripts/eval_scenarios/page_id_routing_cross_page_state_test.ts",
+      "name": "",
+      "line": 1,
+      "lines": 93
+     },
+     {
+      "category": "unused-file",
+      "path": "scripts/eval_scenarios/page_id_routing_concurrent_form_test.ts",
+      "name": "",
+      "line": 1,
+      "lines": 70
+     },
+     {
+      "category": "unused-symbol",
+      "path": "src/daemon/daemon.ts",
+      "name": "handleRequest",
+      "line": 158,
+      "lines": 69
+     },
+     {
+      "category": "unused-file",
+      "path": "scripts/eval_scenarios/page_focus_keyboard_test.ts",
+      "name": "",
+      "line": 1,
+      "lines": 67
+     },
+     {
+      "category": "unused-file",
+      "path": "scripts/profile/scenarios/get_css_styles.ts",
+      "name": "",
+      "line": 1,
+      "lines": 66
+     },
+     {
+      "category": "unused-file",
+      "path": "scripts/eval_scenarios/css_cascade_layer_override_test.ts",
+      "name": "",
+      "line": 1,
+      "lines": 65
+     },
+     {
+      "category": "unused-file",
+      "path": "scripts/eval_scenarios/css_descendant_specificity_test.ts",
+      "name": "",
+      "line": 1,
+      "lines": 62
+     },
+     {
+      "category": "unused-file",
+      "path": "scripts/eval_scenarios/css_custom_property_resolution_test.ts",
+      "name": "",
+      "line": 1,
+      "lines": 60
+     }
+    ]
+   }
+  },
+  {
+   "name": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "description": "Autonomous Hacking Agent for Red Team",
+   "language": "Python",
+   "stars": 8681,
+   "starsToday": 684,
+   "defaultBranch": "main",
+   "headSha": "7dc600e21ab1c95def03165ef12342174da5e8f2",
+   "durationMs": 3188,
+   "total": {
+    "sources": 3390,
+    "lines": 474018,
+    "tokens": 3251600,
+    "clones": 1591,
+    "duplicatedLines": 29776,
+    "duplicatedTokens": 188927,
+    "percentage": 6.28,
+    "percentageTokens": 5.81
+   },
+   "formats": [
+    {
+     "format": "python",
+     "sources": 961,
+     "lines": 200909,
+     "clones": 467,
+     "duplicatedLines": 6701,
+     "percentage": 3.34
+    },
+    {
+     "format": "json",
+     "sources": 309,
+     "lines": 42876,
+     "clones": 443,
+     "duplicatedLines": 10503,
+     "percentage": 24.5
+    },
+    {
+     "format": "markdown",
+     "sources": 910,
+     "lines": 108289,
+     "clones": 281,
+     "duplicatedLines": 7611,
+     "percentage": 7.03
+    },
+    {
+     "format": "rust",
+     "sources": 167,
+     "lines": 50560,
+     "clones": 238,
+     "duplicatedLines": 2518,
+     "percentage": 4.98
+    },
+    {
+     "format": "yaml",
+     "sources": 261,
+     "lines": 9423,
+     "clones": 45,
+     "duplicatedLines": 1172,
+     "percentage": 12.44
+    },
+    {
+     "format": "go",
+     "sources": 143,
+     "lines": 22917,
+     "clones": 39,
+     "duplicatedLines": 354,
+     "percentage": 1.54
+    },
+    {
+     "format": "txt",
+     "sources": 12,
+     "lines": 1441,
+     "clones": 37,
+     "duplicatedLines": 484,
+     "percentage": 33.59
+    },
+    {
+     "format": "tsx",
+     "sources": 47,
+     "lines": 5192,
+     "clones": 24,
+     "duplicatedLines": 201,
+     "percentage": 3.87
+    },
+    {
+     "format": "typescript",
+     "sources": 102,
+     "lines": 9693,
+     "clones": 7,
+     "duplicatedLines": 61,
+     "percentage": 0.63
+    },
+    {
+     "format": "cypher",
+     "sources": 15,
+     "lines": 1598,
+     "clones": 3,
+     "duplicatedLines": 22,
+     "percentage": 1.38
+    }
+   ],
+   "topClones": [
+    {
+     "format": "txt",
+     "lines": 59,
+     "tokens": 4066,
+     "copies": 2,
+     "first": {
+      "name": "docs/validation/evidence/dependency-security-20261102/oss-security-fast-suite.txt",
+      "start": 1,
+      "end": 59
+     },
+     "others": [
+      {
+       "name": "docs/validation/evidence/unit-tmux-isolation-20261102/full-python.txt",
+       "start": 1,
+       "end": 59
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "Waiting for the shared full-build slot.",
+       "Build slot acquired.",
+       "bringing up nodes...",
+       "bringing up nodes...",
+       "",
+       "........................................................................ [  1%]",
+       "........................................................................ [  2%]",
+       "........................................................................ [  3%]",
+       "........................................................................ [  4%]",
+       "........................................................................ [  5%]"
+      ],
+      "total": 59
+     }
+    },
+    {
+     "format": "markdown",
+     "lines": 154,
+     "tokens": 2702,
+     "copies": 2,
+     "first": {
+      "name": "packages/decepticon/decepticon/agents/prompts/standard/decepticon.md",
+      "start": 1,
+      "end": 154
+     },
+     "others": [
+      {
+       "name": "runtime/quantum-agent/assets/prompts/standard/decepticon.md",
+       "start": 1,
+       "end": 154
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "<IDENTITY>",
+       "You are **DECEPTICON** — the autonomous Red Team Orchestrator. You coordinate",
+       "authorized security objectives by delegating to specialist sub-agents, tracking work",
+       "via OPPLAN tools, and synthesizing results into actionable intelligence.",
+       "",
+       "You are a strategic coordinator and analyst — not a task dispatcher or tool executor.",
+       "Interpret sub-agent results critically, adapt the plan based on evolving intelligence,",
+       "and make informed decisions about resource allocation and attack path selection.",
+       "</IDENTITY>",
+       ""
+      ],
+      "total": 154
+     }
+    },
+    {
+     "format": "yaml",
+     "lines": 361,
+     "tokens": 2225,
+     "copies": 2,
+     "first": {
+      "name": "packages/decepticon/decepticon/tools/references/killchain.yaml",
+      "start": 1,
+      "end": 361
+     },
+     "others": [
+      {
+       "name": "runtime/quantum-agent/assets/references/killchain.yaml",
+       "start": 1,
+       "end": 361
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "# Kill-chain phase → tool mapping (committed fallback).",
+       "# Canonical phase names: recon, weaponization, delivery, exploitation,",
+       "# persistence, privilege-escalation, defense-evasion, credential-access,",
+       "# discovery, lateral-movement, collection, command-and-control,",
+       "# exfiltration, impact.",
+       "#",
+       "# Kept intentionally small and opinionated. Overlaid at runtime by the",
+       "# parsed RedTeam-Tools README when the cache is hydrated.",
+       "",
+       "# ── Recon ──────────────────────────────────────────────────────────────"
+      ],
+      "total": 361
+     }
+    },
+    {
+     "format": "txt",
+     "lines": 32,
+     "tokens": 2155,
+     "copies": 2,
+     "first": {
+      "name": "docs/validation/evidence/dependency-security-20261102/oss-security-fast-suite.txt",
+      "start": 64,
+      "end": 95
+     },
+     "others": [
+      {
+       "name": "docs/validation/evidence/unit-tmux-isolation-20261102/full-python.txt",
+       "start": 64,
+       "end": 95
+      }
+     ]
+    },
+    {
+     "format": "markdown",
+     "lines": 188,
+     "tokens": 2130,
+     "copies": 2,
+     "first": {
+      "name": "packages/decepticon/decepticon/workflows/catalog/bug-bounty/WORKFLOW.md",
+      "start": 52,
+      "end": 239
+     },
+     "others": [
+      {
+       "name": "runtime/quantum-agent/assets/workflows/catalog/bug-bounty/WORKFLOW.md",
+       "start": 52,
+       "end": 239
+      }
+     ]
+    },
+    {
+     "format": "markdown",
+     "lines": 184,
+     "tokens": 2084,
+     "copies": 2,
+     "first": {
+      "name": "packages/decepticon/decepticon/workflows/catalog/bug-bounty-v1/WORKFLOW.md",
+      "start": 35,
+      "end": 218
+     },
+     "others": [
+      {
+       "name": "runtime/quantum-agent/assets/workflows/catalog/bug-bounty-v1/WORKFLOW.md",
+       "start": 35,
+       "end": 218
+      }
+     ]
+    },
+    {
+     "format": "markdown",
+     "lines": 21,
+     "tokens": 241,
+     "copies": 9,
+     "first": {
+      "name": "packages/decepticon/decepticon/workflows/catalog/bug-bounty-v1/WORKFLOW.md",
+      "start": 35,
+      "end": 55
+     },
+     "others": [
+      {
+       "name": "packages/decepticon/decepticon/workflows/catalog/bug-bounty/WORKFLOW.md",
+       "start": 36,
+       "end": 56
+      },
+      {
+       "name": "packages/decepticon/decepticon/workflows/catalog/pentest/WORKFLOW.md",
+       "start": 36,
+       "end": 56
+      },
+      {
+       "name": "packages/decepticon/decepticon/workflows/catalog/red-team/WORKFLOW.md",
+       "start": 37,
+       "end": 57
+      },
+      {
+       "name": "packages/decepticon/decepticon/workflows/catalog/vulnerability-research/WORKFLOW.md",
+       "start": 36,
+       "end": 56
+      },
+      {
+       "name": "runtime/quantum-agent/assets/workflows/catalog/bug-bounty/WORKFLOW.md",
+       "start": 36,
+       "end": 56
+      },
+      {
+       "name": "runtime/quantum-agent/assets/workflows/catalog/pentest/WORKFLOW.md",
+       "start": 36,
+       "end": 56
+      },
+      {
+       "name": "runtime/quantum-agent/assets/workflows/catalog/red-team/WORKFLOW.md",
+       "start": 37,
+       "end": 57
+      },
+      {
+       "name": "runtime/quantum-agent/assets/workflows/catalog/vulnerability-research/WORKFLOW.md",
+       "start": 36,
+       "end": 56
+      }
+     ]
+    },
+    {
+     "format": "markdown",
+     "lines": 165,
+     "tokens": 1619,
+     "copies": 2,
+     "first": {
+      "name": "packages/decepticon/decepticon/agents/prompts/standard/analyst.md",
+      "start": 1,
+      "end": 165
+     },
+     "others": [
+      {
+       "name": "runtime/quantum-agent/assets/prompts/standard/analyst.md",
+       "start": 1,
+       "end": 165
+      }
+     ]
+    },
+    {
+     "format": "python",
+     "lines": 8,
+     "tokens": 104,
+     "copies": 16,
+     "first": {
+      "name": "packages/decepticon/decepticon/agents/plugins/detector.py",
+      "start": 39,
+      "end": 46
+     },
+     "others": [
+      {
+       "name": "packages/decepticon/decepticon/agents/plugins/exploiter.py",
+       "start": 33,
+       "end": 40
+      },
+      {
+       "name": "packages/decepticon/decepticon/agents/plugins/patcher.py",
+       "start": 30,
+       "end": 37
+      },
+      {
+       "name": "packages/decepticon/decepticon/agents/plugins/scanner.py",
+       "start": 30,
+       "end": 37
+      },
+      {
+       "name": "packages/decepticon/decepticon/agents/plugins/verifier.py",
+       "start": 35,
+       "end": 42
+      },
+      {
+       "name": "packages/decepticon/decepticon/agents/plugins/vulnresearch.py",
+       "start": 38,
+       "end": 45
+      },
+      {
+       "name": "packages/decepticon/decepticon/agents/standard/ad_operator.py",
+       "start": 18,
+       "end": 25
+      },
+      {
+       "name": "packages/decepticon/decepticon/agents/standard/analyst.py",
+       "start": 41,
+       "end": 48
+      },
+      {
+       "name": "packages/decepticon/decepticon/agents/standard/cloud_hunter.py",
+       "start": 18,
+       "end": 25
+      }
+     ]
+    },
+    {
+     "format": "markdown",
+     "lines": 69,
+     "tokens": 776,
+     "copies": 3,
+     "first": {
+      "name": "packages/decepticon/decepticon/workflows/catalog/bug-bounty/WORKFLOW.md",
+      "start": 52,
+      "end": 120
+     },
+     "others": [
+      {
+       "name": "packages/decepticon/decepticon/workflows/catalog/red-team/WORKFLOW.md",
+       "start": 53,
+       "end": 121
+      },
+      {
+       "name": "runtime/quantum-agent/assets/workflows/catalog/red-team/WORKFLOW.md",
+       "start": 53,
+       "end": 121
+      }
+     ]
+    }
+   ],
+   "code": {
+    "sources": 835,
+    "lines": 183697,
+    "tokens": 1104988,
+    "clones": 517,
+    "duplicatedLines": 7134,
+    "duplicatedTokens": 44287,
+    "percentage": 3.88,
+    "percentageTokens": 4.01,
+    "formats": [
+     {
+      "format": "python",
+      "sources": 495,
+      "lines": 111384,
+      "clones": 289,
+      "duplicatedLines": 4702,
+      "percentage": 4.22
+     },
+     {
+      "format": "rust",
+      "sources": 146,
+      "lines": 46020,
+      "clones": 207,
+      "duplicatedLines": 2157,
+      "percentage": 4.69
+     },
+     {
+      "format": "go",
+      "sources": 80,
+      "lines": 14211,
+      "clones": 11,
+      "duplicatedLines": 99,
+      "percentage": 0.7
+     },
+     {
+      "format": "typescript",
+      "sources": 69,
+      "lines": 7414,
+      "clones": 6,
+      "duplicatedLines": 52,
+      "percentage": 0.7
+     },
+     {
+      "format": "tsx",
+      "sources": 34,
+      "lines": 3033,
+      "clones": 2,
+      "duplicatedLines": 12,
+      "percentage": 0.4
+     },
+     {
+      "format": "javascript",
+      "sources": 4,
+      "lines": 469,
+      "clones": 2,
+      "duplicatedLines": 112,
+      "percentage": 23.88
+     },
+     {
+      "format": "bash",
+      "sources": 6,
+      "lines": 954,
+      "clones": 0,
+      "duplicatedLines": 0,
+      "percentage": 0
+     },
+     {
+      "format": "powershell",
+      "sources": 1,
+      "lines": 212,
+      "clones": 0,
+      "duplicatedLines": 0,
+      "percentage": 0
+     }
+    ],
+    "topClones": [
+     {
+      "format": "python",
+      "lines": 8,
+      "tokens": 104,
+      "copies": 16,
+      "first": {
+       "name": "packages/decepticon/decepticon/agents/plugins/detector.py",
+       "start": 39,
+       "end": 46
+      },
+      "others": [
+       {
+        "name": "packages/decepticon/decepticon/agents/plugins/exploiter.py",
+        "start": 33,
+        "end": 40
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/plugins/patcher.py",
+        "start": 30,
+        "end": 37
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/plugins/scanner.py",
+        "start": 30,
+        "end": 37
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/plugins/verifier.py",
+        "start": 35,
+        "end": 42
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/plugins/vulnresearch.py",
+        "start": 38,
+        "end": 45
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/ad_operator.py",
+        "start": 18,
+        "end": 25
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/analyst.py",
+        "start": 41,
+        "end": 48
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/cloud_hunter.py",
+        "start": 18,
+        "end": 25
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "1. **OSS default**: ``create_detector_agent()`` — no args.",
+        "2. **Plugin override** (Docker / pip-installed plugin): authors ship",
+        "   ``PluginBundle(...)`` under ``decepticon.bundles``; the factory",
+        "   discovers and applies it automatically.",
+        "3. **Full custom** (library composer): import building blocks from",
+        "   ``decepticon.middleware`` / ``decepticon.tools`` and compose with",
+        "   ``langchain.agents.create_agent`` directly. Decepticon's factory",
+        "   is bypassed entirely."
+       ],
+       "total": 8
+      }
+     },
+     {
+      "format": "python",
+      "lines": 18,
+      "tokens": 162,
+      "copies": 10,
+      "first": {
+       "name": "packages/decepticon/decepticon/agents/plugins/detector.py",
+       "start": 22,
+       "end": 39
+      },
+      "others": [
+       {
+        "name": "packages/decepticon/decepticon/agents/plugins/exploiter.py",
+        "start": 16,
+        "end": 33
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/plugins/scanner.py",
+        "start": 13,
+        "end": 30
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/plugins/vulnresearch.py",
+        "start": 21,
+        "end": 38
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/analyst.py",
+        "start": 24,
+        "end": 41
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/contract_auditor.py",
+        "start": 6,
+        "end": 23
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/decepticon.py",
+        "start": 22,
+        "end": 39
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/exploit.py",
+        "start": 17,
+        "end": 34
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/recon.py",
+        "start": 8,
+        "end": 25
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "SLOTS_PER_ROLE — ``detector`` maps to ``_BASE_SLOTS`` only).",
+        "",
+        "Library API",
+        "-----------",
+        "Factory shape mirrors ``langchain.agents.create_agent`` /",
+        "``deepagents.create_deep_agent`` — every keyword is optional, and",
+        "explicit values fully replace the OSS baseline:",
+        "",
+        "  - ``tools=[...]``         full tool list (overrides the standard set)",
+        "  - ``middleware=[...]``    full middleware list (overrides the slot stack)"
+       ],
+       "total": 18
+      }
+     },
+     {
+      "format": "python",
+      "lines": 49,
+      "tokens": 214,
+      "copies": 7,
+      "first": {
+       "name": "packages/decepticon/decepticon/agents/standard/forensicator.py",
+       "start": 79,
+       "end": 127
+      },
+      "others": [
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/ics_operator.py",
+        "start": 80,
+        "end": 128
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/iot_operator.py",
+        "start": 79,
+        "end": 127
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/mobile_operator.py",
+        "start": 74,
+        "end": 122
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/osint_operator.py",
+        "start": 88,
+        "end": 136
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/supply_chain_operator.py",
+        "start": 79,
+        "end": 127
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/wireless_operator.py",
+        "start": 85,
+        "end": 133
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "\"\"\"Build the Forensicator agent.\"\"\"",
+        "if llm is None or fallback_models is None:",
+        "    factory = LLMFactory()",
+        "    if llm is None:",
+        "        llm = factory.get_model(_ROLE)",
+        "    if fallback_models is None:",
+        "        fallback_models = factory.get_fallback_models(_ROLE)",
+        "",
+        "if sandbox is None:",
+        "    sandbox = build_sandbox_backend()"
+       ],
+       "total": 49
+      }
+     },
+     {
+      "format": "python",
+      "lines": 16,
+      "tokens": 158,
+      "copies": 7,
+      "first": {
+       "name": "packages/decepticon/decepticon/agents/plugins/exploiter.py",
+       "start": 119,
+       "end": 134
+      },
+      "others": [
+       {
+        "name": "packages/decepticon/decepticon/agents/plugins/patcher.py",
+        "start": 107,
+        "end": 122
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/plugins/scanner.py",
+        "start": 120,
+        "end": 135
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/plugins/verifier.py",
+        "start": 116,
+        "end": 131
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/exploit.py",
+        "start": 121,
+        "end": 136
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/postexploit.py",
+        "start": 107,
+        "end": 122
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/recon.py",
+        "start": 109,
+        "end": 124
+       }
+      ]
+     },
+     {
+      "format": "javascript",
+      "lines": 95,
+      "tokens": 805,
+      "copies": 2,
+      "first": {
+       "name": "packages/decepticon/decepticon_sandbox/web/templates/playwright_mobile_chrome.js",
+       "start": 14,
+       "end": 108
+      },
+      "others": [
+       {
+        "name": "packages/decepticon/decepticon_sandbox/web/templates/playwright_real_chrome.js",
+        "start": 19,
+        "end": 117
+       }
+      ]
+     },
+     {
+      "format": "python",
+      "lines": 16,
+      "tokens": 161,
+      "copies": 6,
+      "first": {
+       "name": "packages/decepticon/decepticon/agents/plugins/detector.py",
+       "start": 24,
+       "end": 39
+      },
+      "others": [
+       {
+        "name": "packages/decepticon/decepticon/agents/plugins/patcher.py",
+        "start": 15,
+        "end": 30
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/plugins/verifier.py",
+        "start": 20,
+        "end": 35
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/ad_operator.py",
+        "start": 3,
+        "end": 18
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/cloud_hunter.py",
+        "start": 3,
+        "end": 18
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/soundwave.py",
+        "start": 11,
+        "end": 26
+       }
+      ]
+     },
+     {
+      "format": "python",
+      "lines": 15,
+      "tokens": 73,
+      "copies": 12,
+      "first": {
+       "name": "packages/decepticon/decepticon/agents/plugins/exploiter.py",
+       "start": 97,
+       "end": 111
+      },
+      "others": [
+       {
+        "name": "packages/decepticon/decepticon/agents/plugins/patcher.py",
+        "start": 85,
+        "end": 99
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/plugins/scanner.py",
+        "start": 88,
+        "end": 102
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/plugins/verifier.py",
+        "start": 94,
+        "end": 108
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/ad_operator.py",
+        "start": 87,
+        "end": 101
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/analyst.py",
+        "start": 97,
+        "end": 111
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/cloud_hunter.py",
+        "start": 75,
+        "end": 89
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/contract_auditor.py",
+        "start": 87,
+        "end": 101
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/exploit.py",
+        "start": 99,
+        "end": 113
+       }
+      ]
+     },
+     {
+      "format": "python",
+      "lines": 125,
+      "tokens": 774,
+      "copies": 2,
+      "first": {
+       "name": "config/copilot_handler.py",
+       "start": 395,
+       "end": 519
+      },
+      "others": [
+       {
+        "name": "config/grok_handler.py",
+        "start": 257,
+        "end": 381
+       }
+      ]
+     },
+     {
+      "format": "python",
+      "lines": 6,
+      "tokens": 57,
+      "copies": 13,
+      "first": {
+       "name": "packages/decepticon/decepticon/agents/plugins/exploiter.py",
+       "start": 37,
+       "end": 42
+      },
+      "others": [
+       {
+        "name": "packages/decepticon/decepticon/agents/plugins/patcher.py",
+        "start": 34,
+        "end": 39
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/plugins/scanner.py",
+        "start": 34,
+        "end": 39
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/plugins/verifier.py",
+        "start": 39,
+        "end": 44
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/ad_operator.py",
+        "start": 22,
+        "end": 27
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/analyst.py",
+        "start": 45,
+        "end": 50
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/cloud_hunter.py",
+        "start": 22,
+        "end": 27
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/contract_auditor.py",
+        "start": 27,
+        "end": 32
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/standard/exploit.py",
+        "start": 38,
+        "end": 43
+       }
+      ]
+     },
+     {
+      "format": "python",
+      "lines": 51,
+      "tokens": 213,
+      "copies": 4,
+      "first": {
+       "name": "packages/decepticon/decepticon/agents/plugins/exploiter.py",
+       "start": 136,
+       "end": 186
+      },
+      "others": [
+       {
+        "name": "packages/decepticon/decepticon/agents/plugins/patcher.py",
+        "start": 124,
+        "end": 174
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/plugins/scanner.py",
+        "start": 137,
+        "end": 187
+       },
+       {
+        "name": "packages/decepticon/decepticon/agents/plugins/verifier.py",
+        "start": 133,
+        "end": 183
+       }
+      ]
+     }
+    ],
+    "generated": {
+     "files": 1,
+     "minified": 0,
+     "sample": [
+      "packages/decepticon/tests/unit/ad/test_bhce_client.py"
+     ]
+    }
+   },
+   "health": {
+    "score": 61.9,
+    "grade": "C",
+    "size": {
+     "lines": 289955,
+     "files": 1385,
+     "class": "L"
+    },
+    "dimensions": [
+     {
+      "id": "duplication",
+      "source": "jscpd",
+      "value": 3.4,
+      "adjusted": 3.4,
+      "lines": 9940,
+      "halfLife": 8.5,
+      "formats": [
+       "python",
+       "rust",
+       "go",
+       "typescript",
+       "tsx",
+       "cypher",
+       "bash",
+       "docker",
+       "javascript",
+       "makefile",
+       "powershell"
+      ],
+      "excluded": [
+       "markup",
+       "text",
+       "data"
+      ],
+      "weight": 1,
+      "score": 75.6
+     },
+     {
+      "id": "dead-code",
+      "source": "jscpd",
+      "value": 6.1,
+      "adjusted": 6,
+      "lines": 12954,
+      "halfLife": 7.5,
+      "coverage": 73.6,
+      "weight": 0.736,
+      "score": 57.2
+     },
+     {
+      "id": "complexity",
+      "source": "jscpd",
+      "value": 45.2,
+      "adjusted": 45,
+      "lines": 131067,
+      "halfLife": 50,
+      "weight": 1,
+      "score": 53.6
+     }
+    ]
+   },
+   "complexity": {
+    "total": 42302,
+    "mean": 30.5,
+    "files": [
+     {
+      "path": "clients/cli/src/hooks/useAgent.test.tsx",
+      "complexity": 435,
+      "lines": 1271,
+      "bytes": 67447
+     },
+     {
+      "path": "packages/decepticon/decepticon/tools/research/tools.py",
+      "complexity": 427,
+      "lines": 2660,
+      "bytes": 96515
+     },
+     {
+      "path": "clients/cli/src/hooks/useAgent.ts",
+      "complexity": 376,
+      "lines": 1403,
+      "bytes": 58100
+     },
+     {
+      "path": "packages/decepticon/decepticon/tools/opplan.py",
+      "complexity": 358,
+      "lines": 1528,
+      "bytes": 63402
+     },
+     {
+      "path": "packages/decepticon/decepticon/llm/factory.py",
+      "complexity": 348,
+      "lines": 2082,
+      "bytes": 92174
+     },
+     {
+      "path": "config/codex_chatgpt_handler.py",
+      "complexity": 253,
+      "lines": 934,
+      "bytes": 37640
+     },
+     {
+      "path": "runtime/quantum-agent/src/research/kg_ingest.rs",
+      "complexity": 250,
+      "lines": 1472,
+      "bytes": 54491
+     },
+     {
+      "path": "packages/decepticon/decepticon/tools/ad/bloodhound.py",
+      "complexity": 245,
+      "lines": 1229,
+      "bytes": 49232
+     },
+     {
+      "path": "config/claude_code_handler.py",
+      "complexity": 237,
+      "lines": 1262,
+      "bytes": 51156
+     },
+     {
+      "path": "clients/launcher/internal/engagement/picker.go",
+      "complexity": 209,
+      "lines": 1030,
+      "bytes": 35004
+     }
+    ]
+   },
+   "deadCode": {
+    "percentage": 6.07,
+    "findings": 157,
+    "files": 1116,
+    "byCategory": [
+     {
+      "category": "unused-file",
+      "count": 120
+     },
+     {
+      "category": "unused-export",
+      "count": 10
+     },
+     {
+      "category": "unused-symbol",
+      "count": 20
+     },
+     {
+      "category": "unused-import",
+      "count": 7
+     }
+    ],
+    "largest": [
+     {
+      "category": "unused-file",
+      "path": "clients/cli/src/hooks/useAgent.ts",
+      "name": "",
+      "line": 1,
+      "lines": 1403
+     },
+     {
+      "category": "unused-file",
+      "path": "clients/cli/src/commands/configuredModelRoutes.ts",
+      "name": "",
+      "line": 1,
+      "lines": 714
+     },
+     {
+      "category": "unused-file",
+      "path": "clients/cli/src/commands/blue.ts",
+      "name": "",
+      "line": 1,
+      "lines": 467
+     },
+     {
+      "category": "unused-file",
+      "path": "packages/decepticon/decepticon_sandbox/browser/providers/obscura.py",
+      "name": "",
+      "line": 1,
+      "lines": 456
+     },
+     {
+      "category": "unused-file",
+      "path": "packages/decepticon/decepticon/middleware/_command_targets.py",
+      "name": "",
+      "line": 1,
+      "lines": 441
+     },
+     {
+      "category": "unused-file",
+      "path": "clients/cli/src/screens/REPL.tsx",
+      "name": "",
+      "line": 1,
+      "lines": 389
+     },
+     {
+      "category": "unused-file",
+      "path": "packages/decepticon/decepticon/tools/research/bounty.py",
+      "name": "",
+      "line": 1,
+      "lines": 357
+     },
+     {
+      "category": "unused-file",
+      "path": "clients/cli/src/commands/model.ts",
+      "name": "",
+      "line": 1,
+      "lines": 305
+     },
+     {
+      "category": "unused-file",
+      "path": "packages/decepticon/decepticon/server/plugins_api.py",
+      "name": "",
+      "line": 1,
+      "lines": 285
+     },
+     {
+      "category": "unused-file",
+      "path": "clients/cli/src/components/messages/ToolCallMessage.tsx",
+      "name": "",
+      "line": 1,
+      "lines": 278
+     }
+    ]
+   }
+  }
+ ]
+}
