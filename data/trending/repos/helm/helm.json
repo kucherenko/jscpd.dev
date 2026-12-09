@@ -1,0 +1,1245 @@
+{
+ "name": "helm/helm",
+ "url": "https://github.com/helm/helm",
+ "appearances": [
+  {
+   "date": "2026-12-09",
+   "rank": 2,
+   "stars": 30770,
+   "starsToday": 23,
+   "headSha": "726597fae99d1400d383b3be8be0e09134d425a1",
+   "sources": 963,
+   "lines": 130410,
+   "clones": 2657,
+   "duplicatedLines": 44526,
+   "percentage": 34.14,
+   "codePercentage": 29.38,
+   "codeSources": 318,
+   "healthScore": 22.5,
+   "healthGrade": "E"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T05:26:40.099Z",
+  "name": "helm/helm",
+  "url": "https://github.com/helm/helm",
+  "description": "The Kubernetes Package Manager",
+  "language": "Go",
+  "stars": 30770,
+  "starsToday": 23,
+  "defaultBranch": "main",
+  "headSha": "726597fae99d1400d383b3be8be0e09134d425a1",
+  "durationMs": 1292,
+  "total": {
+   "sources": 963,
+   "lines": 130410,
+   "tokens": 980649,
+   "clones": 2657,
+   "duplicatedLines": 44526,
+   "duplicatedTokens": 509673,
+   "percentage": 34.14,
+   "percentageTokens": 51.97
+  },
+  "formats": [
+   {
+    "format": "go",
+    "sources": 567,
+    "lines": 114185,
+    "clones": 2342,
+    "duplicatedLines": 36760,
+    "percentage": 32.19
+   },
+   {
+    "format": "yaml",
+    "sources": 229,
+    "lines": 7948,
+    "clones": 170,
+    "duplicatedLines": 3604,
+    "percentage": 45.34
+   },
+   {
+    "format": "txt",
+    "sources": 47,
+    "lines": 2167,
+    "clones": 55,
+    "duplicatedLines": 1617,
+    "percentage": 74.62
+   },
+   {
+    "format": "markdown",
+    "sources": 45,
+    "lines": 2892,
+    "clones": 34,
+    "duplicatedLines": 1181,
+    "percentage": 40.84
+   },
+   {
+    "format": "markup",
+    "sources": 23,
+    "lines": 184,
+    "clones": 22,
+    "duplicatedLines": 176,
+    "percentage": 95.65
+   },
+   {
+    "format": "smarty",
+    "sources": 24,
+    "lines": 699,
+    "clones": 19,
+    "duplicatedLines": 373,
+    "percentage": 53.36
+   },
+   {
+    "format": "bash",
+    "sources": 13,
+    "lines": 1297,
+    "clones": 8,
+    "duplicatedLines": 406,
+    "percentage": 31.3
+   },
+   {
+    "format": "json",
+    "sources": 8,
+    "lines": 522,
+    "clones": 6,
+    "duplicatedLines": 402,
+    "percentage": 77.01
+   },
+   {
+    "format": "text",
+    "sources": 4,
+    "lines": 66,
+    "clones": 1,
+    "duplicatedLines": 7,
+    "percentage": 10.61
+   },
+   {
+    "format": "makefile",
+    "sources": 2,
+    "lines": 262,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   }
+  ],
+  "topClones": [
+   {
+    "format": "go",
+    "lines": 17,
+    "tokens": 543,
+    "first": {
+     "name": "cmd/helm/helm.go",
+     "start": 1,
+     "end": 17
+    },
+    "others": [
+     {
+      "name": "internal/chart/v3/lint/lint.go",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "internal/chart/v3/lint/lint_test.go",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "internal/chart/v3/lint/rules/chartfile.go",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "internal/chart/v3/lint/rules/chartfile_test.go",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "internal/chart/v3/lint/rules/crds.go",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "internal/chart/v3/lint/rules/crds_test.go",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "internal/chart/v3/lint/rules/dependencies.go",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "internal/chart/v3/lint/rules/deprecations.go",
+      "start": 1,
+      "end": 17
+     }
+    ],
+    "copies": 357,
+    "excerpt": {
+     "lines": [
+      "/*",
+      "Copyright The Helm Authors.",
+      "",
+      "Licensed under the Apache License, Version 2.0 (the \"License\");",
+      "you may not use this file except in compliance with the License.",
+      "You may obtain a copy of the License at",
+      "",
+      "    http://www.apache.org/licenses/LICENSE-2.0",
+      "",
+      "Unless required by applicable law or agreed to in writing, software"
+     ],
+     "total": 17
+    },
+    "kind": "code"
+   },
+   {
+    "format": "go",
+    "lines": 13,
+    "tokens": 394,
+    "first": {
+     "name": "internal/chart/v3/chart.go",
+     "start": 4,
+     "end": 16
+    },
+    "others": [
+     {
+      "name": "internal/chart/v3/util/dependencies.go",
+      "start": 4,
+      "end": 16
+     },
+     {
+      "name": "internal/chart/v3/util/dependencies_test.go",
+      "start": 4,
+      "end": 15
+     },
+     {
+      "name": "internal/gates/gates.go",
+      "start": 4,
+      "end": 16
+     },
+     {
+      "name": "internal/logging/logging.go",
+      "start": 5,
+      "end": 17
+     },
+     {
+      "name": "internal/logging/logging_test.go",
+      "start": 5,
+      "end": 17
+     },
+     {
+      "name": "internal/plugin/config.go",
+      "start": 4,
+      "end": 16
+     },
+     {
+      "name": "internal/plugin/config_test.go",
+      "start": 4,
+      "end": 16
+     },
+     {
+      "name": "internal/plugin/descriptor.go",
+      "start": 4,
+      "end": 16
+     }
+    ],
+    "copies": 138,
+    "excerpt": {
+     "lines": [
+      "you may not use this file except in compliance with the License.",
+      "You may obtain a copy of the License at",
+      "",
+      "http://www.apache.org/licenses/LICENSE-2.0",
+      "",
+      "Unless required by applicable law or agreed to in writing, software",
+      "distributed under the License is distributed on an \"AS IS\" BASIS,",
+      "WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+      "See the License for the specific language governing permissions and",
+      "limitations under the License."
+     ],
+     "total": 13
+    },
+    "kind": "code"
+   },
+   {
+    "format": "go",
+    "lines": 6,
+    "tokens": 194,
+    "first": {
+     "name": "cmd/helm/helm.go",
+     "start": 1,
+     "end": 6
+    },
+    "others": [
+     {
+      "name": "internal/chart/v3/chart.go",
+      "start": 1,
+      "end": 5
+     },
+     {
+      "name": "internal/chart/v3/chart_test.go",
+      "start": 1,
+      "end": 6
+     },
+     {
+      "name": "internal/chart/v3/dependency.go",
+      "start": 1,
+      "end": 5
+     },
+     {
+      "name": "internal/chart/v3/dependency_test.go",
+      "start": 1,
+      "end": 6
+     },
+     {
+      "name": "internal/chart/v3/doc.go",
+      "start": 1,
+      "end": 5
+     },
+     {
+      "name": "internal/chart/v3/errors.go",
+      "start": 1,
+      "end": 5
+     },
+     {
+      "name": "internal/chart/v3/fuzz_test.go",
+      "start": 1,
+      "end": 5
+     },
+     {
+      "name": "internal/chart/v3/lint/rules/dependencies_test.go",
+      "start": 1,
+      "end": 6
+     }
+    ],
+    "copies": 169,
+    "excerpt": {
+     "lines": [
+      "/*",
+      "Copyright The Helm Authors.",
+      "",
+      "Licensed under the Apache License, Version 2.0 (the \"License\");",
+      "you may not use this file except in compliance with the License.",
+      "You may obtain a copy of the License at"
+     ],
+     "total": 6
+    },
+    "excerptSecond": {
+     "lines": [
+      "/*",
+      "Copyright The Helm Authors.",
+      "Licensed under the Apache License, Version 2.0 (the \"License\");",
+      "you may not use this file except in compliance with the License.",
+      "You may obtain a copy of the License at"
+     ],
+     "total": 5
+    },
+    "kind": "code"
+   },
+   {
+    "format": "go",
+    "lines": 15,
+    "tokens": 542,
+    "first": {
+     "name": "cmd/helm/helm.go",
+     "start": 1,
+     "end": 15
+    },
+    "others": [
+     {
+      "name": "internal/chart/v3/lint/support/doc.go",
+      "start": 1,
+      "end": 15
+     },
+     {
+      "name": "internal/chart/v3/util/compatible_test.go",
+      "start": 1,
+      "end": 15
+     },
+     {
+      "name": "internal/chart/v3/util/doc.go",
+      "start": 1,
+      "end": 15
+     },
+     {
+      "name": "internal/gates/doc.go",
+      "start": 1,
+      "end": 15
+     },
+     {
+      "name": "internal/monocular/doc.go",
+      "start": 1,
+      "end": 15
+     },
+     {
+      "name": "pkg/action/doc.go",
+      "start": 1,
+      "end": 15
+     },
+     {
+      "name": "pkg/chart/loader/archive/archive.go",
+      "start": 1,
+      "end": 15
+     },
+     {
+      "name": "pkg/chart/v2/lint/support/doc.go",
+      "start": 1,
+      "end": 15
+     }
+    ],
+    "copies": 20,
+    "kind": "code"
+   },
+   {
+    "format": "go",
+    "lines": 11,
+    "tokens": 393,
+    "first": {
+     "name": "internal/chart/v3/chart.go",
+     "start": 4,
+     "end": 14
+    },
+    "others": [
+     {
+      "name": "internal/chart/v3/doc.go",
+      "start": 4,
+      "end": 14
+     },
+     {
+      "name": "internal/plugin/cache/cache.go",
+      "start": 4,
+      "end": 14
+     },
+     {
+      "name": "internal/plugin/doc.go",
+      "start": 4,
+      "end": 14
+     },
+     {
+      "name": "internal/plugin/installer/doc.go",
+      "start": 4,
+      "end": 14
+     },
+     {
+      "name": "internal/plugin/plugin_type_registry.go",
+      "start": 4,
+      "end": 14
+     },
+     {
+      "name": "internal/release/v2/doc.go",
+      "start": 4,
+      "end": 14
+     },
+     {
+      "name": "pkg/chart/v2/doc.go",
+      "start": 4,
+      "end": 14
+     },
+     {
+      "name": "pkg/downloader/doc.go",
+      "start": 4,
+      "end": 14
+     }
+    ],
+    "copies": 17,
+    "kind": "code"
+   },
+   {
+    "format": "go",
+    "lines": 12,
+    "tokens": 395,
+    "first": {
+     "name": "internal/chart/v3/chart_test.go",
+     "start": 5,
+     "end": 16
+    },
+    "others": [
+     {
+      "name": "internal/chart/v3/lint/rules/dependencies_test.go",
+      "start": 5,
+      "end": 16
+     },
+     {
+      "name": "internal/release/v2/hook_test.go",
+      "start": 5,
+      "end": 17
+     },
+     {
+      "name": "internal/release/v2/info_test.go",
+      "start": 5,
+      "end": 17
+     },
+     {
+      "name": "pkg/action/action_test.go",
+      "start": 5,
+      "end": 16
+     },
+     {
+      "name": "pkg/chart/v2/chart_test.go",
+      "start": 5,
+      "end": 16
+     },
+     {
+      "name": "pkg/chart/v2/dependency_test.go",
+      "start": 5,
+      "end": 16
+     },
+     {
+      "name": "pkg/chart/v2/lint/rules/dependencies_test.go",
+      "start": 5,
+      "end": 16
+     },
+     {
+      "name": "pkg/chart/v2/metadata_test.go",
+      "start": 5,
+      "end": 16
+     }
+    ],
+    "copies": 11,
+    "kind": "tests"
+   },
+   {
+    "format": "go",
+    "lines": 7,
+    "tokens": 52,
+    "first": {
+     "name": "pkg/cmd/completion.go",
+     "start": 12,
+     "end": 18
+    },
+    "others": [
+     {
+      "name": "pkg/cmd/create_test.go",
+      "start": 13,
+      "end": 19
+     },
+     {
+      "name": "pkg/cmd/dependency.go",
+      "start": 12,
+      "end": 18
+     },
+     {
+      "name": "pkg/cmd/dependency_build.go",
+      "start": 12,
+      "end": 18
+     },
+     {
+      "name": "pkg/cmd/dependency_test.go",
+      "start": 12,
+      "end": 18
+     },
+     {
+      "name": "pkg/cmd/dependency_update_credential_scope_test.go",
+      "start": 13,
+      "end": 19
+     },
+     {
+      "name": "pkg/cmd/docs_test.go",
+      "start": 13,
+      "end": 19
+     },
+     {
+      "name": "pkg/cmd/env_test.go",
+      "start": 13,
+      "end": 19
+     },
+     {
+      "name": "pkg/cmd/flags.go",
+      "start": 13,
+      "end": 19
+     }
+    ],
+    "copies": 72,
+    "kind": "code"
+   },
+   {
+    "format": "go",
+    "lines": 420,
+    "tokens": 3198,
+    "first": {
+     "name": "internal/chart/v3/util/create.go",
+     "start": 224,
+     "end": 643
+    },
+    "others": [
+     {
+      "name": "pkg/chart/v2/util/create.go",
+      "start": 223,
+      "end": 642
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "go",
+    "lines": 530,
+    "tokens": 2820,
+    "first": {
+     "name": "internal/storage/driver/sql.go",
+     "start": 88,
+     "end": 617
+    },
+    "others": [
+     {
+      "name": "pkg/storage/driver/sql.go",
+      "start": 88,
+      "end": 617
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "txt",
+    "lines": 78,
+    "tokens": 332,
+    "first": {
+     "name": "pkg/cmd/testdata/output/template-name-template.txt",
+     "start": 1,
+     "end": 78
+    },
+    "others": [
+     {
+      "name": "pkg/cmd/testdata/output/template-set.txt",
+      "start": 1,
+      "end": 78
+     },
+     {
+      "name": "pkg/cmd/testdata/output/template-skip-tests.txt",
+      "start": 1,
+      "end": 78
+     },
+     {
+      "name": "pkg/cmd/testdata/output/template-values-files.txt",
+      "start": 1,
+      "end": 78
+     },
+     {
+      "name": "pkg/cmd/testdata/output/template-with-api-version.txt",
+      "start": 1,
+      "end": 78
+     },
+     {
+      "name": "pkg/cmd/testdata/output/template-with-crds.txt",
+      "start": 18,
+      "end": 95
+     },
+     {
+      "name": "pkg/cmd/testdata/output/template-with-kube-version.txt",
+      "start": 1,
+      "end": 78
+     },
+     {
+      "name": "pkg/cmd/testdata/output/template.txt",
+      "start": 1,
+      "end": 78
+     }
+    ],
+    "copies": 8,
+    "kind": "tests"
+   }
+  ],
+  "code": {
+   "sources": 318,
+   "lines": 53232,
+   "tokens": 422366,
+   "clones": 935,
+   "duplicatedLines": 15638,
+   "duplicatedTokens": 228414,
+   "percentage": 29.38,
+   "percentageTokens": 54.08,
+   "formats": [
+    {
+     "format": "go",
+     "sources": 311,
+     "lines": 52028,
+     "clones": 929,
+     "duplicatedLines": 15260,
+     "percentage": 29.33
+    },
+    {
+     "format": "bash",
+     "sources": 7,
+     "lines": 1204,
+     "clones": 6,
+     "duplicatedLines": 378,
+     "percentage": 31.4
+    }
+   ],
+   "topClones": [
+    {
+     "format": "go",
+     "lines": 17,
+     "tokens": 543,
+     "first": {
+      "name": "cmd/helm/helm.go",
+      "start": 1,
+      "end": 17
+     },
+     "others": [
+      {
+       "name": "internal/chart/v3/lint/lint.go",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "internal/chart/v3/lint/rules/chartfile.go",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "internal/chart/v3/lint/rules/crds.go",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "internal/chart/v3/lint/rules/dependencies.go",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "internal/chart/v3/lint/rules/deprecations.go",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "internal/chart/v3/lint/rules/template.go",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "internal/chart/v3/lint/rules/values.go",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "internal/chart/v3/lint/support/message.go",
+       "start": 1,
+       "end": 17
+      }
+     ],
+     "copies": 186,
+     "excerpt": {
+      "lines": [
+       "/*",
+       "Copyright The Helm Authors.",
+       "",
+       "Licensed under the Apache License, Version 2.0 (the \"License\");",
+       "you may not use this file except in compliance with the License.",
+       "You may obtain a copy of the License at",
+       "",
+       "    http://www.apache.org/licenses/LICENSE-2.0",
+       "",
+       "Unless required by applicable law or agreed to in writing, software"
+      ],
+      "total": 17
+     },
+     "kind": "code"
+    },
+    {
+     "format": "go",
+     "lines": 13,
+     "tokens": 394,
+     "first": {
+      "name": "internal/chart/v3/chart.go",
+      "start": 4,
+      "end": 16
+     },
+     "others": [
+      {
+       "name": "internal/chart/v3/util/dependencies.go",
+       "start": 4,
+       "end": 16
+      },
+      {
+       "name": "internal/gates/gates.go",
+       "start": 4,
+       "end": 16
+      },
+      {
+       "name": "internal/logging/logging.go",
+       "start": 5,
+       "end": 17
+      },
+      {
+       "name": "internal/plugin/config.go",
+       "start": 4,
+       "end": 16
+      },
+      {
+       "name": "internal/plugin/descriptor.go",
+       "start": 4,
+       "end": 16
+      },
+      {
+       "name": "internal/plugin/error.go",
+       "start": 4,
+       "end": 16
+      },
+      {
+       "name": "internal/plugin/installer/base.go",
+       "start": 4,
+       "end": 16
+      },
+      {
+       "name": "internal/plugin/installer/extractor.go",
+       "start": 4,
+       "end": 16
+      }
+     ],
+     "copies": 80,
+     "excerpt": {
+      "lines": [
+       "you may not use this file except in compliance with the License.",
+       "You may obtain a copy of the License at",
+       "",
+       "http://www.apache.org/licenses/LICENSE-2.0",
+       "",
+       "Unless required by applicable law or agreed to in writing, software",
+       "distributed under the License is distributed on an \"AS IS\" BASIS,",
+       "WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+       "See the License for the specific language governing permissions and",
+       "limitations under the License."
+      ],
+      "total": 13
+     },
+     "kind": "code"
+    },
+    {
+     "format": "go",
+     "lines": 6,
+     "tokens": 194,
+     "first": {
+      "name": "cmd/helm/helm.go",
+      "start": 1,
+      "end": 6
+     },
+     "others": [
+      {
+       "name": "internal/chart/v3/chart.go",
+       "start": 1,
+       "end": 5
+      },
+      {
+       "name": "internal/chart/v3/dependency.go",
+       "start": 1,
+       "end": 5
+      },
+      {
+       "name": "internal/chart/v3/doc.go",
+       "start": 1,
+       "end": 5
+      },
+      {
+       "name": "internal/chart/v3/errors.go",
+       "start": 1,
+       "end": 5
+      },
+      {
+       "name": "internal/chart/v3/metadata.go",
+       "start": 1,
+       "end": 5
+      },
+      {
+       "name": "internal/chart/v3/util/dependencies.go",
+       "start": 1,
+       "end": 5
+      },
+      {
+       "name": "internal/gates/gates.go",
+       "start": 1,
+       "end": 5
+      },
+      {
+       "name": "internal/logging/logging.go",
+       "start": 1,
+       "end": 6
+      }
+     ],
+     "copies": 99,
+     "excerpt": {
+      "lines": [
+       "/*",
+       "Copyright The Helm Authors.",
+       "",
+       "Licensed under the Apache License, Version 2.0 (the \"License\");",
+       "you may not use this file except in compliance with the License.",
+       "You may obtain a copy of the License at"
+      ],
+      "total": 6
+     },
+     "excerptSecond": {
+      "lines": [
+       "/*",
+       "Copyright The Helm Authors.",
+       "Licensed under the Apache License, Version 2.0 (the \"License\");",
+       "you may not use this file except in compliance with the License.",
+       "You may obtain a copy of the License at"
+      ],
+      "total": 5
+     },
+     "kind": "code"
+    },
+    {
+     "format": "go",
+     "lines": 15,
+     "tokens": 542,
+     "first": {
+      "name": "cmd/helm/helm.go",
+      "start": 1,
+      "end": 15
+     },
+     "others": [
+      {
+       "name": "internal/chart/v3/lint/support/doc.go",
+       "start": 1,
+       "end": 15
+      },
+      {
+       "name": "internal/chart/v3/util/doc.go",
+       "start": 1,
+       "end": 15
+      },
+      {
+       "name": "internal/gates/doc.go",
+       "start": 1,
+       "end": 15
+      },
+      {
+       "name": "internal/monocular/doc.go",
+       "start": 1,
+       "end": 15
+      },
+      {
+       "name": "pkg/action/doc.go",
+       "start": 1,
+       "end": 15
+      },
+      {
+       "name": "pkg/chart/loader/archive/archive.go",
+       "start": 1,
+       "end": 15
+      },
+      {
+       "name": "pkg/chart/v2/lint/support/doc.go",
+       "start": 1,
+       "end": 15
+      },
+      {
+       "name": "pkg/chart/v2/util/doc.go",
+       "start": 1,
+       "end": 15
+      }
+     ],
+     "copies": 17,
+     "kind": "code"
+    },
+    {
+     "format": "go",
+     "lines": 11,
+     "tokens": 393,
+     "first": {
+      "name": "internal/chart/v3/chart.go",
+      "start": 4,
+      "end": 14
+     },
+     "others": [
+      {
+       "name": "internal/chart/v3/doc.go",
+       "start": 4,
+       "end": 14
+      },
+      {
+       "name": "internal/plugin/cache/cache.go",
+       "start": 4,
+       "end": 14
+      },
+      {
+       "name": "internal/plugin/doc.go",
+       "start": 4,
+       "end": 14
+      },
+      {
+       "name": "internal/plugin/installer/doc.go",
+       "start": 4,
+       "end": 14
+      },
+      {
+       "name": "internal/plugin/plugin_type_registry.go",
+       "start": 4,
+       "end": 14
+      },
+      {
+       "name": "internal/release/v2/doc.go",
+       "start": 4,
+       "end": 14
+      },
+      {
+       "name": "pkg/chart/v2/doc.go",
+       "start": 4,
+       "end": 14
+      },
+      {
+       "name": "pkg/downloader/doc.go",
+       "start": 4,
+       "end": 14
+      }
+     ],
+     "copies": 17,
+     "kind": "code"
+    },
+    {
+     "format": "go",
+     "lines": 420,
+     "tokens": 3198,
+     "first": {
+      "name": "internal/chart/v3/util/create.go",
+      "start": 224,
+      "end": 643
+     },
+     "others": [
+      {
+       "name": "pkg/chart/v2/util/create.go",
+       "start": 223,
+       "end": 642
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "go",
+     "lines": 530,
+     "tokens": 2820,
+     "first": {
+      "name": "internal/storage/driver/sql.go",
+      "start": 88,
+      "end": 617
+     },
+     "others": [
+      {
+       "name": "pkg/storage/driver/sql.go",
+       "start": 88,
+       "end": 617
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "go",
+     "lines": 7,
+     "tokens": 52,
+     "first": {
+      "name": "pkg/cmd/completion.go",
+      "start": 12,
+      "end": 18
+     },
+     "others": [
+      {
+       "name": "pkg/cmd/dependency.go",
+       "start": 12,
+       "end": 18
+      },
+      {
+       "name": "pkg/cmd/dependency_build.go",
+       "start": 12,
+       "end": 18
+      },
+      {
+       "name": "pkg/cmd/flags.go",
+       "start": 13,
+       "end": 19
+      },
+      {
+       "name": "pkg/cmd/get.go",
+       "start": 13,
+       "end": 19
+      },
+      {
+       "name": "pkg/cmd/get_all.go",
+       "start": 13,
+       "end": 19
+      },
+      {
+       "name": "pkg/cmd/history.go",
+       "start": 13,
+       "end": 19
+      },
+      {
+       "name": "pkg/cmd/install.go",
+       "start": 13,
+       "end": 19
+      },
+      {
+       "name": "pkg/cmd/lint.go",
+       "start": 13,
+       "end": 19
+      }
+     ],
+     "copies": 36,
+     "kind": "code"
+    },
+    {
+     "format": "go",
+     "lines": 232,
+     "tokens": 1281,
+     "first": {
+      "name": "internal/chart/v3/util/dependencies.go",
+      "start": 56,
+      "end": 287
+     },
+     "others": [
+      {
+       "name": "pkg/chart/v2/util/dependencies.go",
+       "start": 56,
+       "end": 287
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "go",
+     "lines": 225,
+     "tokens": 1240,
+     "first": {
+      "name": "internal/storage/driver/cfgmaps.go",
+      "start": 37,
+      "end": 261
+     },
+     "others": [
+      {
+       "name": "pkg/storage/driver/cfgmaps.go",
+       "start": 37,
+       "end": 261
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 0,
+    "minified": 0,
+    "sample": []
+   }
+  },
+  "health": {
+   "score": 22.5,
+   "grade": "E",
+   "size": {
+    "lines": 115737,
+    "files": 581,
+    "class": "L"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 32.1,
+     "adjusted": 31.6,
+     "lines": 37166,
+     "halfLife": 8.5,
+     "formats": [
+      "go",
+      "bash",
+      "makefile"
+     ],
+     "excluded": [
+      "markup",
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 7.6
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 29.7,
+     "adjusted": 29.6,
+     "lines": 34375,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 66.4
+    }
+   ],
+   "skipped": [
+    {
+     "id": "dead-code",
+     "reason": "no JavaScript, TypeScript, Python or compiler-checked Rust files"
+    }
+   ]
+  },
+  "complexity": {
+   "total": 11662,
+   "mean": 20.1,
+   "files": [
+    {
+     "path": "pkg/kube/client_test.go",
+     "complexity": 254,
+     "lines": 2271,
+     "bytes": 72053
+    },
+    {
+     "path": "pkg/kube/client.go",
+     "complexity": 221,
+     "lines": 1353,
+     "bytes": 45783
+    },
+    {
+     "path": "pkg/registry/client.go",
+     "complexity": 176,
+     "lines": 1005,
+     "bytes": 31527
+    },
+    {
+     "path": "pkg/action/install.go",
+     "complexity": 173,
+     "lines": 998,
+     "bytes": 31671
+    },
+    {
+     "path": "pkg/downloader/manager.go",
+     "complexity": 166,
+     "lines": 919,
+     "bytes": 29470
+    },
+    {
+     "path": "pkg/kube/statuswait_test.go",
+     "complexity": 155,
+     "lines": 1779,
+     "bytes": 57970
+    },
+    {
+     "path": "pkg/action/action.go",
+     "complexity": 119,
+     "lines": 740,
+     "bytes": 25246
+    },
+    {
+     "path": "pkg/kube/ready.go",
+     "complexity": 118,
+     "lines": 466,
+     "bytes": 18045
+    },
+    {
+     "path": "pkg/strvals/parser.go",
+     "complexity": 117,
+     "lines": 557,
+     "bytes": 14784
+    },
+    {
+     "path": "pkg/downloader/chart_downloader.go",
+     "complexity": 108,
+     "lines": 613,
+     "bytes": 20127
+    }
+   ]
+  },
+  "deadCode": null
+ }
+}

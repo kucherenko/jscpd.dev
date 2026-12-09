@@ -1,0 +1,963 @@
+{
+ "name": "zeux/meshoptimizer",
+ "url": "https://github.com/zeux/meshoptimizer",
+ "appearances": [
+  {
+   "date": "2026-12-09",
+   "rank": 9,
+   "stars": 9354,
+   "starsToday": 27,
+   "headSha": "c7d40a18732a53b3d7b873eac332eb79a001a0da",
+   "sources": 101,
+   "lines": 57869,
+   "clones": 388,
+   "duplicatedLines": 4790,
+   "percentage": 8.28,
+   "codePercentage": 7.79,
+   "codeSources": 65,
+   "healthScore": 37.8,
+   "healthGrade": "E"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T05:26:40.099Z",
+  "name": "zeux/meshoptimizer",
+  "url": "https://github.com/zeux/meshoptimizer",
+  "description": "Mesh optimization library that makes meshes smaller and faster to render",
+  "language": "C++",
+  "stars": 9354,
+  "starsToday": 27,
+  "defaultBranch": "master",
+  "headSha": "c7d40a18732a53b3d7b873eac332eb79a001a0da",
+  "durationMs": 1035,
+  "total": {
+   "sources": 101,
+   "lines": 57869,
+   "tokens": 521727,
+   "clones": 388,
+   "duplicatedLines": 4790,
+   "duplicatedTokens": 43425,
+   "percentage": 8.28,
+   "percentageTokens": 8.32
+  },
+  "formats": [
+   {
+    "format": "cpp",
+    "sources": 49,
+    "lines": 34653,
+    "clones": 225,
+    "duplicatedLines": 2445,
+    "percentage": 7.06
+   },
+   {
+    "format": "c-header",
+    "sources": 7,
+    "lines": 13366,
+    "clones": 83,
+    "duplicatedLines": 1062,
+    "percentage": 7.95
+   },
+   {
+    "format": "javascript",
+    "sources": 18,
+    "lines": 4609,
+    "clones": 52,
+    "duplicatedLines": 954,
+    "percentage": 20.7
+   },
+   {
+    "format": "markup",
+    "sources": 4,
+    "lines": 2266,
+    "clones": 16,
+    "duplicatedLines": 220,
+    "percentage": 9.71
+   },
+   {
+    "format": "typescript",
+    "sources": 6,
+    "lines": 264,
+    "clones": 5,
+    "duplicatedLines": 20,
+    "percentage": 7.58
+   },
+   {
+    "format": "yaml",
+    "sources": 3,
+    "lines": 396,
+    "clones": 4,
+    "duplicatedLines": 57,
+    "percentage": 14.39
+   },
+   {
+    "format": "markdown",
+    "sources": 5,
+    "lines": 1571,
+    "clones": 3,
+    "duplicatedLines": 32,
+    "percentage": 2.04
+   },
+   {
+    "format": "makefile",
+    "sources": 1,
+    "lines": 260,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "cmake",
+    "sources": 1,
+    "lines": 229,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "python",
+    "sources": 3,
+    "lines": 145,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   }
+  ],
+  "topClones": [
+   {
+    "format": "c-header",
+    "lines": 34,
+    "tokens": 2312,
+    "first": {
+     "name": "extern/micro_ply.h",
+     "start": 521,
+     "end": 554
+    },
+    "others": [
+     {
+      "name": "extern/sdefl.h",
+      "start": 75,
+      "end": 108
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "Permission is hereby granted, free of charge, to any person obtaining a copy of",
+      "this software and associated documentation files (the \"Software\"), to deal in",
+      "the Software without restriction, including without limitation the rights to",
+      "use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies",
+      "of the Software, and to permit persons to whom the Software is furnished to do",
+      "so, subject to the following conditions:",
+      "The above copyright notice and this permission notice shall be included in all",
+      "copies or substantial portions of the Software.",
+      "THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR",
+      "IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,"
+     ],
+     "total": 34
+    },
+    "kind": "code"
+   },
+   {
+    "format": "javascript",
+    "lines": 192,
+    "tokens": 1555,
+    "first": {
+     "name": "js/meshopt_decoder.cjs",
+     "start": 3,
+     "end": 194
+    },
+    "others": [
+     {
+      "name": "js/meshopt_decoder.mjs",
+      "start": 3,
+      "end": 194
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "var MeshoptDecoder = (function () {",
+      "    // Built with clang version 22.1.0-wasi-sdk",
+      "    // Built from meshoptimizer 1.3",
+      "    var wasm_base =",
+      "        'b9H79Tebbbe8Fv9Gbb9Gvuuuuueu9Giuuub9Geueu9Giuuueuixkbeeeddddillviebeoweuecj:Gdkr;Neqo9TW9T9VV95dbH9F9F939H79T9F9J9H229F9Jt9VV7bb8A9TW79O9V9Wt9F9KW9J9V…",
+      "    var wasm_simd =",
+      "        'b9H79TebbbeKl9Gbb9Gvuuuuueu9Giuuub9Geueuixkbbebeeddddilve9Weeeviebeoweuecj:Gdkr;Neqo9TW9T9VV95dbH9F9F939H79T9F9J9H229F9Jt9VV7bb8A9TW79O9V9Wt9F9KW9J9V9…",
+      "",
+      "    var detector = new Uint8Array([",
+      "        0, 97, 115, 109, 1, 0, 0, 0, 1, 4, 1, 96, 0, 0, 3, 3, 2, 0, 0, 5, 3, 1, 0, 1, 12, 1, 0, 10, 22, 2, 12, 0, 65, 0, 65, 0, 65, 0, 252, 10, 0, 0,"
+     ],
+     "total": 192
+    },
+    "kind": "code"
+   },
+   {
+    "format": "c-header",
+    "lines": 12,
+    "tokens": 60,
+    "first": {
+     "name": "extern/cgltf.h",
+     "start": 3107,
+     "end": 3118
+    },
+    "others": [
+     {
+      "name": "extern/cgltf.h",
+      "start": 3258,
+      "end": 3269
+     },
+     {
+      "name": "extern/cgltf.h",
+      "start": 3442,
+      "end": 3453
+     },
+     {
+      "name": "extern/cgltf.h",
+      "start": 3580,
+      "end": 3591
+     },
+     {
+      "name": "extern/cgltf.h",
+      "start": 3687,
+      "end": 3698
+     },
+     {
+      "name": "extern/cgltf.h",
+      "start": 3809,
+      "end": 3820
+     },
+     {
+      "name": "extern/cgltf.h",
+      "start": 3938,
+      "end": 3949
+     },
+     {
+      "name": "extern/cgltf.h",
+      "start": 4035,
+      "end": 4045
+     },
+     {
+      "name": "extern/cgltf.h",
+      "start": 4162,
+      "end": 4172
+     }
+    ],
+    "copies": 24,
+    "excerpt": {
+     "lines": [
+      "static int cgltf_parse_json_draco_mesh_compression(cgltf_options* options, jsmntok_t const* tokens, int i, const uint8_t* json_chunk, cgltf_draco_mesh_compress…",
+      "{",
+      "    CGLTF_CHECK_TOKTYPE(tokens[i], JSMN_OBJECT);",
+      "",
+      "    int size = tokens[i].size;",
+      "    ++i;",
+      "",
+      "    for (int j = 0; j < size; ++j)",
+      "    {",
+      "        CGLTF_CHECK_KEY(tokens[i]);"
+     ],
+     "total": 12
+    },
+    "kind": "code"
+   },
+   {
+    "format": "javascript",
+    "lines": 154,
+    "tokens": 1122,
+    "first": {
+     "name": "js/meshopt_decoder.cjs",
+     "start": 43,
+     "end": 196
+    },
+    "others": [
+     {
+      "name": "js/meshopt_decoder.mjs",
+      "start": 43,
+      "end": 196
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "c-header",
+    "lines": 28,
+    "tokens": 1115,
+    "first": {
+     "name": "demo/clusterlod.h",
+     "start": 935,
+     "end": 962
+    },
+    "others": [
+     {
+      "name": "src/meshoptimizer.h",
+      "start": 1712,
+      "end": 1739
+     }
+    ],
+    "copies": 2,
+    "kind": "docs"
+   },
+   {
+    "format": "c-header",
+    "lines": 24,
+    "tokens": 1111,
+    "first": {
+     "name": "demo/clusterlod.h",
+     "start": 939,
+     "end": 962
+    },
+    "others": [
+     {
+      "name": "gltf/gltfpack.h",
+      "start": 436,
+      "end": 459
+     }
+    ],
+    "copies": 2,
+    "kind": "docs"
+   },
+   {
+    "format": "c-header",
+    "lines": 10,
+    "tokens": 799,
+    "first": {
+     "name": "src/meshoptimizer.h",
+     "start": 532,
+     "end": 541
+    },
+    "others": [
+     {
+      "name": "src/meshoptimizer.h",
+      "start": 555,
+      "end": 564
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "c-header",
+    "lines": 12,
+    "tokens": 71,
+    "first": {
+     "name": "extern/cgltf.h",
+     "start": 3444,
+     "end": 3455
+    },
+    "others": [
+     {
+      "name": "extern/cgltf.h",
+      "start": 3689,
+      "end": 3700
+     },
+     {
+      "name": "extern/cgltf.h",
+      "start": 4551,
+      "end": 4562
+     },
+     {
+      "name": "extern/cgltf.h",
+      "start": 4616,
+      "end": 4627
+     },
+     {
+      "name": "extern/cgltf.h",
+      "start": 4765,
+      "end": 4776
+     },
+     {
+      "name": "extern/cgltf.h",
+      "start": 5145,
+      "end": 5156
+     },
+     {
+      "name": "extern/cgltf.h",
+      "start": 5289,
+      "end": 5300
+     },
+     {
+      "name": "extern/cgltf.h",
+      "start": 5356,
+      "end": 5367
+     },
+     {
+      "name": "extern/cgltf.h",
+      "start": 5440,
+      "end": 5451
+     }
+    ],
+    "copies": 12,
+    "kind": "code"
+   },
+   {
+    "format": "javascript",
+    "lines": 42,
+    "tokens": 380,
+    "first": {
+     "name": "js/meshopt_clusterizer.js",
+     "start": 7,
+     "end": 48
+    },
+    "others": [
+     {
+      "name": "js/meshopt_simplifier.js",
+      "start": 7,
+      "end": 48
+     },
+     {
+      "name": "js/meshopt_tangents.js",
+      "start": 7,
+      "end": 48
+     }
+    ],
+    "copies": 3,
+    "kind": "code"
+   },
+   {
+    "format": "c-header",
+    "lines": 8,
+    "tokens": 575,
+    "first": {
+     "name": "src/meshoptimizer.h",
+     "start": 504,
+     "end": 511
+    },
+    "others": [
+     {
+      "name": "src/meshoptimizer.h",
+      "start": 523,
+      "end": 529
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   }
+  ],
+  "code": {
+   "sources": 65,
+   "lines": 43669,
+   "tokens": 385896,
+   "clones": 263,
+   "duplicatedLines": 3400,
+   "duplicatedTokens": 31479,
+   "percentage": 7.79,
+   "percentageTokens": 8.16,
+   "formats": [
+    {
+     "format": "cpp",
+     "sources": 45,
+     "lines": 28170,
+     "clones": 146,
+     "duplicatedLines": 1575,
+     "percentage": 5.59
+    },
+    {
+     "format": "c-header",
+     "sources": 6,
+     "lines": 12404,
+     "clones": 81,
+     "duplicatedLines": 1024,
+     "percentage": 8.26
+    },
+    {
+     "format": "javascript",
+     "sources": 11,
+     "lines": 2950,
+     "clones": 36,
+     "duplicatedLines": 801,
+     "percentage": 27.15
+    },
+    {
+     "format": "python",
+     "sources": 3,
+     "lines": 145,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    }
+   ],
+   "topClones": [
+    {
+     "format": "c-header",
+     "lines": 34,
+     "tokens": 2312,
+     "first": {
+      "name": "extern/micro_ply.h",
+      "start": 521,
+      "end": 554
+     },
+     "others": [
+      {
+       "name": "extern/sdefl.h",
+       "start": 75,
+       "end": 108
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "Permission is hereby granted, free of charge, to any person obtaining a copy of",
+       "this software and associated documentation files (the \"Software\"), to deal in",
+       "the Software without restriction, including without limitation the rights to",
+       "use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies",
+       "of the Software, and to permit persons to whom the Software is furnished to do",
+       "so, subject to the following conditions:",
+       "The above copyright notice and this permission notice shall be included in all",
+       "copies or substantial portions of the Software.",
+       "THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR",
+       "IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,"
+      ],
+      "total": 34
+     },
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 192,
+     "tokens": 1555,
+     "first": {
+      "name": "js/meshopt_decoder.cjs",
+      "start": 3,
+      "end": 194
+     },
+     "others": [
+      {
+       "name": "js/meshopt_decoder.mjs",
+       "start": 3,
+       "end": 194
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "var MeshoptDecoder = (function () {",
+       "    // Built with clang version 22.1.0-wasi-sdk",
+       "    // Built from meshoptimizer 1.3",
+       "    var wasm_base =",
+       "        'b9H79Tebbbe8Fv9Gbb9Gvuuuuueu9Giuuub9Geueu9Giuuueuixkbeeeddddillviebeoweuecj:Gdkr;Neqo9TW9T9VV95dbH9F9F939H79T9F9J9H229F9Jt9VV7bb8A9TW79O9V9Wt9F9KW9J9V…",
+       "    var wasm_simd =",
+       "        'b9H79TebbbeKl9Gbb9Gvuuuuueu9Giuuub9Geueuixkbbebeeddddilve9Weeeviebeoweuecj:Gdkr;Neqo9TW9T9VV95dbH9F9F939H79T9F9J9H229F9Jt9VV7bb8A9TW79O9V9Wt9F9KW9J9V9…",
+       "",
+       "    var detector = new Uint8Array([",
+       "        0, 97, 115, 109, 1, 0, 0, 0, 1, 4, 1, 96, 0, 0, 3, 3, 2, 0, 0, 5, 3, 1, 0, 1, 12, 1, 0, 10, 22, 2, 12, 0, 65, 0, 65, 0, 65, 0, 252, 10, 0, 0,"
+      ],
+      "total": 192
+     },
+     "kind": "code"
+    },
+    {
+     "format": "c-header",
+     "lines": 12,
+     "tokens": 60,
+     "first": {
+      "name": "extern/cgltf.h",
+      "start": 3107,
+      "end": 3118
+     },
+     "others": [
+      {
+       "name": "extern/cgltf.h",
+       "start": 3258,
+       "end": 3269
+      },
+      {
+       "name": "extern/cgltf.h",
+       "start": 3442,
+       "end": 3453
+      },
+      {
+       "name": "extern/cgltf.h",
+       "start": 3580,
+       "end": 3591
+      },
+      {
+       "name": "extern/cgltf.h",
+       "start": 3687,
+       "end": 3698
+      },
+      {
+       "name": "extern/cgltf.h",
+       "start": 3809,
+       "end": 3820
+      },
+      {
+       "name": "extern/cgltf.h",
+       "start": 3938,
+       "end": 3949
+      },
+      {
+       "name": "extern/cgltf.h",
+       "start": 4035,
+       "end": 4045
+      },
+      {
+       "name": "extern/cgltf.h",
+       "start": 4162,
+       "end": 4172
+      }
+     ],
+     "copies": 24,
+     "excerpt": {
+      "lines": [
+       "static int cgltf_parse_json_draco_mesh_compression(cgltf_options* options, jsmntok_t const* tokens, int i, const uint8_t* json_chunk, cgltf_draco_mesh_compress…",
+       "{",
+       "    CGLTF_CHECK_TOKTYPE(tokens[i], JSMN_OBJECT);",
+       "",
+       "    int size = tokens[i].size;",
+       "    ++i;",
+       "",
+       "    for (int j = 0; j < size; ++j)",
+       "    {",
+       "        CGLTF_CHECK_KEY(tokens[i]);"
+      ],
+      "total": 12
+     },
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 154,
+     "tokens": 1122,
+     "first": {
+      "name": "js/meshopt_decoder.cjs",
+      "start": 43,
+      "end": 196
+     },
+     "others": [
+      {
+       "name": "js/meshopt_decoder.mjs",
+       "start": 43,
+       "end": 196
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "c-header",
+     "lines": 24,
+     "tokens": 1111,
+     "first": {
+      "name": "gltf/gltfpack.h",
+      "start": 436,
+      "end": 459
+     },
+     "others": [
+      {
+       "name": "src/meshoptimizer.h",
+       "start": 1716,
+       "end": 1739
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "c-header",
+     "lines": 10,
+     "tokens": 799,
+     "first": {
+      "name": "src/meshoptimizer.h",
+      "start": 532,
+      "end": 541
+     },
+     "others": [
+      {
+       "name": "src/meshoptimizer.h",
+       "start": 555,
+       "end": 564
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "c-header",
+     "lines": 12,
+     "tokens": 71,
+     "first": {
+      "name": "extern/cgltf.h",
+      "start": 3444,
+      "end": 3455
+     },
+     "others": [
+      {
+       "name": "extern/cgltf.h",
+       "start": 3689,
+       "end": 3700
+      },
+      {
+       "name": "extern/cgltf.h",
+       "start": 4551,
+       "end": 4562
+      },
+      {
+       "name": "extern/cgltf.h",
+       "start": 4616,
+       "end": 4627
+      },
+      {
+       "name": "extern/cgltf.h",
+       "start": 4765,
+       "end": 4776
+      },
+      {
+       "name": "extern/cgltf.h",
+       "start": 5145,
+       "end": 5156
+      },
+      {
+       "name": "extern/cgltf.h",
+       "start": 5289,
+       "end": 5300
+      },
+      {
+       "name": "extern/cgltf.h",
+       "start": 5356,
+       "end": 5367
+      },
+      {
+       "name": "extern/cgltf.h",
+       "start": 5440,
+       "end": 5451
+      }
+     ],
+     "copies": 12,
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 42,
+     "tokens": 380,
+     "first": {
+      "name": "js/meshopt_clusterizer.js",
+      "start": 7,
+      "end": 48
+     },
+     "others": [
+      {
+       "name": "js/meshopt_simplifier.js",
+       "start": 7,
+       "end": 48
+      },
+      {
+       "name": "js/meshopt_tangents.js",
+       "start": 7,
+       "end": 48
+      }
+     ],
+     "copies": 3,
+     "kind": "code"
+    },
+    {
+     "format": "c-header",
+     "lines": 8,
+     "tokens": 575,
+     "first": {
+      "name": "src/meshoptimizer.h",
+      "start": 504,
+      "end": 511
+     },
+     "others": [
+      {
+       "name": "src/meshoptimizer.h",
+       "start": 523,
+       "end": 529
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "c-header",
+     "lines": 6,
+     "tokens": 549,
+     "first": {
+      "name": "src/meshoptimizer.h",
+      "start": 740,
+      "end": 745
+     },
+     "others": [
+      {
+       "name": "src/meshoptimizer.h",
+       "start": 754,
+       "end": 759
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 0,
+    "minified": 0,
+    "sample": []
+   }
+  },
+  "health": {
+   "score": 37.8,
+   "grade": "E",
+   "size": {
+    "lines": 53235,
+    "files": 82,
+    "class": "M"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 8.3,
+     "adjusted": 8.1,
+     "lines": 4429,
+     "halfLife": 8.5,
+     "formats": [
+      "cpp",
+      "c-header",
+      "javascript",
+      "makefile",
+      "cmake",
+      "typescript",
+      "python"
+     ],
+     "excluded": [
+      "markup",
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 51.5
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 25.5,
+     "adjusted": 19.1,
+     "lines": 1269,
+     "halfLife": 7.5,
+     "coverage": 9.3,
+     "weight": 0.093,
+     "score": 17.1
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 89.6,
+     "adjusted": 87.1,
+     "lines": 47693,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 29.9
+    }
+   ]
+  },
+  "complexity": {
+   "total": 8546,
+   "mean": 104.2,
+   "files": [
+    {
+     "path": "extern/cgltf.h",
+     "complexity": 1209,
+     "lines": 7240,
+     "bytes": 205754
+    },
+    {
+     "path": "src/simplifier.cpp",
+     "complexity": 530,
+     "lines": 2947,
+     "bytes": 107217
+    },
+    {
+     "path": "gltf/gltfpack.cpp",
+     "complexity": 448,
+     "lines": 1926,
+     "bytes": 60435
+    },
+    {
+     "path": "gltf/write.cpp",
+     "complexity": 368,
+     "lines": 1862,
+     "bytes": 54185
+    },
+    {
+     "path": "src/vertexcodec.cpp",
+     "complexity": 361,
+     "lines": 1897,
+     "bytes": 61641
+    },
+    {
+     "path": "gltf/mesh.cpp",
+     "complexity": 329,
+     "lines": 1419,
+     "bytes": 40198
+    },
+    {
+     "path": "demo/tests.cpp",
+     "complexity": 290,
+     "lines": 3731,
+     "bytes": 108572
+    },
+    {
+     "path": "src/clusterizer.cpp",
+     "complexity": 243,
+     "lines": 1380,
+     "bytes": 48173
+    },
+    {
+     "path": "extern/fast_obj.h",
+     "complexity": 232,
+     "lines": 1611,
+     "bytes": 35433
+    },
+    {
+     "path": "src/meshletcodec.cpp",
+     "complexity": 230,
+     "lines": 1051,
+     "bytes": 33934
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 25.51,
+   "findings": 4,
+   "files": 27,
+   "byCategory": [
+    {
+     "category": "unused-file",
+     "count": 4
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-file",
+     "path": "demo/repaint.js",
+     "name": "",
+     "line": 1,
+     "lines": 593
+    },
+    {
+     "category": "unused-file",
+     "path": "js/meshopt_decoder_reference.js",
+     "name": "",
+     "line": 1,
+     "lines": 472
+    },
+    {
+     "category": "unused-file",
+     "path": "js/benchmark.js",
+     "name": "",
+     "line": 1,
+     "lines": 150
+    },
+    {
+     "category": "unused-file",
+     "path": "js/wasi_trace.js",
+     "name": "",
+     "line": 1,
+     "lines": 54
+    }
+   ]
+  }
+ }
+}
