@@ -1,0 +1,1170 @@
+{
+ "name": "langbot-app/LangBot",
+ "url": "https://github.com/langbot-app/LangBot",
+ "appearances": [
+  {
+   "date": "2026-12-10",
+   "rank": 3,
+   "stars": 20824,
+   "starsToday": 265,
+   "headSha": "51dc6911fdbfda7af799192ea5f9f858bff3d15c",
+   "sources": 5047,
+   "lines": 1239990,
+   "clones": 6354,
+   "duplicatedLines": 99761,
+   "percentage": 8.05,
+   "codePercentage": 5.17,
+   "codeSources": 1842,
+   "healthScore": 56,
+   "healthGrade": "C"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T05:27:07.308Z",
+  "name": "langbot-app/LangBot",
+  "url": "https://github.com/langbot-app/LangBot",
+  "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+  "language": "Python",
+  "stars": 20824,
+  "starsToday": 265,
+  "defaultBranch": "master",
+  "headSha": "51dc6911fdbfda7af799192ea5f9f858bff3d15c",
+  "durationMs": 8954,
+  "total": {
+   "sources": 5047,
+   "lines": 1239990,
+   "tokens": 7703451,
+   "clones": 6354,
+   "duplicatedLines": 99761,
+   "duplicatedTokens": 621737,
+   "percentage": 8.05,
+   "percentageTokens": 8.07
+  },
+  "formats": [
+   {
+    "format": "python",
+    "sources": 2584,
+    "lines": 766022,
+    "clones": 2923,
+    "duplicatedLines": 43665,
+    "percentage": 5.7
+   },
+   {
+    "format": "txt",
+    "sources": 260,
+    "lines": 20943,
+    "clones": 889,
+    "duplicatedLines": 9805,
+    "percentage": 46.82
+   },
+   {
+    "format": "json",
+    "sources": 147,
+    "lines": 60980,
+    "clones": 706,
+    "duplicatedLines": 22767,
+    "percentage": 37.34
+   },
+   {
+    "format": "markup",
+    "sources": 58,
+    "lines": 28436,
+    "clones": 657,
+    "duplicatedLines": 4639,
+    "percentage": 16.31
+   },
+   {
+    "format": "markdown",
+    "sources": 582,
+    "lines": 65221,
+    "clones": 377,
+    "duplicatedLines": 6295,
+    "percentage": 9.65
+   },
+   {
+    "format": "javascript",
+    "sources": 142,
+    "lines": 29475,
+    "clones": 237,
+    "duplicatedLines": 3821,
+    "percentage": 12.96
+   },
+   {
+    "format": "typescript",
+    "sources": 315,
+    "lines": 120223,
+    "clones": 187,
+    "duplicatedLines": 2469,
+    "percentage": 2.05
+   },
+   {
+    "format": "tsx",
+    "sources": 345,
+    "lines": 112839,
+    "clones": 179,
+    "duplicatedLines": 2437,
+    "percentage": 2.16
+   },
+   {
+    "format": "yaml",
+    "sources": 380,
+    "lines": 28660,
+    "clones": 148,
+    "duplicatedLines": 3087,
+    "percentage": 10.77
+   },
+   {
+    "format": "text",
+    "sources": 116,
+    "lines": 2278,
+    "clones": 41,
+    "duplicatedLines": 508,
+    "percentage": 22.3
+   }
+  ],
+  "topClones": [
+   {
+    "format": "python",
+    "lines": 913,
+    "tokens": 5618,
+    "first": {
+     "name": "plugins/Runner/acp-agent-runner/pkg/daemon_relay.py",
+     "start": 1,
+     "end": 913
+    },
+    "others": [
+     {
+      "name": "plugins/Runner/claude-code-agent/pkg/daemon_relay.py",
+      "start": 1,
+      "end": 913
+     },
+     {
+      "name": "plugins/Runner/codex-agent/pkg/daemon_relay.py",
+      "start": 1,
+      "end": 913
+     }
+    ],
+    "copies": 3,
+    "excerpt": {
+     "lines": [
+      "\"\"\"Plugin-owned coding-relay-v1; derived from SDK b5, see RELAY-NOTICE.md.\"\"\"",
+      "",
+      "from __future__ import annotations",
+      "",
+      "import asyncio",
+      "import contextlib",
+      "import contextvars",
+      "import hashlib",
+      "import hmac",
+      "import json"
+     ],
+     "total": 913
+    },
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 267,
+    "tokens": 1715,
+    "first": {
+     "name": "plugins/Runner/coze-agent/pkg/asset_gateway.py",
+     "start": 1,
+     "end": 267
+    },
+    "others": [
+     {
+      "name": "plugins/Runner/dashscope-agent/pkg/asset_gateway.py",
+      "start": 1,
+      "end": 267
+     },
+     {
+      "name": "plugins/Runner/dify-agent/pkg/asset_gateway.py",
+      "start": 1,
+      "end": 267
+     },
+     {
+      "name": "plugins/Runner/langflow-agent/pkg/asset_gateway.py",
+      "start": 1,
+      "end": 267
+     },
+     {
+      "name": "plugins/Runner/n8n-agent/pkg/asset_gateway.py",
+      "start": 1,
+      "end": 267
+     }
+    ],
+    "copies": 5,
+    "excerpt": {
+     "lines": [
+      "\"\"\"Component-owned, bounded async MCP listener; never uses the SDK singleton.",
+      "",
+      "Fixed-port collisions fail rather than borrowing another invocation's listener.",
+      "The parent invocation revokes tokens and drains all accepted connections.",
+      "\"\"\"",
+      "",
+      "import asyncio",
+      "import contextvars",
+      "import hmac",
+      "import json"
+     ],
+     "total": 267
+    },
+    "kind": "code"
+   },
+   {
+    "format": "txt",
+    "lines": 201,
+    "tokens": 1869,
+    "first": {
+     "name": "plugins/Runner/acp-agent-runner/pkg/LICENSE-sdk.txt",
+     "start": 1,
+     "end": 201
+    },
+    "others": [
+     {
+      "name": "plugins/Runner/claude-code-agent/pkg/LICENSE-sdk.txt",
+      "start": 1,
+      "end": 201
+     },
+     {
+      "name": "plugins/Runner/codex-agent/pkg/LICENSE-sdk.txt",
+      "start": 1,
+      "end": 201
+     }
+    ],
+    "copies": 3,
+    "excerpt": {
+     "lines": [
+      "                              Apache License",
+      "                        Version 2.0, January 2004",
+      "                     http://www.apache.org/licenses/",
+      "",
+      "TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION",
+      "",
+      "1. Definitions.",
+      "",
+      "   \"License\" shall mean the terms and conditions for use, reproduction,",
+      "   and distribution as defined by Sections 1 through 9 of this document."
+     ],
+     "total": 201
+    },
+    "kind": "docs"
+   },
+   {
+    "format": "json",
+    "lines": 20,
+    "tokens": 55,
+    "first": {
+     "name": "dev-docs/review/p0-mutations-20261116.json",
+     "start": 802,
+     "end": 821
+    },
+    "others": [
+     {
+      "name": "dev-docs/review/p0-mutations-20261116.json",
+      "start": 824,
+      "end": 843
+     },
+     {
+      "name": "dev-docs/review/p0-mutations-20261116.json",
+      "start": 846,
+      "end": 865
+     },
+     {
+      "name": "dev-docs/review/p0-mutations-20261116.json",
+      "start": 868,
+      "end": 887
+     },
+     {
+      "name": "dev-docs/review/p0-mutations-20261116.json",
+      "start": 890,
+      "end": 909
+     },
+     {
+      "name": "dev-docs/review/p0-mutations-20261116.json",
+      "start": 912,
+      "end": 931
+     },
+     {
+      "name": "dev-docs/review/p0-mutations-20261116.json",
+      "start": 934,
+      "end": 953
+     },
+     {
+      "name": "dev-docs/review/p0-mutations-20261116.json",
+      "start": 956,
+      "end": 975
+     },
+     {
+      "name": "dev-docs/review/p0-mutations-20261116.json",
+      "start": 978,
+      "end": 997
+     }
+    ],
+    "copies": 66,
+    "kind": "data"
+   },
+   {
+    "format": "markdown",
+    "lines": 263,
+    "tokens": 2992,
+    "first": {
+     "name": "plugins/Runner/acp-agent-runner/README.md",
+     "start": 145,
+     "end": 407
+    },
+    "others": [
+     {
+      "name": "plugins/Runner/acp-agent-runner/readme/README_en_US.md",
+      "start": 147,
+      "end": 409
+     }
+    ],
+    "copies": 2,
+    "kind": "docs"
+   },
+   {
+    "format": "json",
+    "lines": 102,
+    "tokens": 323,
+    "first": {
+     "name": "web/tests/e2e/fixtures/runner-migration-contract.json",
+     "start": 3070,
+     "end": 3171
+    },
+    "others": [
+     {
+      "name": "web/tests/e2e/fixtures/runner-migration-contract.json",
+      "start": 3375,
+      "end": 3476
+     },
+     {
+      "name": "web/tests/e2e/fixtures/runner-migration-contract.json",
+      "start": 3659,
+      "end": 3760
+     },
+     {
+      "name": "web/tests/e2e/fixtures/runner-migration-contract.json",
+      "start": 3943,
+      "end": 4044
+     },
+     {
+      "name": "web/tests/e2e/fixtures/runner-migration-contract.json",
+      "start": 4218,
+      "end": 4319
+     },
+     {
+      "name": "web/tests/e2e/fixtures/runner-migration-contract.json",
+      "start": 4504,
+      "end": 4605
+     },
+     {
+      "name": "web/tests/e2e/fixtures/runner-migration-contract.json",
+      "start": 4783,
+      "end": 4884
+     },
+     {
+      "name": "web/tests/e2e/fixtures/runner-migration-contract.json",
+      "start": 5053,
+      "end": 5154
+     },
+     {
+      "name": "web/tests/e2e/fixtures/runner-migration-contract.json",
+      "start": 5325,
+      "end": 5426
+     }
+    ],
+    "copies": 9,
+    "kind": "tests"
+   },
+   {
+    "format": "json",
+    "lines": 20,
+    "tokens": 62,
+    "first": {
+     "name": "dev-docs/evaluation/2026-11-16-calibration/baseline-judged.json",
+     "start": 70,
+     "end": 89
+    },
+    "others": [
+     {
+      "name": "dev-docs/evaluation/2026-11-16-calibration/baseline-judged.json",
+      "start": 298,
+      "end": 317
+     },
+     {
+      "name": "dev-docs/evaluation/2026-11-16-calibration/baseline-judged.json",
+      "start": 519,
+      "end": 538
+     },
+     {
+      "name": "dev-docs/evaluation/2026-11-16-calibration/baseline-judged.json",
+      "start": 742,
+      "end": 761
+     },
+     {
+      "name": "dev-docs/evaluation/2026-11-16-calibration/baseline-judged.json",
+      "start": 967,
+      "end": 986
+     },
+     {
+      "name": "dev-docs/evaluation/2026-11-16-calibration/baseline-judged.json",
+      "start": 1191,
+      "end": 1210
+     },
+     {
+      "name": "dev-docs/evaluation/2026-11-16-calibration/baseline-judged.json",
+      "start": 1414,
+      "end": 1433
+     },
+     {
+      "name": "dev-docs/evaluation/2026-11-16-calibration/baseline-judged.json",
+      "start": 1637,
+      "end": 1656
+     },
+     {
+      "name": "dev-docs/evaluation/2026-11-16-calibration/combined-judged.json",
+      "start": 70,
+      "end": 89
+     }
+    ],
+    "copies": 40,
+    "kind": "data"
+   },
+   {
+    "format": "txt",
+    "lines": 18,
+    "tokens": 239,
+    "first": {
+     "name": "src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-docs/resources/recipes/qwen/dingtalk.txt",
+     "start": 14,
+     "end": 31
+    },
+    "others": [
+     {
+      "name": "src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-docs/resources/recipes/qwen/discord.txt",
+      "start": 14,
+      "end": 31
+     },
+     {
+      "name": "src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-docs/resources/recipes/qwen/kook.txt",
+      "start": 14,
+      "end": 31
+     },
+     {
+      "name": "src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-docs/resources/recipes/qwen/lark.txt",
+      "start": 14,
+      "end": 31
+     },
+     {
+      "name": "src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-docs/resources/recipes/qwen/line.txt",
+      "start": 14,
+      "end": 31
+     },
+     {
+      "name": "src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-docs/resources/recipes/qwen/mattermost.txt",
+      "start": 14,
+      "end": 31
+     },
+     {
+      "name": "src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-docs/resources/recipes/qwen/qq-official.txt",
+      "start": 14,
+      "end": 31
+     },
+     {
+      "name": "src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-docs/resources/recipes/qwen/slack.txt",
+      "start": 14,
+      "end": 31
+     },
+     {
+      "name": "src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-docs/resources/recipes/qwen/telegram.txt",
+      "start": 14,
+      "end": 31
+     }
+    ],
+    "copies": 11,
+    "kind": "docs"
+   },
+   {
+    "format": "txt",
+    "lines": 18,
+    "tokens": 234,
+    "first": {
+     "name": "src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-docs/resources/recipes/deepseek/dingtalk.txt",
+     "start": 14,
+     "end": 31
+    },
+    "others": [
+     {
+      "name": "src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-docs/resources/recipes/deepseek/discord.txt",
+      "start": 14,
+      "end": 31
+     },
+     {
+      "name": "src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-docs/resources/recipes/deepseek/kook.txt",
+      "start": 14,
+      "end": 31
+     },
+     {
+      "name": "src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-docs/resources/recipes/deepseek/lark.txt",
+      "start": 14,
+      "end": 31
+     },
+     {
+      "name": "src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-docs/resources/recipes/deepseek/line.txt",
+      "start": 14,
+      "end": 31
+     },
+     {
+      "name": "src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-docs/resources/recipes/deepseek/mattermost.txt",
+      "start": 14,
+      "end": 31
+     },
+     {
+      "name": "src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-docs/resources/recipes/deepseek/qq-official.txt",
+      "start": 14,
+      "end": 31
+     },
+     {
+      "name": "src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-docs/resources/recipes/deepseek/slack.txt",
+      "start": 14,
+      "end": 31
+     },
+     {
+      "name": "src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-docs/resources/recipes/deepseek/telegram.txt",
+      "start": 14,
+      "end": 31
+     }
+    ],
+    "copies": 11,
+    "kind": "docs"
+   },
+   {
+    "format": "txt",
+    "lines": 18,
+    "tokens": 229,
+    "first": {
+     "name": "src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-docs/resources/recipes/gemini/dingtalk.txt",
+     "start": 14,
+     "end": 31
+    },
+    "others": [
+     {
+      "name": "src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-docs/resources/recipes/gemini/discord.txt",
+      "start": 14,
+      "end": 31
+     },
+     {
+      "name": "src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-docs/resources/recipes/gemini/kook.txt",
+      "start": 14,
+      "end": 31
+     },
+     {
+      "name": "src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-docs/resources/recipes/gemini/lark.txt",
+      "start": 14,
+      "end": 31
+     },
+     {
+      "name": "src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-docs/resources/recipes/gemini/line.txt",
+      "start": 14,
+      "end": 31
+     },
+     {
+      "name": "src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-docs/resources/recipes/gemini/mattermost.txt",
+      "start": 14,
+      "end": 31
+     },
+     {
+      "name": "src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-docs/resources/recipes/gemini/qq-official.txt",
+      "start": 14,
+      "end": 31
+     },
+     {
+      "name": "src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-docs/resources/recipes/gemini/slack.txt",
+      "start": 14,
+      "end": 31
+     },
+     {
+      "name": "src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-docs/resources/recipes/gemini/telegram.txt",
+      "start": 14,
+      "end": 31
+     }
+    ],
+    "copies": 11,
+    "kind": "docs"
+   }
+  ],
+  "code": {
+   "sources": 1842,
+   "lines": 527831,
+   "tokens": 3086144,
+   "clones": 1652,
+   "duplicatedLines": 27287,
+   "duplicatedTokens": 167049,
+   "percentage": 5.17,
+   "percentageTokens": 5.41,
+   "formats": [
+    {
+     "format": "python",
+     "sources": 1293,
+     "lines": 379162,
+     "clones": 1357,
+     "duplicatedLines": 22743,
+     "percentage": 6
+    },
+    {
+     "format": "tsx",
+     "sources": 339,
+     "lines": 112070,
+     "clones": 179,
+     "duplicatedLines": 2437,
+     "percentage": 2.17
+    },
+    {
+     "format": "javascript",
+     "sources": 21,
+     "lines": 6286,
+     "clones": 75,
+     "duplicatedLines": 1585,
+     "percentage": 25.21
+    },
+    {
+     "format": "typescript",
+     "sources": 177,
+     "lines": 29396,
+     "clones": 40,
+     "duplicatedLines": 511,
+     "percentage": 1.74
+    },
+    {
+     "format": "bash",
+     "sources": 12,
+     "lines": 917,
+     "clones": 1,
+     "duplicatedLines": 11,
+     "percentage": 1.2
+    }
+   ],
+   "topClones": [
+    {
+     "format": "python",
+     "lines": 913,
+     "tokens": 5618,
+     "first": {
+      "name": "plugins/Runner/acp-agent-runner/pkg/daemon_relay.py",
+      "start": 1,
+      "end": 913
+     },
+     "others": [
+      {
+       "name": "plugins/Runner/claude-code-agent/pkg/daemon_relay.py",
+       "start": 1,
+       "end": 913
+      },
+      {
+       "name": "plugins/Runner/codex-agent/pkg/daemon_relay.py",
+       "start": 1,
+       "end": 913
+      }
+     ],
+     "copies": 3,
+     "excerpt": {
+      "lines": [
+       "\"\"\"Plugin-owned coding-relay-v1; derived from SDK b5, see RELAY-NOTICE.md.\"\"\"",
+       "",
+       "from __future__ import annotations",
+       "",
+       "import asyncio",
+       "import contextlib",
+       "import contextvars",
+       "import hashlib",
+       "import hmac",
+       "import json"
+      ],
+      "total": 913
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 267,
+     "tokens": 1715,
+     "first": {
+      "name": "plugins/Runner/coze-agent/pkg/asset_gateway.py",
+      "start": 1,
+      "end": 267
+     },
+     "others": [
+      {
+       "name": "plugins/Runner/dashscope-agent/pkg/asset_gateway.py",
+       "start": 1,
+       "end": 267
+      },
+      {
+       "name": "plugins/Runner/dify-agent/pkg/asset_gateway.py",
+       "start": 1,
+       "end": 267
+      },
+      {
+       "name": "plugins/Runner/langflow-agent/pkg/asset_gateway.py",
+       "start": 1,
+       "end": 267
+      },
+      {
+       "name": "plugins/Runner/n8n-agent/pkg/asset_gateway.py",
+       "start": 1,
+       "end": 267
+      }
+     ],
+     "copies": 5,
+     "excerpt": {
+      "lines": [
+       "\"\"\"Component-owned, bounded async MCP listener; never uses the SDK singleton.",
+       "",
+       "Fixed-port collisions fail rather than borrowing another invocation's listener.",
+       "The parent invocation revokes tokens and drains all accepted connections.",
+       "\"\"\"",
+       "",
+       "import asyncio",
+       "import contextvars",
+       "import hmac",
+       "import json"
+      ],
+      "total": 267
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 302,
+     "tokens": 1778,
+     "first": {
+      "name": "plugins/misc/URLSummary/safe_fetch.py",
+      "start": 169,
+      "end": 470
+     },
+     "others": [
+      {
+       "name": "plugins/misc/WebSearch/components/tools/sites/safe_fetch.py",
+       "start": 227,
+       "end": 528
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "_CONTROL_CHARS = re.compile(r\"[\\x00-\\x1f\\x7f]\")",
+       "",
+       "",
+       "def redact_text(text: str) -> str:",
+       "    \"\"\"Redact credentials/query/fragment from every URL inside ``text``.",
+       "",
+       "    Used as the last boundary before exception text (or a traceback built from",
+       "    it) is handed to a logger, so a URL that reached a chained cause or a",
+       "    server-controlled header is still scrubbed.",
+       "    \"\"\""
+      ],
+      "total": 302
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 136,
+     "tokens": 798,
+     "first": {
+      "name": "plugins/Runner/acp-agent-runner/pkg/runtime_support.py",
+      "start": 1,
+      "end": 136
+     },
+     "others": [
+      {
+       "name": "plugins/Runner/claude-code-agent/pkg/runtime_support.py",
+       "start": 1,
+       "end": 136
+      },
+      {
+       "name": "plugins/Runner/codex-agent/pkg/runtime_support.py",
+       "start": 1,
+       "end": 136
+      }
+     ],
+     "copies": 3,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 235,
+     "tokens": 1565,
+     "first": {
+      "name": "plugins/KnowledgeEngine/FastGPTConnector/components/shared_state.py",
+      "start": 279,
+      "end": 513
+     },
+     "others": [
+      {
+       "name": "plugins/KnowledgeEngine/RAGFlowConnector/components/shared_state.py",
+       "start": 268,
+       "end": 502
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 72,
+     "tokens": 515,
+     "first": {
+      "name": "skills/skills/langbot-testing/probes/agent-runner-behavior-matrix.mjs",
+      "start": 3,
+      "end": 74
+     },
+     "others": [
+      {
+       "name": "skills/skills/langbot-testing/probes/agent-runner-fixture-contract.mjs",
+       "start": 3,
+       "end": 74
+      },
+      {
+       "name": "skills/skills/langbot-testing/probes/agent-runner-ledger-contention.mjs",
+       "start": 3,
+       "end": 74
+      },
+      {
+       "name": "skills/skills/langbot-testing/probes/agent-runner-ledger-stress.mjs",
+       "start": 3,
+       "end": 74
+      }
+     ],
+     "copies": 4,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 260,
+     "tokens": 1330,
+     "first": {
+      "name": "src/langbot/libs/wecom_ai_bot_api/WXBizMsgCrypt3.py",
+      "start": 19,
+      "end": 278
+     },
+     "others": [
+      {
+       "name": "src/langbot/libs/wecom_api/WXBizMsgCrypt3.py",
+       "start": 20,
+       "end": 279
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 91,
+     "tokens": 656,
+     "first": {
+      "name": "plugins/Runner/coze-agent/pkg/reasoning.py",
+      "start": 1,
+      "end": 91
+     },
+     "others": [
+      {
+       "name": "plugins/Runner/dashscope-agent/pkg/reasoning.py",
+       "start": 1,
+       "end": 91
+      },
+      {
+       "name": "plugins/Runner/tbox-agent/pkg/reasoning.py",
+       "start": 1,
+       "end": 91
+      }
+     ],
+     "copies": 3,
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 166,
+     "tokens": 1283,
+     "first": {
+      "name": "skills/skills/langbot-testing/probes/langbot-debug-chat-concurrency.mjs",
+      "start": 566,
+      "end": 731
+     },
+     "others": [
+      {
+       "name": "skills/skills/langbot-testing/probes/langbot-debug-chat-cross-pipeline-isolation.mjs",
+       "start": 574,
+       "end": 739
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 145,
+     "tokens": 1044,
+     "first": {
+      "name": "plugins/Runner/acp-agent-runner/pkg/steering.py",
+      "start": 1,
+      "end": 145
+     },
+     "others": [
+      {
+       "name": "plugins/Runner/claude-code-agent/pkg/steering.py",
+       "start": 1,
+       "end": 145
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 37,
+    "minified": 0,
+    "sample": [
+     "plugins/KnowledgeEngine/DifyDatasetsConnector/main.py",
+     "plugins/KnowledgeEngine/FastGPTConnector/components/__init__.py",
+     "plugins/KnowledgeEngine/FastGPTConnector/main.py",
+     "plugins/KnowledgeEngine/LangRAG/main.py",
+     "plugins/KnowledgeEngine/RAGFlowConnector/main.py",
+     "plugins/misc/AgenticRAG/main.py",
+     "plugins/misc/EssentialCommands/components/commands/cmd.py",
+     "plugins/misc/EssentialCommands/components/commands/func.py",
+     "plugins/misc/EssentialCommands/components/commands/help.py",
+     "plugins/misc/EssentialCommands/components/commands/plugin.py",
+     "plugins/misc/EssentialCommands/components/commands/reset.py",
+     "plugins/misc/EssentialCommands/components/commands/version.py",
+     "plugins/misc/EssentialCommands/main.py",
+     "plugins/misc/GeneralParsers/main.py",
+     "plugins/misc/GoogleSearch/components/tools/google.py",
+     "plugins/misc/GoogleSearch/main.py",
+     "plugins/misc/HelloPlugin/components/commands/info.py",
+     "plugins/misc/HelloPlugin/components/event_listener/default.py",
+     "plugins/misc/HelloPlugin/components/tools/get_weather_alerts.py",
+     "plugins/misc/HelloPlugin/main.py"
+    ]
+   }
+  },
+  "health": {
+   "score": 56,
+   "grade": "C",
+   "size": {
+    "lines": 1027153,
+    "files": 3359,
+    "class": "XL"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 5.1,
+     "adjusted": 5.1,
+     "lines": 52103,
+     "halfLife": 8.5,
+     "formats": [
+      "python",
+      "typescript",
+      "tsx",
+      "javascript",
+      "bash",
+      "docker",
+      "makefile"
+     ],
+     "excluded": [
+      "markup",
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 66.1
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 5.6,
+     "adjusted": 5.6,
+     "lines": 57132,
+     "halfLife": 7.5,
+     "weight": 1,
+     "score": 59.8
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 58.5,
+     "adjusted": 58.5,
+     "lines": 601183,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 44.5
+    }
+   ]
+  },
+  "complexity": {
+   "total": 150683,
+   "mean": 44.9,
+   "files": [
+    {
+     "path": "src/langbot/pkg/platform/botmgr.py",
+     "complexity": 996,
+     "lines": 4020,
+     "bytes": 184682
+    },
+    {
+     "path": "src/langbot/pkg/plugin/connector.py",
+     "complexity": 836,
+     "lines": 4124,
+     "bytes": 190049
+    },
+    {
+     "path": "sdk/src/langbot_plugin/box/runtime.py",
+     "complexity": 800,
+     "lines": 3650,
+     "bytes": 154833
+    },
+    {
+     "path": "sdk/src/langbot_plugin/runtime/plugin/mgr.py",
+     "complexity": 799,
+     "lines": 4178,
+     "bytes": 170604
+    },
+    {
+     "path": "src/langbot/pkg/provider/modelmgr/requesters/litellmchat.py",
+     "complexity": 742,
+     "lines": 2430,
+     "bytes": 107774
+    },
+    {
+     "path": "src/langbot/pkg/api/http/service/monitoring.py",
+     "complexity": 735,
+     "lines": 3897,
+     "bytes": 171011
+    },
+    {
+     "path": "plugins/Runner/LocalAgent/pkg/context_pipeline.py",
+     "complexity": 683,
+     "lines": 2605,
+     "bytes": 99590
+    },
+    {
+     "path": "src/langbot/pkg/provider/tools/loaders/mcp.py",
+     "complexity": 666,
+     "lines": 3001,
+     "bytes": 132108
+    },
+    {
+     "path": "src/langbot/pkg/box/service.py",
+     "complexity": 660,
+     "lines": 2457,
+     "bytes": 112734
+    },
+    {
+     "path": "src/langbot/libs/wecom_ai_bot_api/api.py",
+     "complexity": 650,
+     "lines": 2332,
+     "bytes": 93720
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 5.56,
+   "findings": 473,
+   "files": 3722,
+   "byCategory": [
+    {
+     "category": "unused-file",
+     "count": 355
+    },
+    {
+     "category": "unused-export",
+     "count": 67
+    },
+    {
+     "category": "unused-symbol",
+     "count": 15
+    },
+    {
+     "category": "unused-import",
+     "count": 36
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-file",
+     "path": "src/langbot/templates/embed/widget.js",
+     "name": "",
+     "line": 1,
+     "lines": 1473
+    },
+    {
+     "category": "unused-file",
+     "path": "plugins/KnowledgeEngine/LongTermMemory/components/commands/memory.py",
+     "name": "",
+     "line": 1,
+     "lines": 1401
+    },
+    {
+     "category": "unused-file",
+     "path": "src/langbot/pkg/platform/adapters/lark/adapter.py",
+     "name": "",
+     "line": 1,
+     "lines": 1322
+    },
+    {
+     "category": "unused-file",
+     "path": "src/langbot/pkg/api/http/controller/groups/plugins.py",
+     "name": "",
+     "line": 1,
+     "lines": 1208
+    },
+    {
+     "category": "unused-file",
+     "path": "src/langbot/pkg/api/http/controller/groups/user.py",
+     "name": "",
+     "line": 1,
+     "lines": 1177
+    },
+    {
+     "category": "unused-file",
+     "path": "tools/cases/resource.py",
+     "name": "",
+     "line": 1,
+     "lines": 1037
+    },
+    {
+     "category": "unused-file",
+     "path": "src/langbot/pkg/api/http/controller/groups/monitoring.py",
+     "name": "",
+     "line": 1,
+     "lines": 892
+    },
+    {
+     "category": "unused-file",
+     "path": "src/langbot/pkg/persistence/alembic/versions/0010_scope_tenant_resources.py",
+     "name": "",
+     "line": 1,
+     "lines": 884
+    },
+    {
+     "category": "unused-file",
+     "path": "sdk/src/langbot_plugin/api/agent_tools/daemon.py",
+     "name": "",
+     "line": 1,
+     "lines": 842
+    },
+    {
+     "category": "unused-file",
+     "path": "src/langbot/pkg/api/http/service/schedule.py",
+     "name": "",
+     "line": 1,
+     "lines": 725
+    }
+   ]
+  }
+ }
+}
