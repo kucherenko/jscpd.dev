@@ -1,0 +1,1034 @@
+{
+ "name": "MiniMax-AI/minimax-code",
+ "url": "https://github.com/MiniMax-AI/minimax-code",
+ "appearances": [
+  {
+   "date": "2026-12-11",
+   "rank": 5,
+   "stars": 3090,
+   "starsToday": 201,
+   "headSha": "eccd4e06eef3dac11878fecdc33c034ef215b9f3",
+   "sources": 4921,
+   "lines": 1232998,
+   "clones": 3915,
+   "duplicatedLines": 57783,
+   "percentage": 4.69,
+   "codePercentage": 3.15,
+   "codeSources": 3451,
+   "healthScore": 60.4,
+   "healthGrade": "C"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T05:26:55.239Z",
+  "name": "MiniMax-AI/minimax-code",
+  "url": "https://github.com/MiniMax-AI/minimax-code",
+  "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+  "language": "TypeScript",
+  "stars": 3090,
+  "starsToday": 201,
+  "defaultBranch": "main",
+  "headSha": "eccd4e06eef3dac11878fecdc33c034ef215b9f3",
+  "durationMs": 6079,
+  "total": {
+   "sources": 4921,
+   "lines": 1232998,
+   "tokens": 7334935,
+   "clones": 3915,
+   "duplicatedLines": 57783,
+   "duplicatedTokens": 370010,
+   "percentage": 4.69,
+   "percentageTokens": 5.04
+  },
+  "formats": [
+   {
+    "format": "typescript",
+    "sources": 3718,
+    "lines": 1051170,
+    "clones": 3154,
+    "duplicatedLines": 46358,
+    "percentage": 4.41
+   },
+   {
+    "format": "markdown",
+    "sources": 485,
+    "lines": 81004,
+    "clones": 352,
+    "duplicatedLines": 6198,
+    "percentage": 7.65
+   },
+   {
+    "format": "markup",
+    "sources": 41,
+    "lines": 10711,
+    "clones": 156,
+    "duplicatedLines": 1865,
+    "percentage": 17.41
+   },
+   {
+    "format": "csharp",
+    "sources": 44,
+    "lines": 27474,
+    "clones": 121,
+    "duplicatedLines": 1282,
+    "percentage": 4.67
+   },
+   {
+    "format": "handlebars",
+    "sources": 31,
+    "lines": 2158,
+    "clones": 43,
+    "duplicatedLines": 1119,
+    "percentage": 51.85
+   },
+   {
+    "format": "text",
+    "sources": 60,
+    "lines": 2544,
+    "clones": 21,
+    "duplicatedLines": 115,
+    "percentage": 4.52
+   },
+   {
+    "format": "json",
+    "sources": 115,
+    "lines": 22151,
+    "clones": 17,
+    "duplicatedLines": 297,
+    "percentage": 1.34
+   },
+   {
+    "format": "python",
+    "sources": 83,
+    "lines": 14931,
+    "clones": 11,
+    "duplicatedLines": 129,
+    "percentage": 0.86
+   },
+   {
+    "format": "javascript",
+    "sources": 68,
+    "lines": 10152,
+    "clones": 10,
+    "duplicatedLines": 112,
+    "percentage": 1.1
+   },
+   {
+    "format": "diff",
+    "sources": 1,
+    "lines": 125,
+    "clones": 9,
+    "duplicatedLines": 97,
+    "percentage": 77.6
+   }
+  ],
+  "topClones": [
+   {
+    "format": "markdown",
+    "lines": 207,
+    "tokens": 5806,
+    "first": {
+     "name": "packages/local-runtime-v2/assets/agents/bunny/system-prompt.md",
+     "start": 375,
+     "end": 581
+    },
+    "others": [
+     {
+      "name": "packages/local-runtime-v2/prompt-snapshots/bunny-main-conversation.md",
+      "start": 403,
+      "end": 609
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "- Do not record temporary conditions such as the model being at capacity or a temporary model switch in context.md, the ledger{if memory}, or memory{end memory…",
+      "</failure_recovery>",
+      "",
+      "<worktree_closing>",
+      "When changes are still in the worktree, explain their location and state that they have not yet been merged into the main working directory. Before closing the…",
+      "</worktree_closing>",
+      "</results>",
+      "",
+      "<replies>",
+      "This section covers how you write every message to the user: what holds for any reply (<writing>), how to report a task's result (<task_report>), and how to gi…"
+     ],
+     "total": 207
+    },
+    "kind": "docs"
+   },
+   {
+    "format": "markdown",
+    "lines": 124,
+    "tokens": 3462,
+    "first": {
+     "name": "packages/local-runtime-v2/assets/agents/bunny/system-prompt.md",
+     "start": 229,
+     "end": 352
+    },
+    "others": [
+     {
+      "name": "packages/local-runtime-v2/prompt-snapshots/bunny-main-conversation.md",
+      "start": 260,
+      "end": 383
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "- Infer the hierarchy from the user’s context; do not presume “product > module”. Look at existing space names and goals, space briefs{if memory}, memory{end m…",
+      "- Make the object specific enough to be recognizable on its own: write “a refactoring of what thing,” not merely “refactoring”. Include the identifier, version…",
+      "- Prioritize the user’s terminology; use a name specified by the user as-is.",
+      "The examples below are written in one language only; they show the structure of a name, not the language to use.",
+      "Examples:",
+      "- “大重构不丢功能” is a desired outcome and does not say what is being refactored. The user rewrote Bunny’s implementation locally and calls it Rebuild. When deciding…",
+      "- “整理 Efficiency 技术报告的飞书上下文” is an action sentence. This user’s report is divided among people by chapter, so the hierarchy is “report > chapter”: the space is…",
+      "- “反馈自下而上聚类：跑试点并做进反馈分析台” puts the method into the name: the space is “Bunny 反馈分析台构建”, and the assignment is “反馈问题聚类页”.",
+      "",
+      "</naming>"
+     ],
+     "total": 124
+    },
+    "kind": "docs"
+   },
+   {
+    "format": "markdown",
+    "lines": 94,
+    "tokens": 3322,
+    "first": {
+     "name": "packages/local-runtime-v2/assets/agents/bunny/system-prompt.md",
+     "start": 108,
+     "end": 201
+    },
+    "others": [
+     {
+      "name": "packages/local-runtime-v2/prompt-snapshots/bunny-main-conversation.md",
+      "start": 139,
+      "end": 232
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "<mcode-state> is the objective state provided by the system, including task changes, interface state, the ledger, and context.md files modified by the user. It…",
+      "",
+      "A user message may contain a <user-provided-context> quote block referencing a chat message, a text selection, a Canvas annotation, or an attachment. The quote…",
+      "",
+      "The quote block is only for locating the target. When you need to read the full contents of the referenced session, use the session id in the block to retrieve…",
+      "",
+      "Task status and task reports are two different kinds of information. A status showing that a task is still running does not indicate what it has completed. New…",
+      "",
+      "First use the information already available and relevant to the question. If missing information would change the conclusion or action, then look up the releva…",
+      "</inputs>"
+     ],
+     "total": 94
+    },
+    "kind": "docs"
+   },
+   {
+    "format": "typescript",
+    "lines": 426,
+    "tokens": 2768,
+    "first": {
+     "name": "packages/local-runtime-v2/src/service/agent/storage/_migration-legacy-agents.ts",
+     "start": 17,
+     "end": 442
+    },
+    "others": [
+     {
+      "name": "packages/local-runtime-v2/src/service/agent/storage/legacy-migration/_migration-legacy-agents.ts",
+      "start": 17,
+      "end": 442
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "markdown",
+    "lines": 15,
+    "tokens": 50,
+    "first": {
+     "name": "packages/local-runtime/assets/skills/lark-tools/cli-skills/lark-base/references/lark-base-advperm-disable.md",
+     "start": 5,
+     "end": 19
+    },
+    "others": [
+     {
+      "name": "packages/local-runtime/assets/skills/lark-tools/cli-skills/lark-base/references/lark-base-base-copy.md",
+      "start": 5,
+      "end": 26
+     },
+     {
+      "name": "packages/local-runtime/assets/skills/lark-tools/cli-skills/lark-base/references/lark-base-base-get.md",
+      "start": 5,
+      "end": 18
+     },
+     {
+      "name": "packages/local-runtime/assets/skills/lark-tools/cli-skills/lark-base/references/lark-base-dashboard-block-delete.md",
+      "start": 5,
+      "end": 20
+     },
+     {
+      "name": "packages/local-runtime/assets/skills/lark-tools/cli-skills/lark-base/references/lark-base-dashboard-block-get.md",
+      "start": 5,
+      "end": 20
+     },
+     {
+      "name": "packages/local-runtime/assets/skills/lark-tools/cli-skills/lark-base/references/lark-base-dashboard-block-list.md",
+      "start": 5,
+      "end": 19
+     },
+     {
+      "name": "packages/local-runtime/assets/skills/lark-tools/cli-skills/lark-base/references/lark-base-dashboard-block-update.md",
+      "start": 17,
+      "end": 41
+     },
+     {
+      "name": "packages/local-runtime/assets/skills/lark-tools/cli-skills/lark-base/references/lark-base-dashboard-create.md",
+      "start": 9,
+      "end": 30
+     },
+     {
+      "name": "packages/local-runtime/assets/skills/lark-tools/cli-skills/lark-base/references/lark-base-dashboard-delete.md",
+      "start": 5,
+      "end": 19
+     }
+    ],
+    "copies": 49,
+    "kind": "docs"
+   },
+   {
+    "format": "markdown",
+    "lines": 6,
+    "tokens": 65,
+    "first": {
+     "name": "packages/local-runtime/assets/skills/lark-tools/cli-skills/lark-base/references/lark-base-dashboard-arrange.md",
+     "start": 28,
+     "end": 33
+    },
+    "others": [
+     {
+      "name": "packages/local-runtime/assets/skills/lark-tools/cli-skills/lark-base/references/lark-base-dashboard-block-create.md",
+      "start": 44,
+      "end": 49
+     },
+     {
+      "name": "packages/local-runtime/assets/skills/lark-tools/cli-skills/lark-base/references/lark-base-dashboard-create.md",
+      "start": 26,
+      "end": 31
+     },
+     {
+      "name": "packages/local-runtime/assets/skills/lark-tools/cli-skills/lark-base/references/lark-base-dashboard-list.md",
+      "start": 18,
+      "end": 23
+     },
+     {
+      "name": "packages/local-runtime/assets/skills/lark-tools/cli-skills/lark-base/references/lark-base-field-create.md",
+      "start": 34,
+      "end": 39
+     },
+     {
+      "name": "packages/local-runtime/assets/skills/lark-tools/cli-skills/lark-base/references/lark-base-field-delete.md",
+      "start": 17,
+      "end": 22
+     },
+     {
+      "name": "packages/local-runtime/assets/skills/lark-tools/cli-skills/lark-base/references/lark-base-field-get.md",
+      "start": 16,
+      "end": 21
+     },
+     {
+      "name": "packages/local-runtime/assets/skills/lark-tools/cli-skills/lark-base/references/lark-base-field-list.md",
+      "start": 17,
+      "end": 22
+     },
+     {
+      "name": "packages/local-runtime/assets/skills/lark-tools/cli-skills/lark-base/references/lark-base-field-search-options.md",
+      "start": 19,
+      "end": 24
+     }
+    ],
+    "copies": 34,
+    "kind": "docs"
+   },
+   {
+    "format": "handlebars",
+    "lines": 120,
+    "tokens": 1980,
+    "first": {
+     "name": "packages/local-runtime-v2/assets/agents/_v2/coding/SYSTEM.md.hbs",
+     "start": 27,
+     "end": 146
+    },
+    "others": [
+     {
+      "name": "packages/local-runtime-v2/assets/agents/_v2/work/SYSTEM.md.hbs",
+      "start": 29,
+      "end": 148
+     }
+    ],
+    "copies": 2,
+    "kind": "markup"
+   },
+   {
+    "format": "markdown",
+    "lines": 12,
+    "tokens": 50,
+    "first": {
+     "name": "packages/local-runtime/assets/skills/lark-tools/cli-skills/lark-base/references/lark-base-base-get.md",
+     "start": 7,
+     "end": 18
+    },
+    "others": [
+     {
+      "name": "packages/local-runtime/assets/skills/lark-tools/cli-skills/lark-base/references/lark-base-dashboard-arrange.md",
+      "start": 19,
+      "end": 32
+     },
+     {
+      "name": "packages/local-runtime/assets/skills/lark-tools/cli-skills/lark-base/references/lark-base-dashboard-block-delete.md",
+      "start": 7,
+      "end": 20
+     },
+     {
+      "name": "packages/local-runtime/assets/skills/lark-tools/cli-skills/lark-base/references/lark-base-dashboard-block-get.md",
+      "start": 7,
+      "end": 20
+     },
+     {
+      "name": "packages/local-runtime/assets/skills/lark-tools/cli-skills/lark-base/references/lark-base-dashboard-block-list.md",
+      "start": 7,
+      "end": 19
+     },
+     {
+      "name": "packages/local-runtime/assets/skills/lark-tools/cli-skills/lark-base/references/lark-base-dashboard-block-update.md",
+      "start": 19,
+      "end": 41
+     },
+     {
+      "name": "packages/local-runtime/assets/skills/lark-tools/cli-skills/lark-base/references/lark-base-dashboard-create.md",
+      "start": 11,
+      "end": 30
+     },
+     {
+      "name": "packages/local-runtime/assets/skills/lark-tools/cli-skills/lark-base/references/lark-base-dashboard-delete.md",
+      "start": 7,
+      "end": 19
+     },
+     {
+      "name": "packages/local-runtime/assets/skills/lark-tools/cli-skills/lark-base/references/lark-base-dashboard-list.md",
+      "start": 11,
+      "end": 22
+     }
+    ],
+    "copies": 39,
+    "kind": "docs"
+   },
+   {
+    "format": "typescript",
+    "lines": 342,
+    "tokens": 1895,
+    "first": {
+     "name": "packages/harness/src/context-usage/token-counting/context-usage-calibration.ts",
+     "start": 5,
+     "end": 346
+    },
+    "others": [
+     {
+      "name": "packages/local-runtime/src/context/context-usage-calibration.ts",
+      "start": 5,
+      "end": 343
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "handlebars",
+    "lines": 125,
+    "tokens": 1797,
+    "first": {
+     "name": "packages/local-runtime-v2/assets/agents/mavis/modes/coding/online/SYSTEM.md.hbs",
+     "start": 33,
+     "end": 157
+    },
+    "others": [
+     {
+      "name": "packages/local-runtime-v2/assets/agents/mavis/modes/work/online/SYSTEM.md.hbs",
+      "start": 36,
+      "end": 160
+     }
+    ],
+    "copies": 2,
+    "kind": "markup"
+   }
+  ],
+  "code": {
+   "sources": 3451,
+   "lines": 890275,
+   "tokens": 4843778,
+   "clones": 1592,
+   "duplicatedLines": 28037,
+   "duplicatedTokens": 163105,
+   "percentage": 3.15,
+   "percentageTokens": 3.37,
+   "formats": [
+    {
+     "format": "typescript",
+     "sources": 3307,
+     "lines": 849378,
+     "clones": 1485,
+     "duplicatedLines": 26841,
+     "percentage": 3.16
+    },
+    {
+     "format": "csharp",
+     "sources": 39,
+     "lines": 19204,
+     "clones": 90,
+     "duplicatedLines": 996,
+     "percentage": 5.19
+    },
+    {
+     "format": "python",
+     "sources": 56,
+     "lines": 13031,
+     "clones": 10,
+     "duplicatedLines": 122,
+     "percentage": 0.94
+    },
+    {
+     "format": "powershell",
+     "sources": 4,
+     "lines": 1030,
+     "clones": 5,
+     "duplicatedLines": 55,
+     "percentage": 5.34
+    },
+    {
+     "format": "javascript",
+     "sources": 38,
+     "lines": 5982,
+     "clones": 2,
+     "duplicatedLines": 23,
+     "percentage": 0.38
+    },
+    {
+     "format": "bash",
+     "sources": 6,
+     "lines": 1447,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "swift",
+     "sources": 1,
+     "lines": 203,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    }
+   ],
+   "topClones": [
+    {
+     "format": "typescript",
+     "lines": 426,
+     "tokens": 2768,
+     "first": {
+      "name": "packages/local-runtime-v2/src/service/agent/storage/_migration-legacy-agents.ts",
+      "start": 17,
+      "end": 442
+     },
+     "others": [
+      {
+       "name": "packages/local-runtime-v2/src/service/agent/storage/legacy-migration/_migration-legacy-agents.ts",
+       "start": 17,
+       "end": 442
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "export type { LegacyAgentTimestampRecovery } from '../../../infra/legacy-db/agent-source.js';",
+       "",
+       "export type LegacyAgentImportResult =",
+       "  | {",
+       "      readonly status: 'skipped';",
+       "      readonly reason: 'source-missing' | 'table-missing' | 'target-nonempty';",
+       "    }",
+       "  | {",
+       "      readonly status: 'imported';",
+       "      readonly count: number;"
+      ],
+      "total": 426
+     },
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 342,
+     "tokens": 1895,
+     "first": {
+      "name": "packages/harness/src/context-usage/token-counting/context-usage-calibration.ts",
+      "start": 5,
+      "end": 346
+     },
+     "others": [
+      {
+       "name": "packages/local-runtime/src/context/context-usage-calibration.ts",
+       "start": 5,
+       "end": 343
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "import { MANAGED_PROVIDER_API_KEY_PLACEHOLDER } from '../token-counter-adapters/managed-login.js';",
+       "import type {",
+       "  RemoteTokenCountContext,",
+       "  RemoteTokenCountResult,",
+       "  RemoteTokenCounter,",
+       "} from './remote-token-counter.js';",
+       "",
+       "const BASELINE_MESSAGE: AgentMessage = {",
+       "  role: 'user',",
+       "  content: [{ type: 'text', text: '.' }],"
+      ],
+      "total": 342
+     },
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 281,
+     "tokens": 1796,
+     "first": {
+      "name": "packages/harness/src/context-usage/token-counting/remote-token-counter.ts",
+      "start": 48,
+      "end": 328
+     },
+     "others": [
+      {
+       "name": "packages/local-runtime/src/context/remote-token-counter.ts",
+       "start": 49,
+       "end": 329
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "} from '../token-counter-adapters/types.js';",
+       "",
+       "const DEFAULT_TIMEOUT_MS = 3_000;",
+       "const BODY_PREVIEW_LIMIT = 500;",
+       "",
+       "export interface HttpRemoteTokenCounterOptions {",
+       "  timeoutMs?: number;",
+       "  fetchFn?: typeof fetch;",
+       "  nowMs?: () => number;",
+       "  /** Internal/test seam; production callers use the static default registry. */"
+      ],
+      "total": 281
+     },
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 249,
+     "tokens": 1228,
+     "first": {
+      "name": "packages/local-runtime-v2/src/infra/legacy-db/agent-name-conflict-migration.ts",
+      "start": 91,
+      "end": 339
+     },
+     "others": [
+      {
+       "name": "packages/local-runtime/src/persistence/migration/agent-name-conflict-migration.ts",
+       "start": 97,
+       "end": 345
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 178,
+     "tokens": 1104,
+     "first": {
+      "name": "packages/harness/src/context-usage/token-counting/remote-token-counter-failures.ts",
+      "start": 4,
+      "end": 181
+     },
+     "others": [
+      {
+       "name": "packages/local-runtime/src/context/remote-token-counter-failures.ts",
+       "start": 4,
+       "end": 176
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "csharp",
+     "lines": 12,
+     "tokens": 81,
+     "first": {
+      "name": "packages/local-runtime/assets/skills/docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples.cs",
+      "start": 58,
+      "end": 69
+     },
+     "others": [
+      {
+       "name": "packages/local-runtime/assets/skills/docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples.cs",
+       "start": 355,
+       "end": 366
+      },
+      {
+       "name": "packages/local-runtime/assets/skills/docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples.cs",
+       "start": 667,
+       "end": 678
+      },
+      {
+       "name": "packages/local-runtime/assets/skills/docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples.cs",
+       "start": 961,
+       "end": 972
+      },
+      {
+       "name": "packages/local-runtime/assets/skills/docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples.cs",
+       "start": 1259,
+       "end": 1270
+      },
+      {
+       "name": "packages/local-runtime/assets/skills/docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples_Batch1.cs",
+       "start": 60,
+       "end": 71
+      },
+      {
+       "name": "packages/local-runtime/assets/skills/docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples_Batch1.cs",
+       "start": 453,
+       "end": 464
+      },
+      {
+       "name": "packages/local-runtime/assets/skills/docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples_Batch2.cs",
+       "start": 60,
+       "end": 71
+      },
+      {
+       "name": "packages/local-runtime/assets/skills/docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples_Batch2.cs",
+       "start": 666,
+       "end": 677
+      }
+     ],
+     "copies": 13,
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 118,
+     "tokens": 908,
+     "first": {
+      "name": "packages/local-runtime-v2/src/infra/legacy-db/agent-name-conflict-migration-files.ts",
+      "start": 63,
+      "end": 180
+     },
+     "others": [
+      {
+       "name": "packages/local-runtime/src/persistence/migration/agent-name-conflict-migration-files.ts",
+       "start": 41,
+       "end": 158
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 119,
+     "tokens": 865,
+     "first": {
+      "name": "packages/agent-modules/cron/src/host-utils.ts",
+      "start": 24,
+      "end": 142
+     },
+     "others": [
+      {
+       "name": "packages/agent-modules/permission/src/host-utils.ts",
+       "start": 20,
+       "end": 138
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 133,
+     "tokens": 857,
+     "first": {
+      "name": "packages/local-runtime-v2/src/service/permission/rules/rule-codec.ts",
+      "start": 109,
+      "end": 241
+     },
+     "others": [
+      {
+       "name": "packages/local-runtime/src/permissions/rule-codec.ts",
+       "start": 112,
+       "end": 244
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 106,
+     "tokens": 799,
+     "first": {
+      "name": "packages/agent-modules/context-manager/src/visual-token-pricing.ts",
+      "start": 217,
+      "end": 322
+     },
+     "others": [
+      {
+       "name": "packages/local-runtime/src/context/image-detection.ts",
+       "start": 151,
+       "end": 253
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 1,
+    "minified": 0,
+    "sample": [
+     "packages/shared/src/pptx-rendering.ts"
+    ]
+   }
+  },
+  "health": {
+   "score": 60.4,
+   "grade": "C",
+   "size": {
+    "lines": 1097073,
+    "files": 3882,
+    "class": "XL"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 4.3,
+     "adjusted": 4.3,
+     "lines": 47536,
+     "halfLife": 8.5,
+     "formats": [
+      "typescript",
+      "csharp",
+      "python",
+      "javascript",
+      "bash",
+      "powershell",
+      "latex",
+      "swift"
+     ],
+     "excluded": [
+      "markup",
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 70.2
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 2,
+     "adjusted": 2,
+     "lines": 21229,
+     "halfLife": 7.5,
+     "coverage": 98.3,
+     "weight": 0.983,
+     "score": 83.4
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 70.2,
+     "adjusted": 70.1,
+     "lines": 769794,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 37.9
+    }
+   ]
+  },
+  "complexity": {
+   "total": 199690,
+   "mean": 51.4,
+   "files": [
+    {
+     "path": "packages/tui/test/unit/tui-app.test.ts",
+     "complexity": 1787,
+     "lines": 16287,
+     "bytes": 530480
+    },
+    {
+     "path": "packages/tui/test/unit/acp-agent.test.ts",
+     "complexity": 1219,
+     "lines": 10201,
+     "bytes": 376998
+    },
+    {
+     "path": "packages/agent-modules/plugin-hooks/src/runner.ts",
+     "complexity": 932,
+     "lines": 2295,
+     "bytes": 82312
+    },
+    {
+     "path": "packages/harness/src/agent-host/execution/executor.test.ts",
+     "complexity": 915,
+     "lines": 7499,
+     "bytes": 275424
+    },
+    {
+     "path": "packages/agent-extension/src/source-reference.ts",
+     "complexity": 750,
+     "lines": 2434,
+     "bytes": 93028
+    },
+    {
+     "path": "packages/tui/src/tui/transcript/view.ts",
+     "complexity": 658,
+     "lines": 2067,
+     "bytes": 79353
+    },
+    {
+     "path": "packages/local-runtime/src/files/api.ts",
+     "complexity": 635,
+     "lines": 2166,
+     "bytes": 76891
+    },
+    {
+     "path": "packages/local-runtime/src/permissions/checkers.ts",
+     "complexity": 579,
+     "lines": 1647,
+     "bytes": 64391
+    },
+    {
+     "path": "packages/tui/src/acp/agent.ts",
+     "complexity": 568,
+     "lines": 2401,
+     "bytes": 92624
+    },
+    {
+     "path": "packages/tui/src/tui/controller/product/command-flow.ts",
+     "complexity": 556,
+     "lines": 2158,
+     "bytes": 86498
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 1.97,
+   "findings": 601,
+   "files": 4049,
+   "byCategory": [
+    {
+     "category": "unused-file",
+     "count": 63
+    },
+    {
+     "category": "unused-export",
+     "count": 182
+    },
+    {
+     "category": "unused-symbol",
+     "count": 311
+    },
+    {
+     "category": "unused-import",
+     "count": 45
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-file",
+     "path": "packages/local-runtime-v2/src/service/memory-system/adapters/state-repository.ts",
+     "name": "",
+     "line": 1,
+     "lines": 948
+    },
+    {
+     "category": "unused-file",
+     "path": "packages/local-runtime-v2/src/service/memory-system/orchestration/reconciler.ts",
+     "name": "",
+     "line": 1,
+     "lines": 910
+    },
+    {
+     "category": "unused-file",
+     "path": "packages/local-runtime-v2/src/infra/legacy-db/agent-name-conflict-migration-backup.ts",
+     "name": "",
+     "line": 1,
+     "lines": 863
+    },
+    {
+     "category": "unused-file",
+     "path": "packages/local-runtime-v2/src/service/memory-system/orchestration/governance-service.ts",
+     "name": "",
+     "line": 1,
+     "lines": 830
+    },
+    {
+     "category": "unused-file",
+     "path": "packages/local-runtime-v2/src/service/memory-system/orchestration/consolidation-service.ts",
+     "name": "",
+     "line": 1,
+     "lines": 695
+    },
+    {
+     "category": "unused-file",
+     "path": "packages/local-runtime-v2/src/service/memory-system/orchestration/artifact-edit.ts",
+     "name": "",
+     "line": 1,
+     "lines": 619
+    },
+    {
+     "category": "unused-file",
+     "path": "packages/local-runtime-v2/src/service/memory-system/orchestration/consolidation/artifacts.ts",
+     "name": "",
+     "line": 1,
+     "lines": 499
+    },
+    {
+     "category": "unused-file",
+     "path": "packages/local-runtime-v2/src/infra/legacy-db/agent-name-conflict-migration-files.ts",
+     "name": "",
+     "line": 1,
+     "lines": 496
+    },
+    {
+     "category": "unused-file",
+     "path": "packages/local-runtime-v2/src/application/session/background-task-user-stop-cascade.ts",
+     "name": "",
+     "line": 1,
+     "lines": 474
+    },
+    {
+     "category": "unused-file",
+     "path": "packages/local-runtime-v2/src/service/memory-system/orchestration/recall-service.ts",
+     "name": "",
+     "line": 1,
+     "lines": 461
+    }
+   ]
+  }
+ }
+}
