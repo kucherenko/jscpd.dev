@@ -1,0 +1,1113 @@
+{
+ "name": "weave-os/router",
+ "url": "https://github.com/weave-os/router",
+ "appearances": [
+  {
+   "date": "2026-12-12",
+   "rank": 7,
+   "stars": 6070,
+   "starsToday": 33,
+   "headSha": "422c834cdac74b92e2d48ba4bfb1893da132d332",
+   "sources": 3970,
+   "lines": 670995,
+   "clones": 6160,
+   "duplicatedLines": 160139,
+   "percentage": 23.87,
+   "codePercentage": 3.6,
+   "codeSources": 1551,
+   "healthScore": 55.7,
+   "healthGrade": "C"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T05:25:11.344Z",
+  "name": "weave-os/router",
+  "url": "https://github.com/weave-os/router",
+  "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+  "language": "Go",
+  "stars": 6070,
+  "starsToday": 33,
+  "defaultBranch": "main",
+  "headSha": "422c834cdac74b92e2d48ba4bfb1893da132d332",
+  "durationMs": 2903,
+  "total": {
+   "sources": 3970,
+   "lines": 670995,
+   "tokens": 4417210,
+   "clones": 6160,
+   "duplicatedLines": 160139,
+   "duplicatedTokens": 633488,
+   "percentage": 23.87,
+   "percentageTokens": 14.34
+  },
+  "formats": [
+   {
+    "format": "go",
+    "sources": 2703,
+    "lines": 419831,
+    "clones": 3093,
+    "duplicatedLines": 28733,
+    "percentage": 6.84
+   },
+   {
+    "format": "json",
+    "sources": 451,
+    "lines": 127771,
+    "clones": 2897,
+    "duplicatedLines": 126516,
+    "percentage": 99.02
+   },
+   {
+    "format": "bash",
+    "sources": 74,
+    "lines": 28494,
+    "clones": 53,
+    "duplicatedLines": 3623,
+    "percentage": 12.71
+   },
+   {
+    "format": "sql",
+    "sources": 172,
+    "lines": 9565,
+    "clones": 48,
+    "duplicatedLines": 465,
+    "percentage": 4.86
+   },
+   {
+    "format": "typescript",
+    "sources": 120,
+    "lines": 15916,
+    "clones": 25,
+    "duplicatedLines": 238,
+    "percentage": 1.5
+   },
+   {
+    "format": "python",
+    "sources": 136,
+    "lines": 27388,
+    "clones": 17,
+    "duplicatedLines": 178,
+    "percentage": 0.65
+   },
+   {
+    "format": "tsx",
+    "sources": 127,
+    "lines": 19685,
+    "clones": 13,
+    "duplicatedLines": 163,
+    "percentage": 0.83
+   },
+   {
+    "format": "markdown",
+    "sources": 109,
+    "lines": 14048,
+    "clones": 5,
+    "duplicatedLines": 104,
+    "percentage": 0.74
+   },
+   {
+    "format": "yaml",
+    "sources": 30,
+    "lines": 2456,
+    "clones": 4,
+    "duplicatedLines": 77,
+    "percentage": 3.14
+   },
+   {
+    "format": "javascript",
+    "sources": 14,
+    "lines": 3379,
+    "clones": 3,
+    "duplicatedLines": 27,
+    "percentage": 0.8
+   }
+  ],
+  "topClones": [
+   {
+    "format": "bash",
+    "lines": 1674,
+    "tokens": 10720,
+    "first": {
+     "name": "install/cc-statusline.sh",
+     "start": 1,
+     "end": 1674
+    },
+    "others": [
+     {
+      "name": "install/install.sh",
+      "start": 8649,
+      "end": 10322
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "#!/usr/bin/env bash",
+      "#",
+      "# Claude Code statusline for the Weave Router. CC pipes a JSON blob on stdin",
+      "# whose `transcript_path` points at the current session's JSONL log. Model",
+      "# names and price comparisons come from that local transcript; neither",
+      "# establishes the request's destination, including when the transcript",
+      "# contains an old router pin acknowledgement.",
+      "#",
+      "# Wire up by adding to ~/.claude/settings.json:",
+      "#   { \"statusLine\": { \"type\": \"command\", \"command\": \"/abs/path/to/cc-statusline.sh\" } }"
+     ],
+     "total": 1674
+    },
+    "kind": "code"
+   },
+   {
+    "format": "bash",
+    "lines": 833,
+    "tokens": 5102,
+    "first": {
+     "name": "install/codex-status.sh",
+     "start": 1,
+     "end": 833
+    },
+    "others": [
+     {
+      "name": "install/install.sh",
+      "start": 6940,
+      "end": 7772
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "#!/usr/bin/env bash",
+      "# <!-- weave-router managed codex status -->",
+      "#",
+      "# Codex lifecycle hook for the Weave Router. Codex passes a JSON object on",
+      "# stdin; the Stop hook includes the last assistant message, which carries the",
+      "# router's routed-model marker when the selected model changes. The helper",
+      "# keeps the last known routed model per session and reflects it in the terminal",
+      "# title, so the active router remains visible between turns without injecting",
+      "# another message into the conversation.",
+      "#"
+     ],
+     "total": 833
+    },
+    "kind": "code"
+   },
+   {
+    "format": "json",
+    "lines": 203,
+    "tokens": 614,
+    "first": {
+     "name": "internal/proxy/testdata/golden/anthropic_messages_nonstream_credentials_byok_key_first_over_subscription.json",
+     "start": 4,
+     "end": 206
+    },
+    "others": [
+     {
+      "name": "internal/proxy/testdata/golden/anthropic_messages_nonstream_credentials_byok_only_with_key.json",
+      "start": 4,
+      "end": 206
+     },
+     {
+      "name": "internal/proxy/testdata/golden/anthropic_messages_nonstream_credentials_byok_plan_first.json",
+      "start": 4,
+      "end": 206
+     },
+     {
+      "name": "internal/proxy/testdata/golden/anthropic_messages_nonstream_credentials_credits_denied_byok_funded.json",
+      "start": 4,
+      "end": 206
+     },
+     {
+      "name": "internal/proxy/testdata/golden/anthropic_messages_nonstream_credentials_subscription_exhausted_byok_fallback.json",
+      "start": 4,
+      "end": 206
+     },
+     {
+      "name": "internal/proxy/testdata/golden/anthropic_messages_nonstream_credentials_subscription_only_key_first_byok.json",
+      "start": 4,
+      "end": 206
+     }
+    ],
+    "copies": 6,
+    "excerpt": {
+     "lines": [
+      "\"ingress\": \"anthropic_messages\",",
+      "\"stream\": false,",
+      "\"routing_decisions\": [",
+      "  {",
+      "    \"requested_model\": \"claude-sonnet-4-5\",",
+      "    \"model\": \"claude-haiku-4-5\",",
+      "    \"provider\": \"anthropic\",",
+      "    \"reason\": \"golden_route\"",
+      "  }",
+      "],"
+     ],
+     "total": 203
+    },
+    "kind": "tests"
+   },
+   {
+    "format": "json",
+    "lines": 80,
+    "tokens": 231,
+    "first": {
+     "name": "internal/proxy/testdata/golden/anthropic_messages_nonstream_anthropic_success.json",
+     "start": 1,
+     "end": 80
+    },
+    "others": [
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_band_swap_excluded_member_serves_anchor.json",
+      "start": 1,
+      "end": 80
+     },
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_band_swap_stay_serves_predicted_band_member.json",
+      "start": 1,
+      "end": 80
+     },
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_first_turn_writes_session_pin.json",
+      "start": 1,
+      "end": 80
+     },
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_pin_model_excluded_falls_through.json",
+      "start": 1,
+      "end": 80
+     },
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_pin_outside_installation_allowlist_falls_through.json",
+      "start": 1,
+      "end": 80
+     },
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_planner_disabled_keeps_first_decision.json",
+      "start": 1,
+      "end": 80
+     },
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_planner_same_model_refreshes_pin.json",
+      "start": 1,
+      "end": 80
+     },
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_planner_tier_upgrade_switches.json",
+      "start": 1,
+      "end": 80
+     }
+    ],
+    "copies": 14,
+    "kind": "tests"
+   },
+   {
+    "format": "json",
+    "lines": 77,
+    "tokens": 219,
+    "first": {
+     "name": "internal/proxy/testdata/golden/anthropic_messages_nonstream_credentials_byok_base_url.json",
+     "start": 71,
+     "end": 147
+    },
+    "others": [
+     {
+      "name": "internal/proxy/testdata/golden/candidate_enforcement_automatic_pick_automatic_excluded.json",
+      "start": 67,
+      "end": 143
+     },
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_first_turn_writes_session_pin.json",
+      "start": 66,
+      "end": 142
+     },
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_pin_model_excluded_falls_through.json",
+      "start": 66,
+      "end": 142
+     },
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_pin_outside_installation_allowlist_falls_through.json",
+      "start": 66,
+      "end": 142
+     },
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_planner_disabled_keeps_first_decision.json",
+      "start": 66,
+      "end": 142
+     },
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_planner_same_model_refreshes_pin.json",
+      "start": 66,
+      "end": 142
+     },
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_planner_tier_upgrade_switches.json",
+      "start": 66,
+      "end": 142
+     },
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_policy_pin_honoured_skips_session_pin.json",
+      "start": 66,
+      "end": 142
+     }
+    ],
+    "copies": 13,
+    "kind": "tests"
+   },
+   {
+    "format": "json",
+    "lines": 72,
+    "tokens": 247,
+    "first": {
+     "name": "internal/proxy/testdata/golden/anthropic_messages_http_nonstream_anthropic_success.json",
+     "start": 127,
+     "end": 198
+    },
+    "others": [
+     {
+      "name": "internal/proxy/testdata/golden/candidate_enforcement_automatic_pick_automatic_excluded.json",
+      "start": 128,
+      "end": 199
+     },
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_pin_model_excluded_falls_through.json",
+      "start": 127,
+      "end": 198
+     },
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_pin_outside_installation_allowlist_falls_through.json",
+      "start": 127,
+      "end": 198
+     },
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_planner_same_model_refreshes_pin.json",
+      "start": 127,
+      "end": 198
+     },
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_planner_tier_upgrade_switches.json",
+      "start": 127,
+      "end": 198
+     },
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_policy_pin_honoured_skips_session_pin.json",
+      "start": 127,
+      "end": 198
+     },
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_session_demoted_model_automatically_excluded.json",
+      "start": 127,
+      "end": 198
+     },
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_tool_result_rescored_by_default.json",
+      "start": 127,
+      "end": 198
+     }
+    ],
+    "copies": 11,
+    "kind": "tests"
+   },
+   {
+    "format": "json",
+    "lines": 755,
+    "tokens": 2116,
+    "first": {
+     "name": "internal/proxy/testdata/golden/openai_responses_stream_codex_model_usage_limit_switch_marker_names_limit.json",
+     "start": 1,
+     "end": 755
+    },
+    "others": [
+     {
+      "name": "internal/proxy/testdata/golden/openai_responses_stream_codex_plan_usage_limit_skips_sibling_codex_models.json",
+      "start": 1,
+      "end": 755
+     }
+    ],
+    "copies": 2,
+    "kind": "tests"
+   },
+   {
+    "format": "json",
+    "lines": 105,
+    "tokens": 294,
+    "first": {
+     "name": "internal/proxy/testdata/golden/routing_policy_authoritative_non_hmm_step_down_serves_same_turn.json",
+     "start": 18,
+     "end": 122
+    },
+    "others": [
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_expired_pin_reanchors_prior_model.json",
+      "start": 18,
+      "end": 122
+     },
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_pin_absent_from_store_routes_as_first_turn.json",
+      "start": 18,
+      "end": 122
+     },
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_pin_from_other_strategy_ignored.json",
+      "start": 18,
+      "end": 122
+     },
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_planner_tier_downgrade_on_warm_pin.json",
+      "start": 18,
+      "end": 122
+     },
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_recap_turn_scored_without_session_pin.json",
+      "start": 18,
+      "end": 122
+     },
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_utility_probe_explicit_hard_pin_outranks_session_pin.json",
+      "start": 18,
+      "end": 122
+     },
+     {
+      "name": "internal/proxy/testdata/golden/routing_policy_utility_probe_without_explicit_hard_pin_serves_requested_model.json",
+      "start": 18,
+      "end": 122
+     }
+    ],
+    "copies": 8,
+    "kind": "tests"
+   },
+   {
+    "format": "json",
+    "lines": 216,
+    "tokens": 656,
+    "first": {
+     "name": "internal/proxy/testdata/golden/anthropic_messages_stream_cut_after_role_chunk.json",
+     "start": 91,
+     "end": 306
+    },
+    "others": [
+     {
+      "name": "internal/proxy/testdata/golden/anthropic_messages_stream_rate_limited_binding_failover.json",
+      "start": 92,
+      "end": 307
+     },
+     {
+      "name": "internal/proxy/testdata/golden/anthropic_messages_stream_server_error_binding_failover.json",
+      "start": 92,
+      "end": 307
+     },
+     {
+      "name": "internal/proxy/testdata/golden/anthropic_messages_stream_timeout_binding_failover.json",
+      "start": 91,
+      "end": 306
+     }
+    ],
+    "copies": 4,
+    "kind": "tests"
+   },
+   {
+    "format": "json",
+    "lines": 656,
+    "tokens": 1923,
+    "first": {
+     "name": "internal/proxy/testdata/golden/anthropic_messages_stream_overload_breaker_cooldown.json",
+     "start": 18,
+     "end": 673
+    },
+    "others": [
+     {
+      "name": "internal/proxy/testdata/golden/anthropic_messages_stream_rescued_overload_keeps_arm.json",
+      "start": 18,
+      "end": 673
+     }
+    ],
+    "copies": 2,
+    "kind": "tests"
+   }
+  ],
+  "code": {
+   "sources": 1551,
+   "lines": 230656,
+   "tokens": 1417820,
+   "clones": 502,
+   "duplicatedLines": 8298,
+   "duplicatedTokens": 56895,
+   "percentage": 3.6,
+   "percentageTokens": 4.01,
+   "formats": [
+    {
+     "format": "go",
+     "sources": 1181,
+     "lines": 157408,
+     "clones": 406,
+     "duplicatedLines": 4245,
+     "percentage": 2.7
+    },
+    {
+     "format": "sql",
+     "sources": 41,
+     "lines": 5447,
+     "clones": 43,
+     "duplicatedLines": 407,
+     "percentage": 7.47
+    },
+    {
+     "format": "bash",
+     "sources": 20,
+     "lines": 17307,
+     "clones": 35,
+     "duplicatedLines": 3438,
+     "percentage": 19.86
+    },
+    {
+     "format": "tsx",
+     "sources": 117,
+     "lines": 18776,
+     "clones": 11,
+     "duplicatedLines": 141,
+     "percentage": 0.75
+    },
+    {
+     "format": "python",
+     "sources": 91,
+     "lines": 18450,
+     "clones": 6,
+     "duplicatedLines": 55,
+     "percentage": 0.3
+    },
+    {
+     "format": "javascript",
+     "sources": 7,
+     "lines": 1741,
+     "clones": 1,
+     "duplicatedLines": 12,
+     "percentage": 0.69
+    },
+    {
+     "format": "typescript",
+     "sources": 94,
+     "lines": 11527,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    }
+   ],
+   "topClones": [
+    {
+     "format": "bash",
+     "lines": 1674,
+     "tokens": 10720,
+     "first": {
+      "name": "install/cc-statusline.sh",
+      "start": 1,
+      "end": 1674
+     },
+     "others": [
+      {
+       "name": "install/install.sh",
+       "start": 8649,
+       "end": 10322
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "#!/usr/bin/env bash",
+       "#",
+       "# Claude Code statusline for the Weave Router. CC pipes a JSON blob on stdin",
+       "# whose `transcript_path` points at the current session's JSONL log. Model",
+       "# names and price comparisons come from that local transcript; neither",
+       "# establishes the request's destination, including when the transcript",
+       "# contains an old router pin acknowledgement.",
+       "#",
+       "# Wire up by adding to ~/.claude/settings.json:",
+       "#   { \"statusLine\": { \"type\": \"command\", \"command\": \"/abs/path/to/cc-statusline.sh\" } }"
+      ],
+      "total": 1674
+     },
+     "kind": "code"
+    },
+    {
+     "format": "bash",
+     "lines": 833,
+     "tokens": 5102,
+     "first": {
+      "name": "install/codex-status.sh",
+      "start": 1,
+      "end": 833
+     },
+     "others": [
+      {
+       "name": "install/install.sh",
+       "start": 6940,
+       "end": 7772
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "#!/usr/bin/env bash",
+       "# <!-- weave-router managed codex status -->",
+       "#",
+       "# Codex lifecycle hook for the Weave Router. Codex passes a JSON object on",
+       "# stdin; the Stop hook includes the last assistant message, which carries the",
+       "# router's routed-model marker when the selected model changes. The helper",
+       "# keeps the last known routed model per session and reflects it in the terminal",
+       "# title, so the active router remains visible between turns without injecting",
+       "# another message into the conversation.",
+       "#"
+      ],
+      "total": 833
+     },
+     "kind": "code"
+    },
+    {
+     "format": "go",
+     "lines": 8,
+     "tokens": 124,
+     "first": {
+      "name": "internal/router/catalog/token_scalars.go",
+      "start": 11,
+      "end": 18
+     },
+     "others": [
+      {
+       "name": "internal/router/catalog/token_scalars.go",
+       "start": 19,
+       "end": 26
+      },
+      {
+       "name": "internal/router/catalog/token_scalars.go",
+       "start": 27,
+       "end": 34
+      },
+      {
+       "name": "internal/router/catalog/token_scalars.go",
+       "start": 35,
+       "end": 42
+      },
+      {
+       "name": "internal/router/catalog/token_scalars.go",
+       "start": 43,
+       "end": 50
+      },
+      {
+       "name": "internal/router/catalog/token_scalars.go",
+       "start": 51,
+       "end": 58
+      },
+      {
+       "name": "internal/router/catalog/token_scalars.go",
+       "start": 59,
+       "end": 66
+      },
+      {
+       "name": "internal/router/catalog/token_scalars.go",
+       "start": 67,
+       "end": 74
+      },
+      {
+       "name": "internal/router/catalog/token_scalars.go",
+       "start": 75,
+       "end": 82
+      }
+     ],
+     "copies": 12,
+     "excerpt": {
+      "lines": [
+       "\"gpt-5.6-luna\": {",
+       "    \"gpt-5.6-luna\":     {Input: 1, Output: 1, CacheWrite: 1, CacheRead: 1},",
+       "    \"gpt-5.6-terra\":    {Input: 1, Output: 1, CacheWrite: 1, CacheRead: 1},",
+       "    \"gpt-5.6-sol\":      {Input: 1, Output: 1, CacheWrite: 1, CacheRead: 1},",
+       "    \"claude-haiku-4-5\": {Input: 1, Output: 1, CacheWrite: 1, CacheRead: 1},",
+       "    \"claude-sonnet-5\":  {Input: 1, Output: 1, CacheWrite: 1, CacheRead: 1},",
+       "    \"claude-opus-5\":    {Input: 1, Output: 1, CacheWrite: 1, CacheRead: 1},",
+       "},"
+      ],
+      "total": 8
+     },
+     "kind": "code"
+    },
+    {
+     "format": "bash",
+     "lines": 246,
+     "tokens": 908,
+     "first": {
+      "name": "install/codex-toggle.sh",
+      "start": 1,
+      "end": 246
+     },
+     "others": [
+      {
+       "name": "install/install.sh",
+       "start": 7815,
+       "end": 8060
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "bash",
+     "lines": 105,
+     "tokens": 834,
+     "first": {
+      "name": "install/install.sh",
+      "start": 2381,
+      "end": 2485
+     },
+     "others": [
+      {
+       "name": "install/uninstall.sh",
+       "start": 45,
+       "end": 149
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "bash",
+     "lines": 56,
+     "tokens": 719,
+     "first": {
+      "name": "install/install.sh",
+      "start": 6252,
+      "end": 6307
+     },
+     "others": [
+      {
+       "name": "install/uninstall.sh",
+       "start": 268,
+       "end": 323
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "bash",
+     "lines": 87,
+     "tokens": 592,
+     "first": {
+      "name": "install/install.sh",
+      "start": 2399,
+      "end": 2485
+     },
+     "others": [
+      {
+       "name": "install/registry.sh",
+       "start": 16,
+       "end": 102
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "bash",
+     "lines": 71,
+     "tokens": 566,
+     "first": {
+      "name": "install/install.sh",
+      "start": 787,
+      "end": 857
+     },
+     "others": [
+      {
+       "name": "install/uninstall.sh",
+       "start": 834,
+       "end": 904
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "go",
+     "lines": 57,
+     "tokens": 361,
+     "first": {
+      "name": "scripts/rotate_key_race_check/main.go",
+      "start": 151,
+      "end": 207
+     },
+     "others": [
+      {
+       "name": "scripts/rotate_key_race_ext_check/main.go",
+       "start": 481,
+       "end": 533
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "go",
+     "lines": 27,
+     "tokens": 347,
+     "first": {
+      "name": "internal/proxy/chat_finish_turn.go",
+      "start": 209,
+      "end": 235
+     },
+     "others": [
+      {
+       "name": "internal/proxy/messages_finish_turn.go",
+       "start": 219,
+       "end": 245
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 49,
+    "minified": 0,
+    "sample": [
+     "install/pi-router/src/pricing.generated.ts",
+     "internal/architecture/testdata/comment_ban/generated/generated.go",
+     "internal/sqlc/agreement_shadow_states.sql.go",
+     "internal/sqlc/analytics_usage.sql.go",
+     "internal/sqlc/autopay.sql.go",
+     "internal/sqlc/billing.sql.go",
+     "internal/sqlc/blind_experiment.sql.go",
+     "internal/sqlc/classifier_sessions.sql.go",
+     "internal/sqlc/cluster_model_lists.sql.go",
+     "internal/sqlc/credential_subject_identities.sql.go",
+     "internal/sqlc/credential_subjects.sql.go",
+     "internal/sqlc/db.go",
+     "internal/sqlc/escalation_check_fixtures.sql.go",
+     "internal/sqlc/escalation_dashboard.sql.go",
+     "internal/sqlc/escalation_sessions.sql.go",
+     "internal/sqlc/flag_definitions.sql.go",
+     "internal/sqlc/global_automatic_routing_exclusions.sql.go",
+     "internal/sqlc/installation_request_counts.sql.go",
+     "internal/sqlc/installation_routing_policy.sql.go",
+     "internal/sqlc/internal_test_plans.sql.go"
+    ]
+   }
+  },
+  "health": {
+   "score": 55.7,
+   "grade": "C",
+   "size": {
+    "lines": 523936,
+    "files": 3325,
+    "class": "L"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 6.4,
+     "adjusted": 6.4,
+     "lines": 33399,
+     "halfLife": 8.5,
+     "formats": [
+      "go",
+      "bash",
+      "python",
+      "tsx",
+      "typescript",
+      "sql",
+      "javascript",
+      "makefile",
+      "docker",
+      "hcl"
+     ],
+     "excluded": [
+      "markup",
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 59.5
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 15.3,
+     "adjusted": 15,
+     "lines": 10210,
+     "halfLife": 7.5,
+     "coverage": 12.7,
+     "weight": 0.127,
+     "score": 25.1
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 39.7,
+     "adjusted": 39.7,
+     "lines": 208155,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 57.7
+    }
+   ]
+  },
+  "complexity": {
+   "total": 79901,
+   "mean": 24,
+   "files": [
+    {
+     "path": "install/install.sh",
+     "complexity": 2264,
+     "lines": 10550,
+     "bytes": 489027
+    },
+    {
+     "path": "internal/translate/responses.go",
+     "complexity": 622,
+     "lines": 2347,
+     "bytes": 66188
+    },
+    {
+     "path": "internal/translate/emit_gemini.go",
+     "complexity": 522,
+     "lines": 1963,
+     "bytes": 51192
+    },
+    {
+     "path": "install/uninstall.sh",
+     "complexity": 516,
+     "lines": 1841,
+     "bytes": 84211
+    },
+    {
+     "path": "frontend/src/shared/components/Chart/Chart.tsx",
+     "complexity": 404,
+     "lines": 1938,
+     "bytes": 84601
+    },
+    {
+     "path": "install/cc-statusline.sh",
+     "complexity": 398,
+     "lines": 1674,
+     "bytes": 84485
+    },
+    {
+     "path": "internal/policyclient/client.go",
+     "complexity": 353,
+     "lines": 1548,
+     "bytes": 60429
+    },
+    {
+     "path": "install/npm/windows.js",
+     "complexity": 341,
+     "lines": 628,
+     "bytes": 35566
+    },
+    {
+     "path": "internal/translate/emit_anthropic.go",
+     "complexity": 314,
+     "lines": 1267,
+     "bytes": 32075
+    },
+    {
+     "path": "internal/proxy/service.go",
+     "complexity": 313,
+     "lines": 1185,
+     "bytes": 41820
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 15.31,
+   "findings": 73,
+   "files": 488,
+   "byCategory": [
+    {
+     "category": "unused-file",
+     "count": 45
+    },
+    {
+     "category": "unused-export",
+     "count": 12
+    },
+    {
+     "category": "unused-symbol",
+     "count": 15
+    },
+    {
+     "category": "unused-import",
+     "count": 1
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-file",
+     "path": "sidecars/hmm/hmm_sidecar/classifier_package/live_sequence.py",
+     "name": "",
+     "line": 1,
+     "lines": 1137
+    },
+    {
+     "category": "unused-file",
+     "path": "sidecars/hmm/hmm_sidecar/classifier_package/agent_flow_sidecar.py",
+     "name": "",
+     "line": 1,
+     "lines": 1024
+    },
+    {
+     "category": "unused-file",
+     "path": "sidecars/hmm/hmm_sidecar/classifier_api.py",
+     "name": "",
+     "line": 1,
+     "lines": 551
+    },
+    {
+     "category": "unused-file",
+     "path": "sidecars/hmm/hmm_sidecar/classifier_package/route_selector.py",
+     "name": "",
+     "line": 1,
+     "lines": 502
+    },
+    {
+     "category": "unused-file",
+     "path": "sidecars/hmm/hmm_sidecar/classifier_package/legacy_conversion.py",
+     "name": "",
+     "line": 1,
+     "lines": 499
+    },
+    {
+     "category": "unused-file",
+     "path": "sidecars/hmm/hmm_sidecar/classifier_package/complexity_classifier.py",
+     "name": "",
+     "line": 1,
+     "lines": 459
+    },
+    {
+     "category": "unused-file",
+     "path": "sidecars/hmm/hmm_sidecar/classifier_package/serving_profile.py",
+     "name": "",
+     "line": 1,
+     "lines": 459
+    },
+    {
+     "category": "unused-file",
+     "path": "sidecars/hmm/hmm_sidecar/classifier_package/serving.py",
+     "name": "",
+     "line": 1,
+     "lines": 434
+    },
+    {
+     "category": "unused-file",
+     "path": "sidecars/hmm/hmm_sidecar/classifier_package/state_representation.py",
+     "name": "",
+     "line": 1,
+     "lines": 423
+    },
+    {
+     "category": "unused-file",
+     "path": "sidecars/hmm/hmm_sidecar/api.py",
+     "name": "",
+     "line": 1,
+     "lines": 362
+    }
+   ]
+  }
+ }
+}

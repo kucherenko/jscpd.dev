@@ -1,0 +1,684 @@
+{
+ "name": "KKKKhazix/khazix-skills",
+ "url": "https://github.com/KKKKhazix/khazix-skills",
+ "appearances": [
+  {
+   "date": "2026-12-12",
+   "rank": 3,
+   "stars": 23532,
+   "starsToday": 178,
+   "headSha": "d7d6b2b20e6372e9be012d57897b7113d49b4f96",
+   "sources": 102,
+   "lines": 10672,
+   "clones": 13,
+   "duplicatedLines": 102,
+   "percentage": 0.96,
+   "codePercentage": null,
+   "codeSources": 8,
+   "healthScore": 67.6,
+   "healthGrade": "C"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T05:25:11.344Z",
+  "name": "KKKKhazix/khazix-skills",
+  "url": "https://github.com/KKKKhazix/khazix-skills",
+  "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+  "language": "Python",
+  "stars": 23532,
+  "starsToday": 178,
+  "defaultBranch": "main",
+  "headSha": "d7d6b2b20e6372e9be012d57897b7113d49b4f96",
+  "durationMs": 780,
+  "total": {
+   "sources": 102,
+   "lines": 10672,
+   "tokens": 91158,
+   "clones": 13,
+   "duplicatedLines": 102,
+   "duplicatedTokens": 1011,
+   "percentage": 0.96,
+   "percentageTokens": 1.11
+  },
+  "formats": [
+   {
+    "format": "python",
+    "sources": 15,
+    "lines": 5071,
+    "clones": 12,
+    "duplicatedLines": 93,
+    "percentage": 1.83
+   },
+   {
+    "format": "markdown",
+    "sources": 45,
+    "lines": 3579,
+    "clones": 1,
+    "duplicatedLines": 9,
+    "percentage": 0.25
+   },
+   {
+    "format": "bash",
+    "sources": 6,
+    "lines": 674,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "markup",
+    "sources": 2,
+    "lines": 540,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "json",
+    "sources": 7,
+    "lines": 418,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "yaml",
+    "sources": 12,
+    "lines": 108,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "text",
+    "sources": 5,
+    "lines": 97,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "javascript",
+    "sources": 3,
+    "lines": 74,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "typescript",
+    "sources": 4,
+    "lines": 69,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "jsx",
+    "sources": 2,
+    "lines": 31,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   }
+  ],
+  "topClones": [
+   {
+    "format": "markdown",
+    "lines": 9,
+    "tokens": 236,
+    "first": {
+     "name": "README.en.md",
+     "start": 9,
+     "end": 17
+    },
+    "others": [
+     {
+      "name": "README.md",
+      "start": 9,
+      "end": 17
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "[![License](https://img.shields.io/badge/License-MIT-3B82F6?style=for-the-badge)](./LICENSE)",
+      "[![Skills](https://img.shields.io/badge/Skills-7-10B981?style=for-the-badge)](#-skills)",
+      "[![AgentSkills](https://img.shields.io/badge/AgentSkills-Standard-8B5CF6?style=for-the-badge)](https://agentskills.io)",
+      "",
+      "![Claude Code](https://img.shields.io/badge/Claude_Code-Skill-D97706?style=flat-square&logo=anthropic&logoColor=white)",
+      "![Codex](https://img.shields.io/badge/Codex-Skill-10B981?style=flat-square&logo=openai&logoColor=white)",
+      "![40+ Agents](https://img.shields.io/badge/40%2B_Agents-Compatible-3B82F6?style=flat-square)",
+      "",
+      "</div>"
+     ],
+     "total": 9
+    },
+    "kind": "docs"
+   },
+   {
+    "format": "python",
+    "lines": 6,
+    "tokens": 61,
+    "first": {
+     "name": "tests/test_agent_cast.py",
+     "start": 397,
+     "end": 402
+    },
+    "others": [
+     {
+      "name": "tests/test_agent_cast.py",
+      "start": 421,
+      "end": 426
+     },
+     {
+      "name": "tests/test_agent_cast.py",
+      "start": 455,
+      "end": 460
+     }
+    ],
+    "copies": 3,
+    "excerpt": {
+     "lines": [
+      "def test_max_rounds_delivers_resume_prompt_and_blocks_third_round(self) -> None:",
+      "    self.write_config({",
+      "        \"members\": {\"m\": {\"kind\": \"claude\", \"cmd\": self.fake_claude_cmd, \"short\": \"M\"}},",
+      "        \"tested\": {\"m\": {\"at\": \"2026-12-09\", \"answers\": True, \"writes\": True}},",
+      "        \"scenes\": {},",
+      "    })"
+     ],
+     "total": 6
+    },
+    "kind": "tests"
+   },
+   {
+    "format": "python",
+    "lines": 12,
+    "tokens": 97,
+    "first": {
+     "name": "tests/test_agent_cast.py",
+     "start": 344,
+     "end": 355
+    },
+    "others": [
+     {
+      "name": "tests/test_agent_cast.py",
+      "start": 367,
+      "end": 378
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "def test_retry_cooldown_blocks_hammering_and_resets(self) -> None:",
+      "    self.write_config({",
+      "        \"members\": {",
+      "            \"a\": {\"kind\": \"claude\", \"cmd\": self.fake_claude_cmd, \"short\": \"A\"},",
+      "            \"b\": {\"kind\": \"claude\", \"cmd\": self.fake_claude_cmd, \"short\": \"B\"},",
+      "        },",
+      "        \"tested\": {",
+      "            \"a\": {\"at\": \"2026-12-09\", \"answers\": True, \"writes\": True},",
+      "            \"b\": {\"at\": \"2026-12-09\", \"answers\": True, \"writes\": True},",
+      "        },"
+     ],
+     "total": 12
+    },
+    "kind": "tests"
+   },
+   {
+    "format": "python",
+    "lines": 9,
+    "tokens": 80,
+    "first": {
+     "name": "storage-analyzer/scripts/scan.py",
+     "start": 129,
+     "end": 137
+    },
+    "others": [
+     {
+      "name": "storage-analyzer/scripts/scan.py",
+      "start": 449,
+      "end": 457
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 9,
+    "tokens": 76,
+    "first": {
+     "name": "tests/lint_agent_cast.py",
+     "start": 74,
+     "end": 82
+    },
+    "others": [
+     {
+      "name": "tests/lint_agent_cast.py",
+      "start": 99,
+      "end": 107
+     }
+    ],
+    "copies": 2,
+    "kind": "tests"
+   },
+   {
+    "format": "python",
+    "lines": 7,
+    "tokens": 70,
+    "first": {
+     "name": "tests/test_storage_actions.py",
+     "start": 10,
+     "end": 16
+    },
+    "others": [
+     {
+      "name": "tests/test_storage_actions.py",
+      "start": 30,
+      "end": 36
+     }
+    ],
+    "copies": 2,
+    "kind": "tests"
+   },
+   {
+    "format": "python",
+    "lines": 8,
+    "tokens": 61,
+    "first": {
+     "name": "tests/test_agent_cast.py",
+     "start": 344,
+     "end": 351
+    },
+    "others": [
+     {
+      "name": "tests/test_agent_cast.py",
+      "start": 671,
+      "end": 678
+     }
+    ],
+    "copies": 2,
+    "kind": "tests"
+   },
+   {
+    "format": "python",
+    "lines": 7,
+    "tokens": 56,
+    "first": {
+     "name": "tests/test_agent_cast.py",
+     "start": 344,
+     "end": 350
+    },
+    "others": [
+     {
+      "name": "tests/test_agent_cast.py",
+      "start": 742,
+      "end": 748
+     }
+    ],
+    "copies": 2,
+    "kind": "tests"
+   },
+   {
+    "format": "python",
+    "lines": 8,
+    "tokens": 55,
+    "first": {
+     "name": "storage-analyzer/scripts/scan.py",
+     "start": 89,
+     "end": 96
+    },
+    "others": [
+     {
+      "name": "storage-analyzer/scripts/scan.py",
+      "start": 243,
+      "end": 250
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 6,
+    "tokens": 54,
+    "first": {
+     "name": "storage-analyzer/scripts/scan.py",
+     "start": 154,
+     "end": 159
+    },
+    "others": [
+     {
+      "name": "storage-analyzer/scripts/scan.py",
+      "start": 276,
+      "end": 281
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   }
+  ],
+  "code": {
+   "sources": 8,
+   "lines": 3999,
+   "tokens": 29212,
+   "clones": 5,
+   "duplicatedLines": 38,
+   "duplicatedTokens": 293,
+   "percentage": 0.95,
+   "percentageTokens": 1,
+   "formats": [
+    {
+     "format": "python",
+     "sources": 6,
+     "lines": 3367,
+     "clones": 5,
+     "duplicatedLines": 38,
+     "percentage": 1.13
+    },
+    {
+     "format": "bash",
+     "sources": 2,
+     "lines": 632,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    }
+   ],
+   "topClones": [
+    {
+     "format": "python",
+     "lines": 9,
+     "tokens": 80,
+     "first": {
+      "name": "storage-analyzer/scripts/scan.py",
+      "start": 129,
+      "end": 137
+     },
+     "others": [
+      {
+       "name": "storage-analyzer/scripts/scan.py",
+       "start": 449,
+       "end": 457
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "out = run([\"du\", \"-skx\", path], timeout=180)",
+       "m = re.match(r\"\\s*(\\d+)\", out)",
+       "if not m:",
+       "    continue",
+       "kb = int(m.group(1))",
+       "if kb < 51200:",
+       "    continue",
+       "results.append({\"name\": os.path.basename(path.rstrip(\"/\")) or path,",
+       "                \"path\": path, \"size_kb\": kb, \"size_h\": human(kb)})"
+      ],
+      "total": 9
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 8,
+     "tokens": 55,
+     "first": {
+      "name": "storage-analyzer/scripts/scan.py",
+      "start": 89,
+      "end": 96
+     },
+     "others": [
+      {
+       "name": "storage-analyzer/scripts/scan.py",
+       "start": 243,
+       "end": 250
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "        if kb < min_kb:",
+       "            continue",
+       "        results.append({\"name\": name, \"path\": child, \"size_kb\": kb, \"size_h\": human(kb)})",
+       "    results.sort(key=lambda r: r[\"size_kb\"], reverse=True)",
+       "    return results[:limit]",
+       "",
+       "",
+       "MAC_TARGETS = ["
+      ],
+      "total": 8
+     },
+     "excerptSecond": {
+      "lines": [
+       "        if kb < min_kb:",
+       "            continue",
+       "        results.append({\"name\": name, \"path\": child, \"size_kb\": kb, \"size_h\": human(kb)})",
+       "    results.sort(key=lambda r: r[\"size_kb\"], reverse=True)",
+       "    return results[:limit]",
+       "",
+       "",
+       "def list_drives_windows():"
+      ],
+      "total": 8
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 6,
+     "tokens": 54,
+     "first": {
+      "name": "storage-analyzer/scripts/scan.py",
+      "start": 154,
+      "end": 159
+     },
+     "others": [
+      {
+       "name": "storage-analyzer/scripts/scan.py",
+       "start": 276,
+       "end": 281
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "    t, u, f = shutil.disk_usage(\"/\")",
+       "    total, used, free = human(t // 1024), human(u // 1024), human(f // 1024)",
+       "except Exception:",
+       "    pass",
+       "info[\"disk_total\"], info[\"disk_used\"], info[\"disk_free\"] = total, used, free",
+       "dinfo = run([\"diskutil\", \"info\", \"/\"])"
+      ],
+      "total": 6
+     },
+     "excerptSecond": {
+      "lines": [
+       "    t, u, f = shutil.disk_usage(sysdrive)",
+       "    total, used, free = human(t // 1024), human(u // 1024), human(f // 1024)",
+       "except Exception:",
+       "    pass",
+       "info[\"disk_total\"], info[\"disk_used\"], info[\"disk_free\"] = total, used, free",
+       "info[\"filesystem\"] = \"NTFS\""
+      ],
+      "total": 6
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 9,
+     "tokens": 52,
+     "first": {
+      "name": "agent-cast/cast.py",
+      "start": 1015,
+      "end": 1023
+     },
+     "others": [
+      {
+       "name": "agent-cast/cast.py",
+       "start": 1152,
+       "end": 1160
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 6,
+     "tokens": 52,
+     "first": {
+      "name": "agent-cast/cast.py",
+      "start": 1023,
+      "end": 1028
+     },
+     "others": [
+      {
+       "name": "agent-cast/cast.py",
+       "start": 1069,
+       "end": 1074
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 0,
+    "minified": 0,
+    "sample": []
+   }
+  },
+  "health": {
+   "score": 67.6,
+   "grade": "C",
+   "size": {
+    "lines": 5912,
+    "files": 28,
+    "class": "S"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 1.6,
+     "adjusted": 2.1,
+     "lines": 93,
+     "halfLife": 8.5,
+     "formats": [
+      "python",
+      "bash",
+      "javascript",
+      "typescript",
+      "jsx",
+      "sql"
+     ],
+     "excluded": [
+      "markup",
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 84.5
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 0,
+     "adjusted": 0.9,
+     "lines": 0,
+     "halfLife": 7.5,
+     "coverage": 88.8,
+     "weight": 0.888,
+     "score": 92.4
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 78.9,
+     "adjusted": 64.3,
+     "lines": 4667,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 41
+    }
+   ]
+  },
+  "complexity": {
+   "total": 1567,
+   "mean": 56,
+   "files": [
+    {
+     "path": "agent-cast/cast.py",
+     "complexity": 806,
+     "lines": 2059,
+     "bytes": 91980
+    },
+    {
+     "path": "aihot/install.sh",
+     "complexity": 143,
+     "lines": 525,
+     "bytes": 17950
+    },
+    {
+     "path": "storage-analyzer/scripts/server.py",
+     "complexity": 127,
+     "lines": 381,
+     "bytes": 15885
+    },
+    {
+     "path": "storage-analyzer/scripts/scan.py",
+     "complexity": 122,
+     "lines": 504,
+     "bytes": 18892
+    },
+    {
+     "path": "tests/lint_agent_cast.py",
+     "complexity": 115,
+     "lines": 300,
+     "bytes": 12576
+    },
+    {
+     "path": "tests/test_agent_cast.py",
+     "complexity": 70,
+     "lines": 898,
+     "bytes": 46990
+    },
+    {
+     "path": "tests/test_storage.py",
+     "complexity": 36,
+     "lines": 170,
+     "bytes": 9230
+    },
+    {
+     "path": "tests/evals/neat-freak/validate.py",
+     "complexity": 33,
+     "lines": 145,
+     "bytes": 6559
+    },
+    {
+     "path": "scripts/validate-package.py",
+     "complexity": 19,
+     "lines": 48,
+     "bytes": 2794
+    },
+    {
+     "path": "hv-analysis/scripts/md_to_pdf.py",
+     "complexity": 17,
+     "lines": 318,
+     "bytes": 7979
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 0,
+   "findings": 0,
+   "files": 26,
+   "byCategory": [],
+   "largest": []
+  }
+ }
+}
