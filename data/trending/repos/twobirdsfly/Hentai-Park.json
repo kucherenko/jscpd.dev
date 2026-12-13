@@ -1,0 +1,1020 @@
+{
+ "name": "twobirdsfly/Hentai-Park",
+ "url": "https://github.com/twobirdsfly/Hentai-Park",
+ "appearances": [
+  {
+   "date": "2026-12-13",
+   "rank": 6,
+   "stars": 10109,
+   "starsToday": 1618,
+   "headSha": "4167a89c0f0fc06c6437315b20294fd934004dd9",
+   "sources": 937,
+   "lines": 237669,
+   "clones": 483,
+   "duplicatedLines": 8268,
+   "percentage": 3.48,
+   "codePercentage": 3.42,
+   "codeSources": 727,
+   "healthScore": 25.3,
+   "healthGrade": "E"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T05:24:40.952Z",
+  "name": "twobirdsfly/Hentai-Park",
+  "url": "https://github.com/twobirdsfly/Hentai-Park",
+  "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+  "language": "TypeScript",
+  "stars": 10109,
+  "starsToday": 1618,
+  "defaultBranch": "main",
+  "headSha": "4167a89c0f0fc06c6437315b20294fd934004dd9",
+  "durationMs": 2038,
+  "total": {
+   "sources": 937,
+   "lines": 237669,
+   "tokens": 2390286,
+   "clones": 483,
+   "duplicatedLines": 8268,
+   "duplicatedTokens": 89853,
+   "percentage": 3.48,
+   "percentageTokens": 3.76
+  },
+  "formats": [
+   {
+    "format": "javascript",
+    "sources": 150,
+    "lines": 30274,
+    "clones": 238,
+    "duplicatedLines": 5407,
+    "percentage": 17.86
+   },
+   {
+    "format": "kotlin",
+    "sources": 114,
+    "lines": 27534,
+    "clones": 137,
+    "duplicatedLines": 1058,
+    "percentage": 3.84
+   },
+   {
+    "format": "rust",
+    "sources": 128,
+    "lines": 31523,
+    "clones": 29,
+    "duplicatedLines": 263,
+    "percentage": 0.83
+   },
+   {
+    "format": "csharp",
+    "sources": 96,
+    "lines": 21233,
+    "clones": 17,
+    "duplicatedLines": 146,
+    "percentage": 0.69
+   },
+   {
+    "format": "typescript",
+    "sources": 95,
+    "lines": 21165,
+    "clones": 15,
+    "duplicatedLines": 129,
+    "percentage": 0.61
+   },
+   {
+    "format": "markdown",
+    "sources": 67,
+    "lines": 10779,
+    "clones": 12,
+    "duplicatedLines": 138,
+    "percentage": 1.28
+   },
+   {
+    "format": "tsx",
+    "sources": 74,
+    "lines": 21517,
+    "clones": 11,
+    "duplicatedLines": 113,
+    "percentage": 0.53
+   },
+   {
+    "format": "txt",
+    "sources": 5,
+    "lines": 6801,
+    "clones": 8,
+    "duplicatedLines": 790,
+    "percentage": 11.62
+   },
+   {
+    "format": "swift",
+    "sources": 70,
+    "lines": 22719,
+    "clones": 7,
+    "duplicatedLines": 54,
+    "percentage": 0.24
+   },
+   {
+    "format": "yaml",
+    "sources": 21,
+    "lines": 1349,
+    "clones": 6,
+    "duplicatedLines": 91,
+    "percentage": 6.75
+   }
+  ],
+  "topClones": [
+   {
+    "format": "javascript",
+    "lines": 362,
+    "tokens": 4605,
+    "first": {
+     "name": "assets/sources/feed51cg.js",
+     "start": 4,
+     "end": 365
+    },
+    "others": [
+     {
+      "name": "assets/sources/feedheiliao.js",
+      "start": 4,
+      "end": 365
+     },
+     {
+      "name": "assets/sources/feedmrds.js",
+      "start": 4,
+      "end": 365
+     },
+     {
+      "name": "tools/source-templates/feed-cms.js",
+      "start": 4,
+      "end": 365
+     }
+    ],
+    "copies": 4,
+    "excerpt": {
+     "lines": [
+      "const SITE = {\"key\":\"feed51cg\",\"name\":\"51吃瓜网\",\"names\":{\"zh-Hant\":\"51吃瓜網\",\"en\":\"51CG\",\"ja\":\"51吃瓜網\",\"ko\":\"51CG\",\"es\":\"51CG\",\"ru\":\"51CG\",\"ar\":\"51CG\"},\"home\":\"http…",
+      "const catalogCache = new Map();",
+      "const option = (key, label) => ({key, label, type: 'multi', default: [], dynamic: true, values: []});",
+      "const text = node => Park.html.text(node);",
+      "const resolver = SITE.release ? Park.createDomainResolver({",
+      "  initialOrigin: SITE.home,",
+      "  accept: origin => new RegExp(SITE.hostPattern).test(new URL(origin).hostname),",
+      "  async discover(http) {",
+      "    const response = await http.get(SITE.release, {mode: 'native', followRedirects: false, timeout: 15000});",
+      "    http.ensureOk(response);"
+     ],
+     "total": 362
+    },
+    "kind": "code"
+   },
+   {
+    "format": "javascript",
+    "lines": 208,
+    "tokens": 3179,
+    "first": {
+     "name": "assets/sources/cosplaytele.js",
+     "start": 27,
+     "end": 234
+    },
+    "others": [
+     {
+      "name": "assets/sources/nudecosplay.js",
+      "start": 27,
+      "end": 234
+     },
+     {
+      "name": "assets/sources/pixibb.js",
+      "start": 40,
+      "end": 247
+     }
+    ],
+    "copies": 3,
+    "excerpt": {
+     "lines": [
+      "};",
+      "  const PAGE_SIZE = 20;",
+      "  const EXCLUDES = {categories: SITE.excludeCategories, tags: SITE.excludeTags};",
+      "  const cache = new Map();",
+      "  const popularCache = new Map();",
+      "  const option = {key: 'rating', label: '站点分级', type: 'select', default: 'all', values: [",
+      "    {value: 'all', label: '全部'}, {value: 'ero', label: '非裸露分类'}, {value: 'nude', label: '裸露分类'},",
+      "  ]};",
+      "  const filters = [...(SITE.ero ? [option] : []), {key: 'category', label: '分类', type: 'select', default: '', dynamic: true, ...(SITE.ero ? {dependsOn: ['ratin…",
+      ""
+     ],
+     "total": 208
+    },
+    "kind": "code"
+   },
+   {
+    "format": "txt",
+    "lines": 674,
+    "tokens": 6288,
+    "first": {
+     "name": "docs/licenses/mtproto-core.txt",
+     "start": 1,
+     "end": 674
+    },
+    "others": [
+     {
+      "name": "docs/licenses/telegram-dependencies.txt",
+      "start": 4,
+      "end": 677
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "                   GNU GENERAL PUBLIC LICENSE",
+      "                      Version 3, 29 June 2007",
+      "",
+      "Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>",
+      "Everyone is permitted to copy and distribute verbatim copies",
+      "of this license document, but changing it is not allowed.",
+      "",
+      "                           Preamble",
+      "",
+      " The GNU General Public License is a free, copyleft license for"
+     ],
+     "total": 674
+    },
+    "kind": "docs"
+   },
+   {
+    "format": "javascript",
+    "lines": 210,
+    "tokens": 3183,
+    "first": {
+     "name": "assets/sources/cosplaytele.js",
+     "start": 25,
+     "end": 234
+    },
+    "others": [
+     {
+      "name": "assets/sources/xiuren.js",
+      "start": 28,
+      "end": 237
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "javascript",
+    "lines": 207,
+    "tokens": 3174,
+    "first": {
+     "name": "assets/sources/cosplaytele.js",
+     "start": 27,
+     "end": 233
+    },
+    "others": [
+     {
+      "name": "tools/source-templates/wordpress-gallery.js",
+      "start": 4,
+      "end": 210
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "javascript",
+    "lines": 160,
+    "tokens": 2745,
+    "first": {
+     "name": "assets/sources/soop_recording.js",
+     "start": 109,
+     "end": 268
+    },
+    "others": [
+     {
+      "name": "assets/sources/soop_shortvideo.js",
+      "start": 109,
+      "end": 268
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "javascript",
+    "lines": 76,
+    "tokens": 1280,
+    "first": {
+     "name": "assets/sources/cosplaytele.js",
+     "start": 261,
+     "end": 336
+    },
+    "others": [
+     {
+      "name": "assets/sources/nudecosplay.js",
+      "start": 261,
+      "end": 336
+     },
+     {
+      "name": "assets/sources/pixibb.js",
+      "start": 274,
+      "end": 349
+     }
+    ],
+    "copies": 3,
+    "kind": "code"
+   },
+   {
+    "format": "javascript",
+    "lines": 74,
+    "tokens": 1262,
+    "first": {
+     "name": "assets/sources/cosplaytele.js",
+     "start": 263,
+     "end": 336
+    },
+    "others": [
+     {
+      "name": "assets/sources/xiuren.js",
+      "start": 266,
+      "end": 339
+     },
+     {
+      "name": "tools/source-templates/wordpress-gallery.js",
+      "start": 211,
+      "end": 284
+     }
+    ],
+    "copies": 3,
+    "kind": "code"
+   },
+   {
+    "format": "javascript",
+    "lines": 189,
+    "tokens": 2514,
+    "first": {
+     "name": "assets/sources/ixxx.js",
+     "start": 206,
+     "end": 394
+    },
+    "others": [
+     {
+      "name": "assets/sources/tubesafari.js",
+      "start": 105,
+      "end": 293
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "javascript",
+    "lines": 69,
+    "tokens": 345,
+    "first": {
+     "name": "docs/SOURCE_API.md",
+     "start": 22,
+     "end": 90
+    },
+    "others": [
+     {
+      "name": "docs/i18n/ar/SOURCE_API.md",
+      "start": 24,
+      "end": 92
+     },
+     {
+      "name": "docs/i18n/en/SOURCE_API.md",
+      "start": 22,
+      "end": 90
+     },
+     {
+      "name": "docs/i18n/es/SOURCE_API.md",
+      "start": 22,
+      "end": 90
+     },
+     {
+      "name": "docs/i18n/ja/SOURCE_API.md",
+      "start": 22,
+      "end": 90
+     },
+     {
+      "name": "docs/i18n/ko/SOURCE_API.md",
+      "start": 22,
+      "end": 90
+     },
+     {
+      "name": "docs/i18n/ru/SOURCE_API.md",
+      "start": 22,
+      "end": 90
+     },
+     {
+      "name": "docs/i18n/zh-Hant/SOURCE_API.md",
+      "start": 22,
+      "end": 90
+     }
+    ],
+    "copies": 8,
+    "kind": "docs"
+   }
+  ],
+  "code": {
+   "sources": 727,
+   "lines": 175054,
+   "tokens": 1927854,
+   "clones": 383,
+   "duplicatedLines": 5991,
+   "duplicatedTokens": 68496,
+   "percentage": 3.42,
+   "percentageTokens": 3.55,
+   "formats": [
+    {
+     "format": "javascript",
+     "sources": 142,
+     "lines": 28738,
+     "clones": 167,
+     "duplicatedLines": 4228,
+     "percentage": 14.71
+    },
+    {
+     "format": "kotlin",
+     "sources": 114,
+     "lines": 27534,
+     "clones": 137,
+     "duplicatedLines": 1058,
+     "percentage": 3.84
+    },
+    {
+     "format": "rust",
+     "sources": 128,
+     "lines": 31523,
+     "clones": 29,
+     "duplicatedLines": 263,
+     "percentage": 0.83
+    },
+    {
+     "format": "csharp",
+     "sources": 95,
+     "lines": 21191,
+     "clones": 17,
+     "duplicatedLines": 146,
+     "percentage": 0.69
+    },
+    {
+     "format": "typescript",
+     "sources": 94,
+     "lines": 21155,
+     "clones": 15,
+     "duplicatedLines": 129,
+     "percentage": 0.61
+    },
+    {
+     "format": "tsx",
+     "sources": 74,
+     "lines": 21517,
+     "clones": 11,
+     "duplicatedLines": 113,
+     "percentage": 0.53
+    },
+    {
+     "format": "swift",
+     "sources": 70,
+     "lines": 22719,
+     "clones": 7,
+     "duplicatedLines": 54,
+     "percentage": 0.24
+    },
+    {
+     "format": "python",
+     "sources": 5,
+     "lines": 332,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "powershell",
+     "sources": 3,
+     "lines": 242,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "sql",
+     "sources": 1,
+     "lines": 60,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    }
+   ],
+   "topClones": [
+    {
+     "format": "javascript",
+     "lines": 362,
+     "tokens": 4605,
+     "first": {
+      "name": "assets/sources/feed51cg.js",
+      "start": 4,
+      "end": 365
+     },
+     "others": [
+      {
+       "name": "assets/sources/feedheiliao.js",
+       "start": 4,
+       "end": 365
+      },
+      {
+       "name": "assets/sources/feedmrds.js",
+       "start": 4,
+       "end": 365
+      },
+      {
+       "name": "tools/source-templates/feed-cms.js",
+       "start": 4,
+       "end": 365
+      }
+     ],
+     "copies": 4,
+     "excerpt": {
+      "lines": [
+       "const SITE = {\"key\":\"feed51cg\",\"name\":\"51吃瓜网\",\"names\":{\"zh-Hant\":\"51吃瓜網\",\"en\":\"51CG\",\"ja\":\"51吃瓜網\",\"ko\":\"51CG\",\"es\":\"51CG\",\"ru\":\"51CG\",\"ar\":\"51CG\"},\"home\":\"http…",
+       "const catalogCache = new Map();",
+       "const option = (key, label) => ({key, label, type: 'multi', default: [], dynamic: true, values: []});",
+       "const text = node => Park.html.text(node);",
+       "const resolver = SITE.release ? Park.createDomainResolver({",
+       "  initialOrigin: SITE.home,",
+       "  accept: origin => new RegExp(SITE.hostPattern).test(new URL(origin).hostname),",
+       "  async discover(http) {",
+       "    const response = await http.get(SITE.release, {mode: 'native', followRedirects: false, timeout: 15000});",
+       "    http.ensureOk(response);"
+      ],
+      "total": 362
+     },
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 208,
+     "tokens": 3179,
+     "first": {
+      "name": "assets/sources/cosplaytele.js",
+      "start": 27,
+      "end": 234
+     },
+     "others": [
+      {
+       "name": "assets/sources/nudecosplay.js",
+       "start": 27,
+       "end": 234
+      },
+      {
+       "name": "assets/sources/pixibb.js",
+       "start": 40,
+       "end": 247
+      }
+     ],
+     "copies": 3,
+     "excerpt": {
+      "lines": [
+       "};",
+       "  const PAGE_SIZE = 20;",
+       "  const EXCLUDES = {categories: SITE.excludeCategories, tags: SITE.excludeTags};",
+       "  const cache = new Map();",
+       "  const popularCache = new Map();",
+       "  const option = {key: 'rating', label: '站点分级', type: 'select', default: 'all', values: [",
+       "    {value: 'all', label: '全部'}, {value: 'ero', label: '非裸露分类'}, {value: 'nude', label: '裸露分类'},",
+       "  ]};",
+       "  const filters = [...(SITE.ero ? [option] : []), {key: 'category', label: '分类', type: 'select', default: '', dynamic: true, ...(SITE.ero ? {dependsOn: ['ratin…",
+       ""
+      ],
+      "total": 208
+     },
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 210,
+     "tokens": 3183,
+     "first": {
+      "name": "assets/sources/cosplaytele.js",
+      "start": 25,
+      "end": 234
+     },
+     "others": [
+      {
+       "name": "assets/sources/xiuren.js",
+       "start": 28,
+       "end": 237
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "  \"week\": \"\",",
+       "  \"titleNoise\": \"\"",
+       "};",
+       "  const PAGE_SIZE = 20;",
+       "  const EXCLUDES = {categories: SITE.excludeCategories, tags: SITE.excludeTags};",
+       "  const cache = new Map();",
+       "  const popularCache = new Map();",
+       "  const option = {key: 'rating', label: '站点分级', type: 'select', default: 'all', values: [",
+       "    {value: 'all', label: '全部'}, {value: 'ero', label: '非裸露分类'}, {value: 'nude', label: '裸露分类'},",
+       "  ]};"
+      ],
+      "total": 210
+     },
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 207,
+     "tokens": 3174,
+     "first": {
+      "name": "assets/sources/cosplaytele.js",
+      "start": 27,
+      "end": 233
+     },
+     "others": [
+      {
+       "name": "tools/source-templates/wordpress-gallery.js",
+       "start": 4,
+       "end": 210
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 160,
+     "tokens": 2745,
+     "first": {
+      "name": "assets/sources/soop_recording.js",
+      "start": 109,
+      "end": 268
+     },
+     "others": [
+      {
+       "name": "assets/sources/soop_shortvideo.js",
+       "start": 109,
+       "end": 268
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 76,
+     "tokens": 1280,
+     "first": {
+      "name": "assets/sources/cosplaytele.js",
+      "start": 261,
+      "end": 336
+     },
+     "others": [
+      {
+       "name": "assets/sources/nudecosplay.js",
+       "start": 261,
+       "end": 336
+      },
+      {
+       "name": "assets/sources/pixibb.js",
+       "start": 274,
+       "end": 349
+      }
+     ],
+     "copies": 3,
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 74,
+     "tokens": 1262,
+     "first": {
+      "name": "assets/sources/cosplaytele.js",
+      "start": 263,
+      "end": 336
+     },
+     "others": [
+      {
+       "name": "assets/sources/xiuren.js",
+       "start": 266,
+       "end": 339
+      },
+      {
+       "name": "tools/source-templates/wordpress-gallery.js",
+       "start": 211,
+       "end": 284
+      }
+     ],
+     "copies": 3,
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 189,
+     "tokens": 2514,
+     "first": {
+      "name": "assets/sources/ixxx.js",
+      "start": 206,
+      "end": 394
+     },
+     "others": [
+      {
+       "name": "assets/sources/tubesafari.js",
+       "start": 105,
+       "end": 293
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 24,
+     "tokens": 425,
+     "first": {
+      "name": "assets/sources/ixxx.js",
+      "start": 29,
+      "end": 52
+     },
+     "others": [
+      {
+       "name": "assets/sources/jable.js",
+       "start": 32,
+       "end": 55
+      },
+      {
+       "name": "assets/sources/missav.js",
+       "start": 45,
+       "end": 68
+      },
+      {
+       "name": "assets/sources/pornpics.js",
+       "start": 24,
+       "end": 47
+      },
+      {
+       "name": "assets/sources/spankbang.js",
+       "start": 29,
+       "end": 52
+      },
+      {
+       "name": "assets/sources/supjav.js",
+       "start": 34,
+       "end": 57
+      }
+     ],
+     "copies": 6,
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 158,
+     "tokens": 2082,
+     "first": {
+      "name": "assets/sources/ixxx.js",
+      "start": 238,
+      "end": 395
+     },
+     "others": [
+      {
+       "name": "assets/sources/tubesafari.js",
+       "start": 137,
+       "end": 294
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 2,
+    "minified": 0,
+    "sample": [
+     "clients/web/packages/domain-model/src/public-contract.ts",
+     "clients/windows/src/Park.Core/Generated/PublicContract.g.cs"
+    ]
+   }
+  },
+  "health": {
+   "score": 25.3,
+   "grade": "E",
+   "size": {
+    "lines": 175169,
+    "files": 731,
+    "class": "L"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 3.4,
+     "adjusted": 3.4,
+     "lines": 5991,
+     "halfLife": 8.5,
+     "formats": [
+      "rust",
+      "javascript",
+      "kotlin",
+      "swift",
+      "tsx",
+      "csharp",
+      "typescript",
+      "python",
+      "powershell",
+      "sql",
+      "docker",
+      "bash",
+      "batch"
+     ],
+     "excluded": [
+      "markup",
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 75.7
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 52.5,
+     "adjusted": 51.1,
+     "lines": 37660,
+     "halfLife": 7.5,
+     "coverage": 41,
+     "weight": 0.41,
+     "score": 0.9
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 83.7,
+     "adjusted": 83,
+     "lines": 146591,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 31.7
+    }
+   ]
+  },
+  "complexity": {
+   "total": 65440,
+   "mean": 89.5,
+   "files": [
+    {
+     "path": "clients/web/apps/api/src/catalog.ts",
+     "complexity": 1089,
+     "lines": 827,
+     "bytes": 119474
+    },
+    {
+     "path": "assets/runtime/park_runtime.js",
+     "complexity": 970,
+     "lines": 1412,
+     "bytes": 74004
+    },
+    {
+     "path": "clients/web/apps/api/src/index.ts",
+     "complexity": 936,
+     "lines": 750,
+     "bytes": 120063
+    },
+    {
+     "path": "clients/web/packages/source-host/src/index.ts",
+     "complexity": 909,
+     "lines": 2970,
+     "bytes": 113926
+    },
+    {
+     "path": "clients/web/apps/task-worker/src/index.ts",
+     "complexity": 769,
+     "lines": 1430,
+     "bytes": 101064
+    },
+    {
+     "path": "clients/apple/App/ParkApp.swift",
+     "complexity": 680,
+     "lines": 2674,
+     "bytes": 136276
+    },
+    {
+     "path": "clients/web/apps/api/src/backup.ts",
+     "complexity": 657,
+     "lines": 973,
+     "bytes": 68463
+    },
+    {
+     "path": "clients/web/apps/web/src/pages/source-page.tsx",
+     "complexity": 531,
+     "lines": 1542,
+     "bytes": 60201
+    },
+    {
+     "path": "clients/web/apps/web/src/extended-pages.tsx",
+     "complexity": 494,
+     "lines": 1442,
+     "bytes": 57252
+    },
+    {
+     "path": "clients/apple/App/SourceDirectory.swift",
+     "complexity": 481,
+     "lines": 2041,
+     "bytes": 87983
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 52.45,
+   "findings": 188,
+   "files": 325,
+   "byCategory": [
+    {
+     "category": "unused-file",
+     "count": 181
+    },
+    {
+     "category": "unused-export",
+     "count": 6
+    },
+    {
+     "category": "unused-symbol",
+     "count": 1
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-file",
+     "path": "clients/web/apps/web/src/extended-pages.tsx",
+     "name": "",
+     "line": 1,
+     "lines": 1442
+    },
+    {
+     "category": "unused-file",
+     "path": "clients/web/apps/web/src/novel-reader.tsx",
+     "name": "",
+     "line": 1,
+     "lines": 1003
+    },
+    {
+     "category": "unused-file",
+     "path": "clients/web/apps/web/src/settings-page.tsx",
+     "name": "",
+     "line": 1,
+     "lines": 1000
+    },
+    {
+     "category": "unused-file",
+     "path": "clients/web/apps/web/src/data-controls.tsx",
+     "name": "",
+     "line": 1,
+     "lines": 893
+    },
+    {
+     "category": "unused-file",
+     "path": "clients/web/apps/web/src/tavern-chat.tsx",
+     "name": "",
+     "line": 1,
+     "lines": 847
+    },
+    {
+     "category": "unused-file",
+     "path": "assets/sources/ehentai.js",
+     "name": "",
+     "line": 1,
+     "lines": 815
+    },
+    {
+     "category": "unused-file",
+     "path": "assets/sources/telegram_entry.mjs",
+     "name": "",
+     "line": 1,
+     "lines": 784
+    },
+    {
+     "category": "unused-file",
+     "path": "clients/web/apps/web/src/tavern-editor.tsx",
+     "name": "",
+     "line": 1,
+     "lines": 782
+    },
+    {
+     "category": "unused-file",
+     "path": "clients/web/apps/web/src/image-reader-layout.tsx",
+     "name": "",
+     "line": 1,
+     "lines": 669
+    },
+    {
+     "category": "unused-file",
+     "path": "assets/sources/pica.js",
+     "name": "",
+     "line": 1,
+     "lines": 662
+    }
+   ]
+  }
+ }
+}

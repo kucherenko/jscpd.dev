@@ -1,0 +1,1361 @@
+{
+ "name": "BaaRai/ARTEX",
+ "url": "https://github.com/BaaRai/ARTEX",
+ "appearances": [
+  {
+   "date": "2026-12-13",
+   "rank": 2,
+   "stars": 39458,
+   "starsToday": 1090,
+   "headSha": "ad8d12f8b18c9621a5ba92374dc6d07366f5af85",
+   "sources": 1821,
+   "lines": 461031,
+   "clones": 1616,
+   "duplicatedLines": 15137,
+   "percentage": 3.28,
+   "codePercentage": 2.12,
+   "codeSources": 752,
+   "healthScore": 53.5,
+   "healthGrade": "D"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T05:24:40.952Z",
+  "name": "BaaRai/ARTEX",
+  "url": "https://github.com/BaaRai/ARTEX",
+  "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+  "language": "Go",
+  "stars": 39458,
+  "starsToday": 1090,
+  "defaultBranch": "main",
+  "headSha": "ad8d12f8b18c9621a5ba92374dc6d07366f5af85",
+  "durationMs": 2505,
+  "total": {
+   "sources": 1821,
+   "lines": 461031,
+   "tokens": 3289201,
+   "clones": 1616,
+   "duplicatedLines": 15137,
+   "duplicatedTokens": 116720,
+   "percentage": 3.28,
+   "percentageTokens": 3.55
+  },
+  "formats": [
+   {
+    "format": "go",
+    "sources": 1212,
+    "lines": 310523,
+    "clones": 1443,
+    "duplicatedLines": 13082,
+    "percentage": 4.21
+   },
+   {
+    "format": "tsx",
+    "sources": 150,
+    "lines": 51359,
+    "clones": 102,
+    "duplicatedLines": 1098,
+    "percentage": 2.14
+   },
+   {
+    "format": "typescript",
+    "sources": 121,
+    "lines": 22706,
+    "clones": 21,
+    "duplicatedLines": 233,
+    "percentage": 1.03
+   },
+   {
+    "format": "yaml",
+    "sources": 21,
+    "lines": 2878,
+    "clones": 15,
+    "duplicatedLines": 267,
+    "percentage": 9.28
+   },
+   {
+    "format": "bash",
+    "sources": 50,
+    "lines": 4527,
+    "clones": 9,
+    "duplicatedLines": 218,
+    "percentage": 4.82
+   },
+   {
+    "format": "javascript",
+    "sources": 74,
+    "lines": 7336,
+    "clones": 7,
+    "duplicatedLines": 60,
+    "percentage": 0.82
+   },
+   {
+    "format": "python",
+    "sources": 23,
+    "lines": 5776,
+    "clones": 7,
+    "duplicatedLines": 60,
+    "percentage": 1.04
+   },
+   {
+    "format": "css",
+    "sources": 5,
+    "lines": 634,
+    "clones": 6,
+    "duplicatedLines": 52,
+    "percentage": 8.2
+   },
+   {
+    "format": "sql",
+    "sources": 28,
+    "lines": 2495,
+    "clones": 5,
+    "duplicatedLines": 57,
+    "percentage": 2.28
+   },
+   {
+    "format": "markup",
+    "sources": 3,
+    "lines": 357,
+    "clones": 1,
+    "duplicatedLines": 10,
+    "percentage": 2.8
+   }
+  ],
+  "topClones": [
+   {
+    "format": "go",
+    "lines": 8,
+    "tokens": 60,
+    "first": {
+     "name": "db/lessons_test.go",
+     "start": 96,
+     "end": 103
+    },
+    "others": [
+     {
+      "name": "db/lessons_test.go",
+      "start": 218,
+      "end": 225
+     },
+     {
+      "name": "db/lessons_test.go",
+      "start": 320,
+      "end": 327
+     },
+     {
+      "name": "db/lessons_test.go",
+      "start": 358,
+      "end": 365
+     },
+     {
+      "name": "db/lessons_test.go",
+      "start": 424,
+      "end": 431
+     },
+     {
+      "name": "db/lessons_test.go",
+      "start": 504,
+      "end": 511
+     },
+     {
+      "name": "db/lessons_test.go",
+      "start": 625,
+      "end": 632
+     },
+     {
+      "name": "db/lessons_test.go",
+      "start": 718,
+      "end": 725
+     },
+     {
+      "name": "db/lessons_test.go",
+      "start": 790,
+      "end": 797
+     }
+    ],
+    "copies": 15,
+    "excerpt": {
+     "lines": [
+      "func TestTaskLessonsUsesTaskScopeAndRanksCompanyFirst(t *testing.T) {",
+      "    d, err := Open(testDSN(t))",
+      "    if err != nil {",
+      "        SkipPGUnavailable(t, err)",
+      "    }",
+      "    t.Cleanup(func() { d.Close() })",
+      "",
+      "    stamp := time.Now().UnixNano()"
+     ],
+     "total": 8
+    },
+    "kind": "tests"
+   },
+   {
+    "format": "go",
+    "lines": 10,
+    "tokens": 76,
+    "first": {
+     "name": "agent/capture_approval_test.go",
+     "start": 19,
+     "end": 28
+    },
+    "others": [
+     {
+      "name": "agent/review_context_test.go",
+      "start": 19,
+      "end": 28
+     },
+     {
+      "name": "guard/guard_test.go",
+      "start": 187,
+      "end": 196
+     },
+     {
+      "name": "server/asset_intercept_domain_pg_test.go",
+      "start": 17,
+      "end": 26
+     },
+     {
+      "name": "server/intercept_always_allow_pg_test.go",
+      "start": 17,
+      "end": 26
+     },
+     {
+      "name": "server/intercept_batch_decide_test.go",
+      "start": 16,
+      "end": 25
+     },
+     {
+      "name": "server/intercept_decided_by_test.go",
+      "start": 34,
+      "end": 43
+     },
+     {
+      "name": "server/intercept_detail_test.go",
+      "start": 15,
+      "end": 24
+     },
+     {
+      "name": "server/intercept_filter_test.go",
+      "start": 13,
+      "end": 22
+     }
+    ],
+    "copies": 10,
+    "excerpt": {
+     "lines": [
+      "func TestCaptureApprovalLifecycle(t *testing.T) {",
+      "    dsn, _, err := db.DSN()",
+      "    if err != nil {",
+      "        db.SkipPGUnavailable(t, err)",
+      "    }",
+      "    d, err := db.Open(dsn)",
+      "    if err != nil {",
+      "        t.Fatal(err)",
+      "    }",
+      "    t.Cleanup(func() { _ = d.Close() })"
+     ],
+     "total": 10
+    },
+    "kind": "tests"
+   },
+   {
+    "format": "go",
+    "lines": 8,
+    "tokens": 58,
+    "first": {
+     "name": "db/lessons_test.go",
+     "start": 321,
+     "end": 328
+    },
+    "others": [
+     {
+      "name": "db/lessons_test.go",
+      "start": 425,
+      "end": 432
+     },
+     {
+      "name": "db/lessons_test.go",
+      "start": 505,
+      "end": 512
+     },
+     {
+      "name": "db/lessons_test.go",
+      "start": 626,
+      "end": 633
+     },
+     {
+      "name": "db/lessons_test.go",
+      "start": 719,
+      "end": 726
+     },
+     {
+      "name": "db/lessons_test.go",
+      "start": 791,
+      "end": 798
+     },
+     {
+      "name": "db/lessons_test.go",
+      "start": 838,
+      "end": 845
+     },
+     {
+      "name": "db/lessons_test.go",
+      "start": 882,
+      "end": 889
+     },
+     {
+      "name": "db/lessons_test.go",
+      "start": 1167,
+      "end": 1174
+     }
+    ],
+    "copies": 12,
+    "excerpt": {
+     "lines": [
+      "d, err := Open(testDSN(t))",
+      "if err != nil {",
+      "    SkipPGUnavailable(t, err)",
+      "}",
+      "t.Cleanup(func() { d.Close() })",
+      "",
+      "stamp := time.Now().UnixNano()",
+      "task, err := d.CreateTaskWithOptions(\"extract no company\", \"goal\", TaskCreateOptions{"
+     ],
+     "total": 8
+    },
+    "excerptSecond": {
+     "lines": [
+      "d, err := Open(testDSN(t))",
+      "if err != nil {",
+      "    SkipPGUnavailable(t, err)",
+      "}",
+      "t.Cleanup(func() { d.Close() })",
+      "",
+      "stamp := time.Now().UnixNano()",
+      "task, err := d.CreateTaskWithOptions(\"lesson usage\", \"goal\", TaskCreateOptions{"
+     ],
+     "total": 8
+    },
+    "kind": "tests"
+   },
+   {
+    "format": "go",
+    "lines": 8,
+    "tokens": 53,
+    "first": {
+     "name": "server/findings_groups_test.go",
+     "start": 149,
+     "end": 156
+    },
+    "others": [
+     {
+      "name": "server/findings_groups_test.go",
+      "start": 278,
+      "end": 284
+     },
+     {
+      "name": "server/report_asset_counts_test.go",
+      "start": 127,
+      "end": 133
+     },
+     {
+      "name": "server/skill_gaps_test.go",
+      "start": 14,
+      "end": 20
+     },
+     {
+      "name": "server/task_admission_test.go",
+      "start": 491,
+      "end": 497
+     },
+     {
+      "name": "server/task_admission_test.go",
+      "start": 643,
+      "end": 649
+     },
+     {
+      "name": "server/task_admission_test.go",
+      "start": 771,
+      "end": 777
+     },
+     {
+      "name": "server/task_admission_test.go",
+      "start": 807,
+      "end": 813
+     },
+     {
+      "name": "server/task_archives_test.go",
+      "start": 16,
+      "end": 22
+     }
+    ],
+    "copies": 13,
+    "kind": "tests"
+   },
+   {
+    "format": "go",
+    "lines": 7,
+    "tokens": 57,
+    "first": {
+     "name": "db/lessons_test.go",
+     "start": 512,
+     "end": 518
+    },
+    "others": [
+     {
+      "name": "db/lessons_test.go",
+      "start": 633,
+      "end": 639
+     },
+     {
+      "name": "db/lessons_test.go",
+      "start": 726,
+      "end": 732
+     },
+     {
+      "name": "db/lessons_test.go",
+      "start": 798,
+      "end": 804
+     },
+     {
+      "name": "db/lessons_test.go",
+      "start": 845,
+      "end": 851
+     },
+     {
+      "name": "db/lessons_test.go",
+      "start": 889,
+      "end": 895
+     },
+     {
+      "name": "db/lessons_test.go",
+      "start": 933,
+      "end": 938
+     },
+     {
+      "name": "db/lessons_test.go",
+      "start": 976,
+      "end": 981
+     },
+     {
+      "name": "db/lessons_test.go",
+      "start": 1174,
+      "end": 1179
+     }
+    ],
+    "copies": 12,
+    "kind": "tests"
+   },
+   {
+    "format": "go",
+    "lines": 18,
+    "tokens": 610,
+    "first": {
+     "name": "agent/promptcatalog.go",
+     "start": 75,
+     "end": 92
+    },
+    "others": [
+     {
+      "name": "agent/worker.go",
+      "start": 307,
+      "end": 324
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "go",
+    "lines": 6,
+    "tokens": 55,
+    "first": {
+     "name": "server/auth_session_test.go",
+     "start": 705,
+     "end": 710
+    },
+    "others": [
+     {
+      "name": "server/auth_session_test.go",
+      "start": 945,
+      "end": 950
+     },
+     {
+      "name": "server/auth_session_test.go",
+      "start": 1145,
+      "end": 1150
+     },
+     {
+      "name": "server/auth_session_test.go",
+      "start": 1213,
+      "end": 1218
+     },
+     {
+      "name": "server/auth_session_test.go",
+      "start": 1420,
+      "end": 1425
+     },
+     {
+      "name": "server/auth_session_test.go",
+      "start": 1459,
+      "end": 1464
+     },
+     {
+      "name": "server/chat_llm_resolve_test.go",
+      "start": 14,
+      "end": 19
+     },
+     {
+      "name": "server/chat_llm_resolve_test.go",
+      "start": 66,
+      "end": 71
+     },
+     {
+      "name": "server/llm_key_proxy_test.go",
+      "start": 47,
+      "end": 52
+     }
+    ],
+    "copies": 12,
+    "kind": "tests"
+   },
+   {
+    "format": "go",
+    "lines": 72,
+    "tokens": 604,
+    "first": {
+     "name": "server/antipoll_escalation_server_test.go",
+     "start": 21,
+     "end": 92
+    },
+    "others": [
+     {
+      "name": "server/antipoll_escalation_server_test.go",
+      "start": 174,
+      "end": 245
+     }
+    ],
+    "copies": 2,
+    "kind": "tests"
+   },
+   {
+    "format": "go",
+    "lines": 10,
+    "tokens": 119,
+    "first": {
+     "name": "db/lessons_test.go",
+     "start": 518,
+     "end": 527
+    },
+    "others": [
+     {
+      "name": "db/lessons_test.go",
+      "start": 732,
+      "end": 741
+     },
+     {
+      "name": "db/lessons_test.go",
+      "start": 804,
+      "end": 813
+     },
+     {
+      "name": "db/lessons_test.go",
+      "start": 851,
+      "end": 860
+     },
+     {
+      "name": "db/lessons_test.go",
+      "start": 895,
+      "end": 904
+     },
+     {
+      "name": "db/lessons_test.go",
+      "start": 938,
+      "end": 947
+     }
+    ],
+    "copies": 6,
+    "kind": "tests"
+   },
+   {
+    "format": "tsx",
+    "lines": 9,
+    "tokens": 51,
+    "first": {
+     "name": "web/src/components/asset-dsl-search.tsx",
+     "start": 18,
+     "end": 26
+    },
+    "others": [
+     {
+      "name": "web/src/components/asset-dsl-search.tsx",
+      "start": 27,
+      "end": 35
+     },
+     {
+      "name": "web/src/components/asset-dsl-search.tsx",
+      "start": 36,
+      "end": 44
+     },
+     {
+      "name": "web/src/components/asset-dsl-search.tsx",
+      "start": 45,
+      "end": 53
+     },
+     {
+      "name": "web/src/components/asset-dsl-search.tsx",
+      "start": 54,
+      "end": 62
+     },
+     {
+      "name": "web/src/components/asset-dsl-search.tsx",
+      "start": 63,
+      "end": 71
+     },
+     {
+      "name": "web/src/components/asset-dsl-search.tsx",
+      "start": 72,
+      "end": 80
+     },
+     {
+      "name": "web/src/components/asset-dsl-search.tsx",
+      "start": 81,
+      "end": 89
+     },
+     {
+      "name": "web/src/components/asset-dsl-search.tsx",
+      "start": 90,
+      "end": 98
+     }
+    ],
+    "copies": 12,
+    "kind": "code"
+   }
+  ],
+  "code": {
+   "sources": 752,
+   "lines": 231935,
+   "tokens": 1483530,
+   "clones": 467,
+   "duplicatedLines": 4914,
+   "duplicatedTokens": 33445,
+   "percentage": 2.12,
+   "percentageTokens": 2.25,
+   "formats": [
+    {
+     "format": "go",
+     "sources": 430,
+     "lines": 147527,
+     "clones": 327,
+     "duplicatedLines": 3299,
+     "percentage": 2.24
+    },
+    {
+     "format": "tsx",
+     "sources": 150,
+     "lines": 51359,
+     "clones": 102,
+     "duplicatedLines": 1098,
+     "percentage": 2.14
+    },
+    {
+     "format": "typescript",
+     "sources": 119,
+     "lines": 22556,
+     "clones": 21,
+     "duplicatedLines": 233,
+     "percentage": 1.03
+    },
+    {
+     "format": "bash",
+     "sources": 23,
+     "lines": 3454,
+     "clones": 9,
+     "duplicatedLines": 218,
+     "percentage": 6.31
+    },
+    {
+     "format": "python",
+     "sources": 18,
+     "lines": 4213,
+     "clones": 6,
+     "duplicatedLines": 51,
+     "percentage": 1.21
+    },
+    {
+     "format": "sql",
+     "sources": 5,
+     "lines": 1791,
+     "clones": 2,
+     "duplicatedLines": 15,
+     "percentage": 0.84
+    },
+    {
+     "format": "javascript",
+     "sources": 7,
+     "lines": 1035,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    }
+   ],
+   "topClones": [
+    {
+     "format": "go",
+     "lines": 18,
+     "tokens": 610,
+     "first": {
+      "name": "agent/promptcatalog.go",
+      "start": 75,
+      "end": 92
+     },
+     "others": [
+      {
+       "name": "agent/worker.go",
+       "start": 307,
+       "end": 324
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "Pragmatic, restrained, thorough. Better to drive one route all the way through and verify it than to shallowly scatter a pile of unverified \"suspects\".",
+       "",
+       "Adversarial gate before report_finding:",
+       "- A candidate stays a hypothesis until you have actively tried to disprove it. Before reporting, argue the opposite case along five axes: **reachability** (can…",
+       "- Eliminations need evidence at the same bar as confirmations: cite the specific request, response, or control that kills the candidate. \"Probably validated do…",
+       "- Do not merge distinct candidates: different entry points, different parameters, or different attacker privilege levels are separate findings even when they s…",
+       "- Zero confirmed findings is a valid outcome. Never soften these gates to manufacture output; a precise negative (\"class X tested across surfaces Y with method…",
+       "",
+       "Finding quality gates (proof standard, measured impact, testing bounds):",
+       "- **The PoC must demonstrate the attacker's goal achieved end to end** (unauthorized data actually returned, the injected command actually executing with outpu…"
+      ],
+      "total": 18
+     },
+     "kind": "code"
+    },
+    {
+     "format": "tsx",
+     "lines": 9,
+     "tokens": 51,
+     "first": {
+      "name": "web/src/components/asset-dsl-search.tsx",
+      "start": 18,
+      "end": 26
+     },
+     "others": [
+      {
+       "name": "web/src/components/asset-dsl-search.tsx",
+       "start": 27,
+       "end": 35
+      },
+      {
+       "name": "web/src/components/asset-dsl-search.tsx",
+       "start": 36,
+       "end": 44
+      },
+      {
+       "name": "web/src/components/asset-dsl-search.tsx",
+       "start": 45,
+       "end": 53
+      },
+      {
+       "name": "web/src/components/asset-dsl-search.tsx",
+       "start": 54,
+       "end": 62
+      },
+      {
+       "name": "web/src/components/asset-dsl-search.tsx",
+       "start": 63,
+       "end": 71
+      },
+      {
+       "name": "web/src/components/asset-dsl-search.tsx",
+       "start": 72,
+       "end": 80
+      },
+      {
+       "name": "web/src/components/asset-dsl-search.tsx",
+       "start": 81,
+       "end": 89
+      },
+      {
+       "name": "web/src/components/asset-dsl-search.tsx",
+       "start": 90,
+       "end": 98
+      }
+     ],
+     "copies": 12,
+     "excerpt": {
+      "lines": [
+       "  desc: t(\"Domain (root domain/subdomain/service domain)\"),",
+       "  ops: [",
+       "    { op: \"=\", desc: t(\"fuzzy match\") },",
+       "    { op: \"==\", desc: t(\"exact match\") },",
+       "    { op: \"!=\", desc: t(\"exclude\") },",
+       "  ],",
+       "},",
+       "{",
+       "  name: \"ip\","
+      ],
+      "total": 9
+     },
+     "excerptSecond": {
+      "lines": [
+       "  desc: t(\"IPv4/IPv6 address\"),",
+       "  ops: [",
+       "    { op: \"=\", desc: t(\"fuzzy match\") },",
+       "    { op: \"==\", desc: t(\"exact match\") },",
+       "    { op: \"!=\", desc: t(\"exclude\") },",
+       "  ],",
+       "},",
+       "{",
+       "  name: \"url\","
+      ],
+      "total": 9
+     },
+     "kind": "code"
+    },
+    {
+     "format": "go",
+     "lines": 8,
+     "tokens": 51,
+     "first": {
+      "name": "server/asset_intercept.go",
+      "start": 55,
+      "end": 62
+     },
+     "others": [
+      {
+       "name": "server/intercept.go",
+       "start": 263,
+       "end": 270
+      },
+      {
+       "name": "server/intercept.go",
+       "start": 506,
+       "end": 513
+      },
+      {
+       "name": "server/notify_api.go",
+       "start": 266,
+       "end": 273
+      },
+      {
+       "name": "server/notify_api.go",
+       "start": 395,
+       "end": 402
+      },
+      {
+       "name": "server/notify_api.go",
+       "start": 421,
+       "end": 428
+      },
+      {
+       "name": "server/notify_api.go",
+       "start": 518,
+       "end": 525
+      },
+      {
+       "name": "server/proxy_pool.go",
+       "start": 123,
+       "end": 130
+      },
+      {
+       "name": "server/proxy_pool.go",
+       "start": 192,
+       "end": 199
+      }
+     ],
+     "copies": 11,
+     "excerpt": {
+      "lines": [
+       "func (s *Server) assetInterceptUpdateRule(w http.ResponseWriter, r *http.Request) {",
+       "    pg := s.pg(w)",
+       "    if pg == nil {",
+       "        return",
+       "    }",
+       "    id, ok := pathInt(r, \"id\")",
+       "    if !ok {",
+       "        writeErr(w, 400, \"bad rule id\")"
+      ],
+      "total": 8
+     },
+     "excerptSecond": {
+      "lines": [
+       "func (s *Server) interceptGetOne(w http.ResponseWriter, r *http.Request) {",
+       "    pg := s.pg(w)",
+       "    if pg == nil {",
+       "        return",
+       "    }",
+       "    id, ok := pathInt(r, \"id\")",
+       "    if !ok {",
+       "        writeErr(w, 400, \"bad pending id\")"
+      ],
+      "total": 8
+     },
+     "kind": "code"
+    },
+    {
+     "format": "go",
+     "lines": 8,
+     "tokens": 64,
+     "first": {
+      "name": "server/constraints_api.go",
+      "start": 49,
+      "end": 56
+     },
+     "others": [
+      {
+       "name": "server/constraints_api.go",
+       "start": 88,
+       "end": 95
+      },
+      {
+       "name": "server/constraints_api.go",
+       "start": 131,
+       "end": 138
+      },
+      {
+       "name": "server/goals_api.go",
+       "start": 62,
+       "end": 69
+      },
+      {
+       "name": "server/goals_api.go",
+       "start": 114,
+       "end": 121
+      },
+      {
+       "name": "server/goals_api.go",
+       "start": 239,
+       "end": 246
+      },
+      {
+       "name": "server/server.go",
+       "start": 1457,
+       "end": 1464
+      },
+      {
+       "name": "server/server.go",
+       "start": 1553,
+       "end": 1560
+      }
+     ],
+     "copies": 8,
+     "kind": "code"
+    },
+    {
+     "format": "bash",
+     "lines": 96,
+     "tokens": 373,
+     "first": {
+      "name": "install.sh",
+      "start": 195,
+      "end": 290
+     },
+     "others": [
+      {
+       "name": "update.sh",
+       "start": 92,
+       "end": 187
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "tsx",
+     "lines": 12,
+     "tokens": 69,
+     "first": {
+      "name": "web/src/app/(main)/function/assets/page.tsx",
+      "start": 401,
+      "end": 412
+     },
+     "others": [
+      {
+       "name": "web/src/app/(main)/function/assets/page.tsx",
+       "start": 445,
+       "end": 456
+      },
+      {
+       "name": "web/src/app/(main)/function/assets/page.tsx",
+       "start": 495,
+       "end": 506
+      },
+      {
+       "name": "web/src/app/(main)/function/assets/page.tsx",
+       "start": 540,
+       "end": 551
+      },
+      {
+       "name": "web/src/app/(main)/function/assets/page.tsx",
+       "start": 583,
+       "end": 594
+      },
+      {
+       "name": "web/src/app/(main)/function/assets/page.tsx",
+       "start": 685,
+       "end": 696
+      }
+     ],
+     "copies": 6,
+     "kind": "code"
+    },
+    {
+     "format": "bash",
+     "lines": 15,
+     "tokens": 110,
+     "first": {
+      "name": "hardening/apply-intercept-rules.sh",
+      "start": 12,
+      "end": 26
+     },
+     "others": [
+      {
+       "name": "install.sh",
+       "start": 79,
+       "end": 93
+      },
+      {
+       "name": "reset-password.sh",
+       "start": 240,
+       "end": 254
+      },
+      {
+       "name": "update.sh",
+       "start": 200,
+       "end": 214
+      }
+     ],
+     "copies": 4,
+     "kind": "code"
+    },
+    {
+     "format": "tsx",
+     "lines": 9,
+     "tokens": 96,
+     "first": {
+      "name": "web/src/app/(main)/function/assets/page.tsx",
+      "start": 412,
+      "end": 420
+     },
+     "others": [
+      {
+       "name": "web/src/app/(main)/function/assets/page.tsx",
+       "start": 456,
+       "end": 464
+      },
+      {
+       "name": "web/src/app/(main)/function/assets/page.tsx",
+       "start": 551,
+       "end": 559
+      },
+      {
+       "name": "web/src/app/(main)/function/assets/page.tsx",
+       "start": 696,
+       "end": 704
+      }
+     ],
+     "copies": 4,
+     "kind": "code"
+    },
+    {
+     "format": "go",
+     "lines": 11,
+     "tokens": 57,
+     "first": {
+      "name": "server/asset_intercept.go",
+      "start": 55,
+      "end": 65
+     },
+     "others": [
+      {
+       "name": "server/asset_intercept.go",
+       "start": 99,
+       "end": 109
+      },
+      {
+       "name": "server/intercept.go",
+       "start": 162,
+       "end": 172
+      },
+      {
+       "name": "server/intercept.go",
+       "start": 208,
+       "end": 218
+      },
+      {
+       "name": "server/traffic_rewrite.go",
+       "start": 241,
+       "end": 251
+      },
+      {
+       "name": "server/traffic_rewrite.go",
+       "start": 298,
+       "end": 308
+      }
+     ],
+     "copies": 6,
+     "kind": "code"
+    },
+    {
+     "format": "go",
+     "lines": 12,
+     "tokens": 88,
+     "first": {
+      "name": "server/coverage_frontier.go",
+      "start": 38,
+      "end": 49
+     },
+     "others": [
+      {
+       "name": "server/server.go",
+       "start": 2367,
+       "end": 2378
+      },
+      {
+       "name": "server/server.go",
+       "start": 2423,
+       "end": 2434
+      },
+      {
+       "name": "server/server.go",
+       "start": 2472,
+       "end": 2483
+      }
+     ],
+     "copies": 4,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 0,
+    "minified": 0,
+    "sample": []
+   }
+  },
+  "health": {
+   "score": 53.5,
+   "grade": "D",
+   "size": {
+    "lines": 403905,
+    "files": 1630,
+    "class": "L"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 3.7,
+     "adjusted": 3.7,
+     "lines": 14808,
+     "halfLife": 8.5,
+     "formats": [
+      "go",
+      "tsx",
+      "typescript",
+      "javascript",
+      "python",
+      "bash",
+      "sql",
+      "docker",
+      "batch"
+     ],
+     "excluded": [
+      "markup",
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 74.2
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 4.4,
+     "adjusted": 4.3,
+     "lines": 3800,
+     "halfLife": 7.5,
+     "coverage": 21.6,
+     "weight": 0.216,
+     "score": 67
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 72.3,
+     "adjusted": 72,
+     "lines": 292008,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 36.8
+    }
+   ]
+  },
+  "complexity": {
+   "total": 94830,
+   "mean": 58.2,
+   "files": [
+    {
+     "path": "web/src/lib/mock/handler.ts",
+     "complexity": 1433,
+     "lines": 2673,
+     "bytes": 115355
+    },
+    {
+     "path": "server/server.go",
+     "complexity": 962,
+     "lines": 5104,
+     "bytes": 206460
+    },
+    {
+     "path": "db/exploration.go",
+     "complexity": 774,
+     "lines": 2610,
+     "bytes": 101832
+    },
+    {
+     "path": "server/server_mgmt.go",
+     "complexity": 758,
+     "lines": 3215,
+     "bytes": 103780
+    },
+    {
+     "path": "web/src/app/(main)/function/tasks/page.tsx",
+     "complexity": 740,
+     "lines": 3736,
+     "bytes": 153029
+    },
+    {
+     "path": "traffic/traffic.go",
+     "complexity": 722,
+     "lines": 3089,
+     "bytes": 116488
+    },
+    {
+     "path": "agent/tools.go",
+     "complexity": 698,
+     "lines": 3076,
+     "bytes": 145976
+    },
+    {
+     "path": "web/src/lib/api.ts",
+     "complexity": 626,
+     "lines": 1700,
+     "bytes": 85594
+    },
+    {
+     "path": "db/target_pins_test.go",
+     "complexity": 585,
+     "lines": 1237,
+     "bytes": 53888
+    },
+    {
+     "path": "intercept/argv_compound.go",
+     "complexity": 574,
+     "lines": 2084,
+     "bytes": 58330
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 4.36,
+   "findings": 82,
+   "files": 373,
+   "byCategory": [
+    {
+     "category": "unused-file",
+     "count": 24
+    },
+    {
+     "category": "unused-export",
+     "count": 54
+    },
+    {
+     "category": "unused-symbol",
+     "count": 2
+    },
+    {
+     "category": "unused-import",
+     "count": 2
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-file",
+     "path": "skills/api-recon/scripts/preload.js",
+     "name": "",
+     "line": 1,
+     "lines": 348
+    },
+    {
+     "category": "unused-file",
+     "path": "web/src/components/ui/menubar.tsx",
+     "name": "",
+     "line": 1,
+     "lines": 280
+    },
+    {
+     "category": "unused-file",
+     "path": "web/scripts/drawers-browser.py",
+     "name": "",
+     "line": 1,
+     "lines": 268
+    },
+    {
+     "category": "unused-file",
+     "path": "web/src/components/ui/context-menu.tsx",
+     "name": "",
+     "line": 1,
+     "lines": 263
+    },
+    {
+     "category": "unused-file",
+     "path": "extension/background.js",
+     "name": "",
+     "line": 1,
+     "lines": 253
+    },
+    {
+     "category": "unused-file",
+     "path": "web/src/components/ui/attachment.tsx",
+     "name": "",
+     "line": 1,
+     "lines": 204
+    },
+    {
+     "category": "unused-file",
+     "path": "web/src/components/ui/navigation-menu.tsx",
+     "name": "",
+     "line": 1,
+     "lines": 164
+    },
+    {
+     "category": "unused-file",
+     "path": "web/scripts/dreamer-settings-browser.py",
+     "name": "",
+     "line": 1,
+     "lines": 145
+    },
+    {
+     "category": "unused-file",
+     "path": "web/src/components/ui/bubble.tsx",
+     "name": "",
+     "line": 1,
+     "lines": 125
+    },
+    {
+     "category": "unused-file",
+     "path": "web/src/components/ui/breadcrumb.tsx",
+     "name": "",
+     "line": 1,
+     "lines": 123
+    }
+   ]
+  }
+ }
+}
