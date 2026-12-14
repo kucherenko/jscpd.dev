@@ -1,0 +1,789 @@
+{
+ "name": "antoniaci/blackbird",
+ "url": "https://github.com/antoniaci/blackbird",
+ "appearances": [
+  {
+   "date": "2026-12-14",
+   "rank": 6,
+   "stars": 10999,
+   "starsToday": 67,
+   "headSha": "471ef970b4cd45378de1270c1b2b06687aa158b7",
+   "sources": 51,
+   "lines": 4965,
+   "clones": 10,
+   "duplicatedLines": 135,
+   "percentage": 2.72,
+   "codePercentage": 4.49,
+   "codeSources": 22,
+   "healthScore": 21.7,
+   "healthGrade": "E"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T05:28:18.315Z",
+  "name": "antoniaci/blackbird",
+  "url": "https://github.com/antoniaci/blackbird",
+  "description": "An OSINT tool to search for accounts by username and email in social networks.",
+  "language": "Python",
+  "stars": 10999,
+  "starsToday": 67,
+  "defaultBranch": "main",
+  "headSha": "471ef970b4cd45378de1270c1b2b06687aa158b7",
+  "durationMs": 938,
+  "total": {
+   "sources": 51,
+   "lines": 4965,
+   "tokens": 47987,
+   "clones": 10,
+   "duplicatedLines": 135,
+   "duplicatedTokens": 601,
+   "percentage": 2.72,
+   "percentageTokens": 1.25
+  },
+  "formats": [
+   {
+    "format": "python",
+    "sources": 24,
+    "lines": 2253,
+    "clones": 8,
+    "duplicatedLines": 96,
+    "percentage": 4.26
+   },
+   {
+    "format": "json",
+    "sources": 4,
+    "lines": 863,
+    "clones": 1,
+    "duplicatedLines": 25,
+    "percentage": 2.9
+   },
+   {
+    "format": "yaml",
+    "sources": 2,
+    "lines": 63,
+    "clones": 1,
+    "duplicatedLines": 14,
+    "percentage": 22.22
+   },
+   {
+    "format": "txt",
+    "sources": 3,
+    "lines": 1105,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "markdown",
+    "sources": 11,
+    "lines": 586,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "text",
+    "sources": 2,
+    "lines": 41,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "bash",
+    "sources": 4,
+    "lines": 32,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "markup",
+    "sources": 1,
+    "lines": 22,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   }
+  ],
+  "topClones": [
+   {
+    "format": "python",
+    "lines": 17,
+    "tokens": 72,
+    "first": {
+     "name": "src/modules/core/email.py",
+     "start": 77,
+     "end": 93
+    },
+    "others": [
+     {
+      "name": "src/modules/core/username.py",
+      "start": 103,
+      "end": 119
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "            )",
+      "",
+      "            result = dumpContent(path, site, response, config)",
+      "            if result == True and config.verbose:",
+      "                config.console.print(",
+      "                    f\"      💾  Saved HTML data from found account\"",
+      "                )",
+      "else:",
+      "    returnData[\"status\"] = \"NOT-FOUND\"",
+      "    if config.verbose:"
+     ],
+     "total": 17
+    },
+    "kind": "code"
+   },
+   {
+    "format": "yaml",
+    "lines": 14,
+    "tokens": 69,
+    "first": {
+     "name": ".github/workflows/python-test.yaml",
+     "start": 10,
+     "end": 23
+    },
+    "others": [
+     {
+      "name": ".github/workflows/python-test.yaml",
+      "start": 27,
+      "end": 40
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "test-verify-email-username:",
+      "  runs-on: ubuntu-latest",
+      "",
+      "  steps:",
+      "  - uses: actions/checkout@v2",
+      "  - name: Set up Python 3.11",
+      "    uses: actions/setup-python@v2",
+      "    with:",
+      "      python-version: '3.11'",
+      "  - name: Install dependencies"
+     ],
+     "total": 14
+    },
+    "kind": "data"
+   },
+   {
+    "format": "python",
+    "lines": 16,
+    "tokens": 64,
+    "first": {
+     "name": "src/modules/export/pdf.py",
+     "start": 257,
+     "end": 272
+    },
+    "others": [
+     {
+      "name": "src/modules/export/pdf.py",
+      "start": 286,
+      "end": 301
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "    config.FONT_NAME_REGULAR,",
+      "    7,",
+      ")",
+      "canva.setFillColor(\"#EDEBED\")",
+      "canva.roundRect(",
+      "    90,",
+      "    y_position - 4,",
+      "    metadataWidth + 5,",
+      "    13,",
+      "    6,"
+     ],
+     "total": 16
+    },
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 10,
+    "tokens": 62,
+    "first": {
+     "name": "src/modules/core/email.py",
+     "start": 51,
+     "end": 60
+    },
+    "others": [
+     {
+      "name": "src/modules/core/username.py",
+      "start": 49,
+      "end": 59
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "json",
+    "lines": 25,
+    "tokens": 61,
+    "first": {
+     "name": "data/email-data.json",
+     "start": 42,
+     "end": 66
+    },
+    "others": [
+     {
+      "name": "data/wmn-metadata.json",
+      "start": 13,
+      "end": 37
+     }
+    ],
+    "copies": 2,
+    "kind": "data"
+   },
+   {
+    "format": "python",
+    "lines": 18,
+    "tokens": 57,
+    "first": {
+     "name": "src/modules/core/email.py",
+     "start": 23,
+     "end": 40
+    },
+    "others": [
+     {
+      "name": "src/modules/core/username.py",
+      "start": 27,
+      "end": 44
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 9,
+    "tokens": 55,
+    "first": {
+     "name": "src/modules/core/email.py",
+     "start": 140,
+     "end": 148
+    },
+    "others": [
+     {
+      "name": "src/modules/core/username.py",
+      "start": 158,
+      "end": 166
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 10,
+    "tokens": 55,
+    "first": {
+     "name": "src/modules/export/csv.py",
+     "start": 2,
+     "end": 11
+    },
+    "others": [
+     {
+      "name": "src/modules/export/pdf.py",
+      "start": 7,
+      "end": 18
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 9,
+    "tokens": 55,
+    "first": {
+     "name": "src/modules/sites/instagram.py",
+     "start": 1,
+     "end": 9
+    },
+    "others": [
+     {
+      "name": "src/modules/utils/precheck.py",
+      "start": 1,
+      "end": 9
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 7,
+    "tokens": 51,
+    "first": {
+     "name": "src/modules/export/csv.py",
+     "start": 5,
+     "end": 11
+    },
+    "others": [
+     {
+      "name": "src/modules/export/json.py",
+      "start": 5,
+      "end": 10
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   }
+  ],
+  "code": {
+   "sources": 22,
+   "lines": 2137,
+   "tokens": 11145,
+   "clones": 8,
+   "duplicatedLines": 96,
+   "duplicatedTokens": 471,
+   "percentage": 4.49,
+   "percentageTokens": 4.23,
+   "formats": [
+    {
+     "format": "python",
+     "sources": 22,
+     "lines": 2137,
+     "clones": 8,
+     "duplicatedLines": 96,
+     "percentage": 4.49
+    }
+   ],
+   "topClones": [
+    {
+     "format": "python",
+     "lines": 17,
+     "tokens": 72,
+     "first": {
+      "name": "src/modules/core/email.py",
+      "start": 77,
+      "end": 93
+     },
+     "others": [
+      {
+       "name": "src/modules/core/username.py",
+       "start": 103,
+       "end": 119
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "            )",
+       "",
+       "            result = dumpContent(path, site, response, config)",
+       "            if result == True and config.verbose:",
+       "                config.console.print(",
+       "                    f\"      💾  Saved HTML data from found account\"",
+       "                )",
+       "else:",
+       "    returnData[\"status\"] = \"NOT-FOUND\"",
+       "    if config.verbose:"
+      ],
+      "total": 17
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 16,
+     "tokens": 64,
+     "first": {
+      "name": "src/modules/export/pdf.py",
+      "start": 257,
+      "end": 272
+     },
+     "others": [
+      {
+       "name": "src/modules/export/pdf.py",
+       "start": 286,
+       "end": 301
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "    config.FONT_NAME_REGULAR,",
+       "    7,",
+       ")",
+       "canva.setFillColor(\"#EDEBED\")",
+       "canva.roundRect(",
+       "    90,",
+       "    y_position - 4,",
+       "    metadataWidth + 5,",
+       "    13,",
+       "    6,"
+      ],
+      "total": 16
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 10,
+     "tokens": 62,
+     "first": {
+      "name": "src/modules/core/email.py",
+      "start": 51,
+      "end": 60
+     },
+     "others": [
+      {
+       "name": "src/modules/core/username.py",
+       "start": 49,
+       "end": 59
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "response = await do_async_request(method, url, session, config, data, headers)",
+       "if response == None:",
+       "    returnData[\"status\"] = \"ERROR\"",
+       "    return returnData",
+       "try:",
+       "    if response:",
+       "        if (site[\"e_string\"] in response[\"content\"]) and (",
+       "            site[\"e_code\"] == response[\"status_code\"]",
+       "        ):",
+       "            if (site[\"m_string\"] not in response[\"content\"]) and ("
+      ],
+      "total": 10
+     },
+     "excerptSecond": {
+      "lines": [
+       "    method, url, session, config, data=data, customHeaders=headers",
+       ")",
+       "if response == None:",
+       "    returnData[\"status\"] = \"ERROR\"",
+       "    return returnData",
+       "try:",
+       "    if response:",
+       "        if (site[\"e_string\"] in response[\"content\"]) and (",
+       "            site[\"e_code\"] == response[\"status_code\"]",
+       "        ):"
+      ],
+      "total": 11
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 18,
+     "tokens": 57,
+     "first": {
+      "name": "src/modules/core/email.py",
+      "start": 23,
+      "end": 40
+     },
+     "others": [
+      {
+       "name": "src/modules/core/username.py",
+       "start": 27,
+       "end": 44
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 9,
+     "tokens": 55,
+     "first": {
+      "name": "src/modules/core/email.py",
+      "start": 140,
+      "end": 148
+     },
+     "others": [
+      {
+       "name": "src/modules/core/username.py",
+       "start": 158,
+       "end": 166
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 10,
+     "tokens": 55,
+     "first": {
+      "name": "src/modules/export/csv.py",
+      "start": 2,
+      "end": 11
+     },
+     "others": [
+      {
+       "name": "src/modules/export/pdf.py",
+       "start": 7,
+       "end": 18
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 9,
+     "tokens": 55,
+     "first": {
+      "name": "src/modules/sites/instagram.py",
+      "start": 1,
+      "end": 9
+     },
+     "others": [
+      {
+       "name": "src/modules/utils/precheck.py",
+       "start": 1,
+       "end": 9
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 7,
+     "tokens": 51,
+     "first": {
+      "name": "src/modules/export/csv.py",
+      "start": 5,
+      "end": 11
+     },
+     "others": [
+      {
+       "name": "src/modules/export/json.py",
+       "start": 5,
+       "end": 10
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 0,
+    "minified": 0,
+    "sample": []
+   }
+  },
+  "health": {
+   "score": 21.7,
+   "grade": "E",
+   "size": {
+    "lines": 2253,
+    "files": 24,
+    "class": "S"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 4.3,
+     "adjusted": 3.9,
+     "lines": 96,
+     "halfLife": 8.5,
+     "formats": [
+      "python"
+     ],
+     "excluded": [
+      "markup",
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 72.7
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 79.7,
+     "adjusted": 43.7,
+     "lines": 1802,
+     "halfLife": 7.5,
+     "weight": 1,
+     "score": 1.8
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 15.4,
+     "adjusted": 18,
+     "lines": 347,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 77.9
+    }
+   ]
+  },
+  "complexity": {
+   "total": 345,
+   "mean": 14.4,
+   "files": [
+    {
+     "path": "blackbird.py",
+     "complexity": 62,
+     "lines": 347,
+     "bytes": 13514
+    },
+    {
+     "path": "src/modules/core/username.py",
+     "complexity": 33,
+     "lines": 201,
+     "bytes": 7588
+    },
+    {
+     "path": "src/modules/utils/parse.py",
+     "complexity": 31,
+     "lines": 111,
+     "bytes": 3802
+    },
+    {
+     "path": "src/modules/export/pdf.py",
+     "complexity": 29,
+     "lines": 352,
+     "bytes": 14326
+    },
+    {
+     "path": "src/modules/utils/filter.py",
+     "complexity": 29,
+     "lines": 109,
+     "bytes": 3022
+    },
+    {
+     "path": "src/modules/core/email.py",
+     "complexity": 26,
+     "lines": 179,
+     "bytes": 6414
+    },
+    {
+     "path": "src/modules/ai/client.py",
+     "complexity": 22,
+     "lines": 99,
+     "bytes": 3008
+    },
+    {
+     "path": "src/modules/export/file_operations.py",
+     "complexity": 19,
+     "lines": 72,
+     "bytes": 2180
+    },
+    {
+     "path": "src/modules/ai/key_manager.py",
+     "complexity": 15,
+     "lines": 71,
+     "bytes": 2343
+    },
+    {
+     "path": "src/modules/utils/http_client.py",
+     "complexity": 15,
+     "lines": 94,
+     "bytes": 3063
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 79.66,
+   "findings": 25,
+   "files": 28,
+   "byCategory": [
+    {
+     "category": "unused-file",
+     "count": 22
+    },
+    {
+     "category": "unused-import",
+     "count": 3
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-file",
+     "path": "src/modules/export/pdf.py",
+     "name": "",
+     "line": 1,
+     "lines": 352
+    },
+    {
+     "category": "unused-file",
+     "path": "src/modules/core/username.py",
+     "name": "",
+     "line": 1,
+     "lines": 201
+    },
+    {
+     "category": "unused-file",
+     "path": "src/modules/sites/instagram.py",
+     "name": "",
+     "line": 1,
+     "lines": 192
+    },
+    {
+     "category": "unused-file",
+     "path": "src/modules/core/email.py",
+     "name": "",
+     "line": 1,
+     "lines": 179
+    },
+    {
+     "category": "unused-file",
+     "path": "src/modules/utils/parse.py",
+     "name": "",
+     "line": 1,
+     "lines": 111
+    },
+    {
+     "category": "unused-file",
+     "path": "src/modules/utils/filter.py",
+     "name": "",
+     "line": 1,
+     "lines": 109
+    },
+    {
+     "category": "unused-file",
+     "path": "src/modules/ai/client.py",
+     "name": "",
+     "line": 1,
+     "lines": 99
+    },
+    {
+     "category": "unused-file",
+     "path": "src/modules/utils/http_client.py",
+     "name": "",
+     "line": 1,
+     "lines": 94
+    },
+    {
+     "category": "unused-file",
+     "path": "src/modules/export/file_operations.py",
+     "name": "",
+     "line": 1,
+     "lines": 72
+    },
+    {
+     "category": "unused-file",
+     "path": "src/modules/ai/key_manager.py",
+     "name": "",
+     "line": 1,
+     "lines": 71
+    }
+   ]
+  }
+ }
+}

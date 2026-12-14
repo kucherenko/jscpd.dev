@@ -1,0 +1,909 @@
+{
+ "name": "KeygraphHQ/shannon",
+ "url": "https://github.com/KeygraphHQ/shannon",
+ "appearances": [
+  {
+   "date": "2026-12-14",
+   "rank": 3,
+   "stars": 53566,
+   "starsToday": 83,
+   "headSha": "ccd96a286f635c6d1d7ccab1e353f7146ed81fc0",
+   "sources": 359,
+   "lines": 72085,
+   "clones": 184,
+   "duplicatedLines": 3935,
+   "percentage": 5.46,
+   "codePercentage": 1.51,
+   "codeSources": 206,
+   "healthScore": 63.3,
+   "healthGrade": "C"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T05:28:18.315Z",
+  "name": "KeygraphHQ/shannon",
+  "url": "https://github.com/KeygraphHQ/shannon",
+  "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+  "language": "TypeScript",
+  "stars": 53566,
+  "starsToday": 83,
+  "defaultBranch": "main",
+  "headSha": "ccd96a286f635c6d1d7ccab1e353f7146ed81fc0",
+  "durationMs": 1010,
+  "total": {
+   "sources": 359,
+   "lines": 72085,
+   "tokens": 486611,
+   "clones": 184,
+   "duplicatedLines": 3935,
+   "duplicatedTokens": 36308,
+   "percentage": 5.46,
+   "percentageTokens": 7.46
+  },
+  "formats": [
+   {
+    "format": "txt",
+    "sources": 59,
+    "lines": 8640,
+    "clones": 96,
+    "duplicatedLines": 2793,
+    "percentage": 32.33
+   },
+   {
+    "format": "typescript",
+    "sources": 207,
+    "lines": 53496,
+    "clones": 68,
+    "duplicatedLines": 841,
+    "percentage": 1.57
+   },
+   {
+    "format": "yaml",
+    "sources": 14,
+    "lines": 1179,
+    "clones": 9,
+    "duplicatedLines": 218,
+    "percentage": 18.49
+   },
+   {
+    "format": "bash",
+    "sources": 14,
+    "lines": 448,
+    "clones": 6,
+    "duplicatedLines": 26,
+    "percentage": 5.8
+   },
+   {
+    "format": "markdown",
+    "sources": 29,
+    "lines": 5861,
+    "clones": 3,
+    "duplicatedLines": 29,
+    "percentage": 0.49
+   },
+   {
+    "format": "handlebars",
+    "sources": 13,
+    "lines": 1445,
+    "clones": 1,
+    "duplicatedLines": 7,
+    "percentage": 0.48
+   },
+   {
+    "format": "json",
+    "sources": 14,
+    "lines": 785,
+    "clones": 1,
+    "duplicatedLines": 21,
+    "percentage": 2.68
+   },
+   {
+    "format": "docker",
+    "sources": 1,
+    "lines": 155,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "text",
+    "sources": 5,
+    "lines": 41,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "python",
+    "sources": 1,
+    "lines": 15,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   }
+  ],
+  "topClones": [
+   {
+    "format": "txt",
+    "lines": 1010,
+    "tokens": 8727,
+    "first": {
+     "name": "llms-full.txt",
+     "start": 407,
+     "end": 1416
+    },
+    "others": [
+     {
+      "name": "plugins/shannon/skills/shannon/references/llms-full.txt",
+      "start": 407,
+      "end": 1416
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "### Does Shannon actually exploit vulnerabilities, or just scan?",
+      "",
+      "Shannon executes real exploits. It reports a finding only when it has produced a working proof-of-concept, and discards hypotheses it cannot prove. It is a pen…",
+      "",
+      "**Built by [Keygraph](https://keygraph.io/?utm_source=github&utm_medium=referral&utm_campaign=shannon_oss_2026q4&utm_content=readme_footer)**",
+      "",
+      "---",
+      "",
+      "# File: docs/development.md",
+      ""
+     ],
+     "total": 1010
+    },
+    "kind": "docs"
+   },
+   {
+    "format": "txt",
+    "lines": 223,
+    "tokens": 4213,
+    "first": {
+     "name": "llms-full.txt",
+     "start": 1544,
+     "end": 1766
+    },
+    "others": [
+     {
+      "name": "plugins/shannon/skills/shannon/references/llms-full.txt",
+      "start": 1544,
+      "end": 1766
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "For how to run the probe, its flags, verdict meanings, and the vulnerability background, see [exp-php2shell.md](exp-php2shell.md).",
+      "",
+      "## Fixed Versions",
+      "",
+      "The php2shell vulnerability was patched in PHP **8.2.35**, **8.3.36**, **8.4.27**, and **8.5.12**. Any version below its branch's fix is affected. PHP 8.1 and …",
+      "",
+      "## Test Images",
+      "",
+      "All PHP targets used the official PHP Docker Hub images ([docker.io/library/php](https://hub.docker.com/_/php)), pulled by exact version-variant tag. The non-P…",
+      ""
+     ],
+     "total": 223
+    },
+    "kind": "docs"
+   },
+   {
+    "format": "txt",
+    "lines": 123,
+    "tokens": 1395,
+    "first": {
+     "name": "llms-full.txt",
+     "start": 1,
+     "end": 123
+    },
+    "others": [
+     {
+      "name": "plugins/shannon/skills/shannon/references/llms-full.txt",
+      "start": 1,
+      "end": 123
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "# Shannon Full LLM Context",
+      "",
+      "> Combined README and documentation for AI agents and LLMs, generated verbatim from the local files referenced in llms.txt. For the concise index, see [llms.tx…",
+      "",
+      "---",
+      "",
+      "# File: README.md",
+      "",
+      "> [!NOTE]",
+      "> **[Git worktrees, run limits and OpenAI cyber access checks](https://github.com/KeygraphHQ/shannon/discussions/541):** scan a worktree directly, tune scans f…"
+     ],
+     "total": 123
+    },
+    "kind": "docs"
+   },
+   {
+    "format": "txt",
+    "lines": 95,
+    "tokens": 1215,
+    "first": {
+     "name": "llms-full.txt",
+     "start": 171,
+     "end": 265
+    },
+    "others": [
+     {
+      "name": "plugins/shannon/skills/shannon/references/llms-full.txt",
+      "start": 171,
+      "end": 265
+     }
+    ],
+    "copies": 2,
+    "kind": "docs"
+   },
+   {
+    "format": "txt",
+    "lines": 64,
+    "tokens": 1166,
+    "first": {
+     "name": "llms-full.txt",
+     "start": 1481,
+     "end": 1544
+    },
+    "others": [
+     {
+      "name": "plugins/shannon/skills/shannon/references/llms-full.txt",
+      "start": 1481,
+      "end": 1544
+     }
+    ],
+    "copies": 2,
+    "kind": "docs"
+   },
+   {
+    "format": "txt",
+    "lines": 66,
+    "tokens": 998,
+    "first": {
+     "name": "llms-full.txt",
+     "start": 1416,
+     "end": 1481
+    },
+    "others": [
+     {
+      "name": "plugins/shannon/skills/shannon/references/llms-full.txt",
+      "start": 1416,
+      "end": 1481
+     }
+    ],
+    "copies": 2,
+    "kind": "docs"
+   },
+   {
+    "format": "txt",
+    "lines": 50,
+    "tokens": 641,
+    "first": {
+     "name": "llms-full.txt",
+     "start": 352,
+     "end": 401
+    },
+    "others": [
+     {
+      "name": "plugins/shannon/skills/shannon/references/llms-full.txt",
+      "start": 352,
+      "end": 401
+     }
+    ],
+    "copies": 2,
+    "kind": "docs"
+   },
+   {
+    "format": "txt",
+    "lines": 46,
+    "tokens": 551,
+    "first": {
+     "name": "llms-full.txt",
+     "start": 265,
+     "end": 310
+    },
+    "others": [
+     {
+      "name": "plugins/shannon/skills/shannon/references/llms-full.txt",
+      "start": 265,
+      "end": 310
+     }
+    ],
+    "copies": 2,
+    "kind": "docs"
+   },
+   {
+    "format": "txt",
+    "lines": 19,
+    "tokens": 242,
+    "first": {
+     "name": "apps/worker/prompts/exploit-auth.txt",
+     "start": 322,
+     "end": 340
+    },
+    "others": [
+     {
+      "name": "apps/worker/prompts/exploit-authz.txt",
+      "start": 330,
+      "end": 348
+     },
+     {
+      "name": "apps/worker/prompts/exploit-ssrf.txt",
+      "start": 407,
+      "end": 425
+     }
+    ],
+    "copies": 3,
+    "kind": "docs"
+   },
+   {
+    "format": "txt",
+    "lines": 13,
+    "tokens": 156,
+    "first": {
+     "name": "apps/worker/prompts/exploit-auth.txt",
+     "start": 68,
+     "end": 80
+    },
+    "others": [
+     {
+      "name": "apps/worker/prompts/exploit-authz.txt",
+      "start": 68,
+      "end": 80
+     },
+     {
+      "name": "apps/worker/prompts/exploit-ssrf.txt",
+      "start": 68,
+      "end": 80
+     },
+     {
+      "name": "apps/worker/prompts/exploit-xss.txt",
+      "start": 64,
+      "end": 76
+     }
+    ],
+    "copies": 4,
+    "kind": "docs"
+   }
+  ],
+  "code": {
+   "sources": 206,
+   "lines": 53021,
+   "tokens": 278607,
+   "clones": 63,
+   "duplicatedLines": 800,
+   "duplicatedTokens": 4856,
+   "percentage": 1.51,
+   "percentageTokens": 1.74,
+   "formats": [
+    {
+     "format": "typescript",
+     "sources": 202,
+     "lines": 52930,
+     "clones": 63,
+     "duplicatedLines": 800,
+     "percentage": 1.51
+    },
+    {
+     "format": "bash",
+     "sources": 3,
+     "lines": 81,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "javascript",
+     "sources": 1,
+     "lines": 10,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    }
+   ],
+   "topClones": [
+    {
+     "format": "typescript",
+     "lines": 14,
+     "tokens": 70,
+     "first": {
+      "name": "apps/worker/src/ai/sast/capella/stages/verdicts.ts",
+      "start": 260,
+      "end": 273
+     },
+     "others": [
+      {
+       "name": "apps/worker/src/ai/sast/capella/stages/verdicts.ts",
+       "start": 368,
+       "end": 378
+      },
+      {
+       "name": "apps/worker/src/ai/sast/capella/stages/verdicts.ts",
+       "start": 463,
+       "end": 473
+      },
+      {
+       "name": "apps/worker/src/ai/sast/capella/stages/verdicts.ts",
+       "start": 561,
+       "end": 571
+      }
+     ],
+     "copies": 4,
+     "excerpt": {
+      "lines": [
+       "      maxTurns: REVIEW_MAX_TURNS,",
+       "      timeoutMs: input.timeoutMs,",
+       "      tools: [...runtime.repositoryTools, ...collector.tools],",
+       "      signal: runtime.signal,",
+       "      sessionLabel: 'primary',",
+       "    }),",
+       "  () => collector.getAcceptedIds().length,",
+       ");",
+       "let usage = primary.usage;",
+       "let salvagedTurnLimitCount = primary.salvagedTurnLimit ? 1 : 0;"
+      ],
+      "total": 14
+     },
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 12,
+     "tokens": 70,
+     "first": {
+      "name": "apps/worker/src/ai/sast/capella/stages/verdicts.ts",
+      "start": 283,
+      "end": 294
+     },
+     "others": [
+      {
+       "name": "apps/worker/src/ai/sast/capella/stages/verdicts.ts",
+       "start": 394,
+       "end": 405
+      },
+      {
+       "name": "apps/worker/src/ai/sast/capella/stages/verdicts.ts",
+       "start": 483,
+       "end": 494
+      },
+      {
+       "name": "apps/worker/src/ai/sast/capella/stages/verdicts.ts",
+       "start": 587,
+       "end": 598
+      }
+     ],
+     "copies": 4,
+     "excerpt": {
+      "lines": [
+       "      maxTurns: REVIEW_MAX_TURNS,",
+       "      timeoutMs: input.timeoutMs,",
+       "      tools: [...runtime.repositoryTools, ...collector.tools],",
+       "      signal: runtime.signal,",
+       "      sessionLabel: 'repair',",
+       "    }),",
+       "  () => collector.getAcceptedIds().length,",
+       ");",
+       "usage = addUsage(usage, repair.usage);",
+       "if (repair.salvagedTurnLimit) salvagedTurnLimitCount += 1;"
+      ],
+      "total": 12
+     },
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 24,
+     "tokens": 194,
+     "first": {
+      "name": "apps/worker/src/ai/sast/capella/temporal/activities.ts",
+      "start": 125,
+      "end": 148
+     },
+     "others": [
+      {
+       "name": "apps/worker/src/ai/sast/capella/temporal/workflow.ts",
+       "start": 117,
+       "end": 143
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "type StageRunner<T> = (runtime: CapellaStageRuntime) => Promise<CompletedStage<T>>;",
+       "",
+       "function addUsage(left: CapellaUsage, right: CapellaUsage): CapellaUsage {",
+       "  return {",
+       "    inputTokens: left.inputTokens + right.inputTokens,",
+       "    outputTokens: left.outputTokens + right.outputTokens,",
+       "    cacheReadTokens: left.cacheReadTokens + right.cacheReadTokens,",
+       "    cacheWriteTokens: left.cacheWriteTokens + right.cacheWriteTokens,",
+       "    costUsd: left.costUsd + right.costUsd,",
+       "    turns: left.turns + right.turns,"
+      ],
+      "total": 24
+     },
+     "excerptSecond": {
+      "lines": [
+       ");",
+       "",
+       "// addUsage and isUsage are duplicated from the activity side on purpose: this module",
+       "// must stay importable inside the workflow isolate, which rules out sharing a module",
+       "// that reaches Node APIs. Keep the twins in sync.",
+       "function addUsage(left: CapellaUsage, right: CapellaUsage): CapellaUsage {",
+       "  return {",
+       "    inputTokens: left.inputTokens + right.inputTokens,",
+       "    outputTokens: left.outputTokens + right.outputTokens,",
+       "    cacheReadTokens: left.cacheReadTokens + right.cacheReadTokens,"
+      ],
+      "total": 27
+     },
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 13,
+     "tokens": 88,
+     "first": {
+      "name": "apps/worker/src/ai/sast/capella/stages/verdicts.ts",
+      "start": 371,
+      "end": 383
+     },
+     "others": [
+      {
+       "name": "apps/worker/src/ai/sast/capella/stages/verdicts.ts",
+       "start": 466,
+       "end": 478
+      },
+      {
+       "name": "apps/worker/src/ai/sast/capella/stages/verdicts.ts",
+       "start": 564,
+       "end": 576
+      }
+     ],
+     "copies": 3,
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 21,
+     "tokens": 162,
+     "first": {
+      "name": "apps/worker/src/ai/sast/capella/temporal/activities.ts",
+      "start": 130,
+      "end": 150
+     },
+     "others": [
+      {
+       "name": "apps/worker/src/ai/sast/capella/temporal/workflow.ts",
+       "start": 125,
+       "end": 145
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 29,
+     "tokens": 152,
+     "first": {
+      "name": "apps/worker/src/ai/pi/capella-agent-executor.ts",
+      "start": 383,
+      "end": 411
+     },
+     "others": [
+      {
+       "name": "apps/worker/src/ai/pi/task-formation-executor.ts",
+       "start": 516,
+       "end": 544
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 22,
+     "tokens": 145,
+     "first": {
+      "name": "apps/worker/src/ai/pi/capella-agent-executor.ts",
+      "start": 261,
+      "end": 282
+     },
+     "others": [
+      {
+       "name": "apps/worker/src/ai/pi/task-formation-executor.ts",
+       "start": 356,
+       "end": 377
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 15,
+     "tokens": 145,
+     "first": {
+      "name": "apps/worker/src/services/recon-renderer.ts",
+      "start": 102,
+      "end": 116
+     },
+     "others": [
+      {
+       "name": "apps/worker/src/services/vuln-renderer.ts",
+       "start": 107,
+       "end": 125
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 16,
+     "tokens": 136,
+     "first": {
+      "name": "apps/worker/src/ai/pi/structured-generation.ts",
+      "start": 24,
+      "end": 39
+     },
+     "others": [
+      {
+       "name": "apps/worker/src/ai/reconciliation/enrich.ts",
+       "start": 206,
+       "end": 221
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 18,
+     "tokens": 136,
+     "first": {
+      "name": "apps/worker/src/ai/sast/capella/temporal/activities.ts",
+      "start": 189,
+      "end": 206
+     },
+     "others": [
+      {
+       "name": "apps/worker/src/ai/sast/capella/temporal/activities.ts",
+       "start": 218,
+       "end": 235
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 1,
+    "minified": 0,
+    "sample": [
+     "apps/cli/src/workspaces.ts"
+    ]
+   }
+  },
+  "health": {
+   "score": 63.3,
+   "grade": "C",
+   "size": {
+    "lines": 53742,
+    "files": 212,
+    "class": "M"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 1.6,
+     "adjusted": 1.6,
+     "lines": 841,
+     "halfLife": 8.5,
+     "formats": [
+      "typescript",
+      "docker",
+      "bash",
+      "javascript"
+     ],
+     "excluded": [
+      "markup",
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 87.5
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 4.5,
+     "adjusted": 4.5,
+     "lines": 2432,
+     "halfLife": 7.5,
+     "coverage": 100,
+     "weight": 1,
+     "score": 66.1
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 61,
+     "adjusted": 59.6,
+     "lines": 32806,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 43.8
+    }
+   ]
+  },
+  "complexity": {
+   "total": 9411,
+   "mean": 44.4,
+   "files": [
+    {
+     "path": "apps/worker/src/types/run-state.ts",
+     "complexity": 342,
+     "lines": 1160,
+     "bytes": 51136
+    },
+    {
+     "path": "apps/worker/src/temporal/activities.ts",
+     "complexity": 316,
+     "lines": 2193,
+     "bytes": 90393
+    },
+    {
+     "path": "apps/worker/src/temporal/workflows.ts",
+     "complexity": 307,
+     "lines": 1532,
+     "bytes": 68087
+    },
+    {
+     "path": "apps/worker/src/ai/sast/capella/validation.ts",
+     "complexity": 268,
+     "lines": 607,
+     "bytes": 23506
+    },
+    {
+     "path": "apps/cli/src/commands/stop.ts",
+     "complexity": 252,
+     "lines": 890,
+     "bytes": 36406
+    },
+    {
+     "path": "apps/cli/src/commands/start.ts",
+     "complexity": 200,
+     "lines": 829,
+     "bytes": 33467
+    },
+    {
+     "path": "apps/worker/src/ai/sast/capella/collectors.ts",
+     "complexity": 191,
+     "lines": 1087,
+     "bytes": 44440
+    },
+    {
+     "path": "apps/worker/src/ai/sast/capella/artifacts.ts",
+     "complexity": 169,
+     "lines": 568,
+     "bytes": 23172
+    },
+    {
+     "path": "apps/worker/src/ai/sast/capella/temporal/activities.ts",
+     "complexity": 169,
+     "lines": 859,
+     "bytes": 32695
+    },
+    {
+     "path": "apps/worker/src/audit/metrics-tracker.ts",
+     "complexity": 161,
+     "lines": 1023,
+     "bytes": 39464
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 4.53,
+   "findings": 29,
+   "files": 220,
+   "byCategory": [
+    {
+     "category": "unused-file",
+     "count": 5
+    },
+    {
+     "category": "unused-export",
+     "count": 23
+    },
+    {
+     "category": "unused-symbol",
+     "count": 1
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-file",
+     "path": "apps/worker/src/temporal/workflows.ts",
+     "name": "",
+     "line": 1,
+     "lines": 1532
+    },
+    {
+     "category": "unused-file",
+     "path": "apps/worker/src/ai/sast/capella/temporal/workflow.ts",
+     "name": "",
+     "line": 1,
+     "lines": 524
+    },
+    {
+     "category": "unused-file",
+     "path": "apps/worker/src/temporal/workflow-errors.ts",
+     "name": "",
+     "line": 1,
+     "lines": 139
+    },
+    {
+     "category": "unused-file",
+     "path": "apps/worker/src/temporal/summary-mapper.ts",
+     "name": "",
+     "line": 1,
+     "lines": 90
+    },
+    {
+     "category": "unused-export",
+     "path": "apps/worker/src/types/workflow-failures.ts",
+     "name": "WORKFLOW_FAILURE_HINTS",
+     "line": 102,
+     "lines": 27
+    },
+    {
+     "category": "unused-export",
+     "path": "apps/worker/src/ai/sast/types.ts",
+     "name": "CapellaRunResult",
+     "line": 192,
+     "lines": 25
+    },
+    {
+     "category": "unused-file",
+     "path": "apps/worker/src/temporal/pipeline.ts",
+     "name": "",
+     "line": 1,
+     "lines": 22
+    },
+    {
+     "category": "unused-export",
+     "path": "apps/worker/src/temporal/shared.ts",
+     "name": "VulnExploitPipelineResult",
+     "line": 231,
+     "lines": 10
+    },
+    {
+     "category": "unused-export",
+     "path": "apps/worker/src/ai/reconciliation/contracts.ts",
+     "name": "ReconciliationMetrics",
+     "line": 124,
+     "lines": 8
+    },
+    {
+     "category": "unused-export",
+     "path": "apps/worker/src/ai/sast/capella/temporal/activity-types.ts",
+     "name": "scaledResearchPolicy",
+     "line": 304,
+     "lines": 8
+    }
+   ]
+  }
+ }
+}
