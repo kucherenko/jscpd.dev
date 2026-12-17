@@ -76,8 +76,8 @@ const GROUPS = [
   ['What to scan', ['--pattern', '--format', '--ignore', '--ignore-pattern', '--no-gitignore', '--follow-symlinks', '--max-size', '--formats-exts', '--formats-names', '--cross-formats', '--skip-local', '--skip-isolated', '--config', '--list', '--debug']],
   ['Clone size and kinds', ['--min-tokens', '--min-lines', '--max-lines', '--mode', '--skip-comments', '--ignore-case', '--ignore-identifiers', '--ignore-literals', '--ignore-annotations', '--max-gap-lines', '--similarity', '--min-nodes', '--kind']],
   ['Semantic clones', ['--semantic', '--semantic-scope', '--semantic-provider', '--semantic-download', '--semantic-rebuild-cache', '--semantic-threshold', '--semantic-same-threshold', '--semantic-model', '--semantic-models', '--semantic-url']],
-  ['Reports', ['--reporters', '--output', '--report-name', '--absolute', '--blame', '--sarif-error-tokens', '--no-colors', '--silent', '--no-tips']],
-  ['Gates and exit codes', ['--threshold', '--exit-code', '--baseline', '--update-baseline', '--fail-on-new-clones', '--fail-on-empty', '--baseline-from-ref', '--changed', '--changed-only']],
+  ['Reports', ['--reporters', '--output', '--report-name', '--absolute', '--git-root', '--blame', '--sarif-error-tokens', '--no-colors', '--silent', '--no-tips']],
+  ['Gates and exit codes', ['--threshold', '--exit-code', '--baseline', '--update-baseline', '--fail-on-new-clones', '--new-only', '--fail-on-empty', '--baseline-from-ref', '--changed', '--changed-only']],
   ['Other modes of the same binary', ['--dashboard', '--health', '--health-input', '--dead-code', '--dead-code-categories', '--min-confidence', '--rust-diagnostics', '--entry', '--include-tests', '--include-entry-exports', '--complexity', '--summary', '--summary-top', '--summary-by', '--history', '--history-since', '--history-every', '--history-limit', '--compare', '--mcp', '--lsp', '--lsp-analyses']],
   ['Runtime', ['--workers', '--help', '--version']],
 ]
