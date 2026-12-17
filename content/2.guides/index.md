@@ -14,6 +14,7 @@ The reference pages say what a flag does; these pages say when to reach for it a
 | [Use jscpd in CI](/guides/ci) | A failing check on GitHub Actions, GitLab CI and any other runner, with SARIF, Code Quality and metrics reports |
 | [Pre-commit hooks](/guides/pre-commit) | The pre-commit framework hook, Husky, and a plain git hook |
 | [Fail only on new duplication](/guides/baseline) | A committed baseline or a git ref as the accepted state, so old clones do not fail the build |
+| [Baseline step by step](/guides/baseline-workflow) | The order to set up a baseline in a large project: the options, the first file, the CI gate with `--new-only`, `--changed` before a commit, accepting a clone and upgrading jscpd |
 | [Monorepos](/guides/monorepos) | Clones inside one package against clones across packages, with `--skip-local` and `--skip-isolated` |
 | [Cross-format detection](/guides/cross-format) | Clones between JavaScript and TypeScript, and inside Vue, Svelte, Astro and Markdown files |
 | [Agents](/guides/agents) | The MCP server, the agent skills and the `ai` reporter for Claude, Cursor, Copilot and others |
