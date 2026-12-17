@@ -17,29 +17,45 @@
    "codeSources": 87,
    "healthScore": 67.9,
    "healthGrade": "C"
+  },
+  {
+   "date": "2026-12-17",
+   "rank": 5,
+   "stars": 10998,
+   "starsToday": 173,
+   "headSha": "424a0eb99edf841994f2a9a053912b489d2a94ff",
+   "sources": 127,
+   "lines": 14430,
+   "clones": 9,
+   "duplicatedLines": 115,
+   "percentage": 0.8,
+   "codePercentage": 0.75,
+   "codeSources": 77,
+   "healthScore": 66.8,
+   "healthGrade": "C"
   }
  ],
  "latest": {
-  "date": "2026-10-04",
-  "generatedAt": "2026-10-04T07:13:25.094Z",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T05:22:29.339Z",
   "name": "jamwithai/production-agentic-rag-course",
   "url": "https://github.com/jamwithai/production-agentic-rag-course",
   "description": "",
   "language": "Python",
-  "stars": 9452,
-  "starsToday": 193,
+  "stars": 10998,
+  "starsToday": 173,
   "defaultBranch": "main",
   "headSha": "424a0eb99edf841994f2a9a053912b489d2a94ff",
-  "durationMs": 59,
+  "durationMs": 1030,
   "total": {
-   "sources": 134,
-   "lines": 15104,
-   "tokens": 79487,
+   "sources": 127,
+   "lines": 14430,
+   "tokens": 77145,
    "clones": 9,
    "duplicatedLines": 115,
    "duplicatedTokens": 672,
-   "percentage": 0.76,
-   "percentageTokens": 0.85
+   "percentage": 0.8,
+   "percentageTokens": 0.87
   },
   "formats": [
    {
@@ -68,8 +84,8 @@
    },
    {
     "format": "bash",
-    "sources": 16,
-    "lines": 897,
+    "sources": 7,
+    "lines": 253,
     "clones": 0,
     "duplicatedLines": 0,
     "percentage": 0
@@ -83,9 +99,9 @@
     "percentage": 0
    },
    {
-    "format": "perl",
-    "sources": 1,
-    "lines": 174,
+    "format": "docker",
+    "sources": 2,
+    "lines": 92,
     "clones": 0,
     "duplicatedLines": 0,
     "percentage": 0
@@ -102,6 +118,14 @@
     "format": "json",
     "sources": 2,
     "lines": 69,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "makefile",
+    "sources": 1,
+    "lines": 52,
     "clones": 0,
     "duplicatedLines": 0,
     "percentage": 0
@@ -340,223 +364,15 @@
     "kind": "code"
    }
   ],
-  "health": {
-   "score": 67.9,
-   "grade": "C",
-   "size": {
-    "lines": 11434,
-    "files": 103,
-    "class": "M"
-   },
-   "dimensions": [
-    {
-     "id": "duplication",
-     "source": "jscpd",
-     "value": 0.8,
-     "adjusted": 1.2,
-     "lines": 87,
-     "halfLife": 8.5,
-     "formats": [
-      "python",
-      "bash",
-      "perl"
-     ],
-     "excluded": [
-      "text",
-      "data"
-     ],
-     "weight": 1,
-     "score": 90.9
-    },
-    {
-     "id": "dead-code",
-     "source": "jscpd",
-     "value": 11.8,
-     "adjusted": 10.4,
-     "lines": 1249,
-     "halfLife": 7.5,
-     "coverage": 92.8,
-     "weight": 0.928,
-     "score": 38.2
-    },
-    {
-     "id": "complexity",
-     "source": "jscpd",
-     "value": 8.6,
-     "adjusted": 10.4,
-     "lines": 982,
-     "halfLife": 50,
-     "weight": 1,
-     "score": 86.5
-    }
-   ]
-  },
-  "complexity": {
-   "total": 1091,
-   "mean": 10.6,
-   "files": [
-    {
-     "path": "src/services/arxiv/client.py",
-     "complexity": 73,
-     "lines": 493,
-     "bytes": 18112
-    },
-    {
-     "path": "src/services/indexing/text_chunker.py",
-     "complexity": 71,
-     "lines": 489,
-     "bytes": 19271
-    },
-    {
-     "path": "src/services/ollama/client.py",
-     "complexity": 49,
-     "lines": 306,
-     "bytes": 12494
-    },
-    {
-     "path": "src/services/metadata_fetcher.py",
-     "complexity": 47,
-     "lines": 436,
-     "bytes": 18533
-    },
-    {
-     "path": "src/services/opensearch/client.py",
-     "complexity": 46,
-     "lines": 395,
-     "bytes": 14905
-    },
-    {
-     "path": "src/services/langfuse/client.py",
-     "complexity": 44,
-     "lines": 383,
-     "bytes": 12815
-    },
-    {
-     "path": "src/services/agents/agentic_rag.py",
-     "complexity": 42,
-     "lines": 464,
-     "bytes": 18184
-    },
-    {
-     "path": "src/routers/ask.py",
-     "complexity": 35,
-     "lines": 273,
-     "bytes": 11582
-    },
-    {
-     "path": "src/services/telegram/bot.py",
-     "complexity": 34,
-     "lines": 229,
-     "bytes": 8926
-    },
-    {
-     "path": "src/gradio_app.py",
-     "complexity": 29,
-     "lines": 230,
-     "bytes": 9549
-    }
-   ]
-  },
-  "deadCode": {
-   "percentage": 11.78,
-   "findings": 38,
-   "files": 121,
-   "byCategory": [
-    {
-     "category": "unused-file",
-     "count": 10
-    },
-    {
-     "category": "unused-export",
-     "count": 13
-    },
-    {
-     "category": "unused-import",
-     "count": 15
-    }
-   ],
-   "largest": [
-    {
-     "category": "unused-file",
-     "path": "src/services/indexing/text_chunker.py",
-     "name": "",
-     "line": 1,
-     "lines": 489
-    },
-    {
-     "category": "unused-file",
-     "path": "src/services/indexing/hybrid_indexer.py",
-     "name": "",
-     "line": 1,
-     "lines": 170
-    },
-    {
-     "category": "unused-file",
-     "path": "airflow/dags/arxiv_ingestion/indexing.py",
-     "name": "",
-     "line": 1,
-     "lines": 125
-    },
-    {
-     "category": "unused-file",
-     "path": "airflow/dags/arxiv_ingestion/reporting.py",
-     "name": "",
-     "line": 1,
-     "lines": 76
-    },
-    {
-     "category": "unused-file",
-     "path": "airflow/dags/arxiv_paper_ingestion.py",
-     "name": "",
-     "line": 1,
-     "lines": 75
-    },
-    {
-     "category": "unused-file",
-     "path": "airflow/dags/arxiv_ingestion/fetching.py",
-     "name": "",
-     "line": 1,
-     "lines": 74
-    },
-    {
-     "category": "unused-file",
-     "path": "airflow/dags/hello_world_dag.py",
-     "name": "",
-     "line": 1,
-     "lines": 68
-    },
-    {
-     "category": "unused-file",
-     "path": "src/services/indexing/factory.py",
-     "name": "",
-     "line": 1,
-     "lines": 35
-    },
-    {
-     "category": "unused-file",
-     "path": "src/middlewares.py",
-     "name": "",
-     "line": 1,
-     "lines": 24
-    },
-    {
-     "category": "unused-file",
-     "path": "src/database.py",
-     "name": "",
-     "line": 1,
-     "lines": 22
-    }
-   ]
-  },
   "code": {
-   "sources": 87,
-   "lines": 9477,
-   "tokens": 45768,
+   "sources": 77,
+   "lines": 8659,
+   "tokens": 42728,
    "clones": 6,
    "duplicatedLines": 65,
    "duplicatedTokens": 427,
-   "percentage": 0.69,
-   "percentageTokens": 0.93,
+   "percentage": 0.75,
+   "percentageTokens": 1,
    "formats": [
     {
      "format": "python",
@@ -568,16 +384,8 @@
     },
     {
      "format": "bash",
-     "sources": 10,
-     "lines": 675,
-     "clones": 0,
-     "duplicatedLines": 0,
-     "percentage": 0
-    },
-    {
-     "format": "perl",
      "sources": 1,
-     "lines": 174,
+     "lines": 31,
      "clones": 0,
      "duplicatedLines": 0,
      "percentage": 0
@@ -755,7 +563,214 @@
     "sample": []
    }
   },
-  "measuredAt": "2026-10-07T05:27:10.915Z",
-  "jscpdVersion": "5.4.0"
+  "health": {
+   "score": 66.8,
+   "grade": "C",
+   "size": {
+    "lines": 10716,
+    "files": 96,
+    "class": "M"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 0.8,
+     "adjusted": 1.2,
+     "lines": 87,
+     "halfLife": 8.5,
+     "formats": [
+      "python",
+      "docker",
+      "makefile",
+      "bash"
+     ],
+     "excluded": [
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 90.4
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 11.8,
+     "adjusted": 10.4,
+     "lines": 1249,
+     "halfLife": 7.5,
+     "coverage": 99,
+     "weight": 0.99,
+     "score": 38.2
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 9.2,
+     "adjusted": 11,
+     "lines": 982,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 85.8
+    }
+   ]
+  },
+  "complexity": {
+   "total": 1022,
+   "mean": 10.6,
+   "files": [
+    {
+     "path": "src/services/arxiv/client.py",
+     "complexity": 73,
+     "lines": 493,
+     "bytes": 18112
+    },
+    {
+     "path": "src/services/indexing/text_chunker.py",
+     "complexity": 71,
+     "lines": 489,
+     "bytes": 19271
+    },
+    {
+     "path": "src/services/ollama/client.py",
+     "complexity": 49,
+     "lines": 306,
+     "bytes": 12494
+    },
+    {
+     "path": "src/services/metadata_fetcher.py",
+     "complexity": 47,
+     "lines": 436,
+     "bytes": 18533
+    },
+    {
+     "path": "src/services/opensearch/client.py",
+     "complexity": 46,
+     "lines": 395,
+     "bytes": 14905
+    },
+    {
+     "path": "src/services/langfuse/client.py",
+     "complexity": 44,
+     "lines": 383,
+     "bytes": 12815
+    },
+    {
+     "path": "src/services/agents/agentic_rag.py",
+     "complexity": 42,
+     "lines": 464,
+     "bytes": 18184
+    },
+    {
+     "path": "src/routers/ask.py",
+     "complexity": 35,
+     "lines": 273,
+     "bytes": 11582
+    },
+    {
+     "path": "src/services/telegram/bot.py",
+     "complexity": 34,
+     "lines": 229,
+     "bytes": 8926
+    },
+    {
+     "path": "src/gradio_app.py",
+     "complexity": 29,
+     "lines": 230,
+     "bytes": 9549
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 11.78,
+   "findings": 38,
+   "files": 121,
+   "byCategory": [
+    {
+     "category": "unused-file",
+     "count": 10
+    },
+    {
+     "category": "unused-export",
+     "count": 13
+    },
+    {
+     "category": "unused-import",
+     "count": 15
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-file",
+     "path": "src/services/indexing/text_chunker.py",
+     "name": "",
+     "line": 1,
+     "lines": 489
+    },
+    {
+     "category": "unused-file",
+     "path": "src/services/indexing/hybrid_indexer.py",
+     "name": "",
+     "line": 1,
+     "lines": 170
+    },
+    {
+     "category": "unused-file",
+     "path": "airflow/dags/arxiv_ingestion/indexing.py",
+     "name": "",
+     "line": 1,
+     "lines": 125
+    },
+    {
+     "category": "unused-file",
+     "path": "airflow/dags/arxiv_ingestion/reporting.py",
+     "name": "",
+     "line": 1,
+     "lines": 76
+    },
+    {
+     "category": "unused-file",
+     "path": "airflow/dags/arxiv_paper_ingestion.py",
+     "name": "",
+     "line": 1,
+     "lines": 75
+    },
+    {
+     "category": "unused-file",
+     "path": "airflow/dags/arxiv_ingestion/fetching.py",
+     "name": "",
+     "line": 1,
+     "lines": 74
+    },
+    {
+     "category": "unused-file",
+     "path": "airflow/dags/hello_world_dag.py",
+     "name": "",
+     "line": 1,
+     "lines": 68
+    },
+    {
+     "category": "unused-file",
+     "path": "src/services/indexing/factory.py",
+     "name": "",
+     "line": 1,
+     "lines": 35
+    },
+    {
+     "category": "unused-file",
+     "path": "src/middlewares.py",
+     "name": "",
+     "line": 1,
+     "lines": 24
+    },
+    {
+     "category": "unused-file",
+     "path": "src/database.py",
+     "name": "",
+     "line": 1,
+     "lines": 22
+    }
+   ]
+  }
  }
 }
