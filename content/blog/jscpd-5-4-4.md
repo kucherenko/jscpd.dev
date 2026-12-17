@@ -2,7 +2,7 @@
 title: What's new in jscpd 5.4.4
 description: A baseline that survives edits around a clone, --new-only for pull request checks, pieces of JavaScript and TypeScript that don't parse, a warning for files over --max-size, and getJscpdReport() for Node.js. With commands and real output.
 date: 2026-12-17
-publishedAt: 2026-12-17T16:00:00Z
+publishedAt: 2026-12-17T12:00:00Z
 authors:
   - kucherenko
 tags:
@@ -15,7 +15,7 @@ seo:
 
 Most of 5.4.4 is about the baseline: the file that lets a large project with old duplication fail CI only on new clones. People who run it on real repositories sent issues with exact steps, and three of the fixes came as pull requests from them. The release also finds copies of code cut from the middle of a function, says when it skips a big file, and gives Node.js scripts the parsed report.
 
-After the upgrade, run `--update-baseline` once. The [upgrade section](#upgrading-a-baseline-file) says why.
+After the upgrade, run `--update-baseline` once on the main branch. The [upgrade section](#upgrading-a-baseline-file) says why.
 
 ## A baseline that keeps old clones old
 
@@ -89,17 +89,17 @@ For a baseline this was more than a missed clone. [@AlinJiang](https://github.co
 
 ## Upgrading a baseline file
 
-Baseline files have `"version": 2` now. 5.4.4 still reads a file written by 5.4.3 with the old hash, so nothing fails on the day you upgrade, and it tells you what to do:
+Baseline files have `"version": 2` now. 5.4.4 still reads a file written by 5.4.3 with the old hash, so the clones you accepted stay accepted, and it tells you what to do:
 
 ```bash
 jscpd src --min-tokens 30 --baseline .jscpd-baseline.json --fail-on-new-clones
 # Baseline .jscpd-baseline.json has the fingerprints of jscpd 5.4.3 and older, rewrite it with --update-baseline once, then edits of whitespace, comments and code next to a clone keep it known
 ```
 
-Run `--update-baseline` once and commit the file. Two things to know first:
+Run `--update-baseline` once on the main branch and commit the file. On a feature branch the rewrite would also accept the clones that branch adds. Two things to know first:
 
 - jscpd 5.4.3 and older can't read a version 2 file, so update jscpd everywhere the file is used: CI, pre-commit hooks and your team's machines.
-- With the `--min-lines` fix, the default `--min-lines 5` can find 5-line clones that older versions skipped. A baseline written before the upgrade shows them as new, and `--update-baseline` records them.
+- With the `--min-lines` fix, the default `--min-lines 5` can find 5-line clones that older versions skipped. A baseline written before the upgrade shows them as new, so `--fail-on-new-clones` can fail until you rewrite the file, and `--update-baseline` records them.
 
 ## Code copied from the middle of a function
 
