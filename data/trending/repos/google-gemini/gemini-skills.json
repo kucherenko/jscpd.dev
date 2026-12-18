@@ -1,0 +1,501 @@
+{
+ "name": "google-gemini/gemini-skills",
+ "url": "https://github.com/google-gemini/gemini-skills",
+ "appearances": [
+  {
+   "date": "2026-12-18",
+   "rank": 3,
+   "stars": 6134,
+   "starsToday": 265,
+   "headSha": "32f0a3c7d56e1fe5f72e6b8205d6f00ec5c34212",
+   "sources": 39,
+   "lines": 5644,
+   "clones": 6,
+   "duplicatedLines": 126,
+   "percentage": 2.23,
+   "codePercentage": null,
+   "codeSources": 4,
+   "healthScore": 67,
+   "healthGrade": "C"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T05:21:26.005Z",
+  "name": "google-gemini/gemini-skills",
+  "url": "https://github.com/google-gemini/gemini-skills",
+  "description": "Skills for the Gemini API, SDK and model/agent interactions",
+  "language": "Python",
+  "stars": 6134,
+  "starsToday": 265,
+  "defaultBranch": "main",
+  "headSha": "32f0a3c7d56e1fe5f72e6b8205d6f00ec5c34212",
+  "durationMs": 989,
+  "total": {
+   "sources": 39,
+   "lines": 5644,
+   "tokens": 68028,
+   "clones": 6,
+   "duplicatedLines": 126,
+   "duplicatedTokens": 1128,
+   "percentage": 2.23,
+   "percentageTokens": 1.66
+  },
+  "formats": [
+   {
+    "format": "markdown",
+    "sources": 10,
+    "lines": 3061,
+    "clones": 2,
+    "duplicatedLines": 17,
+    "percentage": 0.56
+   },
+   {
+    "format": "python",
+    "sources": 10,
+    "lines": 1988,
+    "clones": 2,
+    "duplicatedLines": 80,
+    "percentage": 4.02
+   },
+   {
+    "format": "typescript",
+    "sources": 6,
+    "lines": 419,
+    "clones": 1,
+    "duplicatedLines": 9,
+    "percentage": 2.15
+   },
+   {
+    "format": "json",
+    "sources": 5,
+    "lines": 108,
+    "clones": 1,
+    "duplicatedLines": 20,
+    "percentage": 18.52
+   },
+   {
+    "format": "bash",
+    "sources": 2,
+    "lines": 54,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "yaml",
+    "sources": 5,
+    "lines": 10,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "text",
+    "sources": 1,
+    "lines": 4,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   }
+  ],
+  "topClones": [
+   {
+    "format": "python",
+    "lines": 71,
+    "tokens": 445,
+    "first": {
+     "name": "skills/gemini-omni-flash-api/scripts/upload_file.py",
+     "start": 19,
+     "end": 89
+    },
+    "others": [
+     {
+      "name": "skills/gemini-omni-flash-api/scripts/video/generate_video.py",
+      "start": 35,
+      "end": 105
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "    return os.environ.get(\"GEMINI_API_KEY\")",
+      "",
+      "def strip_query_params(url):",
+      "    \"\"\"Strips query parameters from URL for clean logging and security.\"\"\"",
+      "    if not url:",
+      "        return \"\"",
+      "    parsed = urllib.parse.urlparse(url)",
+      "    return urllib.parse.urlunparse(parsed._replace(query=\"\"))",
+      "",
+      "def sanitize_error(err):"
+     ],
+     "total": 71
+    },
+    "kind": "code"
+   },
+   {
+    "format": "markdown",
+    "lines": 9,
+    "tokens": 278,
+    "first": {
+     "name": "skills/gemini-api-dev/references/migration.md",
+     "start": 148,
+     "end": 156
+    },
+    "others": [
+     {
+      "name": "skills/gemini-api-dev/references/migration.md",
+      "start": 164,
+      "end": 172
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "- [ ] Replaced `thinking_budget` with `thinking_level` (`low`, `medium`, `high` default, `xhigh`) and removed `\"minimal\"` (rejected with an error on `gemini-4-…",
+      "- [ ] Reviewed `max_output_tokens`: raise any limit below `32,768` to at least `32,768` (input, thinking, and output share one 1M token window; default cap is …",
+      "- [ ] **Decide whether long decode is needed**: Refer to the [Long Decode guide](https://aistudio.google.com/docs/long-decode.md) (input, thinking, and output …",
+      "  - [ ] Set `max_output_tokens` explicitly above `65,536` (up to `1,048,576` minus input tokens)",
+      "  - [ ] Enable [long decode](https://aistudio.google.com/docs/long-decode.md) via [background execution](https://aistudio.google.com/docs/background-execution.…",
+      "  - [ ] Do not use `total_input_tokens` for context compaction, as it sums input tokens across all continuation hops",
+      "  - [ ] Increase HTTP client read timeouts to at least 15–20 minutes",
+      "",
+      "### Migrate to Gemini 4 Neon"
+     ],
+     "total": 9
+    },
+    "excerptSecond": {
+     "lines": [
+      "- [ ] Replaced `thinking_budget` with `thinking_level` (`low`, `medium`, `high` default, `xhigh`) and removed `\"minimal\"` (rejected with an error on `gemini-4-…",
+      "- [ ] Reviewed `max_output_tokens`: raise any limit below `32,768` to at least `32,768` (input, thinking, and output share one 1M token window; default cap is …",
+      "- [ ] **Decide whether long decode is needed**: Refer to the [Long Decode guide](https://aistudio.google.com/docs/long-decode.md) (input, thinking, and output …",
+      "  - [ ] Set `max_output_tokens` explicitly above `65,536` (up to `1,048,576` minus input tokens)",
+      "  - [ ] Enable [long decode](https://aistudio.google.com/docs/long-decode.md) via [background execution](https://aistudio.google.com/docs/background-execution.…",
+      "  - [ ] Do not use `total_input_tokens` for context compaction, as it sums input tokens across all continuation hops",
+      "  - [ ] Increase HTTP client read timeouts to at least 15–20 minutes",
+      "",
+      "### Migrate to Gemini 4 Carbon"
+     ],
+     "total": 9
+    },
+    "kind": "docs"
+   },
+   {
+    "format": "markdown",
+    "lines": 8,
+    "tokens": 236,
+    "first": {
+     "name": "skills/gemini-api-dev/references/migration.md",
+     "start": 149,
+     "end": 156
+    },
+    "others": [
+     {
+      "name": "skills/gemini-api-dev/references/migration.md",
+      "start": 181,
+      "end": 188
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "- [ ] Reviewed `max_output_tokens`: raise any limit below `32,768` to at least `32,768` (input, thinking, and output share one 1M token window; default cap is …",
+      "- [ ] **Decide whether long decode is needed**: Refer to the [Long Decode guide](https://aistudio.google.com/docs/long-decode.md) (input, thinking, and output …",
+      "  - [ ] Set `max_output_tokens` explicitly above `65,536` (up to `1,048,576` minus input tokens)",
+      "  - [ ] Enable [long decode](https://aistudio.google.com/docs/long-decode.md) via [background execution](https://aistudio.google.com/docs/background-execution.…",
+      "  - [ ] Do not use `total_input_tokens` for context compaction, as it sums input tokens across all continuation hops",
+      "  - [ ] Increase HTTP client read timeouts to at least 15–20 minutes",
+      "",
+      "### Migrate to Gemini 4 Neon"
+     ],
+     "total": 8
+    },
+    "excerptSecond": {
+     "lines": [
+      "- [ ] Reviewed `max_output_tokens`: raise any limit below `32,768` to at least `32,768` (default cap is `65,536` tokens without long decode)",
+      "- [ ] **Decide whether long decode is needed**: Refer to the [Long Decode guide](https://aistudio.google.com/docs/long-decode.md) (input, thinking, and output …",
+      "  - [ ] Set `max_output_tokens` explicitly above `65,536` (up to `1,048,576` minus input tokens)",
+      "  - [ ] Enable [long decode](https://aistudio.google.com/docs/long-decode.md) via [background execution](https://aistudio.google.com/docs/background-execution.…",
+      "  - [ ] Do not use `total_input_tokens` for context compaction, as it sums input tokens across all continuation hops",
+      "  - [ ] Increase HTTP client read timeouts to at least 15–20 minutes",
+      "",
+      "### Migrate to Gemini 3.5 Flash-Lite"
+     ],
+     "total": 8
+    },
+    "kind": "docs"
+   },
+   {
+    "format": "typescript",
+    "lines": 9,
+    "tokens": 65,
+    "first": {
+     "name": "skills/gemini-live-api-dev/SKILL.md",
+     "start": 106,
+     "end": 114
+    },
+    "others": [
+     {
+      "name": "skills/gemini-live-api-dev/references/migration.md",
+      "start": 95,
+      "end": 103
+     }
+    ],
+    "copies": 2,
+    "kind": "docs"
+   },
+   {
+    "format": "python",
+    "lines": 9,
+    "tokens": 53,
+    "first": {
+     "name": "skills/gemini-omni-flash-api/scripts/upload_file.py",
+     "start": 277,
+     "end": 285
+    },
+    "others": [
+     {
+      "name": "skills/gemini-omni-flash-api/scripts/video/generate_video.py",
+      "start": 571,
+      "end": 579
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "json",
+    "lines": 20,
+    "tokens": 51,
+    "first": {
+     "name": ".codex-plugin/plugin.json",
+     "start": 1,
+     "end": 20
+    },
+    "others": [
+     {
+      "name": ".cursor-plugin/plugin.json",
+      "start": 1,
+      "end": 20
+     }
+    ],
+    "copies": 2,
+    "kind": "data"
+   }
+  ],
+  "code": {
+   "sources": 4,
+   "lines": 1496,
+   "tokens": 8124,
+   "clones": 2,
+   "duplicatedLines": 80,
+   "duplicatedTokens": 498,
+   "percentage": 5.35,
+   "percentageTokens": 6.13,
+   "formats": [
+    {
+     "format": "python",
+     "sources": 4,
+     "lines": 1496,
+     "clones": 2,
+     "duplicatedLines": 80,
+     "percentage": 5.35
+    }
+   ],
+   "topClones": [
+    {
+     "format": "python",
+     "lines": 71,
+     "tokens": 445,
+     "first": {
+      "name": "skills/gemini-omni-flash-api/scripts/upload_file.py",
+      "start": 19,
+      "end": 89
+     },
+     "others": [
+      {
+       "name": "skills/gemini-omni-flash-api/scripts/video/generate_video.py",
+       "start": 35,
+       "end": 105
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "    return os.environ.get(\"GEMINI_API_KEY\")",
+       "",
+       "def strip_query_params(url):",
+       "    \"\"\"Strips query parameters from URL for clean logging and security.\"\"\"",
+       "    if not url:",
+       "        return \"\"",
+       "    parsed = urllib.parse.urlparse(url)",
+       "    return urllib.parse.urlunparse(parsed._replace(query=\"\"))",
+       "",
+       "def sanitize_error(err):"
+      ],
+      "total": 71
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 9,
+     "tokens": 53,
+     "first": {
+      "name": "skills/gemini-omni-flash-api/scripts/upload_file.py",
+      "start": 277,
+      "end": 285
+     },
+     "others": [
+      {
+       "name": "skills/gemini-omni-flash-api/scripts/video/generate_video.py",
+       "start": 571,
+       "end": 579
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "class SanitizedArgumentParser(argparse.ArgumentParser):",
+       "    \"\"\"Custom ArgumentParser that ensures any error output is sanitized to prevent secret leaks.\"\"\"",
+       "    def error(self, message):",
+       "        sanitized_msg = sanitize_error(message)",
+       "        self.print_usage(sys.stderr)",
+       "        self.exit(2, f\"{self.prog}: error: {sanitized_msg}\\n\")",
+       "",
+       "def main():",
+       "    parser = SanitizedArgumentParser(description=\"Upload files to Gemini Files API using google-genai SDK.\")"
+      ],
+      "total": 9
+     },
+     "excerptSecond": {
+      "lines": [
+       "class SanitizedArgumentParser(argparse.ArgumentParser):",
+       "    \"\"\"Custom ArgumentParser that ensures any error output is sanitized to prevent secret leaks.\"\"\"",
+       "    def error(self, message):",
+       "        sanitized_msg = sanitize_error(message)",
+       "        self.print_usage(sys.stderr)",
+       "        self.exit(2, f\"{self.prog}: error: {sanitized_msg}\\n\")",
+       "",
+       "def main():",
+       "    parser = SanitizedArgumentParser(description=\"Generate, extend, and edit videos using Gemini Omni 1.2 Flash model via google-genai SDK (supports parallel b…"
+      ],
+      "total": 9
+     },
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 0,
+    "minified": 0,
+    "sample": []
+   }
+  },
+  "health": {
+   "score": 67,
+   "grade": "C",
+   "size": {
+    "lines": 1496,
+    "files": 4,
+    "class": "S"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 5.3,
+     "adjusted": 4.3,
+     "lines": 80,
+     "halfLife": 8.5,
+     "formats": [
+      "python"
+     ],
+     "excluded": [
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 70.5
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 0.1,
+     "adjusted": 1.8,
+     "lines": 2,
+     "halfLife": 7.5,
+     "weight": 1,
+     "score": 84.4
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 86.8,
+     "adjusted": 49.1,
+     "lines": 1299,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 50.6
+    }
+   ]
+  },
+  "complexity": {
+   "total": 323,
+   "mean": 80.8,
+   "files": [
+    {
+     "path": "skills/gemini-omni-flash-api/scripts/video/generate_video.py",
+     "complexity": 167,
+     "lines": 723,
+     "bytes": 32217
+    },
+    {
+     "path": "skills/gemini-omni-flash-api/scripts/upload_file.py",
+     "complexity": 64,
+     "lines": 321,
+     "bytes": 14682
+    },
+    {
+     "path": "skills/gemini-omni-flash-api/scripts/video/prep_video.py",
+     "complexity": 52,
+     "lines": 255,
+     "bytes": 10756
+    },
+    {
+     "path": "skills/gemini-omni-flash-api/scripts/video/inspect_video.py",
+     "complexity": 40,
+     "lines": 197,
+     "bytes": 6359
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 0.13,
+   "findings": 2,
+   "files": 4,
+   "byCategory": [
+    {
+     "category": "unused-import",
+     "count": 2
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-import",
+     "path": "skills/gemini-omni-flash-api/scripts/video/generate_video.py",
+     "name": "time",
+     "line": 17,
+     "lines": 1
+    },
+    {
+     "category": "unused-import",
+     "path": "skills/gemini-omni-flash-api/scripts/video/prep_video.py",
+     "name": "format_size",
+     "line": 6,
+     "lines": 1
+    }
+   ]
+  }
+ }
+}
