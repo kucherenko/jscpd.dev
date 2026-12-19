@@ -17,39 +17,47 @@
    "codeSources": 4,
    "healthScore": 67,
    "healthGrade": "C"
+  },
+  {
+   "date": "2026-12-19",
+   "rank": 2,
+   "stars": 6655,
+   "starsToday": 718,
+   "headSha": "f4f25e3c8b55af599231b0a00f97dfd56d031cb2",
+   "sources": 39,
+   "lines": 5664,
+   "clones": 4,
+   "duplicatedLines": 109,
+   "percentage": 1.92,
+   "codePercentage": null,
+   "codeSources": 4,
+   "healthScore": 67,
+   "healthGrade": "C"
   }
  ],
  "latest": {
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-18T05:21:26.005Z",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T05:21:31.373Z",
   "name": "google-gemini/gemini-skills",
   "url": "https://github.com/google-gemini/gemini-skills",
   "description": "Skills for the Gemini API, SDK and model/agent interactions",
   "language": "Python",
-  "stars": 6134,
-  "starsToday": 265,
+  "stars": 6655,
+  "starsToday": 718,
   "defaultBranch": "main",
-  "headSha": "32f0a3c7d56e1fe5f72e6b8205d6f00ec5c34212",
-  "durationMs": 989,
+  "headSha": "f4f25e3c8b55af599231b0a00f97dfd56d031cb2",
+  "durationMs": 1197,
   "total": {
    "sources": 39,
-   "lines": 5644,
-   "tokens": 68028,
-   "clones": 6,
-   "duplicatedLines": 126,
-   "duplicatedTokens": 1128,
-   "percentage": 2.23,
-   "percentageTokens": 1.66
+   "lines": 5664,
+   "tokens": 68996,
+   "clones": 4,
+   "duplicatedLines": 109,
+   "duplicatedTokens": 614,
+   "percentage": 1.92,
+   "percentageTokens": 0.89
   },
   "formats": [
-   {
-    "format": "markdown",
-    "sources": 10,
-    "lines": 3061,
-    "clones": 2,
-    "duplicatedLines": 17,
-    "percentage": 0.56
-   },
    {
     "format": "python",
     "sources": 10,
@@ -75,9 +83,17 @@
     "percentage": 18.52
    },
    {
+    "format": "markdown",
+    "sources": 10,
+    "lines": 3070,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
     "format": "bash",
     "sources": 2,
-    "lines": 54,
+    "lines": 65,
     "clones": 0,
     "duplicatedLines": 0,
     "percentage": 0
@@ -135,98 +151,6 @@
     "kind": "code"
    },
    {
-    "format": "markdown",
-    "lines": 9,
-    "tokens": 278,
-    "first": {
-     "name": "skills/gemini-api-dev/references/migration.md",
-     "start": 148,
-     "end": 156
-    },
-    "others": [
-     {
-      "name": "skills/gemini-api-dev/references/migration.md",
-      "start": 164,
-      "end": 172
-     }
-    ],
-    "copies": 2,
-    "excerpt": {
-     "lines": [
-      "- [ ] Replaced `thinking_budget` with `thinking_level` (`low`, `medium`, `high` default, `xhigh`) and removed `\"minimal\"` (rejected with an error on `gemini-4-…",
-      "- [ ] Reviewed `max_output_tokens`: raise any limit below `32,768` to at least `32,768` (input, thinking, and output share one 1M token window; default cap is …",
-      "- [ ] **Decide whether long decode is needed**: Refer to the [Long Decode guide](https://aistudio.google.com/docs/long-decode.md) (input, thinking, and output …",
-      "  - [ ] Set `max_output_tokens` explicitly above `65,536` (up to `1,048,576` minus input tokens)",
-      "  - [ ] Enable [long decode](https://aistudio.google.com/docs/long-decode.md) via [background execution](https://aistudio.google.com/docs/background-execution.…",
-      "  - [ ] Do not use `total_input_tokens` for context compaction, as it sums input tokens across all continuation hops",
-      "  - [ ] Increase HTTP client read timeouts to at least 15–20 minutes",
-      "",
-      "### Migrate to Gemini 4 Neon"
-     ],
-     "total": 9
-    },
-    "excerptSecond": {
-     "lines": [
-      "- [ ] Replaced `thinking_budget` with `thinking_level` (`low`, `medium`, `high` default, `xhigh`) and removed `\"minimal\"` (rejected with an error on `gemini-4-…",
-      "- [ ] Reviewed `max_output_tokens`: raise any limit below `32,768` to at least `32,768` (input, thinking, and output share one 1M token window; default cap is …",
-      "- [ ] **Decide whether long decode is needed**: Refer to the [Long Decode guide](https://aistudio.google.com/docs/long-decode.md) (input, thinking, and output …",
-      "  - [ ] Set `max_output_tokens` explicitly above `65,536` (up to `1,048,576` minus input tokens)",
-      "  - [ ] Enable [long decode](https://aistudio.google.com/docs/long-decode.md) via [background execution](https://aistudio.google.com/docs/background-execution.…",
-      "  - [ ] Do not use `total_input_tokens` for context compaction, as it sums input tokens across all continuation hops",
-      "  - [ ] Increase HTTP client read timeouts to at least 15–20 minutes",
-      "",
-      "### Migrate to Gemini 4 Carbon"
-     ],
-     "total": 9
-    },
-    "kind": "docs"
-   },
-   {
-    "format": "markdown",
-    "lines": 8,
-    "tokens": 236,
-    "first": {
-     "name": "skills/gemini-api-dev/references/migration.md",
-     "start": 149,
-     "end": 156
-    },
-    "others": [
-     {
-      "name": "skills/gemini-api-dev/references/migration.md",
-      "start": 181,
-      "end": 188
-     }
-    ],
-    "copies": 2,
-    "excerpt": {
-     "lines": [
-      "- [ ] Reviewed `max_output_tokens`: raise any limit below `32,768` to at least `32,768` (input, thinking, and output share one 1M token window; default cap is …",
-      "- [ ] **Decide whether long decode is needed**: Refer to the [Long Decode guide](https://aistudio.google.com/docs/long-decode.md) (input, thinking, and output …",
-      "  - [ ] Set `max_output_tokens` explicitly above `65,536` (up to `1,048,576` minus input tokens)",
-      "  - [ ] Enable [long decode](https://aistudio.google.com/docs/long-decode.md) via [background execution](https://aistudio.google.com/docs/background-execution.…",
-      "  - [ ] Do not use `total_input_tokens` for context compaction, as it sums input tokens across all continuation hops",
-      "  - [ ] Increase HTTP client read timeouts to at least 15–20 minutes",
-      "",
-      "### Migrate to Gemini 4 Neon"
-     ],
-     "total": 8
-    },
-    "excerptSecond": {
-     "lines": [
-      "- [ ] Reviewed `max_output_tokens`: raise any limit below `32,768` to at least `32,768` (default cap is `65,536` tokens without long decode)",
-      "- [ ] **Decide whether long decode is needed**: Refer to the [Long Decode guide](https://aistudio.google.com/docs/long-decode.md) (input, thinking, and output …",
-      "  - [ ] Set `max_output_tokens` explicitly above `65,536` (up to `1,048,576` minus input tokens)",
-      "  - [ ] Enable [long decode](https://aistudio.google.com/docs/long-decode.md) via [background execution](https://aistudio.google.com/docs/background-execution.…",
-      "  - [ ] Do not use `total_input_tokens` for context compaction, as it sums input tokens across all continuation hops",
-      "  - [ ] Increase HTTP client read timeouts to at least 15–20 minutes",
-      "",
-      "### Migrate to Gemini 3.5 Flash-Lite"
-     ],
-     "total": 8
-    },
-    "kind": "docs"
-   },
-   {
     "format": "typescript",
     "lines": 9,
     "tokens": 65,
@@ -243,6 +167,20 @@
      }
     ],
     "copies": 2,
+    "excerpt": {
+     "lines": [
+      "  video: { width: 640, height: 360, frameRate: 1 }, // optional",
+      "});",
+      "const clientAi = new GoogleGenAI({ apiKey: auth_token, apiVersion: \"v1beta\" });",
+      "const transport = new InteractionWebRTCTransport({ mediaStream, audioElement });",
+      "const session = await clientAi.interactions.connect(",
+      "  interaction.id,",
+      "  { transport, api_version: \"v1beta\" },",
+      "  { timeout_ms: 30_000 },",
+      ");"
+     ],
+     "total": 9
+    },
     "kind": "docs"
    },
    {
@@ -262,6 +200,34 @@
      }
     ],
     "copies": 2,
+    "excerpt": {
+     "lines": [
+      "class SanitizedArgumentParser(argparse.ArgumentParser):",
+      "    \"\"\"Custom ArgumentParser that ensures any error output is sanitized to prevent secret leaks.\"\"\"",
+      "    def error(self, message):",
+      "        sanitized_msg = sanitize_error(message)",
+      "        self.print_usage(sys.stderr)",
+      "        self.exit(2, f\"{self.prog}: error: {sanitized_msg}\\n\")",
+      "",
+      "def main():",
+      "    parser = SanitizedArgumentParser(description=\"Upload files to Gemini Files API using google-genai SDK.\")"
+     ],
+     "total": 9
+    },
+    "excerptSecond": {
+     "lines": [
+      "class SanitizedArgumentParser(argparse.ArgumentParser):",
+      "    \"\"\"Custom ArgumentParser that ensures any error output is sanitized to prevent secret leaks.\"\"\"",
+      "    def error(self, message):",
+      "        sanitized_msg = sanitize_error(message)",
+      "        self.print_usage(sys.stderr)",
+      "        self.exit(2, f\"{self.prog}: error: {sanitized_msg}\\n\")",
+      "",
+      "def main():",
+      "    parser = SanitizedArgumentParser(description=\"Generate, extend, and edit videos using Gemini Omni 1.2 Flash model via google-genai SDK (supports parallel b…"
+     ],
+     "total": 9
+    },
     "kind": "code"
    },
    {

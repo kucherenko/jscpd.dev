@@ -1,0 +1,913 @@
+{
+ "name": "NVIDIA/physicsnemo",
+ "url": "https://github.com/NVIDIA/physicsnemo",
+ "appearances": [
+  {
+   "date": "2026-12-19",
+   "rank": 5,
+   "stars": 3868,
+   "starsToday": 38,
+   "headSha": "c34108443f3bb5f491d4e4d587606cfcb1ad3322",
+   "sources": 2982,
+   "lines": 853830,
+   "clones": 5442,
+   "duplicatedLines": 77148,
+   "percentage": 9.04,
+   "codePercentage": 9.04,
+   "codeSources": 921,
+   "healthScore": 58.1,
+   "healthGrade": "C"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T05:21:31.373Z",
+  "name": "NVIDIA/physicsnemo",
+  "url": "https://github.com/NVIDIA/physicsnemo",
+  "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+  "language": "Python",
+  "stars": 3868,
+  "starsToday": 38,
+  "defaultBranch": "main",
+  "headSha": "c34108443f3bb5f491d4e4d587606cfcb1ad3322",
+  "durationMs": 4030,
+  "total": {
+   "sources": 2982,
+   "lines": 853830,
+   "tokens": 5425690,
+   "clones": 5442,
+   "duplicatedLines": 77148,
+   "duplicatedTokens": 496757,
+   "percentage": 9.04,
+   "percentageTokens": 9.16
+  },
+  "formats": [
+   {
+    "format": "python",
+    "sources": 2259,
+    "lines": 776417,
+    "clones": 5268,
+    "duplicatedLines": 73582,
+    "percentage": 9.48
+   },
+   {
+    "format": "yaml",
+    "sources": 349,
+    "lines": 21794,
+    "clones": 86,
+    "duplicatedLines": 2499,
+    "percentage": 11.47
+   },
+   {
+    "format": "markdown",
+    "sources": 137,
+    "lines": 31889,
+    "clones": 54,
+    "duplicatedLines": 668,
+    "percentage": 2.09
+   },
+   {
+    "format": "rest",
+    "sources": 96,
+    "lines": 14724,
+    "clones": 20,
+    "duplicatedLines": 174,
+    "percentage": 1.18
+   },
+   {
+    "format": "bash",
+    "sources": 62,
+    "lines": 2263,
+    "clones": 12,
+    "duplicatedLines": 212,
+    "percentage": 9.37
+   },
+   {
+    "format": "text",
+    "sources": 34,
+    "lines": 858,
+    "clones": 1,
+    "duplicatedLines": 5,
+    "percentage": 0.58
+   },
+   {
+    "format": "toml",
+    "sources": 4,
+    "lines": 645,
+    "clones": 1,
+    "duplicatedLines": 8,
+    "percentage": 1.24
+   },
+   {
+    "format": "csv",
+    "sources": 13,
+    "lines": 2090,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "txt",
+    "sources": 7,
+    "lines": 1086,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "markup",
+    "sources": 2,
+    "lines": 671,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   }
+  ],
+  "topClones": [
+   {
+    "format": "python",
+    "lines": 216,
+    "tokens": 1912,
+    "first": {
+     "name": "physicsnemo/datapipes/gnn/bsms.py",
+     "start": 1,
+     "end": 216
+    },
+    "others": [
+     {
+      "name": "physicsnemo/nn/module/gnn_layers/bsms.py",
+      "start": 1,
+      "end": 216
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "# ignore_header_test",
+      "# ruff: noqa: E402",
+      "",
+      "\"\"\"\"\"\"",
+      "",
+      "\"\"\"",
+      "BSMS-GNN model. This code was modified from,",
+      "https://github.com/Eydcao/BSMS-GNN",
+      "",
+      "The following license is provided from their source,"
+     ],
+     "total": 216
+    },
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 285,
+    "tokens": 1542,
+    "first": {
+     "name": "examples/cfd/mhd_pino/losses/loss_mhd.py",
+     "start": 82,
+     "end": 366
+    },
+    "others": [
+     {
+      "name": "examples/cfd/mhd_pino/losses/loss_mhd_physicsnemo.py",
+      "start": 87,
+      "end": 371
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "    if not self.use_data_loss:",
+      "        self.data_weight = 0",
+      "    if not self.use_ic_loss:",
+      "        self.ic_weight = 0",
+      "    if not self.use_pde_loss:",
+      "        self.pde_weight = 0",
+      "    if not self.use_constraint_loss:",
+      "        self.constraint_weight = 0",
+      "",
+      "def __call__(self, pred, true, inputs, return_loss_dict=False):"
+     ],
+     "total": 285
+    },
+    "kind": "docs"
+   },
+   {
+    "format": "python",
+    "lines": 174,
+    "tokens": 1385,
+    "first": {
+     "name": "examples/cfd/flow_reconstruction_diffusion/generate.py",
+     "start": 34,
+     "end": 207
+    },
+    "others": [
+     {
+      "name": "examples/cfd/flow_reconstruction_diffusion/generate_dfsr.py",
+      "start": 55,
+      "end": 228
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "def sampler(",
+      "    net,",
+      "    latents,",
+      "    class_labels=None,",
+      "    randn_like=torch.randn_like,",
+      "    num_steps=18,",
+      "    sigma_min=None,",
+      "    sigma_max=None,",
+      "    rho=7,",
+      "    solver=\"heun\","
+     ],
+     "total": 174
+    },
+    "kind": "docs"
+   },
+   {
+    "format": "python",
+    "lines": 119,
+    "tokens": 680,
+    "first": {
+     "name": "docs/test_scripts/profiling/optimized_code_1/attn.py",
+     "start": 1,
+     "end": 119
+    },
+    "others": [
+     {
+      "name": "docs/test_scripts/profiling/optimized_code_2/attn.py",
+      "start": 1,
+      "end": 119
+     },
+     {
+      "name": "docs/test_scripts/profiling/optimized_code_3/attn.py",
+      "start": 1,
+      "end": 119
+     }
+    ],
+    "copies": 3,
+    "kind": "docs"
+   },
+   {
+    "format": "python",
+    "lines": 169,
+    "tokens": 1209,
+    "first": {
+     "name": "examples/cfd/flow_reconstruction_diffusion/training_stats.py",
+     "start": 69,
+     "end": 237
+    },
+    "others": [
+     {
+      "name": "examples/weather/regen/training/torch_utils/training_stats.py",
+      "start": 70,
+      "end": 238
+     }
+    ],
+    "copies": 2,
+    "kind": "docs"
+   },
+   {
+    "format": "python",
+    "lines": 132,
+    "tokens": 1205,
+    "first": {
+     "name": "examples/cfd/external_aerodynamics/domino/src/loss.py",
+     "start": 104,
+     "end": 235
+    },
+    "others": [
+     {
+      "name": "examples/cfd/external_aerodynamics/domino_nim_finetuning/src/train.py",
+      "start": 172,
+      "end": 303
+     }
+    ],
+    "copies": 2,
+    "kind": "docs"
+   },
+   {
+    "format": "python",
+    "lines": 224,
+    "tokens": 1164,
+    "first": {
+     "name": "examples/cfd/mhd_pino/losses/loss_mhd_vec_pot.py",
+     "start": 82,
+     "end": 305
+    },
+    "others": [
+     {
+      "name": "examples/cfd/mhd_pino/losses/loss_mhd_vec_pot_physicsnemo.py",
+      "start": 92,
+      "end": 315
+     }
+    ],
+    "copies": 2,
+    "kind": "docs"
+   },
+   {
+    "format": "python",
+    "lines": 50,
+    "tokens": 370,
+    "first": {
+     "name": "examples/cfd/mhd_pino/tfno/tfno.py",
+     "start": 48,
+     "end": 97
+    },
+    "others": [
+     {
+      "name": "examples/cfd/mhd_pino/tfno/tfno.py",
+      "start": 244,
+      "end": 292
+     },
+     {
+      "name": "examples/cfd/mhd_pino/tfno/tfno.py",
+      "start": 452,
+      "end": 501
+     },
+     {
+      "name": "examples/cfd/mhd_pino/tfno/tfno.py",
+      "start": 661,
+      "end": 710
+     }
+    ],
+    "copies": 4,
+    "kind": "docs"
+   },
+   {
+    "format": "python",
+    "lines": 176,
+    "tokens": 1046,
+    "first": {
+     "name": "examples/cfd/mhd_pino/generate_mhd_data/my_random_fields.py",
+     "start": 1,
+     "end": 176
+    },
+    "others": [
+     {
+      "name": "examples/cfd/swe_nonlinear_pino/solver/my_random_fields.py",
+      "start": 1,
+      "end": 176
+     }
+    ],
+    "copies": 2,
+    "kind": "docs"
+   },
+   {
+    "format": "python",
+    "lines": 5,
+    "tokens": 55,
+    "first": {
+     "name": "test/mesh/boundaries/test_facet_extraction.py",
+     "start": 476,
+     "end": 480
+    },
+    "others": [
+     {
+      "name": "test/mesh/boundaries/test_facet_extraction.py",
+      "start": 487,
+      "end": 491
+     },
+     {
+      "name": "test/mesh/mesh/test_data_conversion.py",
+      "start": 118,
+      "end": 123
+     },
+     {
+      "name": "test/mesh/mesh/test_data_conversion.py",
+      "start": 133,
+      "end": 138
+     },
+     {
+      "name": "test/mesh/mesh/test_data_conversion.py",
+      "start": 147,
+      "end": 152
+     },
+     {
+      "name": "test/mesh/mesh/test_data_conversion.py",
+      "start": 161,
+      "end": 166
+     },
+     {
+      "name": "test/mesh/mesh/test_data_conversion.py",
+      "start": 177,
+      "end": 182
+     },
+     {
+      "name": "test/mesh/mesh/test_data_conversion.py",
+      "start": 196,
+      "end": 199
+     },
+     {
+      "name": "test/mesh/mesh/test_data_conversion.py",
+      "start": 415,
+      "end": 420
+     }
+    ],
+    "copies": 19,
+    "kind": "tests"
+   }
+  ],
+  "code": {
+   "sources": 921,
+   "lines": 328092,
+   "tokens": 2090754,
+   "clones": 2236,
+   "duplicatedLines": 29657,
+   "duplicatedTokens": 204907,
+   "percentage": 9.04,
+   "percentageTokens": 9.8,
+   "formats": [
+    {
+     "format": "python",
+     "sources": 918,
+     "lines": 327713,
+     "clones": 2236,
+     "duplicatedLines": 29657,
+     "percentage": 9.05
+    },
+    {
+     "format": "bash",
+     "sources": 3,
+     "lines": 379,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    }
+   ],
+   "topClones": [
+    {
+     "format": "python",
+     "lines": 216,
+     "tokens": 1912,
+     "first": {
+      "name": "physicsnemo/datapipes/gnn/bsms.py",
+      "start": 1,
+      "end": 216
+     },
+     "others": [
+      {
+       "name": "physicsnemo/nn/module/gnn_layers/bsms.py",
+       "start": 1,
+       "end": 216
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "# ignore_header_test",
+       "# ruff: noqa: E402",
+       "",
+       "\"\"\"\"\"\"",
+       "",
+       "\"\"\"",
+       "BSMS-GNN model. This code was modified from,",
+       "https://github.com/Eydcao/BSMS-GNN",
+       "",
+       "The following license is provided from their source,"
+      ],
+      "total": 216
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 113,
+     "tokens": 695,
+     "first": {
+      "name": "physicsnemo/diffusion/noise_schedulers/edm.py",
+      "start": 123,
+      "end": 235
+     },
+     "others": [
+      {
+       "name": "physicsnemo/diffusion/noise_schedulers/student_t_edm.py",
+       "start": 136,
+       "end": 248
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "    self.sigma_data: Tensor = (",
+       "        sigma_data",
+       "        if isinstance(sigma_data, Tensor)",
+       "        else torch.as_tensor(sigma_data, dtype=torch.float32)",
+       "    )",
+       "    self._per_channel: bool = self.sigma_data.ndim > 0",
+       "    self.P_mean = P_mean",
+       "    self.P_std = P_std",
+       "",
+       "def sigma("
+      ],
+      "total": 113
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 55,
+     "tokens": 622,
+     "first": {
+      "name": "physicsnemo/mesh/spatial/sdf.py",
+      "start": 319,
+      "end": 373
+     },
+     "others": [
+      {
+       "name": "physicsnemo/nn/functional/geometry/sdf.py",
+       "start": 290,
+       "end": 344
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "    return _SignedDistanceField.apply(points, cells, query_points, max_dist_eff, sign)",
+       "",
+       "",
+       "def _closest_point_weights(",
+       "    query: Float[torch.Tensor, \"n_queries 3\"],",
+       "    tri: Float[torch.Tensor, \"n_queries 3 3\"],",
+       ") -> Float[torch.Tensor, \"n_queries 3\"]:",
+       "    \"\"\"Barycentric weights of the point of each triangle closest to its query.",
+       "",
+       "    Follows Ericson, *Real-Time Collision Detection* (2005), Sec. 5.1.5: the"
+      ],
+      "total": 55
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 114,
+     "tokens": 604,
+     "first": {
+      "name": "physicsnemo/nn/functional/fourier_spectral/fft.py",
+      "start": 32,
+      "end": 145
+     },
+     "others": [
+      {
+       "name": "physicsnemo/nn/module/fft.py",
+       "start": 253,
+       "end": 366
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 79,
+     "tokens": 588,
+     "first": {
+      "name": "physicsnemo/nn/functional/interpolation/grid_to_point_interpolation/_warp_impl/kernels.py",
+      "start": 432,
+      "end": 510
+     },
+     "others": [
+      {
+       "name": "physicsnemo/nn/functional/interpolation/point_to_grid_interpolation/_warp_impl/kernels.py",
+       "start": 469,
+       "end": 547
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 25,
+     "tokens": 189,
+     "first": {
+      "name": "physicsnemo/nn/module/fno_layers.py",
+      "start": 39,
+      "end": 63
+     },
+     "others": [
+      {
+       "name": "physicsnemo/nn/module/fno_layers.py",
+       "start": 242,
+       "end": 266
+      },
+      {
+       "name": "physicsnemo/nn/module/fno_layers.py",
+       "start": 454,
+       "end": 478
+      },
+      {
+       "name": "physicsnemo/nn/module/fno_layers.py",
+       "start": 676,
+       "end": 700
+      }
+     ],
+     "copies": 4,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 112,
+     "tokens": 551,
+     "first": {
+      "name": "physicsnemo/models/rnn/rnn_one2many.py",
+      "start": 100,
+      "end": 211
+     },
+     "others": [
+      {
+       "name": "physicsnemo/models/rnn/rnn_seq2seq.py",
+       "start": 101,
+       "end": 212
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 61,
+     "tokens": 539,
+     "first": {
+      "name": "physicsnemo/diffusion/multi_diffusion/dps_guidance.py",
+      "start": 676,
+      "end": 736
+     },
+     "others": [
+      {
+       "name": "physicsnemo/diffusion/multi_diffusion/dps_guidance.py",
+       "start": 1009,
+       "end": 1069
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 97,
+     "tokens": 539,
+     "first": {
+      "name": "physicsnemo/models/diffusion_unets/dhariwal_unet.py",
+      "start": 175,
+      "end": 271
+     },
+     "others": [
+      {
+       "name": "physicsnemo/models/topodiff/topodiff.py",
+       "start": 119,
+       "end": 215
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 18,
+     "tokens": 266,
+     "first": {
+      "name": "physicsnemo/models/meshgraphnet/bsms_mgn.py",
+      "start": 103,
+      "end": 120
+     },
+     "others": [
+      {
+       "name": "physicsnemo/models/meshgraphnet/meshgraphkan.py",
+       "start": 90,
+       "end": 107
+      },
+      {
+       "name": "physicsnemo/models/meshgraphnet/meshgraphnet.py",
+       "start": 98,
+       "end": 115
+      }
+     ],
+     "copies": 3,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 0,
+    "minified": 0,
+    "sample": []
+   }
+  },
+  "health": {
+   "score": 58.1,
+   "grade": "C",
+   "size": {
+    "lines": 776114,
+    "files": 2253,
+    "class": "L"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 9.5,
+     "adjusted": 9.5,
+     "lines": 73583,
+     "halfLife": 8.5,
+     "formats": [
+      "python",
+      "bash",
+      "docker",
+      "makefile",
+      "javascript"
+     ],
+     "excluded": [
+      "markup",
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 46.2
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 2.6,
+     "adjusted": 2.6,
+     "lines": 20076,
+     "halfLife": 7.5,
+     "weight": 1,
+     "score": 78.8
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 44.6,
+     "adjusted": 44.6,
+     "lines": 346450,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 53.9
+    }
+   ]
+  },
+  "complexity": {
+   "total": 65644,
+   "mean": 29.1,
+   "files": [
+    {
+     "path": "physicsnemo/experimental/models/isla/model.py",
+     "complexity": 616,
+     "lines": 4185,
+     "bytes": 246017
+    },
+    {
+     "path": "physicsnemo/experimental/models/isla/_geometry.py",
+     "complexity": 601,
+     "lines": 4467,
+     "bytes": 226510
+    },
+    {
+     "path": "test/experimental/models/isla/test_isla_tree_read.py",
+     "complexity": 442,
+     "lines": 3066,
+     "bytes": 131633
+    },
+    {
+     "path": "test/experimental/models/isla/test_isla_facet_normals.py",
+     "complexity": 407,
+     "lines": 3284,
+     "bytes": 143625
+    },
+    {
+     "path": "physicsnemo/mesh/io/io_pyvista.py",
+     "complexity": 368,
+     "lines": 2858,
+     "bytes": 115943
+    },
+    {
+     "path": "physicsnemo/utils/checkpoint.py",
+     "complexity": 274,
+     "lines": 1677,
+     "bytes": 69048
+    },
+    {
+     "path": "physicsnemo/domain_parallel/shard_tensor.py",
+     "complexity": 272,
+     "lines": 2155,
+     "bytes": 91225
+    },
+    {
+     "path": "physicsnemo/mesh/mesh.py",
+     "complexity": 261,
+     "lines": 3803,
+     "bytes": 160025
+    },
+    {
+     "path": "test/experimental/models/isla/goldens/cases.py",
+     "complexity": 254,
+     "lines": 1939,
+     "bytes": 71956
+    },
+    {
+     "path": "test/mesh/spatial/test_cluster_tree.py",
+     "complexity": 252,
+     "lines": 2404,
+     "bytes": 105135
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 2.58,
+   "findings": 144,
+   "files": 2426,
+   "byCategory": [
+    {
+     "category": "unused-file",
+     "count": 66
+    },
+    {
+     "category": "unused-export",
+     "count": 25
+    },
+    {
+     "category": "unused-symbol",
+     "count": 5
+    },
+    {
+     "category": "unused-import",
+     "count": 48
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-file",
+     "path": "physicsnemo/datapipes/gnn/hydrographnet_dataset.py",
+     "name": "",
+     "line": 1,
+     "lines": 1094
+    },
+    {
+     "category": "unused-file",
+     "path": "physicsnemo/metrics/general/histogram.py",
+     "name": "",
+     "line": 1,
+     "lines": 810
+    },
+    {
+     "category": "unused-file",
+     "path": "physicsnemo/utils/zenith_angle.py",
+     "name": "",
+     "line": 1,
+     "lines": 771
+    },
+    {
+     "category": "unused-file",
+     "path": "physicsnemo/metrics/general/ensemble_metrics.py",
+     "name": "",
+     "line": 1,
+     "lines": 746
+    },
+    {
+     "category": "unused-file",
+     "path": "physicsnemo/models/dpot/dpot3d.py",
+     "name": "",
+     "line": 1,
+     "lines": 723
+    },
+    {
+     "category": "unused-file",
+     "path": "physicsnemo/domain_parallel/shard_utils/halo_scatter.py",
+     "name": "",
+     "line": 1,
+     "lines": 715
+    },
+    {
+     "category": "unused-file",
+     "path": "physicsnemo/datapipes/gnn/bsms.py",
+     "name": "",
+     "line": 1,
+     "lines": 674
+    },
+    {
+     "category": "unused-file",
+     "path": "physicsnemo/datapipes/gnn/lagrangian_dataset.py",
+     "name": "",
+     "line": 1,
+     "lines": 636
+    },
+    {
+     "category": "unused-file",
+     "path": "physicsnemo/experimental/models/isla/_fused_basis_gluon.py",
+     "name": "",
+     "line": 1,
+     "lines": 607
+    },
+    {
+     "category": "unused-file",
+     "path": "physicsnemo/datapipes/gnn/ahmed_body_dataset.py",
+     "name": "",
+     "line": 1,
+     "lines": 599
+    }
+   ]
+  }
+ }
+}
