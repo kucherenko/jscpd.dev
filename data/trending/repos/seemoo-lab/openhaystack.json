@@ -1,0 +1,863 @@
+{
+ "name": "seemoo-lab/openhaystack",
+ "url": "https://github.com/seemoo-lab/openhaystack",
+ "appearances": [
+  {
+   "date": "2026-12-20",
+   "rank": 5,
+   "stars": 15024,
+   "starsToday": 128,
+   "headSha": "ea05dadb9e6e71075ef08afb5c2087302fbb7210",
+   "sources": 193,
+   "lines": 17010,
+   "clones": 64,
+   "duplicatedLines": 1517,
+   "percentage": 8.92,
+   "codePercentage": 9.13,
+   "codeSources": 142,
+   "healthScore": 66.8,
+   "healthGrade": "C"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T05:21:21.568Z",
+  "name": "seemoo-lab/openhaystack",
+  "url": "https://github.com/seemoo-lab/openhaystack",
+  "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+  "language": "Swift",
+  "stars": 15024,
+  "starsToday": 128,
+  "defaultBranch": "main",
+  "headSha": "ea05dadb9e6e71075ef08afb5c2087302fbb7210",
+  "durationMs": 810,
+  "total": {
+   "sources": 193,
+   "lines": 17010,
+   "tokens": 82427,
+   "clones": 64,
+   "duplicatedLines": 1517,
+   "duplicatedTokens": 8977,
+   "percentage": 8.92,
+   "percentageTokens": 10.89
+  },
+  "formats": [
+   {
+    "format": "swift",
+    "sources": 58,
+    "lines": 6869,
+    "clones": 25,
+    "duplicatedLines": 714,
+    "percentage": 10.39
+   },
+   {
+    "format": "objectivec",
+    "sources": 7,
+    "lines": 1326,
+    "clones": 16,
+    "duplicatedLines": 378,
+    "percentage": 28.51
+   },
+   {
+    "format": "dart",
+    "sources": 51,
+    "lines": 4552,
+    "clones": 8,
+    "duplicatedLines": 141,
+    "percentage": 3.1
+   },
+   {
+    "format": "markup",
+    "sources": 8,
+    "lines": 268,
+    "clones": 4,
+    "duplicatedLines": 58,
+    "percentage": 21.64
+   },
+   {
+    "format": "c-header",
+    "sources": 10,
+    "lines": 463,
+    "clones": 3,
+    "duplicatedLines": 68,
+    "percentage": 14.69
+   },
+   {
+    "format": "yaml",
+    "sources": 8,
+    "lines": 472,
+    "clones": 2,
+    "duplicatedLines": 27,
+    "percentage": 5.72
+   },
+   {
+    "format": "cmake",
+    "sources": 7,
+    "lines": 454,
+    "clones": 2,
+    "duplicatedLines": 32,
+    "percentage": 7.05
+   },
+   {
+    "format": "json",
+    "sources": 13,
+    "lines": 644,
+    "clones": 1,
+    "duplicatedLines": 58,
+    "percentage": 9.01
+   },
+   {
+    "format": "markdown",
+    "sources": 8,
+    "lines": 419,
+    "clones": 1,
+    "duplicatedLines": 8,
+    "percentage": 1.91
+   },
+   {
+    "format": "bash",
+    "sources": 3,
+    "lines": 292,
+    "clones": 1,
+    "duplicatedLines": 21,
+    "percentage": 7.19
+   }
+  ],
+  "topClones": [
+   {
+    "format": "swift",
+    "lines": 113,
+    "tokens": 696,
+    "first": {
+     "name": "CVE-2020-9986/OFReadKeys/OFFetchReports/FindMy/Models.swift",
+     "start": 91,
+     "end": 203
+    },
+    "others": [
+     {
+      "name": "OpenHaystack/OpenHaystack/FindMy/Models.swift",
+      "start": 86,
+      "end": 197
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "  let fullKey: Data?",
+      "}",
+      "",
+      "struct FindMyReportResults: Codable {",
+      "  let results: [FindMyReport]",
+      "}",
+      "",
+      "struct FindMyReport: Codable {",
+      "  let datePublished: Date",
+      "  let payload: Data"
+     ],
+     "total": 113
+    },
+    "kind": "code"
+   },
+   {
+    "format": "swift",
+    "lines": 56,
+    "tokens": 411,
+    "first": {
+     "name": "CVE-2020-9986/OFReadKeys/OFFetchReports/FindMy/DecryptReports.swift",
+     "start": 51,
+     "end": 106
+    },
+    "others": [
+     {
+      "name": "OpenHaystack/OpenHaystack/FindMy/DecryptReports.swift",
+      "start": 53,
+      "end": 104
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "/// - Parameters:",
+      "///   - payload: Encrypted payload part",
+      "///   - symmetricKey: Symmetric key",
+      "///   - tag: AES GCM tag",
+      "/// - Throws: AES GCM error",
+      "/// - Returns: Decrypted error",
+      "static func decryptPayload(payload: Data, symmetricKey: Data, tag: Data) throws -> Data {",
+      "  let decryptionKey = symmetricKey.subdata(in: 0..<16)",
+      "  let iv = symmetricKey.subdata(in: 16..<symmetricKey.endIndex)",
+      ""
+     ],
+     "total": 56
+    },
+    "kind": "code"
+   },
+   {
+    "format": "objectivec",
+    "lines": 62,
+    "tokens": 384,
+    "first": {
+     "name": "CVE-2020-9986/OFReadKeys/OFFetchReports/ReportsFetcher/ReportsFetcher.m",
+     "start": 112,
+     "end": 173
+    },
+    "others": [
+     {
+      "name": "OpenHaystack/OpenHaystack/ReportsFetcher/ReportsFetcher.m",
+      "start": 121,
+      "end": 178
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "    completion(anisetteData);",
+      "}",
+      "",
+      "- (void) queryForHashes:(NSArray *)publicKeys startDate: (NSDate *) date duration: (double) duration searchPartyToken:(nonnull NSData *)searchPartyToken comple…",
+      "",
+      "    // calculate the timestamps for the defined duration",
+      "    long long startDate = [date timeIntervalSince1970] * 1000;",
+      "    long long endDate = ([date timeIntervalSince1970] + duration) * 1000.0;",
+      "",
+      "    NSLog(@\"Requesting data for %@\", publicKeys);"
+     ],
+     "total": 62
+    },
+    "excerptSecond": {
+     "lines": [
+      "    }];",
+      "}",
+      "",
+      "- (void)queryForHashes:(NSArray *)publicKeys",
+      "             startDate:(NSDate *)date",
+      "              duration:(double)duration",
+      "      searchPartyToken:(nonnull NSData *)searchPartyToken",
+      "            completion:(void (^)(NSData *_Nullable))completion {",
+      "",
+      "    // calculate the timestamps for the defined duration"
+     ],
+     "total": 58
+    },
+    "kind": "code"
+   },
+   {
+    "format": "swift",
+    "lines": 51,
+    "tokens": 379,
+    "first": {
+     "name": "CVE-2020-9986/OFReadKeys/OFFetchReports/FindMy/Models.swift",
+     "start": 23,
+     "end": 73
+    },
+    "others": [
+     {
+      "name": "OpenHaystack/OpenHaystack/FindMy/Models.swift",
+      "start": 21,
+      "end": 68
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "swift",
+    "lines": 67,
+    "tokens": 340,
+    "first": {
+     "name": "CVE-2020-9986/OFReadKeys/OFFetchReports/FindMy/FindMyController.swift",
+     "start": 157,
+     "end": 223
+    },
+    "others": [
+     {
+      "name": "OpenHaystack/OpenHaystack/FindMy/FindMyController.swift",
+      "start": 186,
+      "end": 243
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "objectivec",
+    "lines": 29,
+    "tokens": 318,
+    "first": {
+     "name": "OpenHaystack/OpenHaystackMail/ALTAnisetteData.m",
+     "start": 82,
+     "end": 110
+    },
+    "others": [
+     {
+      "name": "OpenHaystack/OpenHaystackMail/AppleAccountData.m",
+      "start": 106,
+      "end": 134
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "c-header",
+    "lines": 42,
+    "tokens": 311,
+    "first": {
+     "name": "CVE-2020-9986/OFReadKeys/OFFetchReports/ReportsFetcher/ReportsFetcher.h",
+     "start": 12,
+     "end": 53
+    },
+    "others": [
+     {
+      "name": "OpenHaystack/OpenHaystack/ReportsFetcher/ReportsFetcher.h",
+      "start": 12,
+      "end": 55
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "swift",
+    "lines": 63,
+    "tokens": 286,
+    "first": {
+     "name": "CVE-2020-9986/OFReadKeys/OFFetchReports/FindMy/FindMyKeyDecoder.swift",
+     "start": 22,
+     "end": 84
+    },
+    "others": [
+     {
+      "name": "OpenHaystack/OpenHaystack/FindMy/FindMyKeyDecoder.swift",
+      "start": 20,
+      "end": 82
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "objectivec",
+    "lines": 49,
+    "tokens": 283,
+    "first": {
+     "name": "CVE-2020-9986/OFReadKeys/OFFetchReports/ReportsFetcher/ReportsFetcher.m",
+     "start": 31,
+     "end": 79
+    },
+    "others": [
+     {
+      "name": "OpenHaystack/OpenHaystack/ReportsFetcher/ReportsFetcher.m",
+      "start": 33,
+      "end": 83
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "objectivec",
+    "lines": 48,
+    "tokens": 262,
+    "first": {
+     "name": "CVE-2020-9986/OFReadKeys/OFFetchReports/BoringSSL/BoringSSL.m",
+     "start": 1,
+     "end": 48
+    },
+    "others": [
+     {
+      "name": "OpenHaystack/OpenHaystack/BoringSSL/BoringSSL.m",
+      "start": 1,
+      "end": 48
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   }
+  ],
+  "code": {
+   "sources": 142,
+   "lines": 14607,
+   "tokens": 70291,
+   "clones": 54,
+   "duplicatedLines": 1334,
+   "duplicatedTokens": 8073,
+   "percentage": 9.13,
+   "percentageTokens": 11.49,
+   "formats": [
+    {
+     "format": "swift",
+     "sources": 57,
+     "lines": 6845,
+     "clones": 25,
+     "duplicatedLines": 714,
+     "percentage": 10.43
+    },
+    {
+     "format": "objectivec",
+     "sources": 7,
+     "lines": 1326,
+     "clones": 16,
+     "duplicatedLines": 378,
+     "percentage": 28.51
+    },
+    {
+     "format": "dart",
+     "sources": 50,
+     "lines": 4522,
+     "clones": 8,
+     "duplicatedLines": 141,
+     "percentage": 3.12
+    },
+    {
+     "format": "c-header",
+     "sources": 10,
+     "lines": 463,
+     "clones": 3,
+     "duplicatedLines": 68,
+     "percentage": 14.69
+    },
+    {
+     "format": "bash",
+     "sources": 3,
+     "lines": 292,
+     "clones": 1,
+     "duplicatedLines": 21,
+     "percentage": 7.19
+    },
+    {
+     "format": "c",
+     "sources": 2,
+     "lines": 232,
+     "clones": 1,
+     "duplicatedLines": 12,
+     "percentage": 5.17
+    },
+    {
+     "format": "cpp",
+     "sources": 5,
+     "lines": 517,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "python",
+     "sources": 3,
+     "lines": 221,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "groovy",
+     "sources": 3,
+     "lines": 108,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "ruby",
+     "sources": 2,
+     "lines": 81,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    }
+   ],
+   "topClones": [
+    {
+     "format": "swift",
+     "lines": 113,
+     "tokens": 696,
+     "first": {
+      "name": "CVE-2020-9986/OFReadKeys/OFFetchReports/FindMy/Models.swift",
+      "start": 91,
+      "end": 203
+     },
+     "others": [
+      {
+       "name": "OpenHaystack/OpenHaystack/FindMy/Models.swift",
+       "start": 86,
+       "end": 197
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "  let fullKey: Data?",
+       "}",
+       "",
+       "struct FindMyReportResults: Codable {",
+       "  let results: [FindMyReport]",
+       "}",
+       "",
+       "struct FindMyReport: Codable {",
+       "  let datePublished: Date",
+       "  let payload: Data"
+      ],
+      "total": 113
+     },
+     "kind": "code"
+    },
+    {
+     "format": "swift",
+     "lines": 56,
+     "tokens": 411,
+     "first": {
+      "name": "CVE-2020-9986/OFReadKeys/OFFetchReports/FindMy/DecryptReports.swift",
+      "start": 51,
+      "end": 106
+     },
+     "others": [
+      {
+       "name": "OpenHaystack/OpenHaystack/FindMy/DecryptReports.swift",
+       "start": 53,
+       "end": 104
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "/// - Parameters:",
+       "///   - payload: Encrypted payload part",
+       "///   - symmetricKey: Symmetric key",
+       "///   - tag: AES GCM tag",
+       "/// - Throws: AES GCM error",
+       "/// - Returns: Decrypted error",
+       "static func decryptPayload(payload: Data, symmetricKey: Data, tag: Data) throws -> Data {",
+       "  let decryptionKey = symmetricKey.subdata(in: 0..<16)",
+       "  let iv = symmetricKey.subdata(in: 16..<symmetricKey.endIndex)",
+       ""
+      ],
+      "total": 56
+     },
+     "kind": "code"
+    },
+    {
+     "format": "objectivec",
+     "lines": 62,
+     "tokens": 384,
+     "first": {
+      "name": "CVE-2020-9986/OFReadKeys/OFFetchReports/ReportsFetcher/ReportsFetcher.m",
+      "start": 112,
+      "end": 173
+     },
+     "others": [
+      {
+       "name": "OpenHaystack/OpenHaystack/ReportsFetcher/ReportsFetcher.m",
+       "start": 121,
+       "end": 178
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "    completion(anisetteData);",
+       "}",
+       "",
+       "- (void) queryForHashes:(NSArray *)publicKeys startDate: (NSDate *) date duration: (double) duration searchPartyToken:(nonnull NSData *)searchPartyToken comple…",
+       "",
+       "    // calculate the timestamps for the defined duration",
+       "    long long startDate = [date timeIntervalSince1970] * 1000;",
+       "    long long endDate = ([date timeIntervalSince1970] + duration) * 1000.0;",
+       "",
+       "    NSLog(@\"Requesting data for %@\", publicKeys);"
+      ],
+      "total": 62
+     },
+     "excerptSecond": {
+      "lines": [
+       "    }];",
+       "}",
+       "",
+       "- (void)queryForHashes:(NSArray *)publicKeys",
+       "             startDate:(NSDate *)date",
+       "              duration:(double)duration",
+       "      searchPartyToken:(nonnull NSData *)searchPartyToken",
+       "            completion:(void (^)(NSData *_Nullable))completion {",
+       "",
+       "    // calculate the timestamps for the defined duration"
+      ],
+      "total": 58
+     },
+     "kind": "code"
+    },
+    {
+     "format": "swift",
+     "lines": 51,
+     "tokens": 379,
+     "first": {
+      "name": "CVE-2020-9986/OFReadKeys/OFFetchReports/FindMy/Models.swift",
+      "start": 23,
+      "end": 73
+     },
+     "others": [
+      {
+       "name": "OpenHaystack/OpenHaystack/FindMy/Models.swift",
+       "start": 21,
+       "end": 68
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "swift",
+     "lines": 67,
+     "tokens": 340,
+     "first": {
+      "name": "CVE-2020-9986/OFReadKeys/OFFetchReports/FindMy/FindMyController.swift",
+      "start": 157,
+      "end": 223
+     },
+     "others": [
+      {
+       "name": "OpenHaystack/OpenHaystack/FindMy/FindMyController.swift",
+       "start": 186,
+       "end": 243
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "objectivec",
+     "lines": 29,
+     "tokens": 318,
+     "first": {
+      "name": "OpenHaystack/OpenHaystackMail/ALTAnisetteData.m",
+      "start": 82,
+      "end": 110
+     },
+     "others": [
+      {
+       "name": "OpenHaystack/OpenHaystackMail/AppleAccountData.m",
+       "start": 106,
+       "end": 134
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "c-header",
+     "lines": 42,
+     "tokens": 311,
+     "first": {
+      "name": "CVE-2020-9986/OFReadKeys/OFFetchReports/ReportsFetcher/ReportsFetcher.h",
+      "start": 12,
+      "end": 53
+     },
+     "others": [
+      {
+       "name": "OpenHaystack/OpenHaystack/ReportsFetcher/ReportsFetcher.h",
+       "start": 12,
+       "end": 55
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "swift",
+     "lines": 63,
+     "tokens": 286,
+     "first": {
+      "name": "CVE-2020-9986/OFReadKeys/OFFetchReports/FindMy/FindMyKeyDecoder.swift",
+      "start": 22,
+      "end": 84
+     },
+     "others": [
+      {
+       "name": "OpenHaystack/OpenHaystack/FindMy/FindMyKeyDecoder.swift",
+       "start": 20,
+       "end": 82
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "objectivec",
+     "lines": 49,
+     "tokens": 283,
+     "first": {
+      "name": "CVE-2020-9986/OFReadKeys/OFFetchReports/ReportsFetcher/ReportsFetcher.m",
+      "start": 31,
+      "end": 79
+     },
+     "others": [
+      {
+       "name": "OpenHaystack/OpenHaystack/ReportsFetcher/ReportsFetcher.m",
+       "start": 33,
+       "end": 83
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "objectivec",
+     "lines": 48,
+     "tokens": 262,
+     "first": {
+      "name": "CVE-2020-9986/OFReadKeys/OFFetchReports/BoringSSL/BoringSSL.m",
+      "start": 1,
+      "end": 48
+     },
+     "others": [
+      {
+       "name": "OpenHaystack/OpenHaystack/BoringSSL/BoringSSL.m",
+       "start": 1,
+       "end": 48
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 5,
+    "minified": 0,
+    "sample": [
+     "openhaystack-mobile/linux/flutter/generated_plugin_registrant.cc",
+     "openhaystack-mobile/linux/flutter/generated_plugin_registrant.h",
+     "openhaystack-mobile/macos/Flutter/GeneratedPluginRegistrant.swift",
+     "openhaystack-mobile/windows/flutter/generated_plugin_registrant.cc",
+     "openhaystack-mobile/windows/flutter/generated_plugin_registrant.h"
+    ]
+   }
+  },
+  "health": {
+   "score": 66.8,
+   "grade": "C",
+   "size": {
+    "lines": 15202,
+    "files": 155,
+    "class": "M"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 9,
+     "adjusted": 8.3,
+     "lines": 1366,
+     "halfLife": 8.5,
+     "formats": [
+      "swift",
+      "dart",
+      "objectivec",
+      "cpp",
+      "c-header",
+      "cmake",
+      "bash",
+      "c",
+      "python",
+      "groovy",
+      "ruby",
+      "makefile"
+     ],
+     "excluded": [
+      "markup",
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 50.6
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 7.6,
+     "adjusted": 9.1,
+     "lines": 1153,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 88.1
+    }
+   ],
+   "skipped": [
+    {
+     "id": "dead-code",
+     "reason": "the languages dead code reads are under 5% of the code"
+    }
+   ]
+  },
+  "complexity": {
+   "total": 1404,
+   "mean": 9.1,
+   "files": [
+    {
+     "path": "OpenHaystack/OpenHaystack/HaystackApp/Views/OpenHaystackMainView.swift",
+     "complexity": 76,
+     "lines": 475,
+     "bytes": 17979
+    },
+    {
+     "path": "OpenHaystack/OpenHaystack/HaystackApp/Model/Accessory.swift",
+     "complexity": 63,
+     "lines": 336,
+     "bytes": 14350
+    },
+    {
+     "path": "openhaystack-mobile/ios/ShareExtension/ShareViewController.swift",
+     "complexity": 62,
+     "lines": 342,
+     "bytes": 13805
+    },
+    {
+     "path": "OpenHaystack/OpenHaystack/HaystackApp/AccessoryController.swift",
+     "complexity": 42,
+     "lines": 285,
+     "bytes": 11699
+    },
+    {
+     "path": "OpenHaystack/OpenHaystack/FindMy/FindMyController.swift",
+     "complexity": 37,
+     "lines": 249,
+     "bytes": 8874
+    },
+    {
+     "path": "openhaystack-mobile/lib/item_management/item_file_import.dart",
+     "complexity": 33,
+     "lines": 280,
+     "bytes": 9054
+    },
+    {
+     "path": "OpenHaystack/OpenHaystack/AnisetteDataManager.swift",
+     "complexity": 31,
+     "lines": 236,
+     "bytes": 10184
+    },
+    {
+     "path": "openhaystack-mobile/windows/runner/win32_window.cpp",
+     "complexity": 31,
+     "lines": 245,
+     "bytes": 7024
+    },
+    {
+     "path": "CVE-2020-9986/OFReadKeys/OFReadKeys/FindMyKeyExtractor.swift",
+     "complexity": 29,
+     "lines": 233,
+     "bytes": 7832
+    },
+    {
+     "path": "OpenHaystack/OpenHaystack/HaystackApp/UpdateCheckController.swift",
+     "complexity": 29,
+     "lines": 201,
+     "bytes": 8217
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 0,
+   "findings": 0,
+   "files": 3,
+   "byCategory": [],
+   "largest": []
+  }
+ }
+}

@@ -1,0 +1,926 @@
+{
+ "name": "google/GNM",
+ "url": "https://github.com/google/GNM",
+ "appearances": [
+  {
+   "date": "2026-12-20",
+   "rank": 1,
+   "stars": 3158,
+   "starsToday": 351,
+   "headSha": "90ba15b0d4ab97c32414a363463f66e8e9215b18",
+   "sources": 320,
+   "lines": 128961,
+   "clones": 787,
+   "duplicatedLines": 8966,
+   "percentage": 6.95,
+   "codePercentage": 4.66,
+   "codeSources": 145,
+   "healthScore": 19.3,
+   "healthGrade": "E"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T05:21:21.568Z",
+  "name": "google/GNM",
+  "url": "https://github.com/google/GNM",
+  "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+  "language": "Python",
+  "stars": 3158,
+  "starsToday": 351,
+  "defaultBranch": "main",
+  "headSha": "90ba15b0d4ab97c32414a363463f66e8e9215b18",
+  "durationMs": 947,
+  "total": {
+   "sources": 320,
+   "lines": 128961,
+   "tokens": 814747,
+   "clones": 787,
+   "duplicatedLines": 8966,
+   "duplicatedTokens": 63393,
+   "percentage": 6.95,
+   "percentageTokens": 7.78
+  },
+  "formats": [
+   {
+    "format": "python",
+    "sources": 286,
+    "lines": 113802,
+    "clones": 688,
+    "duplicatedLines": 8120,
+    "percentage": 7.14
+   },
+   {
+    "format": "css",
+    "sources": 3,
+    "lines": 3975,
+    "clones": 46,
+    "duplicatedLines": 402,
+    "percentage": 10.11
+   },
+   {
+    "format": "markup",
+    "sources": 3,
+    "lines": 2285,
+    "clones": 39,
+    "duplicatedLines": 257,
+    "percentage": 11.25
+   },
+   {
+    "format": "javascript",
+    "sources": 4,
+    "lines": 6446,
+    "clones": 8,
+    "duplicatedLines": 82,
+    "percentage": 1.27
+   },
+   {
+    "format": "markdown",
+    "sources": 9,
+    "lines": 1778,
+    "clones": 5,
+    "duplicatedLines": 97,
+    "percentage": 5.46
+   },
+   {
+    "format": "text",
+    "sources": 3,
+    "lines": 79,
+    "clones": 1,
+    "duplicatedLines": 8,
+    "percentage": 10.13
+   },
+   {
+    "format": "yaml",
+    "sources": 9,
+    "lines": 410,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "toml",
+    "sources": 1,
+    "lines": 110,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "txt",
+    "sources": 1,
+    "lines": 68,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "bash",
+    "sources": 1,
+    "lines": 8,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   }
+  ],
+  "topClones": [
+   {
+    "format": "python",
+    "lines": 62,
+    "tokens": 687,
+    "first": {
+     "name": "gnm/shape/gnm_numpy.py",
+     "start": 125,
+     "end": 186
+    },
+    "others": [
+     {
+      "name": "gnm/shape/gnm_tensorflow.py",
+      "start": 71,
+      "end": 132
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "* V: Number of vertices.",
+      "* J: Number of joints.",
+      "* I: Identity basis dimensionality.",
+      "* E: Expression basis dimensionality.",
+      "* Q: The number of quads in the mesh topology.",
+      "* T: The number of triangles, in a triangulated version of the mesh topology.",
+      "* G: Number of vertex groups.",
+      "* P: Number of separate parts of the mesh.",
+      "",
+      "Attributes:"
+     ],
+     "total": 62
+    },
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 63,
+    "tokens": 677,
+    "first": {
+     "name": "gnm/shape/gnm_jax.py",
+     "start": 72,
+     "end": 134
+    },
+    "others": [
+     {
+      "name": "gnm/shape/gnm_pytorch.py",
+      "start": 80,
+      "end": 142
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "names of each expression dimension, and the topology of the mesh.",
+      "",
+      "Shape dimensions are denoted:",
+      "* N: Size of batch.",
+      "* V: Number of vertices.",
+      "* J: Number of joints.",
+      "* I: Identity basis dimensionality.",
+      "* E: Expression basis dimensionality.",
+      "* Q: The number of quads in the mesh topology.",
+      "* T: The number of triangles, in a triangulated version of the mesh topology."
+     ],
+     "total": 63
+    },
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 7,
+    "tokens": 52,
+    "first": {
+     "name": "gnm/prediction/predictors/trackers/landmark_tracker_test.py",
+     "start": 173,
+     "end": 179
+    },
+    "others": [
+     {
+      "name": "gnm/prediction/predictors/trackers/landmark_tracker_test.py",
+      "start": 205,
+      "end": 211
+     },
+     {
+      "name": "gnm/prediction/predictors/trackers/landmark_tracker_test.py",
+      "start": 254,
+      "end": 260
+     },
+     {
+      "name": "gnm/prediction/predictors/trackers/landmark_tracker_test.py",
+      "start": 318,
+      "end": 324
+     },
+     {
+      "name": "gnm/prediction/predictors/trackers/landmark_tracker_test.py",
+      "start": 366,
+      "end": 372
+     },
+     {
+      "name": "gnm/prediction/predictors/trackers/landmark_tracker_test.py",
+      "start": 420,
+      "end": 426
+     },
+     {
+      "name": "gnm/prediction/predictors/trackers/landmark_tracker_test.py",
+      "start": 463,
+      "end": 469
+     },
+     {
+      "name": "gnm/prediction/predictors/trackers/landmark_tracker_test.py",
+      "start": 525,
+      "end": 531
+     },
+     {
+      "name": "gnm/prediction/predictors/trackers/landmark_tracker_test.py",
+      "start": 574,
+      "end": 580
+     }
+    ],
+    "copies": 13,
+    "excerpt": {
+     "lines": [
+      "def test_missing_normalized_sigmas_raises(self) -> None:",
+      "  roi = region_of_interest.ROI(",
+      "      source_rectangle=rectangle.Rectangle(",
+      "          top_left=(0.0, 0.0), size=(64.0, 64.0)",
+      "      ),",
+      "      destination_rectangle=rectangle.Rectangle(size=(64.0, 64.0)),",
+      "  )"
+     ],
+     "total": 7
+    },
+    "kind": "tests"
+   },
+   {
+    "format": "python",
+    "lines": 51,
+    "tokens": 598,
+    "first": {
+     "name": "gnm/shape/gnm_jax.py",
+     "start": 82,
+     "end": 132
+    },
+    "others": [
+     {
+      "name": "gnm/shape/gnm_numpy.py",
+      "start": 132,
+      "end": 182
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 57,
+    "tokens": 287,
+    "first": {
+     "name": "gnm/prediction/examples/fit_gnm_to_video.py",
+     "start": 100,
+     "end": 156
+    },
+    "others": [
+     {
+      "name": "gnm/prediction/examples/run_gmr_on_video.py",
+      "start": 88,
+      "end": 144
+     },
+     {
+      "name": "gnm/prediction/examples/run_landmarks_on_video.py",
+      "start": 78,
+      "end": 134
+     }
+    ],
+    "copies": 3,
+    "kind": "docs"
+   },
+   {
+    "format": "css",
+    "lines": 5,
+    "tokens": 82,
+    "first": {
+     "name": "docs/head/head.css",
+     "start": 37,
+     "end": 41
+    },
+    "others": [
+     {
+      "name": "docs/head/head.css",
+      "start": 212,
+      "end": 216
+     },
+     {
+      "name": "docs/head/head.css",
+      "start": 347,
+      "end": 351
+     },
+     {
+      "name": "docs/prediction/prediction.css",
+      "start": 162,
+      "end": 166
+     },
+     {
+      "name": "docs/prediction/prediction.css",
+      "start": 672,
+      "end": 676
+     },
+     {
+      "name": "docs/prediction/prediction.css",
+      "start": 821,
+      "end": 825
+     },
+     {
+      "name": "docs/prediction/prediction.css",
+      "start": 848,
+      "end": 852
+     },
+     {
+      "name": "docs/styles.css",
+      "start": 1329,
+      "end": 1333
+     }
+    ],
+    "copies": 8,
+    "kind": "docs"
+   },
+   {
+    "format": "python",
+    "lines": 53,
+    "tokens": 244,
+    "first": {
+     "name": "gnm/prediction/examples/fit_gnm_to_image.py",
+     "start": 93,
+     "end": 145
+    },
+    "others": [
+     {
+      "name": "gnm/prediction/examples/run_gmr_on_image.py",
+      "start": 81,
+      "end": 133
+     },
+     {
+      "name": "gnm/prediction/examples/run_landmarks_on_image.py",
+      "start": 70,
+      "end": 122
+     }
+    ],
+    "copies": 3,
+    "kind": "docs"
+   },
+   {
+    "format": "python",
+    "lines": 41,
+    "tokens": 476,
+    "first": {
+     "name": "gnm/shape/gnm_numpy.py",
+     "start": 126,
+     "end": 166
+    },
+    "others": [
+     {
+      "name": "gnm/shape/gnm_xnp.py",
+      "start": 97,
+      "end": 137
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 30,
+    "tokens": 147,
+    "first": {
+     "name": "gnm/prediction/examples/fit_gnm_to_image.py",
+     "start": 93,
+     "end": 122
+    },
+    "others": [
+     {
+      "name": "gnm/prediction/examples/fit_gnm_to_video.py",
+      "start": 100,
+      "end": 129
+     },
+     {
+      "name": "gnm/prediction/examples/run_gmr_on_video.py",
+      "start": 88,
+      "end": 117
+     },
+     {
+      "name": "gnm/prediction/examples/run_landmarks_on_video.py",
+      "start": 78,
+      "end": 107
+     }
+    ],
+    "copies": 4,
+    "kind": "docs"
+   },
+   {
+    "format": "python",
+    "lines": 66,
+    "tokens": 426,
+    "first": {
+     "name": "gnm/prediction/predictors/inference_model_test.py",
+     "start": 25,
+     "end": 90
+    },
+    "others": [
+     {
+      "name": "gnm/prediction/predictors/roi_inference_model_test.py",
+      "start": 29,
+      "end": 94
+     }
+    ],
+    "copies": 2,
+    "kind": "tests"
+   }
+  ],
+  "code": {
+   "sources": 145,
+   "lines": 48986,
+   "tokens": 287087,
+   "clones": 199,
+   "duplicatedLines": 2284,
+   "duplicatedTokens": 16939,
+   "percentage": 4.66,
+   "percentageTokens": 5.9,
+   "formats": [
+    {
+     "format": "python",
+     "sources": 145,
+     "lines": 48986,
+     "clones": 199,
+     "duplicatedLines": 2284,
+     "percentage": 4.66
+    }
+   ],
+   "topClones": [
+    {
+     "format": "python",
+     "lines": 62,
+     "tokens": 687,
+     "first": {
+      "name": "gnm/shape/gnm_numpy.py",
+      "start": 125,
+      "end": 186
+     },
+     "others": [
+      {
+       "name": "gnm/shape/gnm_tensorflow.py",
+       "start": 71,
+       "end": 132
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "* V: Number of vertices.",
+       "* J: Number of joints.",
+       "* I: Identity basis dimensionality.",
+       "* E: Expression basis dimensionality.",
+       "* Q: The number of quads in the mesh topology.",
+       "* T: The number of triangles, in a triangulated version of the mesh topology.",
+       "* G: Number of vertex groups.",
+       "* P: Number of separate parts of the mesh.",
+       "",
+       "Attributes:"
+      ],
+      "total": 62
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 63,
+     "tokens": 677,
+     "first": {
+      "name": "gnm/shape/gnm_jax.py",
+      "start": 72,
+      "end": 134
+     },
+     "others": [
+      {
+       "name": "gnm/shape/gnm_pytorch.py",
+       "start": 80,
+       "end": 142
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "names of each expression dimension, and the topology of the mesh.",
+       "",
+       "Shape dimensions are denoted:",
+       "* N: Size of batch.",
+       "* V: Number of vertices.",
+       "* J: Number of joints.",
+       "* I: Identity basis dimensionality.",
+       "* E: Expression basis dimensionality.",
+       "* Q: The number of quads in the mesh topology.",
+       "* T: The number of triangles, in a triangulated version of the mesh topology."
+      ],
+      "total": 63
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 51,
+     "tokens": 598,
+     "first": {
+      "name": "gnm/shape/gnm_jax.py",
+      "start": 82,
+      "end": 132
+     },
+     "others": [
+      {
+       "name": "gnm/shape/gnm_numpy.py",
+       "start": 132,
+       "end": 182
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "* G: Number of vertex groups.",
+       "",
+       "Attributes:",
+       "  version: The version of the loaded GNM model.",
+       "  variant: The variant of the loaded GNM model.",
+       "  template_vertex_positions: Vertex positions in the template mesh, (V, 3).",
+       "  template_joint_positions: Joint positions in the template GNM, (J, 3).",
+       "  vertex_identity_basis: The vertex identity basis of the model, (I, V, 3).",
+       "  joint_identity_basis: The joint identity basis of the model, (I, J, 3).",
+       "  expression_basis: The vertex expression basis, aka blend-shapes, (E, V, 3)."
+      ],
+      "total": 51
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 41,
+     "tokens": 476,
+     "first": {
+      "name": "gnm/shape/gnm_numpy.py",
+      "start": 126,
+      "end": 166
+     },
+     "others": [
+      {
+       "name": "gnm/shape/gnm_xnp.py",
+       "start": 97,
+       "end": 137
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 29,
+     "tokens": 266,
+     "first": {
+      "name": "gnm/shape/visualization/render_gnm.py",
+      "start": 55,
+      "end": 83
+     },
+     "others": [
+      {
+       "name": "gnm/shape/visualization/render_gnm_mitsuba.py",
+       "start": 52,
+       "end": 80
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 17,
+     "tokens": 222,
+     "first": {
+      "name": "gnm/shape/visualization/gnm_mitsuba.py",
+      "start": 933,
+      "end": 949
+     },
+     "others": [
+      {
+       "name": "gnm/shape/visualization/gnm_pyrender.py",
+       "start": 501,
+       "end": 517
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 28,
+     "tokens": 198,
+     "first": {
+      "name": "gnm/prediction/fitter/processors/box.py",
+      "start": 75,
+      "end": 102
+     },
+     "others": [
+      {
+       "name": "gnm/prediction/fitter/processors/box.py",
+       "start": 167,
+       "end": 194
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 16,
+     "tokens": 95,
+     "first": {
+      "name": "gnm/prediction/fitter/visualization/gnm_mesh.py",
+      "start": 330,
+      "end": 345
+     },
+     "others": [
+      {
+       "name": "gnm/prediction/fitter/visualization/gnm_mesh.py",
+       "start": 391,
+       "end": 406
+      },
+      {
+       "name": "gnm/prediction/fitter/visualization/gnm_mesh.py",
+       "start": 457,
+       "end": 472
+      }
+     ],
+     "copies": 3,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 5,
+     "tokens": 63,
+     "first": {
+      "name": "gnm/shape/gnm_xnp.py",
+      "start": 509,
+      "end": 513
+     },
+     "others": [
+      {
+       "name": "gnm/shape/gnm_xnp.py",
+       "start": 643,
+       "end": 647
+      },
+      {
+       "name": "gnm/shape/gnm_xnp.py",
+       "start": 892,
+       "end": 896
+      },
+      {
+       "name": "gnm/shape/gnm_xnp.py",
+       "start": 925,
+       "end": 929
+      }
+     ],
+     "copies": 4,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 19,
+     "tokens": 187,
+     "first": {
+      "name": "gnm/shape/gnm_jax.py",
+      "start": 116,
+      "end": 134
+     },
+     "others": [
+      {
+       "name": "gnm/shape/gnm_xnp.py",
+       "start": 140,
+       "end": 158
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 0,
+    "minified": 0,
+    "sample": []
+   }
+  },
+  "health": {
+   "score": 19.3,
+   "grade": "E",
+   "size": {
+    "lines": 120017,
+    "files": 284,
+    "class": "L"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 6.8,
+     "adjusted": 6.8,
+     "lines": 8196,
+     "halfLife": 8.5,
+     "formats": [
+      "python",
+      "javascript"
+     ],
+     "excluded": [
+      "markup",
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 57.6
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 41.7,
+     "adjusted": 41.1,
+     "lines": 50175,
+     "halfLife": 7.5,
+     "weight": 1,
+     "score": 2.3
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 44.3,
+     "adjusted": 43.9,
+     "lines": 53182,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 54.4
+    }
+   ]
+  },
+  "complexity": {
+   "total": 9922,
+   "mean": 34.9,
+   "files": [
+    {
+     "path": "docs/prediction/prediction.js",
+     "complexity": 603,
+     "lines": 2128,
+     "bytes": 67348
+    },
+    {
+     "path": "gnm/prediction/fitter/visualization/openxr_avatar.py",
+     "complexity": 455,
+     "lines": 2804,
+     "bytes": 97487
+    },
+    {
+     "path": "docs/head/assets/sec5_widget.js",
+     "complexity": 306,
+     "lines": 2195,
+     "bytes": 76628
+    },
+    {
+     "path": "gnm/shape/gnm_xnp_test.py",
+     "complexity": 207,
+     "lines": 5298,
+     "bytes": 190828
+    },
+    {
+     "path": "gnm/shape/gnm_deformation_rig_test.py",
+     "complexity": 196,
+     "lines": 4489,
+     "bytes": 163012
+    },
+    {
+     "path": "docs/head/assets/sec3_widget.js",
+     "complexity": 176,
+     "lines": 1759,
+     "bytes": 64550
+    },
+    {
+     "path": "gnm/shape/visualization/render_common.py",
+     "complexity": 157,
+     "lines": 1774,
+     "bytes": 63822
+    },
+    {
+     "path": "gnm/shape/gnm_xnp.py",
+     "complexity": 147,
+     "lines": 1408,
+     "bytes": 55915
+    },
+    {
+     "path": "gnm/prediction/fitter/routing.py",
+     "complexity": 143,
+     "lines": 698,
+     "bytes": 21426
+    },
+    {
+     "path": "gnm/prediction/fitter/loggers.py",
+     "complexity": 135,
+     "lines": 741,
+     "bytes": 26072
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 41.68,
+   "findings": 134,
+   "files": 313,
+   "byCategory": [
+    {
+     "category": "unused-file",
+     "count": 130
+    },
+    {
+     "category": "unused-symbol",
+     "count": 4
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-file",
+     "path": "gnm/prediction/fitter/visualization/openxr_avatar.py",
+     "name": "",
+     "line": 1,
+     "lines": 2804
+    },
+    {
+     "category": "unused-file",
+     "path": "docs/head/assets/sec5_widget.js",
+     "name": "",
+     "line": 1,
+     "lines": 2195
+    },
+    {
+     "category": "unused-file",
+     "path": "docs/prediction/prediction.js",
+     "name": "",
+     "line": 1,
+     "lines": 2128
+    },
+    {
+     "category": "unused-file",
+     "path": "gnm/shape/visualization/render_common.py",
+     "name": "",
+     "line": 1,
+     "lines": 1774
+    },
+    {
+     "category": "unused-file",
+     "path": "docs/head/assets/sec3_widget.js",
+     "name": "",
+     "line": 1,
+     "lines": 1759
+    },
+    {
+     "category": "unused-file",
+     "path": "gnm/prediction/fitter/visualization/gnm_studio.py",
+     "name": "",
+     "line": 1,
+     "lines": 1691
+    },
+    {
+     "category": "unused-file",
+     "path": "gnm/prediction/fitter/visualization/gnm_mesh.py",
+     "name": "",
+     "line": 1,
+     "lines": 1348
+    },
+    {
+     "category": "unused-file",
+     "path": "gnm/shape/visualization/gnm_mitsuba.py",
+     "name": "",
+     "line": 1,
+     "lines": 1072
+    },
+    {
+     "category": "unused-file",
+     "path": "gnm/prediction/fitter/visualization/landmarks.py",
+     "name": "",
+     "line": 1,
+     "lines": 963
+    },
+    {
+     "category": "unused-file",
+     "path": "gnm/shape/semantic_sampler.py",
+     "name": "",
+     "line": 1,
+     "lines": 794
+    }
+   ]
+  }
+ }
+}

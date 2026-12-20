@@ -1,0 +1,664 @@
+{
+ "name": "0x4m4/hexstrike-ai",
+ "url": "https://github.com/0x4m4/hexstrike-ai",
+ "appearances": [
+  {
+   "date": "2026-12-20",
+   "rank": 4,
+   "stars": 15839,
+   "starsToday": 299,
+   "headSha": "d689933ff579d839c676c82b231f8e98326c5f04",
+   "sources": 7,
+   "lines": 23746,
+   "clones": 8,
+   "duplicatedLines": 100,
+   "percentage": 0.42,
+   "codePercentage": null,
+   "codeSources": 2,
+   "healthScore": 63.1,
+   "healthGrade": "C"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T05:21:21.568Z",
+  "name": "0x4m4/hexstrike-ai",
+  "url": "https://github.com/0x4m4/hexstrike-ai",
+  "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+  "language": "Python",
+  "stars": 15839,
+  "starsToday": 299,
+  "defaultBranch": "master",
+  "headSha": "d689933ff579d839c676c82b231f8e98326c5f04",
+  "durationMs": 810,
+  "total": {
+   "sources": 7,
+   "lines": 23746,
+   "tokens": 134212,
+   "clones": 8,
+   "duplicatedLines": 100,
+   "duplicatedTokens": 564,
+   "percentage": 0.42,
+   "percentageTokens": 0.42
+  },
+  "formats": [
+   {
+    "format": "python",
+    "sources": 2,
+    "lines": 22759,
+    "clones": 8,
+    "duplicatedLines": 100,
+    "percentage": 0.44
+   },
+   {
+    "format": "markdown",
+    "sources": 1,
+    "lines": 779,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "txt",
+    "sources": 1,
+    "lines": 84,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "bash",
+    "sources": 1,
+    "lines": 53,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "mermaid",
+    "sources": 1,
+    "lines": 42,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "json",
+    "sources": 1,
+    "lines": 29,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   }
+  ],
+  "topClones": [
+   {
+    "format": "python",
+    "lines": 22,
+    "tokens": 112,
+    "first": {
+     "name": "hexstrike_server.py",
+     "start": 16118,
+     "end": 16139
+    },
+    "others": [
+     {
+      "name": "hexstrike_server.py",
+      "start": 16158,
+      "end": 16179
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "\"\"\"Create specialized workflow for CTF challenge\"\"\"",
+      "try:",
+      "    params = request.json",
+      "    challenge_name = params.get(\"name\", \"\")",
+      "    category = params.get(\"category\", \"misc\")",
+      "    difficulty = params.get(\"difficulty\", \"unknown\")",
+      "    points = params.get(\"points\", 100)",
+      "    description = params.get(\"description\", \"\")",
+      "    target = params.get(\"target\", \"\")",
+      ""
+     ],
+     "total": 22
+    },
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 9,
+    "tokens": 51,
+    "first": {
+     "name": "hexstrike_server.py",
+     "start": 9851,
+     "end": 9859
+    },
+    "others": [
+     {
+      "name": "hexstrike_server.py",
+      "start": 9912,
+      "end": 9920
+     },
+     {
+      "name": "hexstrike_server.py",
+      "start": 9926,
+      "end": 9934
+     }
+    ],
+    "copies": 3,
+    "excerpt": {
+     "lines": [
+      "        cmd_parts = ['gobuster', mode, '-u', target, '-w', wordlist]",
+      "        if additional_args:",
+      "            cmd_parts.extend(additional_args.split())",
+      "",
+      "        return execute_command(' '.join(cmd_parts))",
+      "    except Exception as e:",
+      "        return {\"success\": False, \"error\": str(e)}",
+      "",
+      "def execute_nuclei_scan(target, params):"
+     ],
+     "total": 9
+    },
+    "excerptSecond": {
+     "lines": [
+      "        cmd_parts = ['ffuf', '-u', target, '-w', wordlist]",
+      "        if additional_args:",
+      "            cmd_parts.extend(additional_args.split())",
+      "",
+      "        return execute_command(' '.join(cmd_parts))",
+      "    except Exception as e:",
+      "        return {\"success\": False, \"error\": str(e)}",
+      "",
+      "def execute_feroxbuster_scan(target, params):"
+     ],
+     "total": 9
+    },
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 15,
+    "tokens": 84,
+    "first": {
+     "name": "hexstrike_server.py",
+     "start": 222,
+     "end": 236
+    },
+    "others": [
+     {
+      "name": "hexstrike_server.py",
+      "start": 5763,
+      "end": 5777
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "@staticmethod",
+      "def render_progress_bar(progress: float, width: int = 40, style: str = 'cyber',",
+      "                      label: str = \"\", eta: float = 0, speed: str = \"\") -> str:",
+      "    \"\"\"Render a beautiful progress bar with multiple styles\"\"\"",
+      "",
+      "    # Clamp progress between 0 and 1",
+      "    progress = max(0.0, min(1.0, progress))",
+      "",
+      "    # Calculate filled and empty portions",
+      "    filled_width = int(width * progress)"
+     ],
+     "total": 15
+    },
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 8,
+    "tokens": 81,
+    "first": {
+     "name": "hexstrike_server.py",
+     "start": 6206,
+     "end": 6213
+    },
+    "others": [
+     {
+      "name": "hexstrike_server.py",
+      "start": 6216,
+      "end": 6223
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 11,
+    "tokens": 69,
+    "first": {
+     "name": "hexstrike_mcp.py",
+     "start": 210,
+     "end": 220
+    },
+    "others": [
+     {
+      "name": "hexstrike_mcp.py",
+      "start": 235,
+      "end": 245
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 13,
+    "tokens": 58,
+    "first": {
+     "name": "hexstrike_mcp.py",
+     "start": 106,
+     "end": 118
+    },
+    "others": [
+     {
+      "name": "hexstrike_server.py",
+      "start": 6624,
+      "end": 6636
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 13,
+    "tokens": 58,
+    "first": {
+     "name": "hexstrike_server.py",
+     "start": 3920,
+     "end": 3932
+    },
+    "others": [
+     {
+      "name": "hexstrike_server.py",
+      "start": 3950,
+      "end": 3962
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   }
+  ],
+  "code": {
+   "sources": 2,
+   "lines": 22759,
+   "tokens": 124957,
+   "clones": 8,
+   "duplicatedLines": 100,
+   "duplicatedTokens": 564,
+   "percentage": 0.44,
+   "percentageTokens": 0.45,
+   "formats": [
+    {
+     "format": "python",
+     "sources": 2,
+     "lines": 22759,
+     "clones": 8,
+     "duplicatedLines": 100,
+     "percentage": 0.44
+    }
+   ],
+   "topClones": [
+    {
+     "format": "python",
+     "lines": 22,
+     "tokens": 112,
+     "first": {
+      "name": "hexstrike_server.py",
+      "start": 16118,
+      "end": 16139
+     },
+     "others": [
+      {
+       "name": "hexstrike_server.py",
+       "start": 16158,
+       "end": 16179
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "\"\"\"Create specialized workflow for CTF challenge\"\"\"",
+       "try:",
+       "    params = request.json",
+       "    challenge_name = params.get(\"name\", \"\")",
+       "    category = params.get(\"category\", \"misc\")",
+       "    difficulty = params.get(\"difficulty\", \"unknown\")",
+       "    points = params.get(\"points\", 100)",
+       "    description = params.get(\"description\", \"\")",
+       "    target = params.get(\"target\", \"\")",
+       ""
+      ],
+      "total": 22
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 9,
+     "tokens": 51,
+     "first": {
+      "name": "hexstrike_server.py",
+      "start": 9851,
+      "end": 9859
+     },
+     "others": [
+      {
+       "name": "hexstrike_server.py",
+       "start": 9912,
+       "end": 9920
+      },
+      {
+       "name": "hexstrike_server.py",
+       "start": 9926,
+       "end": 9934
+      }
+     ],
+     "copies": 3,
+     "excerpt": {
+      "lines": [
+       "        cmd_parts = ['gobuster', mode, '-u', target, '-w', wordlist]",
+       "        if additional_args:",
+       "            cmd_parts.extend(additional_args.split())",
+       "",
+       "        return execute_command(' '.join(cmd_parts))",
+       "    except Exception as e:",
+       "        return {\"success\": False, \"error\": str(e)}",
+       "",
+       "def execute_nuclei_scan(target, params):"
+      ],
+      "total": 9
+     },
+     "excerptSecond": {
+      "lines": [
+       "        cmd_parts = ['ffuf', '-u', target, '-w', wordlist]",
+       "        if additional_args:",
+       "            cmd_parts.extend(additional_args.split())",
+       "",
+       "        return execute_command(' '.join(cmd_parts))",
+       "    except Exception as e:",
+       "        return {\"success\": False, \"error\": str(e)}",
+       "",
+       "def execute_feroxbuster_scan(target, params):"
+      ],
+      "total": 9
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 15,
+     "tokens": 84,
+     "first": {
+      "name": "hexstrike_server.py",
+      "start": 222,
+      "end": 236
+     },
+     "others": [
+      {
+       "name": "hexstrike_server.py",
+       "start": 5763,
+       "end": 5777
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "@staticmethod",
+       "def render_progress_bar(progress: float, width: int = 40, style: str = 'cyber',",
+       "                      label: str = \"\", eta: float = 0, speed: str = \"\") -> str:",
+       "    \"\"\"Render a beautiful progress bar with multiple styles\"\"\"",
+       "",
+       "    # Clamp progress between 0 and 1",
+       "    progress = max(0.0, min(1.0, progress))",
+       "",
+       "    # Calculate filled and empty portions",
+       "    filled_width = int(width * progress)"
+      ],
+      "total": 15
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 8,
+     "tokens": 81,
+     "first": {
+      "name": "hexstrike_server.py",
+      "start": 6206,
+      "end": 6213
+     },
+     "others": [
+      {
+       "name": "hexstrike_server.py",
+       "start": 6216,
+       "end": 6223
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 11,
+     "tokens": 69,
+     "first": {
+      "name": "hexstrike_mcp.py",
+      "start": 210,
+      "end": 220
+     },
+     "others": [
+      {
+       "name": "hexstrike_mcp.py",
+       "start": 235,
+       "end": 245
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 13,
+     "tokens": 58,
+     "first": {
+      "name": "hexstrike_mcp.py",
+      "start": 106,
+      "end": 118
+     },
+     "others": [
+      {
+       "name": "hexstrike_server.py",
+       "start": 6624,
+       "end": 6636
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 13,
+     "tokens": 58,
+     "first": {
+      "name": "hexstrike_server.py",
+      "start": 3920,
+      "end": 3932
+     },
+     "others": [
+      {
+       "name": "hexstrike_server.py",
+       "start": 3950,
+       "end": 3962
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 0,
+    "minified": 0,
+    "sample": []
+   }
+  },
+  "health": {
+   "score": 63.1,
+   "grade": "C",
+   "size": {
+    "lines": 22759,
+    "files": 2,
+    "class": "M"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 0.4,
+     "adjusted": 0.7,
+     "lines": 100,
+     "halfLife": 8.5,
+     "formats": [
+      "python"
+     ],
+     "excluded": [
+      "text"
+     ],
+     "weight": 1,
+     "score": 94.6
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 0.1,
+     "adjusted": 0.3,
+     "lines": 18,
+     "halfLife": 7.5,
+     "weight": 1,
+     "score": 97.1
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 100,
+     "adjusted": 93.6,
+     "lines": 22759,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 27.3
+    }
+   ]
+  },
+  "complexity": {
+   "total": 2938,
+   "mean": 1469,
+   "files": [
+    {
+     "path": "hexstrike_server.py",
+     "complexity": 2512,
+     "lines": 17289,
+     "bytes": 734576
+    },
+    {
+     "path": "hexstrike_mcp.py",
+     "complexity": 426,
+     "lines": 5470,
+     "bytes": 217937
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 0.08,
+   "findings": 18,
+   "files": 2,
+   "byCategory": [
+    {
+     "category": "unused-import",
+     "count": 18
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-import",
+     "path": "hexstrike_mcp.py",
+     "name": "os",
+     "line": 21,
+     "lines": 1
+    },
+    {
+     "category": "unused-import",
+     "path": "hexstrike_server.py",
+     "name": "pickle",
+     "line": 31,
+     "lines": 1
+    },
+    {
+     "category": "unused-import",
+     "path": "hexstrike_server.py",
+     "name": "zipfile",
+     "line": 40,
+     "lines": 1
+    },
+    {
+     "category": "unused-import",
+     "path": "hexstrike_server.py",
+     "name": "Tuple",
+     "line": 51,
+     "lines": 1
+    },
+    {
+     "category": "unused-import",
+     "path": "hexstrike_server.py",
+     "name": "asyncio",
+     "line": 52,
+     "lines": 1
+    },
+    {
+     "category": "unused-import",
+     "path": "hexstrike_server.py",
+     "name": "aiohttp",
+     "line": 53,
+     "lines": 1
+    },
+    {
+     "category": "unused-import",
+     "path": "hexstrike_server.py",
+     "name": "parse_qs",
+     "line": 54,
+     "lines": 1
+    },
+    {
+     "category": "unused-import",
+     "path": "hexstrike_server.py",
+     "name": "selenium",
+     "line": 56,
+     "lines": 1
+    },
+    {
+     "category": "unused-import",
+     "path": "hexstrike_server.py",
+     "name": "WebDriverWait",
+     "line": 60,
+     "lines": 1
+    },
+    {
+     "category": "unused-import",
+     "path": "hexstrike_server.py",
+     "name": "EC",
+     "line": 61,
+     "lines": 1
+    }
+   ]
+  }
+ }
+}
