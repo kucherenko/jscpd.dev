@@ -1,0 +1,6818 @@
+{
+ "date": "2026-12-21",
+ "generatedAt": "2026-12-21T05:23:46.058Z",
+ "source": "github-trending-daily",
+ "jscpdVersion": "5.4.4",
+ "summary": {
+  "repos": 7,
+  "sources": 10970,
+  "lines": 6724734,
+  "tokens": 24860434,
+  "clones": 53019,
+  "duplicatedLines": 1947962,
+  "duplicatedTokens": 6172756,
+  "percentage": 28.97,
+  "percentageTokens": 24.83,
+  "avgPercentage": 13.14,
+  "medianPercentage": 6.95,
+  "mostDuplicated": {
+   "name": "antirez/ds4",
+   "clones": 33220,
+   "percentage": 32.02
+  },
+  "cleanest": {
+   "name": "SnailSploit/Claude-Red",
+   "clones": 112,
+   "percentage": 0.78
+  },
+  "mostClones": {
+   "name": "antirez/ds4",
+   "clones": 33220,
+   "percentage": 32.02
+  },
+  "codeRepos": 6,
+  "codeSources": 4260,
+  "codeLines": 727047,
+  "codeClones": 2157,
+  "codeDuplicatedLines": 24684,
+  "codePercentage": 3.4,
+  "codeMedianPercentage": 2.89,
+  "codeMostDuplicated": {
+   "name": "antirez/ds4",
+   "clones": 613,
+   "percentage": 5.87
+  },
+  "codeCleanest": {
+   "name": "openhackai/OpenHack",
+   "clones": 40,
+   "percentage": 1.18
+  },
+  "generatedFiles": 69,
+  "avgHealth": 53.16,
+  "healthiest": {
+   "name": "SnailSploit/Claude-Red",
+   "score": 75.9,
+   "grade": "B"
+  },
+  "leastHealthy": {
+   "name": "google/GNM",
+   "score": 19.3,
+   "grade": "E"
+  },
+  "languages": [
+   {
+    "language": "TypeScript",
+    "repos": 3,
+    "clones": 18865,
+    "lines": 1934099,
+    "duplicatedLines": 496690,
+    "percentage": 25.68
+   },
+   {
+    "language": "Python",
+    "repos": 3,
+    "clones": 934,
+    "lines": 291505,
+    "duplicatedLines": 10552,
+    "percentage": 3.62
+   },
+   {
+    "language": "C",
+    "repos": 1,
+    "clones": 33220,
+    "lines": 4499130,
+    "duplicatedLines": 1440720,
+    "percentage": 32.02
+   }
+  ]
+ },
+ "repos": [
+  {
+   "name": "google/GNM",
+   "url": "https://github.com/google/GNM",
+   "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "language": "Python",
+   "stars": 4661,
+   "starsToday": 1240,
+   "defaultBranch": "main",
+   "headSha": "90ba15b0d4ab97c32414a363463f66e8e9215b18",
+   "durationMs": 1297,
+   "total": {
+    "sources": 320,
+    "lines": 128961,
+    "tokens": 814747,
+    "clones": 787,
+    "duplicatedLines": 8966,
+    "duplicatedTokens": 63393,
+    "percentage": 6.95,
+    "percentageTokens": 7.78
+   },
+   "formats": [
+    {
+     "format": "python",
+     "sources": 286,
+     "lines": 113802,
+     "clones": 688,
+     "duplicatedLines": 8120,
+     "percentage": 7.14
+    },
+    {
+     "format": "css",
+     "sources": 3,
+     "lines": 3975,
+     "clones": 46,
+     "duplicatedLines": 402,
+     "percentage": 10.11
+    },
+    {
+     "format": "markup",
+     "sources": 3,
+     "lines": 2285,
+     "clones": 39,
+     "duplicatedLines": 257,
+     "percentage": 11.25
+    },
+    {
+     "format": "javascript",
+     "sources": 4,
+     "lines": 6446,
+     "clones": 8,
+     "duplicatedLines": 82,
+     "percentage": 1.27
+    },
+    {
+     "format": "markdown",
+     "sources": 9,
+     "lines": 1778,
+     "clones": 5,
+     "duplicatedLines": 97,
+     "percentage": 5.46
+    },
+    {
+     "format": "text",
+     "sources": 3,
+     "lines": 79,
+     "clones": 1,
+     "duplicatedLines": 8,
+     "percentage": 10.13
+    },
+    {
+     "format": "yaml",
+     "sources": 9,
+     "lines": 410,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "toml",
+     "sources": 1,
+     "lines": 110,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "txt",
+     "sources": 1,
+     "lines": 68,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "bash",
+     "sources": 1,
+     "lines": 8,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    }
+   ],
+   "topClones": [
+    {
+     "format": "python",
+     "lines": 62,
+     "tokens": 687,
+     "copies": 2,
+     "first": {
+      "name": "gnm/shape/gnm_numpy.py",
+      "start": 125,
+      "end": 186
+     },
+     "others": [
+      {
+       "name": "gnm/shape/gnm_tensorflow.py",
+       "start": 71,
+       "end": 132
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "* V: Number of vertices.",
+       "* J: Number of joints.",
+       "* I: Identity basis dimensionality.",
+       "* E: Expression basis dimensionality.",
+       "* Q: The number of quads in the mesh topology.",
+       "* T: The number of triangles, in a triangulated version of the mesh topology.",
+       "* G: Number of vertex groups.",
+       "* P: Number of separate parts of the mesh.",
+       "",
+       "Attributes:"
+      ],
+      "total": 62
+     }
+    },
+    {
+     "format": "python",
+     "lines": 63,
+     "tokens": 677,
+     "copies": 2,
+     "first": {
+      "name": "gnm/shape/gnm_jax.py",
+      "start": 72,
+      "end": 134
+     },
+     "others": [
+      {
+       "name": "gnm/shape/gnm_pytorch.py",
+       "start": 80,
+       "end": 142
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "names of each expression dimension, and the topology of the mesh.",
+       "",
+       "Shape dimensions are denoted:",
+       "* N: Size of batch.",
+       "* V: Number of vertices.",
+       "* J: Number of joints.",
+       "* I: Identity basis dimensionality.",
+       "* E: Expression basis dimensionality.",
+       "* Q: The number of quads in the mesh topology.",
+       "* T: The number of triangles, in a triangulated version of the mesh topology."
+      ],
+      "total": 63
+     }
+    },
+    {
+     "format": "python",
+     "lines": 7,
+     "tokens": 52,
+     "copies": 13,
+     "first": {
+      "name": "gnm/prediction/predictors/trackers/landmark_tracker_test.py",
+      "start": 173,
+      "end": 179
+     },
+     "others": [
+      {
+       "name": "gnm/prediction/predictors/trackers/landmark_tracker_test.py",
+       "start": 205,
+       "end": 211
+      },
+      {
+       "name": "gnm/prediction/predictors/trackers/landmark_tracker_test.py",
+       "start": 254,
+       "end": 260
+      },
+      {
+       "name": "gnm/prediction/predictors/trackers/landmark_tracker_test.py",
+       "start": 318,
+       "end": 324
+      },
+      {
+       "name": "gnm/prediction/predictors/trackers/landmark_tracker_test.py",
+       "start": 366,
+       "end": 372
+      },
+      {
+       "name": "gnm/prediction/predictors/trackers/landmark_tracker_test.py",
+       "start": 420,
+       "end": 426
+      },
+      {
+       "name": "gnm/prediction/predictors/trackers/landmark_tracker_test.py",
+       "start": 463,
+       "end": 469
+      },
+      {
+       "name": "gnm/prediction/predictors/trackers/landmark_tracker_test.py",
+       "start": 525,
+       "end": 531
+      },
+      {
+       "name": "gnm/prediction/predictors/trackers/landmark_tracker_test.py",
+       "start": 574,
+       "end": 580
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "def test_missing_normalized_sigmas_raises(self) -> None:",
+       "  roi = region_of_interest.ROI(",
+       "      source_rectangle=rectangle.Rectangle(",
+       "          top_left=(0.0, 0.0), size=(64.0, 64.0)",
+       "      ),",
+       "      destination_rectangle=rectangle.Rectangle(size=(64.0, 64.0)),",
+       "  )"
+      ],
+      "total": 7
+     }
+    },
+    {
+     "format": "python",
+     "lines": 51,
+     "tokens": 598,
+     "copies": 2,
+     "first": {
+      "name": "gnm/shape/gnm_jax.py",
+      "start": 82,
+      "end": 132
+     },
+     "others": [
+      {
+       "name": "gnm/shape/gnm_numpy.py",
+       "start": 132,
+       "end": 182
+      }
+     ]
+    },
+    {
+     "format": "python",
+     "lines": 57,
+     "tokens": 287,
+     "copies": 3,
+     "first": {
+      "name": "gnm/prediction/examples/fit_gnm_to_video.py",
+      "start": 100,
+      "end": 156
+     },
+     "others": [
+      {
+       "name": "gnm/prediction/examples/run_gmr_on_video.py",
+       "start": 88,
+       "end": 144
+      },
+      {
+       "name": "gnm/prediction/examples/run_landmarks_on_video.py",
+       "start": 78,
+       "end": 134
+      }
+     ]
+    },
+    {
+     "format": "css",
+     "lines": 5,
+     "tokens": 82,
+     "copies": 8,
+     "first": {
+      "name": "docs/head/head.css",
+      "start": 37,
+      "end": 41
+     },
+     "others": [
+      {
+       "name": "docs/head/head.css",
+       "start": 212,
+       "end": 216
+      },
+      {
+       "name": "docs/head/head.css",
+       "start": 347,
+       "end": 351
+      },
+      {
+       "name": "docs/prediction/prediction.css",
+       "start": 162,
+       "end": 166
+      },
+      {
+       "name": "docs/prediction/prediction.css",
+       "start": 672,
+       "end": 676
+      },
+      {
+       "name": "docs/prediction/prediction.css",
+       "start": 821,
+       "end": 825
+      },
+      {
+       "name": "docs/prediction/prediction.css",
+       "start": 848,
+       "end": 852
+      },
+      {
+       "name": "docs/styles.css",
+       "start": 1329,
+       "end": 1333
+      }
+     ]
+    },
+    {
+     "format": "python",
+     "lines": 53,
+     "tokens": 244,
+     "copies": 3,
+     "first": {
+      "name": "gnm/prediction/examples/fit_gnm_to_image.py",
+      "start": 93,
+      "end": 145
+     },
+     "others": [
+      {
+       "name": "gnm/prediction/examples/run_gmr_on_image.py",
+       "start": 81,
+       "end": 133
+      },
+      {
+       "name": "gnm/prediction/examples/run_landmarks_on_image.py",
+       "start": 70,
+       "end": 122
+      }
+     ]
+    },
+    {
+     "format": "python",
+     "lines": 41,
+     "tokens": 476,
+     "copies": 2,
+     "first": {
+      "name": "gnm/shape/gnm_numpy.py",
+      "start": 126,
+      "end": 166
+     },
+     "others": [
+      {
+       "name": "gnm/shape/gnm_xnp.py",
+       "start": 97,
+       "end": 137
+      }
+     ]
+    },
+    {
+     "format": "python",
+     "lines": 30,
+     "tokens": 147,
+     "copies": 4,
+     "first": {
+      "name": "gnm/prediction/examples/fit_gnm_to_image.py",
+      "start": 93,
+      "end": 122
+     },
+     "others": [
+      {
+       "name": "gnm/prediction/examples/fit_gnm_to_video.py",
+       "start": 100,
+       "end": 129
+      },
+      {
+       "name": "gnm/prediction/examples/run_gmr_on_video.py",
+       "start": 88,
+       "end": 117
+      },
+      {
+       "name": "gnm/prediction/examples/run_landmarks_on_video.py",
+       "start": 78,
+       "end": 107
+      }
+     ]
+    },
+    {
+     "format": "python",
+     "lines": 66,
+     "tokens": 426,
+     "copies": 2,
+     "first": {
+      "name": "gnm/prediction/predictors/inference_model_test.py",
+      "start": 25,
+      "end": 90
+     },
+     "others": [
+      {
+       "name": "gnm/prediction/predictors/roi_inference_model_test.py",
+       "start": 29,
+       "end": 94
+      }
+     ]
+    }
+   ],
+   "code": {
+    "sources": 145,
+    "lines": 48986,
+    "tokens": 287087,
+    "clones": 199,
+    "duplicatedLines": 2284,
+    "duplicatedTokens": 16939,
+    "percentage": 4.66,
+    "percentageTokens": 5.9,
+    "formats": [
+     {
+      "format": "python",
+      "sources": 145,
+      "lines": 48986,
+      "clones": 199,
+      "duplicatedLines": 2284,
+      "percentage": 4.66
+     }
+    ],
+    "topClones": [
+     {
+      "format": "python",
+      "lines": 62,
+      "tokens": 687,
+      "copies": 2,
+      "first": {
+       "name": "gnm/shape/gnm_numpy.py",
+       "start": 125,
+       "end": 186
+      },
+      "others": [
+       {
+        "name": "gnm/shape/gnm_tensorflow.py",
+        "start": 71,
+        "end": 132
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "* V: Number of vertices.",
+        "* J: Number of joints.",
+        "* I: Identity basis dimensionality.",
+        "* E: Expression basis dimensionality.",
+        "* Q: The number of quads in the mesh topology.",
+        "* T: The number of triangles, in a triangulated version of the mesh topology.",
+        "* G: Number of vertex groups.",
+        "* P: Number of separate parts of the mesh.",
+        "",
+        "Attributes:"
+       ],
+       "total": 62
+      }
+     },
+     {
+      "format": "python",
+      "lines": 63,
+      "tokens": 677,
+      "copies": 2,
+      "first": {
+       "name": "gnm/shape/gnm_jax.py",
+       "start": 72,
+       "end": 134
+      },
+      "others": [
+       {
+        "name": "gnm/shape/gnm_pytorch.py",
+        "start": 80,
+        "end": 142
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "names of each expression dimension, and the topology of the mesh.",
+        "",
+        "Shape dimensions are denoted:",
+        "* N: Size of batch.",
+        "* V: Number of vertices.",
+        "* J: Number of joints.",
+        "* I: Identity basis dimensionality.",
+        "* E: Expression basis dimensionality.",
+        "* Q: The number of quads in the mesh topology.",
+        "* T: The number of triangles, in a triangulated version of the mesh topology."
+       ],
+       "total": 63
+      }
+     },
+     {
+      "format": "python",
+      "lines": 51,
+      "tokens": 598,
+      "copies": 2,
+      "first": {
+       "name": "gnm/shape/gnm_jax.py",
+       "start": 82,
+       "end": 132
+      },
+      "others": [
+       {
+        "name": "gnm/shape/gnm_numpy.py",
+        "start": 132,
+        "end": 182
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "* G: Number of vertex groups.",
+        "",
+        "Attributes:",
+        "  version: The version of the loaded GNM model.",
+        "  variant: The variant of the loaded GNM model.",
+        "  template_vertex_positions: Vertex positions in the template mesh, (V, 3).",
+        "  template_joint_positions: Joint positions in the template GNM, (J, 3).",
+        "  vertex_identity_basis: The vertex identity basis of the model, (I, V, 3).",
+        "  joint_identity_basis: The joint identity basis of the model, (I, J, 3).",
+        "  expression_basis: The vertex expression basis, aka blend-shapes, (E, V, 3)."
+       ],
+       "total": 51
+      }
+     },
+     {
+      "format": "python",
+      "lines": 41,
+      "tokens": 476,
+      "copies": 2,
+      "first": {
+       "name": "gnm/shape/gnm_numpy.py",
+       "start": 126,
+       "end": 166
+      },
+      "others": [
+       {
+        "name": "gnm/shape/gnm_xnp.py",
+        "start": 97,
+        "end": 137
+       }
+      ]
+     },
+     {
+      "format": "python",
+      "lines": 29,
+      "tokens": 266,
+      "copies": 2,
+      "first": {
+       "name": "gnm/shape/visualization/render_gnm.py",
+       "start": 55,
+       "end": 83
+      },
+      "others": [
+       {
+        "name": "gnm/shape/visualization/render_gnm_mitsuba.py",
+        "start": 52,
+        "end": 80
+       }
+      ]
+     },
+     {
+      "format": "python",
+      "lines": 17,
+      "tokens": 222,
+      "copies": 2,
+      "first": {
+       "name": "gnm/shape/visualization/gnm_mitsuba.py",
+       "start": 933,
+       "end": 949
+      },
+      "others": [
+       {
+        "name": "gnm/shape/visualization/gnm_pyrender.py",
+        "start": 501,
+        "end": 517
+       }
+      ]
+     },
+     {
+      "format": "python",
+      "lines": 28,
+      "tokens": 198,
+      "copies": 2,
+      "first": {
+       "name": "gnm/prediction/fitter/processors/box.py",
+       "start": 75,
+       "end": 102
+      },
+      "others": [
+       {
+        "name": "gnm/prediction/fitter/processors/box.py",
+        "start": 167,
+        "end": 194
+       }
+      ]
+     },
+     {
+      "format": "python",
+      "lines": 16,
+      "tokens": 95,
+      "copies": 3,
+      "first": {
+       "name": "gnm/prediction/fitter/visualization/gnm_mesh.py",
+       "start": 330,
+       "end": 345
+      },
+      "others": [
+       {
+        "name": "gnm/prediction/fitter/visualization/gnm_mesh.py",
+        "start": 391,
+        "end": 406
+       },
+       {
+        "name": "gnm/prediction/fitter/visualization/gnm_mesh.py",
+        "start": 457,
+        "end": 472
+       }
+      ]
+     },
+     {
+      "format": "python",
+      "lines": 5,
+      "tokens": 63,
+      "copies": 4,
+      "first": {
+       "name": "gnm/shape/gnm_xnp.py",
+       "start": 509,
+       "end": 513
+      },
+      "others": [
+       {
+        "name": "gnm/shape/gnm_xnp.py",
+        "start": 643,
+        "end": 647
+       },
+       {
+        "name": "gnm/shape/gnm_xnp.py",
+        "start": 892,
+        "end": 896
+       },
+       {
+        "name": "gnm/shape/gnm_xnp.py",
+        "start": 925,
+        "end": 929
+       }
+      ]
+     },
+     {
+      "format": "python",
+      "lines": 19,
+      "tokens": 187,
+      "copies": 2,
+      "first": {
+       "name": "gnm/shape/gnm_jax.py",
+       "start": 116,
+       "end": 134
+      },
+      "others": [
+       {
+        "name": "gnm/shape/gnm_xnp.py",
+        "start": 140,
+        "end": 158
+       }
+      ]
+     }
+    ],
+    "generated": {
+     "files": 0,
+     "minified": 0,
+     "sample": []
+    }
+   },
+   "health": {
+    "score": 19.3,
+    "grade": "E",
+    "size": {
+     "lines": 120017,
+     "files": 284,
+     "class": "L"
+    },
+    "dimensions": [
+     {
+      "id": "duplication",
+      "source": "jscpd",
+      "value": 6.8,
+      "adjusted": 6.8,
+      "lines": 8196,
+      "halfLife": 8.5,
+      "formats": [
+       "python",
+       "javascript"
+      ],
+      "excluded": [
+       "markup",
+       "text",
+       "data"
+      ],
+      "weight": 1,
+      "score": 57.6
+     },
+     {
+      "id": "dead-code",
+      "source": "jscpd",
+      "value": 41.7,
+      "adjusted": 41.1,
+      "lines": 50175,
+      "halfLife": 7.5,
+      "weight": 1,
+      "score": 2.3
+     },
+     {
+      "id": "complexity",
+      "source": "jscpd",
+      "value": 44.3,
+      "adjusted": 43.9,
+      "lines": 53182,
+      "halfLife": 50,
+      "weight": 1,
+      "score": 54.4
+     }
+    ]
+   },
+   "complexity": {
+    "total": 9922,
+    "mean": 34.9,
+    "files": [
+     {
+      "path": "docs/prediction/prediction.js",
+      "complexity": 603,
+      "lines": 2128,
+      "bytes": 67348
+     },
+     {
+      "path": "gnm/prediction/fitter/visualization/openxr_avatar.py",
+      "complexity": 455,
+      "lines": 2804,
+      "bytes": 97487
+     },
+     {
+      "path": "docs/head/assets/sec5_widget.js",
+      "complexity": 306,
+      "lines": 2195,
+      "bytes": 76628
+     },
+     {
+      "path": "gnm/shape/gnm_xnp_test.py",
+      "complexity": 207,
+      "lines": 5298,
+      "bytes": 190828
+     },
+     {
+      "path": "gnm/shape/gnm_deformation_rig_test.py",
+      "complexity": 196,
+      "lines": 4489,
+      "bytes": 163012
+     },
+     {
+      "path": "docs/head/assets/sec3_widget.js",
+      "complexity": 176,
+      "lines": 1759,
+      "bytes": 64550
+     },
+     {
+      "path": "gnm/shape/visualization/render_common.py",
+      "complexity": 157,
+      "lines": 1774,
+      "bytes": 63822
+     },
+     {
+      "path": "gnm/shape/gnm_xnp.py",
+      "complexity": 147,
+      "lines": 1408,
+      "bytes": 55915
+     },
+     {
+      "path": "gnm/prediction/fitter/routing.py",
+      "complexity": 143,
+      "lines": 698,
+      "bytes": 21426
+     },
+     {
+      "path": "gnm/prediction/fitter/loggers.py",
+      "complexity": 135,
+      "lines": 741,
+      "bytes": 26072
+     }
+    ]
+   },
+   "deadCode": {
+    "percentage": 41.68,
+    "findings": 134,
+    "files": 313,
+    "byCategory": [
+     {
+      "category": "unused-file",
+      "count": 130
+     },
+     {
+      "category": "unused-symbol",
+      "count": 4
+     }
+    ],
+    "largest": [
+     {
+      "category": "unused-file",
+      "path": "gnm/prediction/fitter/visualization/openxr_avatar.py",
+      "name": "",
+      "line": 1,
+      "lines": 2804
+     },
+     {
+      "category": "unused-file",
+      "path": "docs/head/assets/sec5_widget.js",
+      "name": "",
+      "line": 1,
+      "lines": 2195
+     },
+     {
+      "category": "unused-file",
+      "path": "docs/prediction/prediction.js",
+      "name": "",
+      "line": 1,
+      "lines": 2128
+     },
+     {
+      "category": "unused-file",
+      "path": "gnm/shape/visualization/render_common.py",
+      "name": "",
+      "line": 1,
+      "lines": 1774
+     },
+     {
+      "category": "unused-file",
+      "path": "docs/head/assets/sec3_widget.js",
+      "name": "",
+      "line": 1,
+      "lines": 1759
+     },
+     {
+      "category": "unused-file",
+      "path": "gnm/prediction/fitter/visualization/gnm_studio.py",
+      "name": "",
+      "line": 1,
+      "lines": 1691
+     },
+     {
+      "category": "unused-file",
+      "path": "gnm/prediction/fitter/visualization/gnm_mesh.py",
+      "name": "",
+      "line": 1,
+      "lines": 1348
+     },
+     {
+      "category": "unused-file",
+      "path": "gnm/shape/visualization/gnm_mitsuba.py",
+      "name": "",
+      "line": 1,
+      "lines": 1072
+     },
+     {
+      "category": "unused-file",
+      "path": "gnm/prediction/fitter/visualization/landmarks.py",
+      "name": "",
+      "line": 1,
+      "lines": 963
+     },
+     {
+      "category": "unused-file",
+      "path": "gnm/shape/semantic_sampler.py",
+      "name": "",
+      "line": 1,
+      "lines": 794
+     }
+    ]
+   }
+  },
+  {
+   "name": "ag-ui-protocol/ag-ui",
+   "url": "https://github.com/ag-ui-protocol/ag-ui",
+   "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+   "language": "TypeScript",
+   "stars": 23475,
+   "starsToday": 57,
+   "defaultBranch": "main",
+   "headSha": "116e5c5cf72b225f2d4caa62ecc5f0efe4cc7545",
+   "durationMs": 5443,
+   "total": {
+    "sources": 4654,
+    "lines": 1275870,
+    "tokens": 6480162,
+    "clones": 14886,
+    "duplicatedLines": 384787,
+    "duplicatedTokens": 1390824,
+    "percentage": 30.16,
+    "percentageTokens": 21.46
+   },
+   "formats": [
+    {
+     "format": "json",
+     "sources": 471,
+     "lines": 224586,
+     "clones": 6647,
+     "duplicatedLines": 212126,
+     "percentage": 94.45
+    },
+    {
+     "format": "typescript",
+     "sources": 1401,
+     "lines": 421702,
+     "clones": 5109,
+     "duplicatedLines": 125990,
+     "percentage": 29.88
+    },
+    {
+     "format": "python",
+     "sources": 736,
+     "lines": 280916,
+     "clones": 1144,
+     "duplicatedLines": 15678,
+     "percentage": 5.58
+    },
+    {
+     "format": "csharp",
+     "sources": 408,
+     "lines": 67780,
+     "clones": 553,
+     "duplicatedLines": 11138,
+     "percentage": 16.43
+    },
+    {
+     "format": "swift",
+     "sources": 281,
+     "lines": 50168,
+     "clones": 244,
+     "duplicatedLines": 3021,
+     "percentage": 6.02
+    },
+    {
+     "format": "java",
+     "sources": 155,
+     "lines": 12222,
+     "clones": 186,
+     "duplicatedLines": 1630,
+     "percentage": 13.34
+    },
+    {
+     "format": "dart",
+     "sources": 125,
+     "lines": 45903,
+     "clones": 175,
+     "duplicatedLines": 2036,
+     "percentage": 4.44
+    },
+    {
+     "format": "markdown",
+     "sources": 238,
+     "lines": 36400,
+     "clones": 148,
+     "duplicatedLines": 1913,
+     "percentage": 5.26
+    },
+    {
+     "format": "kotlin",
+     "sources": 172,
+     "lines": 34111,
+     "clones": 138,
+     "duplicatedLines": 1625,
+     "percentage": 4.76
+    },
+    {
+     "format": "go",
+     "sources": 115,
+     "lines": 24526,
+     "clones": 129,
+     "duplicatedLines": 1401,
+     "percentage": 5.71
+    }
+   ],
+   "topClones": [
+    {
+     "format": "json",
+     "lines": 21,
+     "tokens": 57,
+     "copies": 414,
+     "first": {
+      "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/MixedToolInvocationIntegration/MixedInvocation_TwoTurnFlow_EmitsToolCallsThenServerResults#Turn_01.08.Response.Client.NET.verified.json",
+      "start": 260,
+      "end": 280
+     },
+     "others": [
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/MixedToolInvocationIntegration/MixedInvocation_TwoTurnFlow_EmitsToolCallsThenServerResults#Turn_01.08.Response.Client.NET.verified.json",
+       "start": 295,
+       "end": 315
+      },
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/MixedToolInvocationIntegration/MixedInvocation_TwoTurnFlow_EmitsToolCallsThenServerResults#Turn_01.08.Response.Client.NET.verified.json",
+       "start": 330,
+       "end": 350
+      },
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/MixedToolInvocationIntegration/MixedInvocation_TwoTurnFlow_EmitsToolCallsThenServerResults#Turn_01.08.Response.Client.NET.verified.json",
+       "start": 365,
+       "end": 385
+      },
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/MixedToolInvocationIntegration/MixedInvocation_TwoTurnFlow_EmitsToolCallsThenServerResults#Turn_01.08.Response.Client.NET.verified.json",
+       "start": 400,
+       "end": 420
+      },
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/MixedToolInvocationIntegration/MixedInvocation_TwoTurnFlow_EmitsToolCallsThenServerResults#Turn_01.08.Response.Client.NET.verified.json",
+       "start": 435,
+       "end": 455
+      },
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/MixedToolInvocationIntegration/MixedInvocation_TwoTurnFlow_EmitsToolCallsThenServerResults#Turn_01.08.Response.Client.NET.verified.json",
+       "start": 470,
+       "end": 490
+      },
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/MixedToolInvocationIntegration/MixedInvocation_TwoTurnFlow_EmitsToolCallsThenServerResults#Turn_01.08.Response.Client.NET.verified.json",
+       "start": 505,
+       "end": 525
+      },
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/MixedToolInvocationIntegration/MixedInvocation_TwoTurnFlow_EmitsToolCallsThenServerResults#Turn_01.08.Response.Client.NET.verified.json",
+       "start": 540,
+       "end": 560
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "    \"text\": \"1\",",
+       "    \"annotations\": null,",
+       "    \"additionalProperties\": null",
+       "  }",
+       "],",
+       "\"additionalProperties\": null,",
+       "\"responseId\": \"chatcmpl-Id_2\",",
+       "\"messageId\": \"chatcmpl-Id_2\",",
+       "\"conversationId\": null,",
+       "\"finishReason\": null,"
+      ],
+      "total": 21
+     }
+    },
+    {
+     "format": "json",
+     "lines": 21,
+     "tokens": 57,
+     "copies": 397,
+     "first": {
+      "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/Step01_GettingStarted/PostRun_MultiTurn_SynthesizesAssistantMessages#Turn_01.08.Response.Client.NET.verified.json",
+      "start": 36,
+      "end": 56
+     },
+     "others": [
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/Step01_GettingStarted/PostRun_MultiTurn_SynthesizesAssistantMessages#Turn_01.08.Response.Client.NET.verified.json",
+       "start": 71,
+       "end": 91
+      },
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/Step01_GettingStarted/PostRun_MultiTurn_SynthesizesAssistantMessages#Turn_01.08.Response.Client.NET.verified.json",
+       "start": 106,
+       "end": 126
+      },
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/Step01_GettingStarted/PostRun_MultiTurn_SynthesizesAssistantMessages#Turn_01.08.Response.Client.NET.verified.json",
+       "start": 141,
+       "end": 161
+      },
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/Step01_GettingStarted/PostRun_MultiTurn_SynthesizesAssistantMessages#Turn_01.08.Response.Client.NET.verified.json",
+       "start": 176,
+       "end": 196
+      },
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/Step01_GettingStarted/PostRun_MultiTurn_SynthesizesAssistantMessages#Turn_01.08.Response.Client.NET.verified.json",
+       "start": 211,
+       "end": 231
+      },
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/Step01_GettingStarted/PostRun_MultiTurn_SynthesizesAssistantMessages#Turn_01.08.Response.Client.NET.verified.json",
+       "start": 246,
+       "end": 266
+      },
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/Step01_GettingStarted/PostRun_MultiTurn_SynthesizesAssistantMessages#Turn_01.08.Response.Client.NET.verified.json",
+       "start": 281,
+       "end": 301
+      },
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/Step05_StateManagement/PostRun_WithState_EmitsStateSnapshotAndSummary#Turn_01.08.Response.Client.NET.verified.json",
+       "start": 74,
+       "end": 94
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "    \"text\": \"Hello\",",
+       "    \"annotations\": null,",
+       "    \"additionalProperties\": null",
+       "  }",
+       "],",
+       "\"additionalProperties\": null,",
+       "\"responseId\": \"chatcmpl-Id_1\",",
+       "\"messageId\": \"chatcmpl-Id_1\",",
+       "\"conversationId\": null,",
+       "\"finishReason\": null,"
+      ],
+      "total": 21
+     }
+    },
+    {
+     "format": "json",
+     "lines": 18,
+     "tokens": 52,
+     "copies": 418,
+     "first": {
+      "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/MixedToolInvocationIntegration/MixedInvocation_TwoTurnFlow_EmitsToolCallsThenServerResults#Turn_02.07.Response.Client.AGUI.verified.json",
+      "start": 44,
+      "end": 61
+     },
+     "others": [
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/MixedToolInvocationIntegration/MixedInvocation_TwoTurnFlow_EmitsToolCallsThenServerResults#Turn_02.07.Response.Client.AGUI.verified.json",
+       "start": 68,
+       "end": 85
+      },
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/MixedToolInvocationIntegration/MixedInvocation_TwoTurnFlow_EmitsToolCallsThenServerResults#Turn_02.07.Response.Client.AGUI.verified.json",
+       "start": 92,
+       "end": 109
+      },
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/MixedToolInvocationIntegration/MixedInvocation_TwoTurnFlow_EmitsToolCallsThenServerResults#Turn_02.07.Response.Client.AGUI.verified.json",
+       "start": 116,
+       "end": 133
+      },
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/MixedToolInvocationIntegration/MixedInvocation_TwoTurnFlow_EmitsToolCallsThenServerResults#Turn_02.07.Response.Client.AGUI.verified.json",
+       "start": 140,
+       "end": 157
+      },
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/MixedToolInvocationIntegration/MixedInvocation_TwoTurnFlow_EmitsToolCallsThenServerResults#Turn_02.07.Response.Client.AGUI.verified.json",
+       "start": 164,
+       "end": 181
+      },
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/MixedToolInvocationIntegration/MixedInvocation_TwoTurnFlow_EmitsToolCallsThenServerResults#Turn_02.07.Response.Client.AGUI.verified.json",
+       "start": 188,
+       "end": 205
+      },
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/MixedToolInvocationIntegration/MixedInvocation_TwoTurnFlow_EmitsToolCallsThenServerResults#Turn_02.07.Response.Client.AGUI.verified.json",
+       "start": 212,
+       "end": 229
+      },
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/MixedToolInvocationIntegration/MixedInvocation_TwoTurnFlow_EmitsToolCallsThenServerResults#Turn_02.07.Response.Client.AGUI.verified.json",
+       "start": 236,
+       "end": 253
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "    \"text\": \"\",",
+       "    \"annotations\": null,",
+       "    \"additionalProperties\": null",
+       "  }",
+       "],",
+       "\"additionalProperties\": null,",
+       "\"responseId\": \"chatcmpl-Id_2\",",
+       "\"messageId\": \"chatcmpl-Id_2\",",
+       "\"conversationId\": null,",
+       "\"finishReason\": null,"
+      ],
+      "total": 18
+     }
+    },
+    {
+     "format": "json",
+     "lines": 18,
+     "tokens": 52,
+     "copies": 399,
+     "first": {
+      "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/Step01_GettingStarted/PostRun_MultiTurn_SynthesizesAssistantMessages#Turn_01.07.Response.Client.AGUI.verified.json",
+      "start": 18,
+      "end": 35
+     },
+     "others": [
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/Step01_GettingStarted/PostRun_MultiTurn_SynthesizesAssistantMessages#Turn_01.07.Response.Client.AGUI.verified.json",
+       "start": 42,
+       "end": 59
+      },
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/Step01_GettingStarted/PostRun_MultiTurn_SynthesizesAssistantMessages#Turn_01.07.Response.Client.AGUI.verified.json",
+       "start": 66,
+       "end": 83
+      },
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/Step01_GettingStarted/PostRun_MultiTurn_SynthesizesAssistantMessages#Turn_01.07.Response.Client.AGUI.verified.json",
+       "start": 90,
+       "end": 107
+      },
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/Step01_GettingStarted/PostRun_MultiTurn_SynthesizesAssistantMessages#Turn_01.07.Response.Client.AGUI.verified.json",
+       "start": 114,
+       "end": 131
+      },
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/Step01_GettingStarted/PostRun_MultiTurn_SynthesizesAssistantMessages#Turn_01.07.Response.Client.AGUI.verified.json",
+       "start": 138,
+       "end": 155
+      },
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/Step01_GettingStarted/PostRun_MultiTurn_SynthesizesAssistantMessages#Turn_01.07.Response.Client.AGUI.verified.json",
+       "start": 162,
+       "end": 179
+      },
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/Step01_GettingStarted/PostRun_MultiTurn_SynthesizesAssistantMessages#Turn_01.07.Response.Client.AGUI.verified.json",
+       "start": 186,
+       "end": 203
+      },
+      {
+       "name": "sdks/dotnet/tests/AGUI.Hosting.AspNetCore.IntegrationTests/Samples/GettingStarted/baselines/Step01_GettingStarted/PostRun_MultiTurn_SynthesizesAssistantMessages#Turn_01.07.Response.Client.AGUI.verified.json",
+       "start": 210,
+       "end": 227
+      }
+     ]
+    },
+    {
+     "format": "json",
+     "lines": 2133,
+     "tokens": 7682,
+     "copies": 2,
+     "first": {
+      "name": "docs/spec/draft/schema.json",
+      "start": 1,
+      "end": 2133
+     },
+     "others": [
+      {
+       "name": "spec/draft/schema.json",
+       "start": 1,
+       "end": 2133
+      }
+     ]
+    },
+    {
+     "format": "json",
+     "lines": 2109,
+     "tokens": 7610,
+     "copies": 2,
+     "first": {
+      "name": "docs/spec/1.0/schema.json",
+      "start": 1,
+      "end": 2109
+     },
+     "others": [
+      {
+       "name": "spec/1.0/schema.json",
+       "start": 1,
+       "end": 2109
+      }
+     ]
+    },
+    {
+     "format": "csharp",
+     "lines": 82,
+     "tokens": 284,
+     "copies": 24,
+     "first": {
+      "name": "sdks/dotnet/src/AGUI.Protobuf/Generated/WireGuards.g.cs",
+      "start": 286,
+      "end": 367
+     },
+     "others": [
+      {
+       "name": "sdks/dotnet/src/AGUI.Protobuf/Generated/WireGuards.g.cs",
+       "start": 447,
+       "end": 528
+      },
+      {
+       "name": "sdks/dotnet/src/AGUI.Protobuf/Generated/WireGuards.g.cs",
+       "start": 528,
+       "end": 609
+      },
+      {
+       "name": "sdks/dotnet/src/AGUI.Protobuf/Generated/WireGuards.g.cs",
+       "start": 609,
+       "end": 690
+      },
+      {
+       "name": "sdks/dotnet/src/AGUI.Protobuf/Generated/WireGuards.g.cs",
+       "start": 690,
+       "end": 771
+      },
+      {
+       "name": "sdks/dotnet/src/AGUI.Protobuf/Generated/WireGuards.g.cs",
+       "start": 771,
+       "end": 852
+      },
+      {
+       "name": "sdks/dotnet/src/AGUI.Protobuf/Generated/WireGuards.g.cs",
+       "start": 852,
+       "end": 933
+      },
+      {
+       "name": "sdks/dotnet/src/AGUI.Protobuf/Generated/WireGuards.g.cs",
+       "start": 1946,
+       "end": 2027
+      },
+      {
+       "name": "sdks/dotnet/src/AGUI.Protobuf/Generated/WireGuards.g.cs",
+       "start": 2027,
+       "end": 2108
+      }
+     ]
+    },
+    {
+     "format": "python",
+     "lines": 22,
+     "tokens": 199,
+     "copies": 32,
+     "first": {
+      "name": "sdks/python/ag_ui/_generated/models.py",
+      "start": 175,
+      "end": 196
+     },
+     "others": [
+      {
+       "name": "sdks/python/ag_ui/_generated/models.py",
+       "start": 240,
+       "end": 261
+      },
+      {
+       "name": "sdks/python/ag_ui/_generated/models.py",
+       "start": 289,
+       "end": 310
+      },
+      {
+       "name": "sdks/python/ag_ui/_generated/models.py",
+       "start": 330,
+       "end": 351
+      },
+      {
+       "name": "sdks/python/ag_ui/_generated/models.py",
+       "start": 371,
+       "end": 392
+      },
+      {
+       "name": "sdks/python/ag_ui/_generated/models.py",
+       "start": 418,
+       "end": 439
+      },
+      {
+       "name": "sdks/python/ag_ui/_generated/models.py",
+       "start": 463,
+       "end": 484
+      },
+      {
+       "name": "sdks/python/ag_ui/_generated/models.py",
+       "start": 506,
+       "end": 527
+      },
+      {
+       "name": "sdks/python/ag_ui/_generated/models.py",
+       "start": 545,
+       "end": 566
+      }
+     ]
+    },
+    {
+     "format": "typescript",
+     "lines": 123,
+     "tokens": 722,
+     "copies": 7,
+     "first": {
+      "name": "apps/dojo/e2e/pages/adkMiddlewarePages/HumanInLoopPage.ts",
+      "start": 1,
+      "end": 123
+     },
+     "others": [
+      {
+       "name": "apps/dojo/e2e/pages/agnoPages/HumanInLoopPage.ts",
+       "start": 1,
+       "end": 123
+      },
+      {
+       "name": "apps/dojo/e2e/pages/awsStrandsPages/HumanInLoopPage.ts",
+       "start": 1,
+       "end": 123
+      },
+      {
+       "name": "apps/dojo/e2e/pages/crewAIPages/HumanInLoopPage.ts",
+       "start": 1,
+       "end": 123
+      },
+      {
+       "name": "apps/dojo/e2e/pages/llamaIndexPages/HumanInLoopPage.ts",
+       "start": 1,
+       "end": 123
+      },
+      {
+       "name": "apps/dojo/e2e/pages/pydanticAIPages/HumanInLoopPage.ts",
+       "start": 1,
+       "end": 123
+      },
+      {
+       "name": "apps/dojo/e2e/pages/serverStarterAllFeaturesPages/HumanInLoopPage.ts",
+       "start": 1,
+       "end": 123
+      }
+     ]
+    },
+    {
+     "format": "typescript",
+     "lines": 416,
+     "tokens": 1211,
+     "copies": 4,
+     "first": {
+      "name": "apps/dojo/e2e/tests/langgraphFastAPITests/a2uiAdvanced.event-trace.ts",
+      "start": 1098,
+      "end": 1513
+     },
+     "others": [
+      {
+       "name": "apps/dojo/e2e/tests/langgraphFastAPITests/a2uiDynamicSchema.event-trace.ts",
+       "start": 1748,
+       "end": 2163
+      },
+      {
+       "name": "apps/dojo/e2e/tests/langgraphPythonTests/a2uiAdvanced.event-trace.ts",
+       "start": 1104,
+       "end": 1519
+      },
+      {
+       "name": "apps/dojo/e2e/tests/langgraphTypescriptTests/a2uiDynamicSchema.event-trace.ts",
+       "start": 2149,
+       "end": 2564
+      }
+     ]
+    }
+   ],
+   "code": {
+    "sources": 1211,
+    "lines": 287768,
+    "tokens": 1518931,
+    "clones": 754,
+    "duplicatedLines": 9276,
+    "duplicatedTokens": 67854,
+    "percentage": 3.22,
+    "percentageTokens": 4.47,
+    "formats": [
+     {
+      "format": "swift",
+      "sources": 272,
+      "lines": 48956,
+      "clones": 239,
+      "duplicatedLines": 2962,
+      "percentage": 6.05
+     },
+     {
+      "format": "typescript",
+      "sources": 297,
+      "lines": 80622,
+      "clones": 125,
+      "duplicatedLines": 1968,
+      "percentage": 2.44
+     },
+     {
+      "format": "java",
+      "sources": 100,
+      "lines": 5799,
+      "clones": 111,
+      "duplicatedLines": 843,
+      "percentage": 14.54
+     },
+     {
+      "format": "kotlin",
+      "sources": 46,
+      "lines": 9965,
+      "clones": 71,
+      "duplicatedLines": 729,
+      "percentage": 7.32
+     },
+     {
+      "format": "python",
+      "sources": 150,
+      "lines": 72220,
+      "clones": 58,
+      "duplicatedLines": 698,
+      "percentage": 0.97
+     },
+     {
+      "format": "dart",
+      "sources": 42,
+      "lines": 13806,
+      "clones": 44,
+      "duplicatedLines": 612,
+      "percentage": 4.43
+     },
+     {
+      "format": "tsx",
+      "sources": 61,
+      "lines": 10101,
+      "clones": 24,
+      "duplicatedLines": 395,
+      "percentage": 3.91
+     },
+     {
+      "format": "javascript",
+      "sources": 22,
+      "lines": 5451,
+      "clones": 17,
+      "duplicatedLines": 337,
+      "percentage": 6.18
+     },
+     {
+      "format": "go",
+      "sources": 34,
+      "lines": 8912,
+      "clones": 16,
+      "duplicatedLines": 187,
+      "percentage": 2.1
+     },
+     {
+      "format": "ruby",
+      "sources": 9,
+      "lines": 5178,
+      "clones": 16,
+      "duplicatedLines": 243,
+      "percentage": 4.69
+     }
+    ],
+    "topClones": [
+     {
+      "format": "java",
+      "lines": 10,
+      "tokens": 443,
+      "copies": 8,
+      "first": {
+       "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/CustomEvent.java",
+       "start": 9,
+       "end": 18
+      },
+      "others": [
+       {
+        "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/RawEvent.java",
+        "start": 10,
+        "end": 19
+       },
+       {
+        "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/ReasoningEndEvent.java",
+        "start": 9,
+        "end": 18
+       },
+       {
+        "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/ReasoningMessageContentEvent.java",
+        "start": 10,
+        "end": 19
+       },
+       {
+        "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/ReasoningMessageStartEvent.java",
+        "start": 11,
+        "end": 20
+       },
+       {
+        "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/StateSnapshotEvent.java",
+        "start": 8,
+        "end": 17
+       },
+       {
+        "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/StepFinishedEvent.java",
+        "start": 9,
+        "end": 18
+       },
+       {
+        "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/TextMessageEndEvent.java",
+        "start": 9,
+        "end": 18
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        " * @param value     the associated event data (required)",
+        " * @param timestamp the event creation time in epoch milliseconds, or",
+        " *                  {@code null} (optional)",
+        " * @param rawEvent  the original event this was transformed from, or",
+        " *                  {@code null} (optional)",
+        " * @param subagentRunId the producing subagent invocation, or {@code null} for",
+        " *                       output from the parent agent (optional)",
+        " * @see <a href=\"https://docs.ag-ui.com/concepts/events\">AG-UI Events</a>",
+        " */",
+        "public record CustomEvent(String name, Object value, Long timestamp, Object rawEvent,"
+       ],
+       "total": 10
+      },
+      "excerptSecond": {
+       "lines": [
+        " * @param source    the source system identifier, or {@code null} (optional)",
+        " * @param timestamp the event creation time in epoch milliseconds, or",
+        " *                  {@code null} (optional)",
+        " * @param rawEvent  the original event this was transformed from, or",
+        " *                  {@code null} (optional)",
+        " * @param subagentRunId the producing subagent invocation, or {@code null} for",
+        " *                       output from the parent agent (optional)",
+        " * @see <a href=\"https://docs.ag-ui.com/concepts/events\">AG-UI Events</a>",
+        " */",
+        "public record RawEvent(Object event, String source, Long timestamp, Object rawEvent,"
+       ],
+       "total": 10
+      }
+     },
+     {
+      "format": "typescript",
+      "lines": 21,
+      "tokens": 89,
+      "copies": 19,
+      "first": {
+       "name": "integrations/a2a/typescript/vitest.config.ts",
+       "start": 1,
+       "end": 21
+      },
+      "others": [
+       {
+        "name": "integrations/agno/typescript/vitest.config.ts",
+        "start": 1,
+        "end": 21
+       },
+       {
+        "name": "integrations/claude-managed-agents/typescript/vitest.config.ts",
+        "start": 1,
+        "end": 21
+       },
+       {
+        "name": "integrations/community/cloudflare-agents/typescript/vitest.config.ts",
+        "start": 1,
+        "end": 21
+       },
+       {
+        "name": "integrations/community/omnara/typescript/vitest.config.ts",
+        "start": 1,
+        "end": 21
+       },
+       {
+        "name": "integrations/community/spring-ai/typescript/vitest.config.ts",
+        "start": 1,
+        "end": 21
+       },
+       {
+        "name": "integrations/crew-ai/typescript/vitest.config.ts",
+        "start": 1,
+        "end": 21
+       },
+       {
+        "name": "integrations/langchain/typescript/vitest.config.ts",
+        "start": 1,
+        "end": 21
+       },
+       {
+        "name": "integrations/langgraph/typescript/vitest.config.ts",
+        "start": 1,
+        "end": 21
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "import path from \"path\";",
+        "import { defineConfig } from \"vitest/config\";",
+        "",
+        "export default defineConfig({",
+        "  test: {",
+        "    globals: true,",
+        "    environment: \"node\",",
+        "    include: [\"**/*.test.ts\"],",
+        "    passWithNoTests: true,",
+        "    coverage: {"
+       ],
+       "total": 21
+      }
+     },
+     {
+      "format": "java",
+      "lines": 10,
+      "tokens": 464,
+      "copies": 4,
+      "first": {
+       "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/ReasoningEndEvent.java",
+       "start": 9,
+       "end": 18
+      },
+      "others": [
+       {
+        "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/ReasoningMessageEndEvent.java",
+        "start": 9,
+        "end": 18
+       },
+       {
+        "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/ReasoningStartEvent.java",
+        "start": 8,
+        "end": 17
+       },
+       {
+        "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/TextMessageStartEvent.java",
+        "start": 10,
+        "end": 19
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        " * @param messageId the reasoning identifier (required)",
+        " * @param timestamp the event creation time in epoch milliseconds, or",
+        " *                  {@code null} (optional)",
+        " * @param rawEvent  the original event this was transformed from, or",
+        " *                  {@code null} (optional)",
+        " * @param subagentRunId the producing subagent invocation, or {@code null} for",
+        " *                       output from the parent agent (optional)",
+        " * @see <a href=\"https://docs.ag-ui.com/concepts/events\">AG-UI Events</a>",
+        " */",
+        "public record ReasoningEndEvent(String messageId, Long timestamp, Object rawEvent,"
+       ],
+       "total": 10
+      },
+      "excerptSecond": {
+       "lines": [
+        " * @param messageId the message identifier (required)",
+        " * @param timestamp the event creation time in epoch milliseconds, or",
+        " *                  {@code null} (optional)",
+        " * @param rawEvent  the original event this was transformed from, or",
+        " *                  {@code null} (optional)",
+        " * @param subagentRunId the producing subagent invocation, or {@code null} for",
+        " *                       output from the parent agent (optional)",
+        " * @see <a href=\"https://docs.ag-ui.com/concepts/events\">AG-UI Events</a>",
+        " */",
+        "public record ReasoningMessageEndEvent(String messageId, Long timestamp, Object rawEvent,"
+       ],
+       "total": 10
+      }
+     },
+     {
+      "format": "java",
+      "lines": 6,
+      "tokens": 260,
+      "copies": 6,
+      "first": {
+       "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/ActivityDeltaEvent.java",
+       "start": 17,
+       "end": 22
+      },
+      "others": [
+       {
+        "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/CustomEvent.java",
+        "start": 13,
+        "end": 18
+       },
+       {
+        "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/ReasoningEncryptedValueEvent.java",
+        "start": 16,
+        "end": 21
+       },
+       {
+        "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/StateDeltaEvent.java",
+        "start": 15,
+        "end": 20
+       },
+       {
+        "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/ToolCallArgsEvent.java",
+        "start": 14,
+        "end": 19
+       },
+       {
+        "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/ToolCallChunkEvent.java",
+        "start": 19,
+        "end": 24
+       }
+      ]
+     },
+     {
+      "format": "typescript",
+      "lines": 12,
+      "tokens": 53,
+      "copies": 21,
+      "first": {
+       "name": "integrations/adk-middleware/typescript/tsdown.config.ts",
+       "start": 1,
+       "end": 12
+      },
+      "others": [
+       {
+        "name": "integrations/ag2/typescript/tsdown.config.ts",
+        "start": 1,
+        "end": 12
+       },
+       {
+        "name": "integrations/agno/typescript/tsdown.config.ts",
+        "start": 1,
+        "end": 12
+       },
+       {
+        "name": "integrations/antigravity/typescript/tsdown.config.ts",
+        "start": 1,
+        "end": 12
+       },
+       {
+        "name": "integrations/claude-managed-agents/typescript/tsdown.config.ts",
+        "start": 1,
+        "end": 12
+       },
+       {
+        "name": "integrations/community/spring-ai/typescript/tsdown.config.ts",
+        "start": 1,
+        "end": 12
+       },
+       {
+        "name": "integrations/crew-ai/typescript/tsdown.config.ts",
+        "start": 1,
+        "end": 12
+       },
+       {
+        "name": "integrations/langchain/typescript/tsdown.config.ts",
+        "start": 1,
+        "end": 12
+       },
+       {
+        "name": "integrations/llama-index/typescript/tsdown.config.ts",
+        "start": 1,
+        "end": 12
+       }
+      ]
+     },
+     {
+      "format": "java",
+      "lines": 5,
+      "tokens": 84,
+      "copies": 13,
+      "first": {
+       "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/ActivityDeltaEvent.java",
+       "start": 31,
+       "end": 35
+      },
+      "others": [
+       {
+        "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/ActivitySnapshotEvent.java",
+        "start": 31,
+        "end": 35
+       },
+       {
+        "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/CustomEvent.java",
+        "start": 24,
+        "end": 28
+       },
+       {
+        "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/RawEvent.java",
+        "start": 24,
+        "end": 28
+       },
+       {
+        "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/ReasoningEncryptedValueEvent.java",
+        "start": 28,
+        "end": 32
+       },
+       {
+        "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/ReasoningEndEvent.java",
+        "start": 23,
+        "end": 27
+       },
+       {
+        "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/StateDeltaEvent.java",
+        "start": 26,
+        "end": 30
+       },
+       {
+        "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/StateSnapshotEvent.java",
+        "start": 22,
+        "end": 26
+       },
+       {
+        "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/StepFinishedEvent.java",
+        "start": 22,
+        "end": 26
+       }
+      ]
+     },
+     {
+      "format": "java",
+      "lines": 10,
+      "tokens": 466,
+      "copies": 3,
+      "first": {
+       "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/RawEvent.java",
+       "start": 10,
+       "end": 19
+      },
+      "others": [
+       {
+        "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/ReasoningMessageChunkEvent.java",
+        "start": 12,
+        "end": 21
+       },
+       {
+        "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/TextMessageChunkEvent.java",
+        "start": 14,
+        "end": 23
+       }
+      ]
+     },
+     {
+      "format": "java",
+      "lines": 10,
+      "tokens": 457,
+      "copies": 3,
+      "first": {
+       "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/ToolCallArgsEvent.java",
+       "start": 10,
+       "end": 19
+      },
+      "others": [
+       {
+        "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/ToolCallEndEvent.java",
+        "start": 9,
+        "end": 18
+       },
+       {
+        "name": "sdks/community/java/ag-ui/core/src/main/java/com/agui/community/core/event/ToolCallResultEvent.java",
+        "start": 15,
+        "end": 24
+       }
+      ]
+     },
+     {
+      "format": "swift",
+      "lines": 10,
+      "tokens": 50,
+      "copies": 17,
+      "first": {
+       "name": "sdks/community/swift/Tests/AGUICoreTests/SpecialEvents/CustomEventTests.swift",
+       "start": 218,
+       "end": 227
+      },
+      "others": [
+       {
+        "name": "sdks/community/swift/Tests/AGUICoreTests/SpecialEvents/CustomEventTests.swift",
+        "start": 281,
+        "end": 290
+       },
+       {
+        "name": "sdks/community/swift/Tests/AGUICoreTests/SpecialEvents/RawEventTests.swift",
+        "start": 200,
+        "end": 209
+       },
+       {
+        "name": "sdks/community/swift/Tests/AGUICoreTests/TextMessageEvents/TextMessageContentEventTests.swift",
+        "start": 179,
+        "end": 188
+       },
+       {
+        "name": "sdks/community/swift/Tests/AGUICoreTests/TextMessageEvents/TextMessageContentEventTests.swift",
+        "start": 198,
+        "end": 207
+       },
+       {
+        "name": "sdks/community/swift/Tests/AGUICoreTests/TextMessageEvents/TextMessageContentEventTests.swift",
+        "start": 238,
+        "end": 247
+       },
+       {
+        "name": "sdks/community/swift/Tests/AGUICoreTests/TextMessageEvents/TextMessageContentEventTests.swift",
+        "start": 259,
+        "end": 268
+       },
+       {
+        "name": "sdks/community/swift/Tests/AGUICoreTests/TextMessageEvents/TextMessageEndEventTests.swift",
+        "start": 128,
+        "end": 137
+       },
+       {
+        "name": "sdks/community/swift/Tests/AGUICoreTests/TextMessageEvents/TextMessageStartEventTests.swift",
+        "start": 139,
+        "end": 148
+       }
+      ]
+     },
+     {
+      "format": "kotlin",
+      "lines": 5,
+      "tokens": 73,
+      "copies": 11,
+      "first": {
+       "name": "sdks/community/kotlin/library/core/src/commonMain/kotlin/com/agui/core/types/Events.kt",
+       "start": 418,
+       "end": 422
+      },
+      "others": [
+       {
+        "name": "sdks/community/kotlin/library/core/src/commonMain/kotlin/com/agui/core/types/Events.kt",
+        "start": 443,
+        "end": 447
+       },
+       {
+        "name": "sdks/community/kotlin/library/core/src/commonMain/kotlin/com/agui/core/types/Events.kt",
+        "start": 466,
+        "end": 470
+       },
+       {
+        "name": "sdks/community/kotlin/library/core/src/commonMain/kotlin/com/agui/core/types/Events.kt",
+        "start": 492,
+        "end": 496
+       },
+       {
+        "name": "sdks/community/kotlin/library/core/src/commonMain/kotlin/com/agui/core/types/Events.kt",
+        "start": 519,
+        "end": 523
+       },
+       {
+        "name": "sdks/community/kotlin/library/core/src/commonMain/kotlin/com/agui/core/types/Events.kt",
+        "start": 543,
+        "end": 547
+       },
+       {
+        "name": "sdks/community/kotlin/library/core/src/commonMain/kotlin/com/agui/core/types/Events.kt",
+        "start": 571,
+        "end": 575
+       },
+       {
+        "name": "sdks/community/kotlin/library/core/src/commonMain/kotlin/com/agui/core/types/Events.kt",
+        "start": 1170,
+        "end": 1174
+       },
+       {
+        "name": "sdks/community/kotlin/library/core/src/commonMain/kotlin/com/agui/core/types/Events.kt",
+        "start": 1196,
+        "end": 1200
+       }
+      ]
+     }
+    ],
+    "generated": {
+     "files": 28,
+     "minified": 0,
+     "sample": [
+      "sdks/community/dart/example/linux/flutter/generated_plugin_registrant.cc",
+      "sdks/community/dart/example/linux/flutter/generated_plugin_registrant.h",
+      "sdks/community/dart/example/macos/Flutter/GeneratedPluginRegistrant.swift",
+      "sdks/community/dart/example/windows/flutter/generated_plugin_registrant.cc",
+      "sdks/community/dart/example/windows/flutter/generated_plugin_registrant.h",
+      "sdks/community/swift/Sources/AGUIAgentSDK/AgUiAgentConfig.swift",
+      "sdks/dotnet/src/AGUI.Abstractions/Generated/AGUIConstants.g.cs",
+      "sdks/dotnet/src/AGUI.Abstractions/Generated/AGUIEvents.g.cs",
+      "sdks/dotnet/src/AGUI.Abstractions/Generated/AGUIEventTypes.g.cs",
+      "sdks/dotnet/src/AGUI.Abstractions/Generated/AGUIMessages.g.cs",
+      "sdks/dotnet/src/AGUI.Abstractions/Generated/AGUIRoles.g.cs",
+      "sdks/dotnet/src/AGUI.Abstractions/Generated/AGUITypes.g.cs",
+      "sdks/dotnet/src/AGUI.Abstractions/Generated/BaseEvent.g.cs",
+      "sdks/dotnet/src/AGUI.Protobuf/Generated/ProtoEventMapper.g.cs",
+      "sdks/dotnet/src/AGUI.Protobuf/Generated/ProtoMessageMapper.g.cs",
+      "sdks/dotnet/src/AGUI.Protobuf/Generated/WireGuards.g.cs",
+      "sdks/python/ag_ui/_generated/__init__.py",
+      "sdks/python/ag_ui/_generated/models.py",
+      "sdks/python/ag_ui/_generated/version.py",
+      "sdks/typescript/packages/core/src/generated/schemas.ts"
+     ]
+    }
+   },
+   "health": {
+    "score": 46.8,
+    "grade": "D",
+    "size": {
+     "lines": 983771,
+     "files": 3564,
+     "class": "L"
+    },
+    "dimensions": [
+     {
+      "id": "duplication",
+      "source": "jscpd",
+      "value": 16.9,
+      "adjusted": 16.8,
+      "lines": 165773,
+      "halfLife": 8.5,
+      "formats": [
+       "typescript",
+       "python",
+       "csharp",
+       "swift",
+       "dart",
+       "kotlin",
+       "go",
+       "java",
+       "cpp",
+       "tsx",
+       "javascript",
+       "ruby",
+       "rust",
+       "bash",
+       "c-header",
+       "cmake",
+       "batch",
+       "powershell",
+       "jsx",
+       "groovy",
+       "docker",
+       "prolog"
+      ],
+      "excluded": [
+       "markup",
+       "text",
+       "data"
+      ],
+      "weight": 1,
+      "score": 25.4
+     },
+     {
+      "id": "dead-code",
+      "source": "jscpd",
+      "value": 0.5,
+      "adjusted": 0.5,
+      "lines": 3433,
+      "halfLife": 7.5,
+      "coverage": 73.1,
+      "weight": 0.731,
+      "score": 95.6
+     },
+     {
+      "id": "complexity",
+      "source": "jscpd",
+      "value": 48.2,
+      "adjusted": 48.1,
+      "lines": 473946,
+      "halfLife": 50,
+      "weight": 1,
+      "score": 51.3
+     }
+    ]
+   },
+   "complexity": {
+    "total": 101110,
+    "mean": 28.4,
+    "files": [
+     {
+      "path": "integrations/aws-strands/python/src/ag_ui_strands/agent.py",
+      "complexity": 1220,
+      "lines": 8735,
+      "bytes": 424995
+     },
+     {
+      "path": "integrations/langgraph/python/ag_ui_langgraph/agent.py",
+      "complexity": 1139,
+      "lines": 5371,
+      "bytes": 278878
+     },
+     {
+      "path": "integrations/aws-strands/typescript/src/agent.ts",
+      "complexity": 1089,
+      "lines": 7201,
+      "bytes": 303364
+     },
+     {
+      "path": "integrations/adk-middleware/python/src/ag_ui_adk/adk_agent.py",
+      "complexity": 785,
+      "lines": 4899,
+      "bytes": 244260
+     },
+     {
+      "path": "sdks/dotnet/src/AGUI.Protobuf/Generated/WireGuards.g.cs",
+      "complexity": 771,
+      "lines": 4099,
+      "bytes": 121683
+     },
+     {
+      "path": "integrations/mastra/typescript/src/mastra.ts",
+      "complexity": 720,
+      "lines": 4780,
+      "bytes": 197626
+     },
+     {
+      "path": "integrations/langgraph/typescript/src/agent.ts",
+      "complexity": 572,
+      "lines": 3179,
+      "bytes": 116741
+     },
+     {
+      "path": "sdks/community/ruby/templates/default/fulldoc/markdown/setup.rb",
+      "complexity": 506,
+      "lines": 1499,
+      "bytes": 46925
+     },
+     {
+      "path": "sdks/typescript/packages/client/src/apply/default.ts",
+      "complexity": 427,
+      "lines": 2266,
+      "bytes": 93555
+     },
+     {
+      "path": "integrations/aws-strands/typescript/src/__tests__/url-fetch-policy.test.ts",
+      "complexity": 375,
+      "lines": 2725,
+      "bytes": 93528
+     }
+    ]
+   },
+   "deadCode": {
+    "percentage": 0.48,
+    "findings": 91,
+    "files": 2309,
+    "byCategory": [
+     {
+      "category": "unused-file",
+      "count": 23
+     },
+     {
+      "category": "unused-export",
+      "count": 13
+     },
+     {
+      "category": "unused-symbol",
+      "count": 7
+     },
+     {
+      "category": "unused-import",
+      "count": 48
+     }
+    ],
+    "largest": [
+     {
+      "category": "unused-symbol",
+      "path": "middlewares/a2ui-middleware/src/schema.ts",
+      "name": "_REMOVED_V08_SCHEMA",
+      "line": 247,
+      "lines": 574
+     },
+     {
+      "category": "unused-file",
+      "path": "sdks/typescript/packages/core/src/event-factories.ts",
+      "name": "",
+      "line": 1,
+      "lines": 395
+     },
+     {
+      "category": "unused-file",
+      "path": "integrations/claude-agent-sdk/typescript/scripts/probe-frontend-resume.mjs",
+      "name": "",
+      "line": 1,
+      "lines": 233
+     },
+     {
+      "category": "unused-file",
+      "path": "integrations/claude-agent-sdk/typescript/scripts/probe-durable-resume.mjs",
+      "name": "",
+      "line": 1,
+      "lines": 190
+     },
+     {
+      "category": "unused-file",
+      "path": "integrations/claude-agent-sdk/typescript/scripts/probe-mcp-deferral-limit.mjs",
+      "name": "",
+      "line": 1,
+      "lines": 176
+     },
+     {
+      "category": "unused-file",
+      "path": "sdks/typescript/packages/client/src/conformance/fixture.ts",
+      "name": "",
+      "line": 1,
+      "lines": 164
+     },
+     {
+      "category": "unused-file",
+      "path": "integrations/claude-agent-sdk/typescript/scripts/probe-assistant-blocks.mjs",
+      "name": "",
+      "line": 1,
+      "lines": 149
+     },
+     {
+      "category": "unused-file",
+      "path": "integrations/claude-agent-sdk/typescript/scripts/public-client-driver.mjs",
+      "name": "",
+      "line": 1,
+      "lines": 147
+     },
+     {
+      "category": "unused-file",
+      "path": "docs/snippets/openbot-card.jsx",
+      "name": "",
+      "line": 1,
+      "lines": 138
+     },
+     {
+      "category": "unused-file",
+      "path": "integrations/community/cloudflare-agents/typescript/src/test-utils.ts",
+      "name": "",
+      "line": 1,
+      "lines": 133
+     }
+    ]
+   }
+  },
+  {
+   "name": "antirez/ds4",
+   "url": "https://github.com/antirez/ds4",
+   "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+   "language": "C",
+   "stars": 25113,
+   "starsToday": 202,
+   "defaultBranch": "main",
+   "headSha": "dd23541a2df726dae82fbba1cbb4fb233a6e5f02",
+   "durationMs": 9403,
+   "total": {
+    "sources": 1462,
+    "lines": 4499130,
+    "tokens": 12508286,
+    "clones": 33220,
+    "duplicatedLines": 1440720,
+    "duplicatedTokens": 4200197,
+    "percentage": 32.02,
+    "percentageTokens": 33.58
+   },
+   "formats": [
+    {
+     "format": "json",
+     "sources": 796,
+     "lines": 4264815,
+     "clones": 31645,
+     "duplicatedLines": 1356033,
+     "percentage": 31.8
+    },
+    {
+     "format": "c",
+     "sources": 107,
+     "lines": 122893,
+     "clones": 791,
+     "duplicatedLines": 7688,
+     "percentage": 6.26
+    },
+    {
+     "format": "txt",
+     "sources": 305,
+     "lines": 51001,
+     "clones": 654,
+     "duplicatedLines": 75268,
+     "percentage": 147.58
+    },
+    {
+     "format": "python",
+     "sources": 92,
+     "lines": 28917,
+     "clones": 43,
+     "duplicatedLines": 646,
+     "percentage": 2.23
+    },
+    {
+     "format": "objectivec",
+     "sources": 8,
+     "lines": 2957,
+     "clones": 33,
+     "duplicatedLines": 318,
+     "percentage": 10.75
+    },
+    {
+     "format": "c-header",
+     "sources": 37,
+     "lines": 12074,
+     "clones": 27,
+     "duplicatedLines": 524,
+     "percentage": 4.34
+    },
+    {
+     "format": "markup",
+     "sources": 8,
+     "lines": 1757,
+     "clones": 14,
+     "duplicatedLines": 161,
+     "percentage": 9.16
+    },
+    {
+     "format": "bash",
+     "sources": 42,
+     "lines": 2982,
+     "clones": 6,
+     "duplicatedLines": 31,
+     "percentage": 1.04
+    },
+    {
+     "format": "makefile",
+     "sources": 2,
+     "lines": 1778,
+     "clones": 6,
+     "duplicatedLines": 45,
+     "percentage": 2.53
+    },
+    {
+     "format": "markdown",
+     "sources": 48,
+     "lines": 9344,
+     "clones": 1,
+     "duplicatedLines": 6,
+     "percentage": 0.06
+    }
+   ],
+   "topClones": [
+    {
+     "format": "txt",
+     "lines": 3119,
+     "tokens": 46782,
+     "copies": 6,
+     "first": {
+      "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_000.txt",
+      "start": 1,
+      "end": 3119
+     },
+     "others": [
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_001.txt",
+       "start": 1,
+       "end": 3119
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_002.txt",
+       "start": 1,
+       "end": 3119
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_003.txt",
+       "start": 1,
+       "end": 3119
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_004.txt",
+       "start": 1,
+       "end": 3119
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_005.txt",
+       "start": 1,
+       "end": 3119
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "The following is background from an archive. Read it, then answer the final task.",
+       "Entry 0000: workshop 000 sent package 0000 to desk 000; status checked.",
+       "Entry 0001: workshop 017 sent package 0029 to desk 011; status checked.",
+       "Entry 0002: workshop 034 sent package 0058 to desk 022; status checked.",
+       "Entry 0003: workshop 051 sent package 0087 to desk 033; status checked.",
+       "Entry 0004: workshop 068 sent package 0116 to desk 044; status checked.",
+       "Entry 0005: workshop 085 sent package 0145 to desk 055; status checked.",
+       "Entry 0006: workshop 102 sent package 0174 to desk 066; status checked.",
+       "Entry 0007: workshop 119 sent package 0203 to desk 077; status checked.",
+       "Entry 0008: workshop 136 sent package 0232 to desk 088; status checked."
+      ],
+      "total": 3119
+     }
+    },
+    {
+     "format": "txt",
+     "lines": 3120,
+     "tokens": 46793,
+     "copies": 5,
+     "first": {
+      "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_001.txt",
+      "start": 1,
+      "end": 3120
+     },
+     "others": [
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_002.txt",
+       "start": 1,
+       "end": 3120
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_003.txt",
+       "start": 1,
+       "end": 3120
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_004.txt",
+       "start": 1,
+       "end": 3120
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_005.txt",
+       "start": 1,
+       "end": 3120
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "The following is background from an archive. Read it, then answer the final task.",
+       "Entry 0000: workshop 000 sent package 0000 to desk 000; status checked.",
+       "Entry 0001: workshop 017 sent package 0029 to desk 011; status checked.",
+       "Entry 0002: workshop 034 sent package 0058 to desk 022; status checked.",
+       "Entry 0003: workshop 051 sent package 0087 to desk 033; status checked.",
+       "Entry 0004: workshop 068 sent package 0116 to desk 044; status checked.",
+       "Entry 0005: workshop 085 sent package 0145 to desk 055; status checked.",
+       "Entry 0006: workshop 102 sent package 0174 to desk 066; status checked.",
+       "Entry 0007: workshop 119 sent package 0203 to desk 077; status checked.",
+       "Entry 0008: workshop 136 sent package 0232 to desk 088; status checked."
+      ],
+      "total": 3120
+     }
+    },
+    {
+     "format": "json",
+     "lines": 39,
+     "tokens": 75,
+     "copies": 2073,
+     "first": {
+      "name": "gguf-tools/quality-testing/data/flash/responses/case_001.json",
+      "start": 3889,
+      "end": 3927
+     },
+     "others": [
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260910-batch/responses/case_000.json",
+       "start": 3320,
+       "end": 3358
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260910-batch/responses/case_000.json",
+       "start": 3904,
+       "end": 3942
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260910-batch/responses/case_000.json",
+       "start": 4329,
+       "end": 4367
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260910-batch/responses/case_000.json",
+       "start": 4565,
+       "end": 4603
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260910-batch/responses/case_000.json",
+       "start": 4788,
+       "end": 4826
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260910-batch/responses/case_000.json",
+       "start": 4981,
+       "end": 5019
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260910-batch/responses/case_000.json",
+       "start": 5281,
+       "end": 5319
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260910-batch/responses/case_000.json",
+       "start": 5440,
+       "end": 5478
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "\"logprob\": -9999.0,",
+       "\"bytes\": [",
+       "  60,",
+       "  239,",
+       "  189,",
+       "  156,",
+       "  239,",
+       "  189,",
+       "  156,",
+       "  101,"
+      ],
+      "total": 39
+     }
+    },
+    {
+     "format": "txt",
+     "lines": 4680,
+     "tokens": 70188,
+     "copies": 3,
+     "first": {
+      "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_003.txt",
+      "start": 1,
+      "end": 4680
+     },
+     "others": [
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_004.txt",
+       "start": 1,
+       "end": 4680
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_005.txt",
+       "start": 1,
+       "end": 4680
+      }
+     ]
+    },
+    {
+     "format": "txt",
+     "lines": 4680,
+     "tokens": 70198,
+     "copies": 2,
+     "first": {
+      "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_004.txt",
+      "start": 1,
+      "end": 4680
+     },
+     "others": [
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_005.txt",
+       "start": 1,
+       "end": 4680
+      }
+     ]
+    },
+    {
+     "format": "txt",
+     "lines": 193,
+     "tokens": 2897,
+     "copies": 18,
+     "first": {
+      "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260910-batch/prompts/case_009.txt",
+      "start": 1,
+      "end": 193
+     },
+     "others": [
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260910-batch/prompts/case_010.txt",
+       "start": 1,
+       "end": 193
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260910-batch/prompts/case_011.txt",
+       "start": 1,
+       "end": 193
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_000.txt",
+       "start": 1,
+       "end": 193
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_001.txt",
+       "start": 1,
+       "end": 193
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_002.txt",
+       "start": 1,
+       "end": 193
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_003.txt",
+       "start": 1,
+       "end": 193
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_004.txt",
+       "start": 1,
+       "end": 193
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_005.txt",
+       "start": 1,
+       "end": 193
+      }
+     ]
+    },
+    {
+     "format": "txt",
+     "lines": 1560,
+     "tokens": 23394,
+     "copies": 3,
+     "first": {
+      "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_000.txt",
+      "start": 1,
+      "end": 1560
+     },
+     "others": [
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-long/prompts/case_007.txt",
+       "start": 1,
+       "end": 1560
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-long/prompts/case_008.txt",
+       "start": 1,
+       "end": 1560
+      }
+     ]
+    },
+    {
+     "format": "json",
+     "lines": 50,
+     "tokens": 104,
+     "copies": 435,
+     "first": {
+      "name": "gguf-tools/quality-testing/data/pro/responses/case_000.json",
+      "start": 218,
+      "end": 267
+     },
+     "others": [
+      {
+       "name": "gguf-tools/quality-testing/data/pro/responses/case_000.json",
+       "start": 1074,
+       "end": 1123
+      },
+      {
+       "name": "gguf-tools/quality-testing/data/pro/responses/case_000.json",
+       "start": 1281,
+       "end": 1330
+      },
+      {
+       "name": "gguf-tools/quality-testing/data/pro/responses/case_000.json",
+       "start": 1977,
+       "end": 2026
+      },
+      {
+       "name": "gguf-tools/quality-testing/data/pro/responses/case_000.json",
+       "start": 2922,
+       "end": 2971
+      },
+      {
+       "name": "gguf-tools/quality-testing/data/pro/responses/case_000.json",
+       "start": 3863,
+       "end": 3912
+      },
+      {
+       "name": "gguf-tools/quality-testing/data/pro/responses/case_000.json",
+       "start": 4726,
+       "end": 4775
+      },
+      {
+       "name": "gguf-tools/quality-testing/data/pro/responses/case_000.json",
+       "start": 5145,
+       "end": 5194
+      },
+      {
+       "name": "gguf-tools/quality-testing/data/pro/responses/case_001.json",
+       "start": 225,
+       "end": 274
+      }
+     ]
+    },
+    {
+     "format": "txt",
+     "lines": 195,
+     "tokens": 2913,
+     "copies": 16,
+     "first": {
+      "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260910-batch/prompts/case_010.txt",
+      "start": 1,
+      "end": 195
+     },
+     "others": [
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_000.txt",
+       "start": 1,
+       "end": 195
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_001.txt",
+       "start": 1,
+       "end": 195
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_002.txt",
+       "start": 1,
+       "end": 195
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_003.txt",
+       "start": 1,
+       "end": 195
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_004.txt",
+       "start": 1,
+       "end": 195
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_005.txt",
+       "start": 1,
+       "end": 195
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-long/prompts/case_000.txt",
+       "start": 1,
+       "end": 195
+      },
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-long/prompts/case_001.txt",
+       "start": 1,
+       "end": 195
+      }
+     ]
+    },
+    {
+     "format": "txt",
+     "lines": 1559,
+     "tokens": 23376,
+     "copies": 2,
+     "first": {
+      "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-extended/prompts/case_000.txt",
+      "start": 1,
+      "end": 1559
+     },
+     "others": [
+      {
+       "name": "gguf-tools/quality-testing/deepseek-v4.1-flash-20260911-long/prompts/case_006.txt",
+       "start": 1,
+       "end": 1559
+      }
+     ]
+    }
+   ],
+   "code": {
+    "sources": 98,
+    "lines": 110006,
+    "tokens": 1101785,
+    "clones": 613,
+    "duplicatedLines": 6454,
+    "duplicatedTokens": 53004,
+    "percentage": 5.87,
+    "percentageTokens": 4.81,
+    "formats": [
+     {
+      "format": "c",
+      "sources": 25,
+      "lines": 80100,
+      "clones": 568,
+      "duplicatedLines": 5678,
+      "percentage": 7.09
+     },
+     {
+      "format": "c-header",
+      "sources": 33,
+      "lines": 11622,
+      "clones": 24,
+      "duplicatedLines": 444,
+      "percentage": 3.82
+     },
+     {
+      "format": "python",
+      "sources": 36,
+      "lines": 16580,
+      "clones": 21,
+      "duplicatedLines": 332,
+      "percentage": 2
+     },
+     {
+      "format": "bash",
+      "sources": 3,
+      "lines": 1363,
+      "clones": 0,
+      "duplicatedLines": 0,
+      "percentage": 0
+     },
+     {
+      "format": "cpp",
+      "sources": 1,
+      "lines": 341,
+      "clones": 0,
+      "duplicatedLines": 0,
+      "percentage": 0
+     }
+    ],
+    "topClones": [
+     {
+      "format": "c-header",
+      "lines": 27,
+      "tokens": 1553,
+      "copies": 2,
+      "first": {
+       "name": "rax.h",
+       "start": 3,
+       "end": 29
+      },
+      "others": [
+       {
+        "name": "rax_malloc.h",
+        "start": 3,
+        "end": 29
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "* Copyright (c) 2017-2018, Salvatore Sanfilippo <antirez at gmail dot com>",
+        "* All rights reserved.",
+        "*",
+        "* Redistribution and use in source and binary forms, with or without",
+        "* modification, are permitted provided that the following conditions are met:",
+        "*",
+        "*   * Redistributions of source code must retain the above copyright notice,",
+        "*     this list of conditions and the following disclaimer.",
+        "*   * Redistributions in binary form must reproduce the above copyright",
+        "*     notice, this list of conditions and the following disclaimer in the"
+       ],
+       "total": 27
+      }
+     },
+     {
+      "format": "c",
+      "lines": 8,
+      "tokens": 63,
+      "copies": 13,
+      "first": {
+       "name": "ds4_server.c",
+       "start": 17321,
+       "end": 17328
+      },
+      "others": [
+       {
+        "name": "ds4_server.c",
+        "start": 17552,
+        "end": 17559
+       },
+       {
+        "name": "ds4_server.c",
+        "start": 17610,
+        "end": 17617
+       },
+       {
+        "name": "ds4_server.c",
+        "start": 17648,
+        "end": 17655
+       },
+       {
+        "name": "ds4_server.c",
+        "start": 17679,
+        "end": 17686
+       },
+       {
+        "name": "ds4_server.c",
+        "start": 17811,
+        "end": 17818
+       },
+       {
+        "name": "ds4_server.c",
+        "start": 17865,
+        "end": 17872
+       },
+       {
+        "name": "ds4_server.c",
+        "start": 17945,
+        "end": 17952
+       },
+       {
+        "name": "ds4_server.c",
+        "start": 18003,
+        "end": 18010
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "static void test_anthropic_live_stream_sends_incremental_blocks(void) {",
+        "    int sv[2];",
+        "    TEST_ASSERT(socketpair(AF_UNIX, SOCK_STREAM, 0, sv) == 0);",
+        "    if (sv[0] < 0 || sv[1] < 0) return;",
+        "",
+        "    request r;",
+        "    request_init(&r, REQ_CHAT, 128);",
+        "    r.api = API_ANTHROPIC;"
+       ],
+       "total": 8
+      },
+      "excerptSecond": {
+       "lines": [
+        "static void test_openai_tool_stream_sends_incremental_text(void) {",
+        "    int sv[2];",
+        "    TEST_ASSERT(socketpair(AF_UNIX, SOCK_STREAM, 0, sv) == 0);",
+        "    if (sv[0] < 0 || sv[1] < 0) return;",
+        "",
+        "    request r;",
+        "    request_init(&r, REQ_CHAT, 128);",
+        "    r.api = API_OPENAI;"
+       ],
+       "total": 8
+      }
+     },
+     {
+      "format": "python",
+      "lines": 71,
+      "tokens": 564,
+      "copies": 2,
+      "first": {
+       "name": "gguf-tools/deepseek4_vision.py",
+       "start": 210,
+       "end": 280
+      },
+      "others": [
+       {
+        "name": "gguf-tools/glm53_vision.py",
+        "start": 155,
+        "end": 227
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "def layout(plan, metadata):",
+        "    header_bytes = 4 + 4 + 8 + 8",
+        "    header_bytes += sum(len(record) for record in metadata)",
+        "    header_bytes += sum(len(tensor_header(item)) for item in plan)",
+        "    data_offset = align(header_bytes)",
+        "    data_bytes = sum(align(item.nbytes) for item in plan)",
+        "    return data_offset, data_bytes",
+        "",
+        "",
+        "def print_summary(plan, metadata):"
+       ],
+       "total": 71
+      }
+     },
+     {
+      "format": "c",
+      "lines": 8,
+      "tokens": 59,
+      "copies": 10,
+      "first": {
+       "name": "ds4_server.c",
+       "start": 17554,
+       "end": 17561
+      },
+      "others": [
+       {
+        "name": "ds4_server.c",
+        "start": 17681,
+        "end": 17688
+       },
+       {
+        "name": "ds4_server.c",
+        "start": 17867,
+        "end": 17874
+       },
+       {
+        "name": "ds4_server.c",
+        "start": 17947,
+        "end": 17954
+       },
+       {
+        "name": "ds4_server.c",
+        "start": 18005,
+        "end": 18012
+       },
+       {
+        "name": "ds4_server.c",
+        "start": 18046,
+        "end": 18053
+       },
+       {
+        "name": "ds4_server.c",
+        "start": 18082,
+        "end": 18089
+       },
+       {
+        "name": "ds4_server.c",
+        "start": 18125,
+        "end": 18132
+       },
+       {
+        "name": "ds4_server.c",
+        "start": 18180,
+        "end": 18187
+       }
+      ]
+     },
+     {
+      "format": "c",
+      "lines": 5,
+      "tokens": 84,
+      "copies": 7,
+      "first": {
+       "name": "ds4_agent.c",
+       "start": 473,
+       "end": 477
+      },
+      "others": [
+       {
+        "name": "ds4_agent.c",
+        "start": 1049,
+        "end": 1053
+       },
+       {
+        "name": "ds4_agent.c",
+        "start": 3864,
+        "end": 3868
+       },
+       {
+        "name": "ds4_agent.c",
+        "start": 6012,
+        "end": 6016
+       },
+       {
+        "name": "ds4_agent.c",
+        "start": 10841,
+        "end": 10845
+       },
+       {
+        "name": "ds4_agent.c",
+        "start": 11868,
+        "end": 11872
+       },
+       {
+        "name": "ds4_agent.c",
+        "start": 13510,
+        "end": 13514
+       }
+      ]
+     },
+     {
+      "format": "c",
+      "lines": 6,
+      "tokens": 84,
+      "copies": 7,
+      "first": {
+       "name": "ds4_distributed.c",
+       "start": 2782,
+       "end": 2787
+      },
+      "others": [
+       {
+        "name": "ds4_distributed.c",
+        "start": 3088,
+        "end": 3093
+       },
+       {
+        "name": "ds4_distributed.c",
+        "start": 5084,
+        "end": 5089
+       },
+       {
+        "name": "ds4_distributed.c",
+        "start": 5389,
+        "end": 5394
+       },
+       {
+        "name": "ds4_distributed.c",
+        "start": 6003,
+        "end": 6008
+       },
+       {
+        "name": "ds4_distributed.c",
+        "start": 7163,
+        "end": 7168
+       },
+       {
+        "name": "ds4_distributed.c",
+        "start": 7630,
+        "end": 7635
+       }
+      ]
+     },
+     {
+      "format": "c",
+      "lines": 5,
+      "tokens": 84,
+      "copies": 6,
+      "first": {
+       "name": "ds4_agent.c",
+       "start": 1049,
+       "end": 1053
+      },
+      "others": [
+       {
+        "name": "ds4_agent.c",
+        "start": 1799,
+        "end": 1803
+       },
+       {
+        "name": "ds4_agent.c",
+        "start": 5180,
+        "end": 5184
+       },
+       {
+        "name": "ds4_agent.c",
+        "start": 7491,
+        "end": 7495
+       },
+       {
+        "name": "ds4_agent.c",
+        "start": 9844,
+        "end": 9848
+       },
+       {
+        "name": "ds4_agent.c",
+        "start": 12036,
+        "end": 12040
+       }
+      ]
+     },
+     {
+      "format": "python",
+      "lines": 51,
+      "tokens": 368,
+      "copies": 2,
+      "first": {
+       "name": "gguf-tools/deepseek4_vision.py",
+       "start": 282,
+       "end": 332
+      },
+      "others": [
+       {
+        "name": "gguf-tools/glm53_vision.py",
+        "start": 237,
+        "end": 287
+       }
+      ]
+     },
+     {
+      "format": "c",
+      "lines": 19,
+      "tokens": 328,
+      "copies": 2,
+      "first": {
+       "name": "ds4_agent.c",
+       "start": 873,
+       "end": 891
+      },
+      "others": [
+       {
+        "name": "ds4_cli.c",
+        "start": 2179,
+        "end": 2197
+       }
+      ]
+     },
+     {
+      "format": "c",
+      "lines": 10,
+      "tokens": 108,
+      "copies": 4,
+      "first": {
+       "name": "gguf-tools/quants.c",
+       "start": 455,
+       "end": 464
+      },
+      "others": [
+       {
+        "name": "gguf-tools/quants.c",
+        "start": 610,
+        "end": 618
+       },
+       {
+        "name": "gguf-tools/quants.c",
+        "start": 745,
+        "end": 753
+       },
+       {
+        "name": "gguf-tools/quants.c",
+        "start": 1103,
+        "end": 1111
+       }
+      ]
+     }
+    ],
+    "generated": {
+     "files": 0,
+     "minified": 0,
+     "sample": []
+    }
+   },
+   "health": {
+    "score": 48.2,
+    "grade": "D",
+    "size": {
+     "lines": 171191,
+     "files": 253,
+     "class": "L"
+    },
+    "dimensions": [
+     {
+      "id": "duplication",
+      "source": "jscpd",
+      "value": 5.4,
+      "adjusted": 5.4,
+      "lines": 9238,
+      "halfLife": 8.5,
+      "formats": [
+       "c",
+       "python",
+       "c-header",
+       "objectivec",
+       "bash",
+       "makefile",
+       "cpp"
+      ],
+      "excluded": [
+       "markup",
+       "text",
+       "data"
+      ],
+      "weight": 1,
+      "score": 64.5
+     },
+     {
+      "id": "dead-code",
+      "source": "jscpd",
+      "value": 0.2,
+      "adjusted": 0.4,
+      "lines": 56,
+      "halfLife": 7.5,
+      "coverage": 16.9,
+      "weight": 0.169,
+      "score": 96.5
+     },
+     {
+      "id": "complexity",
+      "source": "jscpd",
+      "value": 82.8,
+      "adjusted": 82.1,
+      "lines": 141727,
+      "halfLife": 50,
+      "weight": 1,
+      "score": 32.1
+     }
+    ]
+   },
+   "complexity": {
+    "total": 37812,
+    "mean": 149.5,
+    "files": [
+     {
+      "path": "ds4_server.c",
+      "complexity": 5321,
+      "lines": 23378,
+      "bytes": 931870
+     },
+     {
+      "path": "ds4_agent.c",
+      "complexity": 4046,
+      "lines": 14297,
+      "bytes": 573940
+     },
+     {
+      "path": "ds4_distributed.c",
+      "complexity": 2164,
+      "lines": 8437,
+      "bytes": 324309
+     },
+     {
+      "path": "tests/test_qwen4_kernels.c",
+      "complexity": 1428,
+      "lines": 4887,
+      "bytes": 285697
+     },
+     {
+      "path": "tests/ds4_test.c",
+      "complexity": 1280,
+      "lines": 7512,
+      "bytes": 316535
+     },
+     {
+      "path": "ds4_eval.c",
+      "complexity": 1135,
+      "lines": 5021,
+      "bytes": 235467
+     },
+     {
+      "path": "ds4_tp.c",
+      "complexity": 1133,
+      "lines": 3960,
+      "bytes": 165369
+     },
+     {
+      "path": "tests/test_deepseek41_metal.c",
+      "complexity": 1016,
+      "lines": 2797,
+      "bytes": 157152
+     },
+     {
+      "path": "gguf-tools/deepseek4-quantize.c",
+      "complexity": 924,
+      "lines": 3253,
+      "bytes": 125271
+     },
+     {
+      "path": "linenoise.c",
+      "complexity": 739,
+      "lines": 2801,
+      "bytes": 99524
+     }
+    ]
+   },
+   "deadCode": {
+    "percentage": 0.19,
+    "findings": 6,
+    "files": 91,
+    "byCategory": [
+     {
+      "category": "unused-symbol",
+      "count": 1
+     },
+     {
+      "category": "unused-import",
+      "count": 5
+     }
+    ],
+    "largest": [
+     {
+      "category": "unused-import",
+      "path": "gguf-tools/glm53_validate_gguf.py",
+      "name": "GGUF_ARRAY",
+      "line": 12,
+      "lines": 18
+     },
+     {
+      "category": "unused-import",
+      "path": "gguf-tools/deepseek4_vision.py",
+      "name": "QTYPE_NAMES",
+      "line": 24,
+      "lines": 17
+     },
+     {
+      "category": "unused-import",
+      "path": "gguf-tools/glm53_vision.py",
+      "name": "kv_u64",
+      "line": 32,
+      "lines": 10
+     },
+     {
+      "category": "unused-import",
+      "path": "gguf-tools/deepseek4_vision.py",
+      "name": "pack_string",
+      "line": 32,
+      "lines": 9
+     },
+     {
+      "category": "unused-symbol",
+      "path": "gguf-tools/mistral5_convert.py",
+      "name": "_MXFP4_POS",
+      "line": 217,
+      "lines": 1
+     },
+     {
+      "category": "unused-import",
+      "path": "gguf-tools/qwen4_pack_to_qwen4exp.py",
+      "name": "sys",
+      "line": 38,
+      "lines": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "google-research/harness2",
+   "url": "https://github.com/google-research/harness2",
+   "description": "",
+   "language": "Python",
+   "stars": 31142,
+   "starsToday": 352,
+   "defaultBranch": "main",
+   "headSha": "6868817518876de8fd170c6a8354daca273b6191",
+   "durationMs": 893,
+   "total": {
+    "sources": 76,
+    "lines": 18904,
+    "tokens": 116068,
+    "clones": 35,
+    "duplicatedLines": 469,
+    "duplicatedTokens": 3289,
+    "percentage": 2.48,
+    "percentageTokens": 2.83
+   },
+   "formats": [
+    {
+     "format": "python",
+     "sources": 54,
+     "lines": 16007,
+     "clones": 31,
+     "duplicatedLines": 415,
+     "percentage": 2.59
+    },
+    {
+     "format": "bash",
+     "sources": 7,
+     "lines": 207,
+     "clones": 4,
+     "duplicatedLines": 54,
+     "percentage": 26.09
+    },
+    {
+     "format": "txt",
+     "sources": 5,
+     "lines": 1865,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "markdown",
+     "sources": 7,
+     "lines": 725,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "json",
+     "sources": 1,
+     "lines": 49,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "toml",
+     "sources": 1,
+     "lines": 44,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "text",
+     "sources": 1,
+     "lines": 7,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    }
+   ],
+   "topClones": [
+    {
+     "format": "python",
+     "lines": 50,
+     "tokens": 338,
+     "copies": 2,
+     "first": {
+      "name": "tests/test_lab_judge_patch.py",
+      "start": 60,
+      "end": 109
+     },
+     "others": [
+      {
+       "name": "tests/test_lab_nested_deliverables.py",
+       "start": 60,
+       "end": 109
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "class LabJudgePatchTests(unittest.TestCase):",
+       "    def setUp(self):",
+       "        temporary = tempfile.TemporaryDirectory()",
+       "        self.addCleanup(temporary.cleanup)",
+       "        self.root = Path(temporary.name)",
+       "        provenance = json.loads((FIXTURE / \"PROVENANCE.json\").read_text())",
+       "        self.assertEqual(provenance[\"commit\"], config.DEPENDENCY_PINS[\"harvey-labs\"])",
+       "        for name, expected in provenance[\"sha256\"].items():",
+       "            self.assertEqual(hashlib.sha256((FIXTURE / name).read_bytes()).hexdigest(), expected)",
+       "        assets = json.loads((ROOT / \"dependencies/ASSETS.json\").read_text())"
+      ],
+      "total": 50
+     }
+    },
+    {
+     "format": "python",
+     "lines": 27,
+     "tokens": 326,
+     "copies": 2,
+     "first": {
+      "name": "harness2/core/prompts.py",
+      "start": 167,
+      "end": 193
+     },
+     "others": [
+      {
+       "name": "harness2/core/prompts.py",
+       "start": 266,
+       "end": 292
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "   provides in the workspace.",
+       "",
+       "THE DELIVERABLE'S SHAPE BELONGS TO THE REQUEST, NOT TO YOU. A harness changes HOW the agent",
+       "works; it must never change WHAT SHAPE it delivers. Where the task names fields, columns, sheets,",
+       "sections or an order, that shape is part of what was asked for. A component that tells the agent",
+       "to add explanatory columns, restate a derivation inside the artifact, rename a header for",
+       "clarity, or surface intermediate values so a reviewer can check them is CHANGING THE DELIVERABLE",
+       "-- and a downstream reader or importer keys on exact names and positions. Guidance that makes the",
+       "agent's reasoning visible belongs in the harness text or the trajectory, never in the artifact.",
+       "A value the task asks for must be delivered AS A VALUE: a formula, a placeholder or a"
+      ],
+      "total": 27
+     }
+    },
+    {
+     "format": "python",
+     "lines": 45,
+     "tokens": 242,
+     "copies": 2,
+     "first": {
+      "name": "tests/test_lab_judge_patch.py",
+      "start": 16,
+      "end": 60
+     },
+     "others": [
+      {
+       "name": "tests/test_lab_nested_deliverables.py",
+       "start": 16,
+       "end": 60
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "\"\"\"Apply the shipped LAB patch to its exact MIT upstream and replay grading offline.\"\"\"",
+       "",
+       "import ast",
+       "import contextlib",
+       "import hashlib",
+       "import io",
+       "import json",
+       "import os",
+       "import re",
+       "import shutil"
+      ],
+      "total": 45
+     }
+    },
+    {
+     "format": "bash",
+     "lines": 19,
+     "tokens": 102,
+     "copies": 3,
+     "first": {
+      "name": "scripts/run_jobbench.sh",
+      "start": 27,
+      "end": 45
+     },
+     "others": [
+      {
+       "name": "scripts/run_lab.sh",
+       "start": 27,
+       "end": 45
+      },
+      {
+       "name": "scripts/run_workbuddy.sh",
+       "start": 28,
+       "end": 46
+      }
+     ]
+    },
+    {
+     "format": "python",
+     "lines": 16,
+     "tokens": 175,
+     "copies": 2,
+     "first": {
+      "name": "harness2/core/prompts.py",
+      "start": 124,
+      "end": 139
+     },
+     "others": [
+      {
+       "name": "harness2/core/prompts.py",
+       "start": 232,
+       "end": 247
+      }
+     ]
+    },
+    {
+     "format": "python",
+     "lines": 7,
+     "tokens": 66,
+     "copies": 3,
+     "first": {
+      "name": "tests/test_jobbench_worker_failure.py",
+      "start": 40,
+      "end": 46
+     },
+     "others": [
+      {
+       "name": "tests/test_lab_judge_patch.py",
+       "start": 60,
+       "end": 66
+      },
+      {
+       "name": "tests/test_lab_nested_deliverables.py",
+       "start": 60,
+       "end": 66
+      }
+     ]
+    },
+    {
+     "format": "python",
+     "lines": 37,
+     "tokens": 130,
+     "copies": 2,
+     "first": {
+      "name": "tests/test_lab_judge_patch.py",
+      "start": 109,
+      "end": 145
+     },
+     "others": [
+      {
+       "name": "tests/test_lab_nested_deliverables.py",
+       "start": 112,
+       "end": 148
+      }
+     ]
+    },
+    {
+     "format": "python",
+     "lines": 7,
+     "tokens": 110,
+     "copies": 2,
+     "first": {
+      "name": "harness2/core/prompts.py",
+      "start": 452,
+      "end": 458
+     },
+     "others": [
+      {
+       "name": "harness2/core/prompts.py",
+       "start": 500,
+       "end": 506
+      }
+     ]
+    },
+    {
+     "format": "python",
+     "lines": 15,
+     "tokens": 108,
+     "copies": 2,
+     "first": {
+      "name": "harness2/benchmarks/jobbench.py",
+      "start": 77,
+      "end": 91
+     },
+     "others": [
+      {
+       "name": "harness2/benchmarks/workbuddy.py",
+       "start": 149,
+       "end": 163
+      }
+     ]
+    },
+    {
+     "format": "python",
+     "lines": 18,
+     "tokens": 105,
+     "copies": 2,
+     "first": {
+      "name": "harness2/benchmarks/jobbench.py",
+      "start": 55,
+      "end": 72
+     },
+     "others": [
+      {
+       "name": "harness2/benchmarks/lab.py",
+       "start": 423,
+       "end": 440
+      }
+     ]
+    }
+   ],
+   "code": {
+    "sources": 42,
+    "lines": 13426,
+    "tokens": 78841,
+    "clones": 23,
+    "duplicatedLines": 272,
+    "duplicatedTokens": 2047,
+    "percentage": 2.03,
+    "percentageTokens": 2.6,
+    "formats": [
+     {
+      "format": "python",
+      "sources": 39,
+      "lines": 13269,
+      "clones": 19,
+      "duplicatedLines": 218,
+      "percentage": 1.64
+     },
+     {
+      "format": "bash",
+      "sources": 3,
+      "lines": 157,
+      "clones": 4,
+      "duplicatedLines": 54,
+      "percentage": 34.39
+     }
+    ],
+    "topClones": [
+     {
+      "format": "python",
+      "lines": 27,
+      "tokens": 326,
+      "copies": 2,
+      "first": {
+       "name": "harness2/core/prompts.py",
+       "start": 167,
+       "end": 193
+      },
+      "others": [
+       {
+        "name": "harness2/core/prompts.py",
+        "start": 266,
+        "end": 292
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "   provides in the workspace.",
+        "",
+        "THE DELIVERABLE'S SHAPE BELONGS TO THE REQUEST, NOT TO YOU. A harness changes HOW the agent",
+        "works; it must never change WHAT SHAPE it delivers. Where the task names fields, columns, sheets,",
+        "sections or an order, that shape is part of what was asked for. A component that tells the agent",
+        "to add explanatory columns, restate a derivation inside the artifact, rename a header for",
+        "clarity, or surface intermediate values so a reviewer can check them is CHANGING THE DELIVERABLE",
+        "-- and a downstream reader or importer keys on exact names and positions. Guidance that makes the",
+        "agent's reasoning visible belongs in the harness text or the trajectory, never in the artifact.",
+        "A value the task asks for must be delivered AS A VALUE: a formula, a placeholder or a"
+       ],
+       "total": 27
+      }
+     },
+     {
+      "format": "bash",
+      "lines": 19,
+      "tokens": 102,
+      "copies": 3,
+      "first": {
+       "name": "scripts/run_jobbench.sh",
+       "start": 27,
+       "end": 45
+      },
+      "others": [
+       {
+        "name": "scripts/run_lab.sh",
+        "start": 27,
+        "end": 45
+       },
+       {
+        "name": "scripts/run_workbuddy.sh",
+        "start": 28,
+        "end": 46
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "run=(--bench jb --substrate \"$SUBSTRATE\" --k \"$K\" --mode \"$MODE\")",
+        "",
+        "# Keep refinement, judging and reporting in the same seeded namespace.",
+        "seed_value=\"\"",
+        "has_seed=0",
+        "expect_seed=0",
+        "for arg in \"$@\"; do",
+        "  if ((expect_seed)); then",
+        "    seed_value=$arg; has_seed=1; expect_seed=0",
+        "    continue"
+       ],
+       "total": 19
+      }
+     },
+     {
+      "format": "python",
+      "lines": 16,
+      "tokens": 175,
+      "copies": 2,
+      "first": {
+       "name": "harness2/core/prompts.py",
+       "start": 124,
+       "end": 139
+      },
+      "others": [
+       {
+        "name": "harness2/core/prompts.py",
+        "start": 232,
+        "end": 247
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "reading; a hook cannot.",
+        "",
+        "Change only what a trajectory shows needs changing -- but WHERE you change something, the FORM",
+        "matters as much as the content, and the cheap form is not the obvious one.",
+        "",
+        "ALWAYS-ON PROSE IS THE EXPENSIVE OPTION. Every word of it is in context on every run, competing",
+        "with the agent's own output budget -- and the most costly failure on this work is a run that",
+        "reasons until the budget is gone and produces nothing. Adding prose makes that MORE likely, not",
+        "less. An on-demand component costs nothing until the moment it is invoked.",
+        ""
+       ],
+       "total": 16
+      }
+     },
+     {
+      "format": "python",
+      "lines": 7,
+      "tokens": 110,
+      "copies": 2,
+      "first": {
+       "name": "harness2/core/prompts.py",
+       "start": 452,
+       "end": 458
+      },
+      "others": [
+       {
+        "name": "harness2/core/prompts.py",
+        "start": 500,
+        "end": 506
+       }
+      ]
+     },
+     {
+      "format": "python",
+      "lines": 15,
+      "tokens": 108,
+      "copies": 2,
+      "first": {
+       "name": "harness2/benchmarks/jobbench.py",
+       "start": 77,
+       "end": 91
+      },
+      "others": [
+       {
+        "name": "harness2/benchmarks/workbuddy.py",
+        "start": 149,
+        "end": 163
+       }
+      ]
+     },
+     {
+      "format": "python",
+      "lines": 18,
+      "tokens": 105,
+      "copies": 2,
+      "first": {
+       "name": "harness2/benchmarks/jobbench.py",
+       "start": 55,
+       "end": 72
+      },
+      "others": [
+       {
+        "name": "harness2/benchmarks/lab.py",
+        "start": 423,
+        "end": 440
+       }
+      ]
+     },
+     {
+      "format": "bash",
+      "lines": 8,
+      "tokens": 52,
+      "copies": 3,
+      "first": {
+       "name": "scripts/run_jobbench.sh",
+       "start": 45,
+       "end": 52
+      },
+      "others": [
+       {
+        "name": "scripts/run_lab.sh",
+        "start": 45,
+        "end": 52
+       },
+       {
+        "name": "scripts/run_workbuddy.sh",
+        "start": 46,
+        "end": 53
+       }
+      ]
+     },
+     {
+      "format": "python",
+      "lines": 11,
+      "tokens": 95,
+      "copies": 2,
+      "first": {
+       "name": "harness2/benchmarks/jobbench.py",
+       "start": 81,
+       "end": 91
+      },
+      "others": [
+       {
+        "name": "harness2/benchmarks/lab.py",
+        "start": 268,
+        "end": 278
+       }
+      ]
+     },
+     {
+      "format": "python",
+      "lines": 10,
+      "tokens": 82,
+      "copies": 2,
+      "first": {
+       "name": "harness2/core/judge.py",
+       "start": 115,
+       "end": 124
+      },
+      "others": [
+       {
+        "name": "harness2/core/judge.py",
+        "start": 147,
+        "end": 156
+       }
+      ]
+     },
+     {
+      "format": "python",
+      "lines": 20,
+      "tokens": 78,
+      "copies": 2,
+      "first": {
+       "name": "harness2/core/recursion.py",
+       "start": 394,
+       "end": 413
+      },
+      "others": [
+       {
+        "name": "harness2/core/recursion.py",
+        "start": 520,
+        "end": 539
+       }
+      ]
+     }
+    ],
+    "generated": {
+     "files": 0,
+     "minified": 0,
+     "sample": []
+    }
+   },
+   "health": {
+    "score": 72.2,
+    "grade": "B",
+    "size": {
+     "lines": 16164,
+     "files": 57,
+     "class": "M"
+    },
+    "dimensions": [
+     {
+      "id": "duplication",
+      "source": "jscpd",
+      "value": 2.9,
+      "adjusted": 3,
+      "lines": 469,
+      "halfLife": 8.5,
+      "formats": [
+       "python",
+       "bash"
+      ],
+      "excluded": [
+       "text",
+       "data"
+      ],
+      "weight": 1,
+      "score": 78.5
+     },
+     {
+      "id": "dead-code",
+      "source": "jscpd",
+      "value": 0.1,
+      "adjusted": 0.5,
+      "lines": 21,
+      "halfLife": 7.5,
+      "coverage": 99.6,
+      "weight": 0.996,
+      "score": 95.8
+     },
+     {
+      "id": "complexity",
+      "source": "jscpd",
+      "value": 53.2,
+      "adjusted": 49.6,
+      "lines": 8600,
+      "halfLife": 50,
+      "weight": 1,
+      "score": 50.2
+     }
+    ]
+   },
+   "complexity": {
+    "total": 2474,
+    "mean": 43.4,
+    "files": [
+     {
+      "path": "harness2/core/schedule.py",
+      "complexity": 214,
+      "lines": 918,
+      "bytes": 33567
+     },
+     {
+      "path": "harness2/benchmarks/workbuddy.py",
+      "complexity": 180,
+      "lines": 1029,
+      "bytes": 41933
+     },
+     {
+      "path": "harness2/benchmarks/lab.py",
+      "complexity": 141,
+      "lines": 1025,
+      "bytes": 46045
+     },
+     {
+      "path": "harness2/core/tree.py",
+      "complexity": 135,
+      "lines": 427,
+      "bytes": 16265
+     },
+     {
+      "path": "harness2/substrate/codex.py",
+      "complexity": 116,
+      "lines": 480,
+      "bytes": 18094
+     },
+     {
+      "path": "harness2/core/proposer.py",
+      "complexity": 114,
+      "lines": 527,
+      "bytes": 18500
+     },
+     {
+      "path": "harness2/core/context.py",
+      "complexity": 113,
+      "lines": 546,
+      "bytes": 21597
+     },
+     {
+      "path": "harness2/core/selection.py",
+      "complexity": 89,
+      "lines": 505,
+      "bytes": 18262
+     },
+     {
+      "path": "harness2/benchmarks/wb_render.py",
+      "complexity": 87,
+      "lines": 577,
+      "bytes": 20690
+     },
+     {
+      "path": "harness2/core/recursion.py",
+      "complexity": 76,
+      "lines": 589,
+      "bytes": 19376
+     }
+    ]
+   },
+   "deadCode": {
+    "percentage": 0.13,
+    "findings": 1,
+    "files": 59,
+    "byCategory": [
+     {
+      "category": "unused-export",
+      "count": 1
+     }
+    ],
+    "largest": [
+     {
+      "category": "unused-export",
+      "path": "harness2/substrate/codex.py",
+      "name": "final_message",
+      "line": 460,
+      "lines": 21
+     }
+    ]
+   }
+  },
+  {
+   "name": "SnailSploit/Claude-Red",
+   "url": "https://github.com/SnailSploit/Claude-Red",
+   "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+   "language": "Python",
+   "stars": 13079,
+   "starsToday": 188,
+   "defaultBranch": "main",
+   "headSha": "6196ba7464662de34e8744d359f175d1a7bca530",
+   "durationMs": 1169,
+   "total": {
+    "sources": 345,
+    "lines": 143640,
+    "tokens": 969172,
+    "clones": 112,
+    "duplicatedLines": 1117,
+    "duplicatedTokens": 9153,
+    "percentage": 0.78,
+    "percentageTokens": 0.94
+   },
+   "formats": [
+    {
+     "format": "markdown",
+     "sources": 84,
+     "lines": 96668,
+     "clones": 44,
+     "duplicatedLines": 634,
+     "percentage": 0.66
+    },
+    {
+     "format": "text",
+     "sources": 34,
+     "lines": 3748,
+     "clones": 34,
+     "duplicatedLines": 167,
+     "percentage": 4.46
+    },
+    {
+     "format": "c",
+     "sources": 14,
+     "lines": 15085,
+     "clones": 23,
+     "duplicatedLines": 225,
+     "percentage": 1.49
+    },
+    {
+     "format": "python",
+     "sources": 33,
+     "lines": 8694,
+     "clones": 6,
+     "duplicatedLines": 56,
+     "percentage": 0.64
+    },
+    {
+     "format": "bash",
+     "sources": 62,
+     "lines": 13373,
+     "clones": 5,
+     "duplicatedLines": 35,
+     "percentage": 0.26
+    },
+    {
+     "format": "mermaid",
+     "sources": 17,
+     "lines": 1214,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "powershell",
+     "sources": 12,
+     "lines": 995,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "json",
+     "sources": 5,
+     "lines": 743,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "javascript",
+     "sources": 12,
+     "lines": 486,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "yaml",
+     "sources": 12,
+     "lines": 451,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    }
+   ],
+   "topClones": [
+    {
+     "format": "markdown",
+     "lines": 16,
+     "tokens": 71,
+     "copies": 25,
+     "first": {
+      "name": "Skills/ai/offensive-ai-security/SKILL.md",
+      "start": 18,
+      "end": 33
+     },
+     "others": [
+      {
+       "name": "Skills/auth/offensive-oauth/SKILL.md",
+       "start": 18,
+       "end": 33
+      },
+      {
+       "name": "Skills/exploit-dev/offensive-basic-exploitation/SKILL.md",
+       "start": 18,
+       "end": 33
+      },
+      {
+       "name": "Skills/exploit-dev/offensive-crash-analysis/SKILL.md",
+       "start": 18,
+       "end": 33
+      },
+      {
+       "name": "Skills/exploit-dev/offensive-exploit-dev-course/SKILL.md",
+       "start": 18,
+       "end": 33
+      },
+      {
+       "name": "Skills/exploit-dev/offensive-exploit-development/SKILL.md",
+       "start": 18,
+       "end": 33
+      },
+      {
+       "name": "Skills/exploit-dev/offensive-mitigations/SKILL.md",
+       "start": 18,
+       "end": 33
+      },
+      {
+       "name": "Skills/fuzzing/offensive-bug-identification/SKILL.md",
+       "start": 18,
+       "end": 33
+      },
+      {
+       "name": "Skills/fuzzing/offensive-fuzzing-course/SKILL.md",
+       "start": 18,
+       "end": 33
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "`AI security, LLM security, prompt injection, jailbreak, model extraction, training data poisoning, adversarial input, AI red team, ML security, RAG poisoning,…",
+       "",
+       "## Instructions for Claude",
+       "",
+       "When this skill is active:",
+       "1. Load and apply the full methodology below as your operational checklist",
+       "2. Follow steps in order unless the user specifies otherwise",
+       "3. For each technique, consider applicability to the current target/context",
+       "4. Track which checklist items have been completed",
+       "5. Suggest next steps based on findings"
+      ],
+      "total": 16
+     }
+    },
+    {
+     "format": "text",
+     "lines": 80,
+     "tokens": 138,
+     "copies": 6,
+     "first": {
+      "name": "Skills/exploit-dev/offensive-basic-exploitation/SKILL.md",
+      "start": 3095,
+      "end": 3174
+     },
+     "others": [
+      {
+       "name": "Skills/infrastructure/offensive-windows-boundaries/SKILL.md",
+       "start": 136,
+       "end": 1219
+      },
+      {
+       "name": "Skills/infrastructure/offensive-windows-boundaries/SKILL.md",
+       "start": 1256,
+       "end": 1789
+      },
+      {
+       "name": "Skills/infrastructure/offensive-windows-boundaries/SKILL.md",
+       "start": 1818,
+       "end": 4674
+      },
+      {
+       "name": "Skills/infrastructure/offensive-windows-boundaries/SKILL.md",
+       "start": 4699,
+       "end": 4767
+      },
+      {
+       "name": "Skills/infrastructure/offensive-windows-boundaries/SKILL.md",
+       "start": 10398,
+       "end": 11163
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "│  ...           → (sizes 0x400+)                                 │",
+       "│                                                                 │",
+       "└─────────────────────────────────────────────────────────────────┘",
+       "```",
+       "",
+       "#### Debugging Heap with pwndbg/GEF",
+       "",
+       "**Essential Commands** (Use these constantly!):",
+       "",
+       "```bash"
+      ],
+      "total": 80
+     },
+     "excerptSecond": {
+      "lines": [
+       "│  └── Kernel version -> known vulnerabilities                    │",
+       "│                                                                 │",
+       "└─────────────────────────────────────────────────────────────────┘",
+       "```",
+       "",
+       "### Mitigation Scanner",
+       "",
+       "This scanner enumerates security boundaries on a Windows target. **Why this matters**: Before exploiting a target, you need to know which mitigations are activ…",
+       "",
+       "```c"
+      ],
+      "total": 1084
+     }
+    },
+    {
+     "format": "text",
+     "lines": 6,
+     "tokens": 139,
+     "copies": 5,
+     "first": {
+      "name": "Skills/exploit-dev/offensive-basic-exploitation/SKILL.md",
+      "start": 2979,
+      "end": 2984
+     },
+     "others": [
+      {
+       "name": "Skills/exploit-dev/offensive-basic-exploitation/SKILL.md",
+       "start": 2989,
+       "end": 2994
+      },
+      {
+       "name": "Skills/exploit-dev/offensive-basic-exploitation/SKILL.md",
+       "start": 2999,
+       "end": 3004
+      },
+      {
+       "name": "Skills/exploit-dev/offensive-basic-exploitation/SKILL.md",
+       "start": 3026,
+       "end": 3031
+      },
+      {
+       "name": "Skills/exploit-dev/offensive-basic-exploitation/SKILL.md",
+       "start": 3045,
+       "end": 3050
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "│ Minimum chunk = 32 bytes (0x20) on 64-bit                       │",
+       "└─────────────────────────────────────────────────────────────────┘",
+       "          │",
+       "          ▼",
+       "┌─────────────────────────────────────────────────────────────────┐",
+       "│ Step 2: Check Tcache (glibc 2.26+)                              │"
+      ],
+      "total": 6
+     },
+     "excerptSecond": {
+      "lines": [
+       "│ If NO:  Continue to fastbins                                    │",
+       "└─────────────────────────────────────────────────────────────────┘",
+       "          │",
+       "          ▼",
+       "┌─────────────────────────────────────────────────────────────────┐",
+       "│ Step 3: Check Fastbins (if size ≤ 0x80 / ~160 bytes)            │"
+      ],
+      "total": 6
+     }
+    },
+    {
+     "format": "markdown",
+     "lines": 16,
+     "tokens": 71,
+     "copies": 6,
+     "first": {
+      "name": "Skills/exploit-dev/offensive-basic-exploitation/SKILL.md",
+      "start": 18,
+      "end": 33
+     },
+     "others": [
+      {
+       "name": "Skills/exploit-dev/offensive-crash-analysis/SKILL.md",
+       "start": 18,
+       "end": 33
+      },
+      {
+       "name": "Skills/fuzzing/offensive-fuzzing-course/SKILL.md",
+       "start": 18,
+       "end": 33
+      },
+      {
+       "name": "Skills/fuzzing/offensive-vuln-classes/SKILL.md",
+       "start": 18,
+       "end": 33
+      },
+      {
+       "name": "Skills/infrastructure/offensive-windows-boundaries/SKILL.md",
+       "start": 18,
+       "end": 33
+      },
+      {
+       "name": "Skills/infrastructure/offensive-windows-mitigations/SKILL.md",
+       "start": 18,
+       "end": 33
+      }
+     ]
+    },
+    {
+     "format": "text",
+     "lines": 7,
+     "tokens": 109,
+     "copies": 4,
+     "first": {
+      "name": "Skills/exploit-dev/offensive-crash-analysis/SKILL.md",
+      "start": 3670,
+      "end": 3676
+     },
+     "others": [
+      {
+       "name": "Skills/exploit-dev/offensive-crash-analysis/SKILL.md",
+       "start": 3811,
+       "end": 3817
+      },
+      {
+       "name": "Skills/fuzzing/offensive-fuzzing-course/SKILL.md",
+       "start": 1506,
+       "end": 1512
+      },
+      {
+       "name": "Skills/fuzzing/offensive-fuzzing-course/SKILL.md",
+       "start": 1641,
+       "end": 1647
+      }
+     ]
+    },
+    {
+     "format": "text",
+     "lines": 77,
+     "tokens": 130,
+     "copies": 3,
+     "first": {
+      "name": "Skills/exploit-dev/offensive-basic-exploitation/SKILL.md",
+      "start": 3097,
+      "end": 3173
+     },
+     "others": [
+      {
+       "name": "Skills/infrastructure/offensive-windows-boundaries/SKILL.md",
+       "start": 7422,
+       "end": 8599
+      },
+      {
+       "name": "Skills/infrastructure/offensive-windows-boundaries/SKILL.md",
+       "start": 13124,
+       "end": 13285
+      }
+     ]
+    },
+    {
+     "format": "text",
+     "lines": 78,
+     "tokens": 94,
+     "copies": 3,
+     "first": {
+      "name": "Skills/exploit-dev/offensive-basic-exploitation/SKILL.md",
+      "start": 3097,
+      "end": 3174
+     },
+     "others": [
+      {
+       "name": "Skills/exploit-dev/offensive-crash-analysis/SKILL.md",
+       "start": 153,
+       "end": 204
+      },
+      {
+       "name": "Skills/infrastructure/offensive-windows-boundaries/SKILL.md",
+       "start": 8635,
+       "end": 10361
+      }
+     ]
+    },
+    {
+     "format": "markdown",
+     "lines": 9,
+     "tokens": 179,
+     "copies": 2,
+     "first": {
+      "name": "Skills/infrastructure/offensive-windows-mitigations/SKILL.md",
+      "start": 967,
+      "end": 975
+     },
+     "others": [
+      {
+       "name": "Skills/infrastructure/offensive-windows-mitigations/SKILL.md",
+       "start": 1027,
+       "end": 1035
+      }
+     ]
+    },
+    {
+     "format": "text",
+     "lines": 5,
+     "tokens": 151,
+     "copies": 2,
+     "first": {
+      "name": "Skills/infrastructure/offensive-windows-mitigations/SKILL.md",
+      "start": 1392,
+      "end": 1396
+     },
+     "others": [
+      {
+       "name": "Skills/infrastructure/offensive-windows-mitigations/SKILL.md",
+       "start": 1404,
+       "end": 1408
+      }
+     ]
+    },
+    {
+     "format": "text",
+     "lines": 6,
+     "tokens": 75,
+     "copies": 3,
+     "first": {
+      "name": "Skills/exploit-dev/offensive-crash-analysis/SKILL.md",
+      "start": 67,
+      "end": 72
+     },
+     "others": [
+      {
+       "name": "Skills/exploit-dev/offensive-crash-analysis/SKILL.md",
+       "start": 108,
+       "end": 113
+      },
+      {
+       "name": "Skills/exploit-dev/offensive-crash-analysis/SKILL.md",
+       "start": 134,
+       "end": 139
+      }
+     ]
+    }
+   ],
+   "code": {
+    "sources": 4,
+    "lines": 531,
+    "tokens": 3029,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "duplicatedTokens": 0,
+    "percentage": 0,
+    "percentageTokens": 0,
+    "formats": [
+     {
+      "format": "python",
+      "sources": 3,
+      "lines": 423,
+      "clones": 0,
+      "duplicatedLines": 0,
+      "percentage": 0
+     },
+     {
+      "format": "bash",
+      "sources": 1,
+      "lines": 108,
+      "clones": 0,
+      "duplicatedLines": 0,
+      "percentage": 0
+     }
+    ],
+    "topClones": [],
+    "generated": {
+     "files": 0,
+     "minified": 0,
+     "sample": []
+    }
+   },
+   "health": {
+    "score": 75.9,
+    "grade": "B",
+    "size": {
+     "lines": 531,
+     "files": 4,
+     "class": "XS"
+    },
+    "dimensions": [
+     {
+      "id": "duplication",
+      "source": "jscpd",
+      "value": 0,
+      "adjusted": 2.8,
+      "lines": 0,
+      "halfLife": 8.5,
+      "formats": [
+       "python",
+       "bash"
+      ],
+      "excluded": [
+       "text",
+       "data"
+      ],
+      "weight": 1,
+      "score": 79.8
+     },
+     {
+      "id": "dead-code",
+      "source": "jscpd",
+      "value": 0.5,
+      "adjusted": 2.6,
+      "lines": 2,
+      "halfLife": 7.5,
+      "coverage": 79.7,
+      "weight": 0.797,
+      "score": 78.3
+     },
+     {
+      "id": "complexity",
+      "source": "jscpd",
+      "value": 42,
+      "adjusted": 25.3,
+      "lines": 223,
+      "halfLife": 50,
+      "weight": 1,
+      "score": 70.4
+     }
+    ]
+   },
+   "complexity": {
+    "total": 120,
+    "mean": 30,
+    "files": [
+     {
+      "path": "convert_skills.py",
+      "complexity": 62,
+      "lines": 223,
+      "bytes": 8353
+     },
+     {
+      "path": "regen_index.py",
+      "complexity": 28,
+      "lines": 109,
+      "bytes": 3828
+     },
+     {
+      "path": "tools/build_manifest.py",
+      "complexity": 16,
+      "lines": 91,
+      "bytes": 2900
+     },
+     {
+      "path": "install.sh",
+      "complexity": 14,
+      "lines": 108,
+      "bytes": 2744
+     }
+    ]
+   },
+   "deadCode": {
+    "percentage": 0.47,
+    "findings": 2,
+    "files": 3,
+    "byCategory": [
+     {
+      "category": "unused-import",
+      "count": 2
+     }
+    ],
+    "largest": [
+     {
+      "category": "unused-import",
+      "path": "convert_skills.py",
+      "name": "yaml",
+      "line": 217,
+      "lines": 1
+     },
+     {
+      "category": "unused-import",
+      "path": "regen_index.py",
+      "name": "sys",
+      "line": 5,
+      "lines": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "immich-app/immich",
+   "url": "https://github.com/immich-app/immich",
+   "description": "High performance self-hosted photo and video management solution.",
+   "language": "TypeScript",
+   "stars": 123125,
+   "starsToday": 682,
+   "defaultBranch": "main",
+   "headSha": "0c7cb49abb1c25abaaa5b7cd6e15dc9863a33007",
+   "durationMs": 3032,
+   "total": {
+    "sources": 3838,
+    "lines": 607399,
+    "tokens": 3471996,
+    "clones": 3901,
+    "duplicatedLines": 111240,
+    "duplicatedTokens": 499873,
+    "percentage": 18.31,
+    "percentageTokens": 14.4
+   },
+   "formats": [
+    {
+     "format": "typescript",
+     "sources": 1611,
+     "lines": 218578,
+     "clones": 2488,
+     "duplicatedLines": 24173,
+     "percentage": 11.06
+    },
+    {
+     "format": "dart",
+     "sources": 819,
+     "lines": 96487,
+     "clones": 418,
+     "duplicatedLines": 4953,
+     "percentage": 5.13
+    },
+    {
+     "format": "json",
+     "sources": 126,
+     "lines": 189476,
+     "clones": 346,
+     "duplicatedLines": 71459,
+     "percentage": 37.71
+    },
+    {
+     "format": "sql",
+     "sources": 36,
+     "lines": 11045,
+     "clones": 188,
+     "duplicatedLines": 4898,
+     "percentage": 44.35
+    },
+    {
+     "format": "yaml",
+     "sources": 59,
+     "lines": 8707,
+     "clones": 168,
+     "duplicatedLines": 2090,
+     "percentage": 24
+    },
+    {
+     "format": "markdown",
+     "sources": 119,
+     "lines": 11507,
+     "clones": 109,
+     "duplicatedLines": 1607,
+     "percentage": 13.97
+    },
+    {
+     "format": "html",
+     "sources": 377,
+     "lines": 17811,
+     "clones": 96,
+     "duplicatedLines": 948,
+     "percentage": 5.32
+    },
+    {
+     "format": "markup",
+     "sources": 37,
+     "lines": 1773,
+     "clones": 37,
+     "duplicatedLines": 536,
+     "percentage": 30.23
+    },
+    {
+     "format": "python",
+     "sources": 35,
+     "lines": 6621,
+     "clones": 20,
+     "duplicatedLines": 179,
+     "percentage": 2.7
+    },
+    {
+     "format": "rust",
+     "sources": 36,
+     "lines": 6167,
+     "clones": 8,
+     "duplicatedLines": 65,
+     "percentage": 1.05
+    }
+   ],
+   "topClones": [
+    {
+     "format": "json",
+     "lines": 998,
+     "tokens": 3243,
+     "copies": 5,
+     "first": {
+      "name": "mobile/drift_schemas/main/drift_schema_v26.json",
+      "start": 1,
+      "end": 998
+     },
+     "others": [
+      {
+       "name": "mobile/drift_schemas/main/drift_schema_v28.json",
+       "start": 1,
+       "end": 998
+      },
+      {
+       "name": "mobile/drift_schemas/main/drift_schema_v29.json",
+       "start": 1,
+       "end": 998
+      },
+      {
+       "name": "mobile/drift_schemas/main/drift_schema_v30.json",
+       "start": 1,
+       "end": 998
+      },
+      {
+       "name": "mobile/drift_schemas/main/drift_schema_v31.json",
+       "start": 1,
+       "end": 998
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "{",
+       "  \"_meta\": {",
+       "    \"description\": \"This file contains a serialized version of schema entities for drift.\",",
+       "    \"version\": \"1.3.0\"",
+       "  },",
+       "  \"options\": {",
+       "    \"store_date_time_values_as_text\": true",
+       "  },",
+       "  \"entities\": [",
+       "    {"
+      ],
+      "total": 998
+     }
+    },
+    {
+     "format": "json",
+     "lines": 2826,
+     "tokens": 9093,
+     "copies": 2,
+     "first": {
+      "name": "mobile/drift_schemas/main/drift_schema_v28.json",
+      "start": 1,
+      "end": 2826
+     },
+     "others": [
+      {
+       "name": "mobile/drift_schemas/main/drift_schema_v29.json",
+       "start": 1,
+       "end": 2826
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "{",
+       "  \"_meta\": {",
+       "    \"description\": \"This file contains a serialized version of schema entities for drift.\",",
+       "    \"version\": \"1.3.0\"",
+       "  },",
+       "  \"options\": {",
+       "    \"store_date_time_values_as_text\": true",
+       "  },",
+       "  \"entities\": [",
+       "    {"
+      ],
+      "total": 2826
+     }
+    },
+    {
+     "format": "json",
+     "lines": 2798,
+     "tokens": 9004,
+     "copies": 2,
+     "first": {
+      "name": "mobile/drift_schemas/main/drift_schema_v28.json",
+      "start": 1,
+      "end": 2798
+     },
+     "others": [
+      {
+       "name": "mobile/drift_schemas/main/drift_schema_v30.json",
+       "start": 1,
+       "end": 2798
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "{",
+       "  \"_meta\": {",
+       "    \"description\": \"This file contains a serialized version of schema entities for drift.\",",
+       "    \"version\": \"1.3.0\"",
+       "  },",
+       "  \"options\": {",
+       "    \"store_date_time_values_as_text\": true",
+       "  },",
+       "  \"entities\": [",
+       "    {"
+      ],
+      "total": 2798
+     }
+    },
+    {
+     "format": "json",
+     "lines": 2767,
+     "tokens": 8904,
+     "copies": 2,
+     "first": {
+      "name": "mobile/drift_schemas/main/drift_schema_v26.json",
+      "start": 1,
+      "end": 2767
+     },
+     "others": [
+      {
+       "name": "mobile/drift_schemas/main/drift_schema_v27.json",
+       "start": 1,
+       "end": 2767
+      }
+     ]
+    },
+    {
+     "format": "json",
+     "lines": 2723,
+     "tokens": 8671,
+     "copies": 2,
+     "first": {
+      "name": "mobile/drift_schemas/main/drift_schema_v25.json",
+      "start": 262,
+      "end": 2984
+     },
+     "others": [
+      {
+       "name": "mobile/drift_schemas/main/drift_schema_v26.json",
+       "start": 272,
+       "end": 2994
+      }
+     ]
+    },
+    {
+     "format": "json",
+     "lines": 2618,
+     "tokens": 8293,
+     "copies": 2,
+     "first": {
+      "name": "mobile/drift_schemas/main/drift_schema_v35.json",
+      "start": 640,
+      "end": 3257
+     },
+     "others": [
+      {
+       "name": "mobile/drift_schemas/main/drift_schema_v36.json",
+       "start": 654,
+       "end": 3271
+      }
+     ]
+    },
+    {
+     "format": "json",
+     "lines": 2622,
+     "tokens": 8287,
+     "copies": 2,
+     "first": {
+      "name": "mobile/drift_schemas/main/drift_schema_v31.json",
+      "start": 613,
+      "end": 3234
+     },
+     "others": [
+      {
+       "name": "mobile/drift_schemas/main/drift_schema_v32.json",
+       "start": 623,
+       "end": 3244
+      }
+     ]
+    },
+    {
+     "format": "json",
+     "lines": 2517,
+     "tokens": 7960,
+     "copies": 2,
+     "first": {
+      "name": "mobile/drift_schemas/main/drift_schema_v36.json",
+      "start": 764,
+      "end": 3280
+     },
+     "others": [
+      {
+       "name": "mobile/drift_schemas/main/drift_schema_v37.json",
+       "start": 778,
+       "end": 3294
+      }
+     ]
+    },
+    {
+     "format": "json",
+     "lines": 2508,
+     "tokens": 7940,
+     "copies": 2,
+     "first": {
+      "name": "mobile/drift_schemas/main/drift_schema_v35.json",
+      "start": 750,
+      "end": 3257
+     },
+     "others": [
+      {
+       "name": "mobile/drift_schemas/main/drift_schema_v37.json",
+       "start": 778,
+       "end": 3285
+      }
+     ]
+    },
+    {
+     "format": "json",
+     "lines": 2308,
+     "tokens": 7391,
+     "copies": 2,
+     "first": {
+      "name": "mobile/drift_schemas/main/drift_schema_v32.json",
+      "start": 1,
+      "end": 2308
+     },
+     "others": [
+      {
+       "name": "mobile/drift_schemas/main/drift_schema_v33.json",
+       "start": 1,
+       "end": 2308
+      }
+     ]
+    }
+   ],
+   "code": {
+    "sources": 2591,
+    "lines": 235419,
+    "tokens": 1436170,
+    "clones": 528,
+    "duplicatedLines": 6027,
+    "duplicatedTokens": 39433,
+    "percentage": 2.56,
+    "percentageTokens": 2.75,
+    "formats": [
+     {
+      "format": "typescript",
+      "sources": 1004,
+      "lines": 100703,
+      "clones": 228,
+      "duplicatedLines": 2319,
+      "percentage": 2.3
+     },
+     {
+      "format": "dart",
+      "sources": 649,
+      "lines": 73073,
+      "clones": 185,
+      "duplicatedLines": 2510,
+      "percentage": 3.43
+     },
+     {
+      "format": "html",
+      "sources": 376,
+      "lines": 17804,
+      "clones": 95,
+      "duplicatedLines": 943,
+      "percentage": 5.3
+     },
+     {
+      "format": "swift",
+      "sources": 27,
+      "lines": 3876,
+      "clones": 8,
+      "duplicatedLines": 66,
+      "percentage": 1.7
+     },
+     {
+      "format": "rust",
+      "sources": 27,
+      "lines": 4110,
+      "clones": 3,
+      "duplicatedLines": 22,
+      "percentage": 0.54
+     },
+     {
+      "format": "kotlin",
+      "sources": 35,
+      "lines": 4722,
+      "clones": 2,
+      "duplicatedLines": 27,
+      "percentage": 0.57
+     },
+     {
+      "format": "tsx",
+      "sources": 9,
+      "lines": 524,
+      "clones": 2,
+      "duplicatedLines": 58,
+      "percentage": 11.07
+     },
+     {
+      "format": "css",
+      "sources": 12,
+      "lines": 366,
+      "clones": 2,
+      "duplicatedLines": 42,
+      "percentage": 11.48
+     },
+     {
+      "format": "python",
+      "sources": 33,
+      "lines": 3972,
+      "clones": 1,
+      "duplicatedLines": 8,
+      "percentage": 0.2
+     },
+     {
+      "format": "ruby",
+      "sources": 3,
+      "lines": 489,
+      "clones": 1,
+      "duplicatedLines": 8,
+      "percentage": 1.64
+     }
+    ],
+    "topClones": [
+     {
+      "format": "typescript",
+      "lines": 6,
+      "tokens": 56,
+      "copies": 16,
+      "first": {
+       "name": "server/src/services/sync.service.ts",
+       "start": 295,
+       "end": 300
+      },
+      "others": [
+       {
+        "name": "server/src/services/sync.service.ts",
+        "start": 313,
+        "end": 318
+       },
+       {
+        "name": "server/src/services/sync.service.ts",
+        "start": 327,
+        "end": 332
+       },
+       {
+        "name": "server/src/services/sync.service.ts",
+        "start": 346,
+        "end": 351
+       },
+       {
+        "name": "server/src/services/sync.service.ts",
+        "start": 408,
+        "end": 413
+       },
+       {
+        "name": "server/src/services/sync.service.ts",
+        "start": 473,
+        "end": 478
+       },
+       {
+        "name": "server/src/services/sync.service.ts",
+        "start": 516,
+        "end": 521
+       },
+       {
+        "name": "server/src/services/sync.service.ts",
+        "start": 714,
+        "end": 719
+       },
+       {
+        "name": "server/src/services/sync.service.ts",
+        "start": 764,
+        "end": 769
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "const deletes = this.syncRepository.user.getDeletes({ ...options, ack: checkpointMap[deleteType] });",
+        "for await (const { id, ...data } of deletes) {",
+        "  await send(response, { type: deleteType, ids: [id], data });",
+        "}",
+        "",
+        "const upsertType = SyncEntityType.UserV1;"
+       ],
+       "total": 6
+      },
+      "excerptSecond": {
+       "lines": [
+        "const deletes = this.syncRepository.partner.getDeletes({ ...options, ack: checkpointMap[deleteType] });",
+        "for await (const { id, ...data } of deletes) {",
+        "  await send(response, { type: deleteType, ids: [id], data });",
+        "}",
+        "",
+        "const upsertType = SyncEntityType.PartnerV1;"
+       ],
+       "total": 6
+      }
+     },
+     {
+      "format": "typescript",
+      "lines": 7,
+      "tokens": 54,
+      "copies": 15,
+      "first": {
+       "name": "server/src/services/sync.service.ts",
+       "start": 319,
+       "end": 325
+      },
+      "others": [
+       {
+        "name": "server/src/services/sync.service.ts",
+        "start": 400,
+        "end": 406
+       },
+       {
+        "name": "server/src/services/sync.service.ts",
+        "start": 414,
+        "end": 421
+       },
+       {
+        "name": "server/src/services/sync.service.ts",
+        "start": 465,
+        "end": 471
+       },
+       {
+        "name": "server/src/services/sync.service.ts",
+        "start": 558,
+        "end": 564
+       },
+       {
+        "name": "server/src/services/sync.service.ts",
+        "start": 756,
+        "end": 762
+       },
+       {
+        "name": "server/src/services/sync.service.ts",
+        "start": 786,
+        "end": 792
+       },
+       {
+        "name": "server/src/services/sync.service.ts",
+        "start": 800,
+        "end": 806
+       },
+       {
+        "name": "server/src/services/sync.service.ts",
+        "start": 814,
+        "end": 820
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "  const upserts = this.syncRepository.partner.getUpserts({ ...options, ack: checkpointMap[upsertType] });",
+        "  for await (const { updateId, ...data } of upserts) {",
+        "    await send(response, { type: upsertType, ids: [updateId], data });",
+        "  }",
+        "}",
+        "",
+        "private async syncAssetsV2(options: SyncQueryOptions, response: Writable, checkpointMap: CheckpointMap) {"
+       ],
+       "total": 7
+      },
+      "excerptSecond": {
+       "lines": [
+        "  const upserts = this.syncRepository.assetExif.getUpserts({ ...options, ack: checkpointMap[upsertType] });",
+        "  for await (const { updateId, ...data } of upserts) {",
+        "    await send(response, { type: upsertType, ids: [updateId], data });",
+        "  }",
+        "}",
+        "",
+        "private async syncAssetEditsV1(options: SyncQueryOptions, response: Writable, checkpointMap: CheckpointMap) {"
+       ],
+       "total": 7
+      }
+     },
+     {
+      "format": "typescript",
+      "lines": 11,
+      "tokens": 58,
+      "copies": 11,
+      "first": {
+       "name": "web/src/routes/(user)/archive/[[photos=photos]]/[[assetId=id]]/+page.ts",
+       "start": 1,
+       "end": 11
+      },
+      "others": [
+       {
+        "name": "web/src/routes/(user)/favorites/[[photos=photos]]/[[assetId=id]]/+page.ts",
+        "start": 1,
+        "end": 11
+       },
+       {
+        "name": "web/src/routes/(user)/map/[[photos=photos]]/[[assetId=id]]/+page.ts",
+        "start": 1,
+        "end": 11
+       },
+       {
+        "name": "web/src/routes/(user)/photos/[[assetId=id]]/+page.ts",
+        "start": 1,
+        "end": 11
+       },
+       {
+        "name": "web/src/routes/(user)/recently-added/[[photos=photos]]/[[assetId=id]]/+page.ts",
+        "start": 1,
+        "end": 11
+       },
+       {
+        "name": "web/src/routes/(user)/search/[[photos=photos]]/[[assetId=id]]/+page.ts",
+        "start": 1,
+        "end": 11
+       },
+       {
+        "name": "web/src/routes/(user)/shared-links/(list)/+page.ts",
+        "start": 1,
+        "end": 11
+       },
+       {
+        "name": "web/src/routes/(user)/shared-links/(list)/[id]/edit/+page.ts",
+        "start": 1,
+        "end": 12
+       },
+       {
+        "name": "web/src/routes/(user)/trash/[[photos=photos]]/[[assetId=id]]/+page.ts",
+        "start": 1,
+        "end": 11
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "import { authenticate } from '#lib/utils/auth.ts';",
+        "import { getFormatter } from '#lib/utils/i18n.ts';",
+        "import type { PageLoad } from './$types';",
+        "",
+        "export const load = (async ({ url }) => {",
+        "  await authenticate(url);",
+        "  const $t = await getFormatter();",
+        "",
+        "  return {",
+        "    meta: {"
+       ],
+       "total": 11
+      }
+     },
+     {
+      "format": "dart",
+      "lines": 50,
+      "tokens": 272,
+      "copies": 3,
+      "first": {
+       "name": "mobile/lib/presentation/widgets/bottom_sheet/archive_bottom_sheet.widget.dart",
+       "start": 30,
+       "end": 79
+      },
+      "others": [
+       {
+        "name": "mobile/lib/presentation/widgets/bottom_sheet/local_album_bottom_sheet.widget.dart",
+        "start": 23,
+        "end": 72
+       },
+       {
+        "name": "mobile/lib/presentation/widgets/bottom_sheet/partner_detail_bottom_sheet.widget.dart",
+        "start": 22,
+        "end": 71
+       }
+      ]
+     },
+     {
+      "format": "typescript",
+      "lines": 11,
+      "tokens": 64,
+      "copies": 9,
+      "first": {
+       "name": "web/src/routes/admin/backups/+page.ts",
+       "start": 1,
+       "end": 11
+      },
+      "others": [
+       {
+        "name": "web/src/routes/admin/backups/attempts/+page.ts",
+        "start": 1,
+        "end": 11
+       },
+       {
+        "name": "web/src/routes/admin/backups/settings/+page.ts",
+        "start": 1,
+        "end": 11
+       },
+       {
+        "name": "web/src/routes/admin/library-management/(list)/new/+page.ts",
+        "start": 1,
+        "end": 11
+       },
+       {
+        "name": "web/src/routes/admin/library-management/[id]/+page.ts",
+        "start": 1,
+        "end": 12
+       },
+       {
+        "name": "web/src/routes/admin/library-management/[id]/edit/+page.ts",
+        "start": 1,
+        "end": 12
+       },
+       {
+        "name": "web/src/routes/admin/users/(list)/new/+page.ts",
+        "start": 1,
+        "end": 11
+       },
+       {
+        "name": "web/src/routes/admin/users/[id]/+page.ts",
+        "start": 1,
+        "end": 11
+       },
+       {
+        "name": "web/src/routes/admin/users/[id]/edit/+page.ts",
+        "start": 1,
+        "end": 12
+       }
+      ]
+     },
+     {
+      "format": "typescript",
+      "lines": 63,
+      "tokens": 441,
+      "copies": 2,
+      "first": {
+       "name": "server/src/repositories/index.ts",
+       "start": 1,
+       "end": 63
+      },
+      "others": [
+       {
+        "name": "server/src/services/base.service.ts",
+        "start": 10,
+        "end": 72
+       }
+      ]
+     },
+     {
+      "format": "html",
+      "lines": 54,
+      "tokens": 423,
+      "copies": 2,
+      "first": {
+       "name": "web/src/routes/(user)/photos/[[assetId=id]]/+page.svelte",
+       "start": 88,
+       "end": 141
+      },
+      "others": [
+       {
+        "name": "web/src/routes/(user)/recently-added/[[photos=photos]]/[[assetId=id]]/+page.svelte",
+        "start": 68,
+        "end": 121
+       }
+      ]
+     },
+     {
+      "format": "dart",
+      "lines": 27,
+      "tokens": 178,
+      "copies": 3,
+      "first": {
+       "name": "mobile/lib/infrastructure/repositories/remote_album.repository.dart",
+       "start": 30,
+       "end": 56
+      },
+      "others": [
+       {
+        "name": "mobile/lib/infrastructure/repositories/remote_album.repository.dart",
+        "start": 89,
+        "end": 116
+       },
+       {
+        "name": "mobile/lib/infrastructure/repositories/remote_album.repository.dart",
+        "start": 528,
+        "end": 554
+       }
+      ]
+     },
+     {
+      "format": "dart",
+      "lines": 20,
+      "tokens": 323,
+      "copies": 2,
+      "first": {
+       "name": "mobile/lib/infrastructure/repositories/search_api.repository.dart",
+       "start": 33,
+       "end": 52
+      },
+      "others": [
+       {
+        "name": "mobile/lib/infrastructure/repositories/search_api.repository.dart",
+        "start": 66,
+        "end": 83
+       }
+      ]
+     },
+     {
+      "format": "dart",
+      "lines": 28,
+      "tokens": 157,
+      "copies": 3,
+      "first": {
+       "name": "mobile/packages/ui/lib/src/components/column_button.dart",
+       "start": 30,
+       "end": 57
+      },
+      "others": [
+       {
+        "name": "mobile/packages/ui/lib/src/components/icon_button.dart",
+        "start": 31,
+        "end": 58
+       },
+       {
+        "name": "mobile/packages/ui/lib/src/components/text_button.dart",
+        "start": 33,
+        "end": 60
+       }
+      ]
+     }
+    ],
+    "generated": {
+     "files": 41,
+     "minified": 0,
+     "sample": [
+      "packages/sdk/src/fetch-client.ts",
+      "server/src/queries/access.repository.sql",
+      "server/src/queries/activity.repository.sql",
+      "server/src/queries/album.repository.sql",
+      "server/src/queries/album.user.repository.sql",
+      "server/src/queries/api.key.repository.sql",
+      "server/src/queries/asset.edit.repository.sql",
+      "server/src/queries/asset.job.repository.sql",
+      "server/src/queries/asset.repository.sql",
+      "server/src/queries/asset.upload.repository.sql",
+      "server/src/queries/auth.challenge.repository.sql",
+      "server/src/queries/cluster.group.repository.sql",
+      "server/src/queries/database.repository.sql",
+      "server/src/queries/duplicate.repository.sql",
+      "server/src/queries/integrity.repository.sql",
+      "server/src/queries/library.repository.sql",
+      "server/src/queries/map.repository.sql",
+      "server/src/queries/memory.repository.sql",
+      "server/src/queries/move.repository.sql",
+      "server/src/queries/notification.repository.sql"
+     ]
+    }
+   },
+   "health": {
+    "score": 40.4,
+    "grade": "D",
+    "size": {
+     "lines": 357240,
+     "files": 2673,
+     "class": "L"
+    },
+    "dimensions": [
+     {
+      "id": "duplication",
+      "source": "jscpd",
+      "value": 9.7,
+      "adjusted": 9.6,
+      "lines": 34558,
+      "halfLife": 8.5,
+      "formats": [
+       "typescript",
+       "dart",
+       "svelte",
+       "sql",
+       "python",
+       "rust",
+       "kotlin",
+       "swift",
+       "javascript",
+       "tsx",
+       "bash",
+       "ruby",
+       "docker",
+       "cpp",
+       "hcl",
+       "groovy",
+       "prolog"
+      ],
+      "excluded": [
+       "markup",
+       "text",
+       "data"
+      ],
+      "weight": 1,
+      "score": 45.6
+     },
+     {
+      "id": "dead-code",
+      "source": "jscpd",
+      "value": 18.7,
+      "adjusted": 18.5,
+      "lines": 46703,
+      "halfLife": 7.5,
+      "coverage": 70,
+      "weight": 0.7,
+      "score": 18
+     },
+     {
+      "id": "complexity",
+      "source": "jscpd",
+      "value": 33.5,
+      "adjusted": 33.4,
+      "lines": 119626,
+      "halfLife": 50,
+      "weight": 1,
+      "score": 62.9
+     }
+    ]
+   },
+   "complexity": {
+    "total": 37873,
+    "mean": 14.2,
+    "files": [
+     {
+      "path": "web/test/common/data.ts",
+      "complexity": 388,
+      "lines": 1643,
+      "bytes": 52098
+     },
+     {
+      "path": "packages/sdk/src/fetch-client.ts",
+      "complexity": 303,
+      "lines": 9321,
+      "bytes": 251550
+     },
+     {
+      "path": "machine-learning/test_main.py",
+      "complexity": 291,
+      "lines": 2624,
+      "bytes": 120843
+     },
+     {
+      "path": "web/test/common/handlers.ts",
+      "complexity": 269,
+      "lines": 464,
+      "bytes": 21579
+     },
+     {
+      "path": "native/crates/codecs/src/avif.rs",
+      "complexity": 251,
+      "lines": 833,
+      "bytes": 33145
+     },
+     {
+      "path": "web/src/lib/services/asset.service.ts",
+      "complexity": 242,
+      "lines": 895,
+      "bytes": 30274
+     },
+     {
+      "path": "server/src/utils/database.ts",
+      "complexity": 241,
+      "lines": 1188,
+      "bytes": 41268
+     },
+     {
+      "path": "server/src/services/metadata.service.ts",
+      "complexity": 237,
+      "lines": 1174,
+      "bytes": 40838
+     },
+     {
+      "path": "server/src/services/media.service.spec.ts",
+      "complexity": 225,
+      "lines": 4560,
+      "bytes": 177655
+     },
+     {
+      "path": "server/src/services/person.service.ts",
+      "complexity": 185,
+      "lines": 1032,
+      "bytes": 38247
+     }
+    ]
+   },
+   "deadCode": {
+    "percentage": 18.67,
+    "findings": 571,
+    "files": 1750,
+    "byCategory": [
+     {
+      "category": "unused-file",
+      "count": 553
+     },
+     {
+      "category": "unused-export",
+      "count": 13
+     },
+     {
+      "category": "unused-symbol",
+      "count": 5
+     }
+    ],
+    "largest": [
+     {
+      "category": "unused-file",
+      "path": "server/src/schema/migrations/1752267649968-StandardizeNames.ts",
+      "name": "",
+      "line": 1,
+      "lines": 1200
+     },
+     {
+      "category": "unused-file",
+      "path": "web/src/lib/services/asset.service.ts",
+      "name": "",
+      "line": 1,
+      "lines": 895
+     },
+     {
+      "category": "unused-file",
+      "path": "web/src/lib/managers/edit/transform-manager.svelte.ts",
+      "name": "",
+      "line": 1,
+      "lines": 888
+     },
+     {
+      "category": "unused-file",
+      "path": "web/src/lib/components/timeline/Timeline.svelte",
+      "name": "",
+      "line": 1,
+      "lines": 755
+     },
+     {
+      "category": "unused-file",
+      "path": "web/src/lib/managers/timeline-manager/timeline-manager.svelte.ts",
+      "name": "",
+      "line": 1,
+      "lines": 727
+     },
+     {
+      "category": "unused-file",
+      "path": "web/src/lib/components/asset-viewer/AssetViewer.svelte",
+      "name": "",
+      "line": 1,
+      "lines": 692
+     },
+     {
+      "category": "unused-file",
+      "path": "server/src/schema/migrations/1744910873969-InitialMigration.ts",
+      "name": "",
+      "line": 1,
+      "lines": 612
+     },
+     {
+      "category": "unused-file",
+      "path": "web/src/lib/components/timeline/Scrubber.svelte",
+      "name": "",
+      "line": 1,
+      "lines": 609
+     },
+     {
+      "category": "unused-file",
+      "path": "web/src/lib/components/asset-viewer/VideoNativeViewer.svelte",
+      "name": "",
+      "line": 1,
+      "lines": 594
+     },
+     {
+      "category": "unused-file",
+      "path": "web/src/lib/components/shared-components/map/Map.svelte",
+      "name": "",
+      "line": 1,
+      "lines": 494
+     }
+    ]
+   }
+  },
+  {
+   "name": "openhackai/OpenHack",
+   "url": "https://github.com/openhackai/OpenHack",
+   "description": "The #1 Open Source Pentest Harness",
+   "language": "TypeScript",
+   "stars": 3168,
+   "starsToday": 511,
+   "defaultBranch": "main",
+   "headSha": "2789eadd8e41e8c15444a835f25f46a30a4cefe0",
+   "durationMs": 1465,
+   "total": {
+    "sources": 275,
+    "lines": 50830,
+    "tokens": 500003,
+    "clones": 78,
+    "duplicatedLines": 663,
+    "duplicatedTokens": 6027,
+    "percentage": 1.3,
+    "percentageTokens": 1.21
+   },
+   "formats": [
+    {
+     "format": "typescript",
+     "sources": 121,
+     "lines": 15037,
+     "clones": 40,
+     "duplicatedLines": 284,
+     "percentage": 1.89
+    },
+    {
+     "format": "tsx",
+     "sources": 57,
+     "lines": 13388,
+     "clones": 23,
+     "duplicatedLines": 230,
+     "percentage": 1.72
+    },
+    {
+     "format": "python",
+     "sources": 56,
+     "lines": 12170,
+     "clones": 9,
+     "duplicatedLines": 93,
+     "percentage": 0.76
+    },
+    {
+     "format": "css",
+     "sources": 10,
+     "lines": 8085,
+     "clones": 5,
+     "duplicatedLines": 48,
+     "percentage": 0.59
+    },
+    {
+     "format": "yaml",
+     "sources": 4,
+     "lines": 205,
+     "clones": 1,
+     "duplicatedLines": 8,
+     "percentage": 3.9
+    },
+    {
+     "format": "markdown",
+     "sources": 9,
+     "lines": 968,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "json",
+     "sources": 6,
+     "lines": 493,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "bash",
+     "sources": 5,
+     "lines": 235,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "txt",
+     "sources": 1,
+     "lines": 92,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "docker",
+     "sources": 2,
+     "lines": 80,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    }
+   ],
+   "topClones": [
+    {
+     "format": "typescript",
+     "lines": 16,
+     "tokens": 205,
+     "copies": 2,
+     "first": {
+      "name": "src/harnesses/code-scanning/openai.ts",
+      "start": 73,
+      "end": 88
+     },
+     "others": [
+      {
+       "name": "src/providers/chat-completions.ts",
+       "start": 89,
+       "end": 104
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "  if (response.ok) return responseSchema.parse(await readJsonLimited(response, MAX_COMPLETION_BYTES, \"OpenAI\"));",
+       "} catch (error: any) {",
+       "  if (signal.aborted) throw signal.reason;",
+       "  const transient = error instanceof TypeError || [\"TimeoutError\", \"AbortError\"].includes(error?.name) || [\"ECONNRESET\", \"ETIMEDOUT\", \"ECONNREFUSED\", \"EPIPE\"].…",
+       "  if (!transient) throw new Error(`${this.label} returned an invalid response; this pass is incomplete.`);",
+       "  if (attempt === 2) throw new Error(`${this.label} request failed after 3 attempts (timeout or connection failure). The task can be resumed.`);",
+       "  onEvent?.(`Provider request interrupted; retry ${attempt + 2}/3 after ${2 ** attempt}s.`);",
+       "  await wait(2 ** attempt); continue;",
+       "}",
+       "if ((response.status === 429 || response.status >= 500) && attempt < 2) {"
+      ],
+      "total": 16
+     }
+    },
+    {
+     "format": "python",
+     "lines": 22,
+     "tokens": 182,
+     "copies": 2,
+     "first": {
+      "name": "src/harnesses/pentest/engine/src/ph4/issues.py",
+      "start": 184,
+      "end": 205
+     },
+     "others": [
+      {
+       "name": "src/harnesses/pentest/engine/src/ph4/review.py",
+       "start": 244,
+       "end": 265
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "usage: dict[str, int] = {}",
+       "last_error = \"\"",
+       "for attempt in range(3):",
+       "    # A run's time limit (monotonic deadline) bounds every attempt; past it, this stage fails open.",
+       "    attempt_timeout = timeout_seconds if deadline is None else min(timeout_seconds, deadline - time.monotonic())",
+       "    if attempt_timeout < 15:",
+       "        last_error = last_error or \"the pentest's time limit was reached\"",
+       "        break",
+       "    try:",
+       "        response = responses.create(timeout=attempt_timeout, **request)"
+      ],
+      "total": 22
+     }
+    },
+    {
+     "format": "typescript",
+     "lines": 18,
+     "tokens": 169,
+     "copies": 2,
+     "first": {
+      "name": "tests/chat-actions.test.ts",
+      "start": 8,
+      "end": 25
+     },
+     "others": [
+      {
+       "name": "tests/chat-edge-cases.test.ts",
+       "start": 8,
+       "end": 29
+      }
+     ],
+     "excerpt": {
+      "lines": [
+       "import { createEnvelopeSchema } from \"../src/providers/cli-protocol\";",
+       "import type { AgentClient, AgentOptions } from \"../src/harnesses/code-scanning/openai\";",
+       "import type { Chat } from \"../src/shared/chat\";",
+       "import type { Settings } from \"../src/shared/contracts\";",
+       "import { startDashboard } from \"../src/server\";",
+       "",
+       "const directories: string[] = [];",
+       "const workspaces: LocalWorkspace[] = [];",
+       "const servers: Bun.Server<void>[] = [];",
+       "afterEach(async () => {"
+      ],
+      "total": 18
+     },
+     "excerptSecond": {
+      "lines": [
+       "import type { Finding } from \"../src/harnesses/code-scanning/types\";",
+       "import type { AgentClient, AgentOptions } from \"../src/harnesses/code-scanning/openai\";",
+       "import type { Chat } from \"../src/shared/chat\";",
+       "import type { Settings } from \"../src/shared/contracts\";",
+       "import { startDashboard } from \"../src/server\";",
+       "",
+       "/**",
+       " * Home chat edge cases: project scope (and switching it mid-chat), switching",
+       " * provider and model mid-chat, failures, and action cards under both.",
+       " */"
+      ],
+      "total": 22
+     }
+    },
+    {
+     "format": "typescript",
+     "lines": 9,
+     "tokens": 159,
+     "copies": 2,
+     "first": {
+      "name": "tests/harnesses/code-scanning/workspace.test.ts",
+      "start": 23,
+      "end": 31
+     },
+     "others": [
+      {
+       "name": "tests/server.test.ts",
+       "start": 272,
+       "end": 285
+      }
+     ]
+    },
+    {
+     "format": "tsx",
+     "lines": 8,
+     "tokens": 51,
+     "copies": 4,
+     "first": {
+      "name": "web/src/components/Onboarding.tsx",
+      "start": 353,
+      "end": 360
+     },
+     "others": [
+      {
+       "name": "web/src/components/ProviderCredentials.tsx",
+       "start": 88,
+       "end": 95
+      },
+      {
+       "name": "web/src/pages/NewScanPage.tsx",
+       "start": 160,
+       "end": 167
+      },
+      {
+       "name": "web/src/pages/ScansPage.tsx",
+       "start": 86,
+       "end": 93
+      }
+     ]
+    },
+    {
+     "format": "typescript",
+     "lines": 15,
+     "tokens": 147,
+     "copies": 2,
+     "first": {
+      "name": "src/harnesses/code-scanning/openai.ts",
+      "start": 55,
+      "end": 69
+     },
+     "others": [
+      {
+       "name": "src/providers/chat-completions.ts",
+       "start": 71,
+       "end": 85
+      }
+     ]
+    },
+    {
+     "format": "typescript",
+     "lines": 12,
+     "tokens": 142,
+     "copies": 2,
+     "first": {
+      "name": "tests/chat-actions.test.ts",
+      "start": 11,
+      "end": 22
+     },
+     "others": [
+      {
+       "name": "tests/chat.test.ts",
+       "start": 9,
+       "end": 21
+      }
+     ]
+    },
+    {
+     "format": "tsx",
+     "lines": 16,
+     "tokens": 140,
+     "copies": 2,
+     "first": {
+      "name": "web/src/components/FindingsInbox.tsx",
+      "start": 580,
+      "end": 595
+     },
+     "others": [
+      {
+       "name": "web/src/components/PentestFindingDetail.tsx",
+       "start": 35,
+       "end": 50
+      }
+     ]
+    },
+    {
+     "format": "typescript",
+     "lines": 8,
+     "tokens": 132,
+     "copies": 2,
+     "first": {
+      "name": "scripts/test-package.ts",
+      "start": 37,
+      "end": 44
+     },
+     "others": [
+      {
+       "name": "scripts/test-standalone.ts",
+       "start": 36,
+       "end": 43
+      }
+     ]
+    },
+    {
+     "format": "tsx",
+     "lines": 23,
+     "tokens": 132,
+     "copies": 2,
+     "first": {
+      "name": "web/src/components/FindingsInbox.tsx",
+      "start": 747,
+      "end": 769
+     },
+     "others": [
+      {
+       "name": "web/src/components/PentestFindingDetail.tsx",
+       "start": 185,
+       "end": 207
+      }
+     ]
+    }
+   ],
+   "code": {
+    "sources": 173,
+    "lines": 31442,
+    "tokens": 304251,
+    "clones": 40,
+    "duplicatedLines": 371,
+    "duplicatedTokens": 3213,
+    "percentage": 1.18,
+    "percentageTokens": 1.06,
+    "formats": [
+     {
+      "format": "tsx",
+      "sources": 57,
+      "lines": 13388,
+      "clones": 23,
+      "duplicatedLines": 230,
+      "percentage": 1.72
+     },
+     {
+      "format": "typescript",
+      "sources": 77,
+      "lines": 9415,
+      "clones": 11,
+      "duplicatedLines": 84,
+      "percentage": 0.89
+     },
+     {
+      "format": "python",
+      "sources": 36,
+      "lines": 8452,
+      "clones": 6,
+      "duplicatedLines": 57,
+      "percentage": 0.67
+     },
+     {
+      "format": "bash",
+      "sources": 2,
+      "lines": 164,
+      "clones": 0,
+      "duplicatedLines": 0,
+      "percentage": 0
+     },
+     {
+      "format": "javascript",
+      "sources": 1,
+      "lines": 23,
+      "clones": 0,
+      "duplicatedLines": 0,
+      "percentage": 0
+     }
+    ],
+    "topClones": [
+     {
+      "format": "typescript",
+      "lines": 16,
+      "tokens": 205,
+      "copies": 2,
+      "first": {
+       "name": "src/harnesses/code-scanning/openai.ts",
+       "start": 73,
+       "end": 88
+      },
+      "others": [
+       {
+        "name": "src/providers/chat-completions.ts",
+        "start": 89,
+        "end": 104
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "  if (response.ok) return responseSchema.parse(await readJsonLimited(response, MAX_COMPLETION_BYTES, \"OpenAI\"));",
+        "} catch (error: any) {",
+        "  if (signal.aborted) throw signal.reason;",
+        "  const transient = error instanceof TypeError || [\"TimeoutError\", \"AbortError\"].includes(error?.name) || [\"ECONNRESET\", \"ETIMEDOUT\", \"ECONNREFUSED\", \"EPIPE\"].…",
+        "  if (!transient) throw new Error(`${this.label} returned an invalid response; this pass is incomplete.`);",
+        "  if (attempt === 2) throw new Error(`${this.label} request failed after 3 attempts (timeout or connection failure). The task can be resumed.`);",
+        "  onEvent?.(`Provider request interrupted; retry ${attempt + 2}/3 after ${2 ** attempt}s.`);",
+        "  await wait(2 ** attempt); continue;",
+        "}",
+        "if ((response.status === 429 || response.status >= 500) && attempt < 2) {"
+       ],
+       "total": 16
+      }
+     },
+     {
+      "format": "python",
+      "lines": 22,
+      "tokens": 182,
+      "copies": 2,
+      "first": {
+       "name": "src/harnesses/pentest/engine/src/ph4/issues.py",
+       "start": 184,
+       "end": 205
+      },
+      "others": [
+       {
+        "name": "src/harnesses/pentest/engine/src/ph4/review.py",
+        "start": 244,
+        "end": 265
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "usage: dict[str, int] = {}",
+        "last_error = \"\"",
+        "for attempt in range(3):",
+        "    # A run's time limit (monotonic deadline) bounds every attempt; past it, this stage fails open.",
+        "    attempt_timeout = timeout_seconds if deadline is None else min(timeout_seconds, deadline - time.monotonic())",
+        "    if attempt_timeout < 15:",
+        "        last_error = last_error or \"the pentest's time limit was reached\"",
+        "        break",
+        "    try:",
+        "        response = responses.create(timeout=attempt_timeout, **request)"
+       ],
+       "total": 22
+      }
+     },
+     {
+      "format": "tsx",
+      "lines": 8,
+      "tokens": 51,
+      "copies": 4,
+      "first": {
+       "name": "web/src/components/Onboarding.tsx",
+       "start": 353,
+       "end": 360
+      },
+      "others": [
+       {
+        "name": "web/src/components/ProviderCredentials.tsx",
+        "start": 88,
+        "end": 95
+       },
+       {
+        "name": "web/src/pages/NewScanPage.tsx",
+        "start": 160,
+        "end": 167
+       },
+       {
+        "name": "web/src/pages/ScansPage.tsx",
+        "start": 86,
+        "end": 93
+       }
+      ],
+      "excerpt": {
+       "lines": [
+        "    await work(signal);",
+        "  } catch (failure) {",
+        "    if (action.owns(signal)) setError(errorMessage(failure));",
+        "  } finally {",
+        "    if (action.owns(signal)) setBusy(false);",
+        "    action.finish(signal);",
+        "  }",
+        "}"
+       ],
+       "total": 8
+      }
+     },
+     {
+      "format": "typescript",
+      "lines": 15,
+      "tokens": 147,
+      "copies": 2,
+      "first": {
+       "name": "src/harnesses/code-scanning/openai.ts",
+       "start": 55,
+       "end": 69
+      },
+      "others": [
+       {
+        "name": "src/providers/chat-completions.ts",
+        "start": 71,
+        "end": 85
+       }
+      ]
+     },
+     {
+      "format": "tsx",
+      "lines": 16,
+      "tokens": 140,
+      "copies": 2,
+      "first": {
+       "name": "web/src/components/FindingsInbox.tsx",
+       "start": 580,
+       "end": 595
+      },
+      "others": [
+       {
+        "name": "web/src/components/PentestFindingDetail.tsx",
+        "start": 35,
+        "end": 50
+       }
+      ]
+     },
+     {
+      "format": "typescript",
+      "lines": 8,
+      "tokens": 132,
+      "copies": 2,
+      "first": {
+       "name": "scripts/test-package.ts",
+       "start": 37,
+       "end": 44
+      },
+      "others": [
+       {
+        "name": "scripts/test-standalone.ts",
+        "start": 36,
+        "end": 43
+       }
+      ]
+     },
+     {
+      "format": "tsx",
+      "lines": 23,
+      "tokens": 132,
+      "copies": 2,
+      "first": {
+       "name": "web/src/components/FindingsInbox.tsx",
+       "start": 747,
+       "end": 769
+      },
+      "others": [
+       {
+        "name": "web/src/components/PentestFindingDetail.tsx",
+        "start": 185,
+        "end": 207
+       }
+      ]
+     },
+     {
+      "format": "python",
+      "lines": 10,
+      "tokens": 123,
+      "copies": 2,
+      "first": {
+       "name": "src/harnesses/pentest/engine/src/ph4/poc.py",
+       "start": 139,
+       "end": 148
+      },
+      "others": [
+       {
+        "name": "src/harnesses/pentest/engine/src/ph4/validate.py",
+        "start": 136,
+        "end": 145
+       }
+      ]
+     },
+     {
+      "format": "tsx",
+      "lines": 6,
+      "tokens": 109,
+      "copies": 2,
+      "first": {
+       "name": "web/src/components/ChatMarkdown.tsx",
+       "start": 62,
+       "end": 67
+      },
+      "others": [
+       {
+        "name": "web/src/components/ChatMarkdown.tsx",
+        "start": 75,
+        "end": 80
+       }
+      ]
+     },
+     {
+      "format": "tsx",
+      "lines": 16,
+      "tokens": 102,
+      "copies": 2,
+      "first": {
+       "name": "web/src/components/FindingsInbox.tsx",
+       "start": 672,
+       "end": 687
+      },
+      "others": [
+       {
+        "name": "web/src/components/PentestFindingDetail.tsx",
+        "start": 115,
+        "end": 130
+       }
+      ]
+     }
+    ],
+    "generated": {
+     "files": 0,
+     "minified": 0,
+     "sample": []
+    }
+   },
+   "health": {
+    "score": 69.3,
+    "grade": "C",
+    "size": {
+     "lines": 40862,
+     "files": 239,
+     "class": "M"
+    },
+    "dimensions": [
+     {
+      "id": "duplication",
+      "source": "jscpd",
+      "value": 1.5,
+      "adjusted": 1.6,
+      "lines": 607,
+      "halfLife": 8.5,
+      "formats": [
+       "typescript",
+       "tsx",
+       "python",
+       "bash",
+       "docker",
+       "javascript"
+      ],
+      "excluded": [
+       "markup",
+       "text",
+       "data"
+      ],
+      "weight": 1,
+      "score": 87.9
+     },
+     {
+      "id": "dead-code",
+      "source": "jscpd",
+      "value": 0.5,
+      "adjusted": 0.6,
+      "lines": 195,
+      "halfLife": 7.5,
+      "coverage": 99.4,
+      "weight": 0.994,
+      "score": 94.6
+     },
+     {
+      "id": "complexity",
+      "source": "jscpd",
+      "value": 68.1,
+      "adjusted": 65.9,
+      "lines": 27843,
+      "halfLife": 50,
+      "weight": 1,
+      "score": 40.1
+     }
+    ]
+   },
+   "complexity": {
+    "total": 12828,
+    "mean": 53.7,
+    "files": [
+     {
+      "path": "web/src/pages/pentests/PentestRunPage.tsx",
+      "complexity": 600,
+      "lines": 1050,
+      "bytes": 61948
+     },
+     {
+      "path": "src/harnesses/pentest/pentests.ts",
+      "complexity": 426,
+      "lines": 852,
+      "bytes": 53991
+     },
+     {
+      "path": "web/src/pages/pentests/NewPentest.tsx",
+      "complexity": 391,
+      "lines": 1071,
+      "bytes": 48609
+     },
+     {
+      "path": "src/harnesses/code-scanning/scanner.ts",
+      "complexity": 368,
+      "lines": 568,
+      "bytes": 48482
+     },
+     {
+      "path": "web/src/components/Onboarding.tsx",
+      "complexity": 341,
+      "lines": 1052,
+      "bytes": 49001
+     },
+     {
+      "path": "src/harnesses/pentest/engine/src/ph4/pentest.py",
+      "complexity": 289,
+      "lines": 1005,
+      "bytes": 61329
+     },
+     {
+      "path": "src/core/chat-tools.ts",
+      "complexity": 255,
+      "lines": 469,
+      "bytes": 38298
+     },
+     {
+      "path": "src/harnesses/pentest/engine/src/ph4/source_map.py",
+      "complexity": 238,
+      "lines": 469,
+      "bytes": 23562
+     },
+     {
+      "path": "web/src/pages/HomePage.tsx",
+      "complexity": 237,
+      "lines": 601,
+      "bytes": 26945
+     },
+     {
+      "path": "src/core/workspace.ts",
+      "complexity": 227,
+      "lines": 492,
+      "bytes": 33461
+     }
+    ]
+   },
+   "deadCode": {
+    "percentage": 0.48,
+    "findings": 20,
+    "files": 239,
+    "byCategory": [
+     {
+      "category": "unused-file",
+      "count": 1
+     },
+     {
+      "category": "unused-export",
+      "count": 9
+     },
+     {
+      "category": "unused-symbol",
+      "count": 1
+     },
+     {
+      "category": "unused-import",
+      "count": 9
+     }
+    ],
+    "largest": [
+     {
+      "category": "unused-export",
+      "path": "src/harnesses/pentest/engine/src/ph4/variants.py",
+      "name": "VARIANTS",
+      "line": 155,
+      "lines": 48
+     },
+     {
+      "category": "unused-file",
+      "path": "src/harnesses/pentest/engine/src/ph4/providers.py",
+      "name": "",
+      "line": 1,
+      "lines": 46
+     },
+     {
+      "category": "unused-export",
+      "path": "src/harnesses/pentest/runner.ts",
+      "name": "localLauncher",
+      "line": 215,
+      "lines": 45
+     },
+     {
+      "category": "unused-export",
+      "path": "src/harnesses/pentest/engine/src/ph4/variants.py",
+      "name": "RUN_OPTIONS",
+      "line": 137,
+      "lines": 17
+     },
+     {
+      "category": "unused-export",
+      "path": "web/src/components/nucleo-icons.tsx",
+      "name": "XCircle",
+      "line": 125,
+      "lines": 7
+     },
+     {
+      "category": "unused-export",
+      "path": "web/src/components/nucleo-icons.tsx",
+      "name": "Lock",
+      "line": 482,
+      "lines": 7
+     },
+     {
+      "category": "unused-symbol",
+      "path": "web/src/pages/ScanDetail.tsx",
+      "name": "compact",
+      "line": 59,
+      "lines": 7
+     },
+     {
+      "category": "unused-export",
+      "path": "web/src/components/nucleo-icons.tsx",
+      "name": "CheckCircle2",
+      "line": 134,
+      "lines": 6
+     },
+     {
+      "category": "unused-import",
+      "path": "src/cli/run.ts",
+      "name": "providerDefinitions",
+      "line": 3,
+      "lines": 1
+     },
+     {
+      "category": "unused-import",
+      "path": "src/harnesses/pentest/engine/scripts/watch_proxy.py",
+      "name": "sys",
+      "line": 18,
+      "lines": 1
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,766 @@
+{
+ "name": "google-research/harness2",
+ "url": "https://github.com/google-research/harness2",
+ "appearances": [
+  {
+   "date": "2026-12-21",
+   "rank": 4,
+   "stars": 31142,
+   "starsToday": 352,
+   "headSha": "6868817518876de8fd170c6a8354daca273b6191",
+   "sources": 76,
+   "lines": 18904,
+   "clones": 35,
+   "duplicatedLines": 469,
+   "percentage": 2.48,
+   "codePercentage": 2.03,
+   "codeSources": 42,
+   "healthScore": 72.2,
+   "healthGrade": "B"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T05:23:46.058Z",
+  "name": "google-research/harness2",
+  "url": "https://github.com/google-research/harness2",
+  "description": "",
+  "language": "Python",
+  "stars": 31142,
+  "starsToday": 352,
+  "defaultBranch": "main",
+  "headSha": "6868817518876de8fd170c6a8354daca273b6191",
+  "durationMs": 893,
+  "total": {
+   "sources": 76,
+   "lines": 18904,
+   "tokens": 116068,
+   "clones": 35,
+   "duplicatedLines": 469,
+   "duplicatedTokens": 3289,
+   "percentage": 2.48,
+   "percentageTokens": 2.83
+  },
+  "formats": [
+   {
+    "format": "python",
+    "sources": 54,
+    "lines": 16007,
+    "clones": 31,
+    "duplicatedLines": 415,
+    "percentage": 2.59
+   },
+   {
+    "format": "bash",
+    "sources": 7,
+    "lines": 207,
+    "clones": 4,
+    "duplicatedLines": 54,
+    "percentage": 26.09
+   },
+   {
+    "format": "txt",
+    "sources": 5,
+    "lines": 1865,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "markdown",
+    "sources": 7,
+    "lines": 725,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "json",
+    "sources": 1,
+    "lines": 49,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "toml",
+    "sources": 1,
+    "lines": 44,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "text",
+    "sources": 1,
+    "lines": 7,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   }
+  ],
+  "topClones": [
+   {
+    "format": "python",
+    "lines": 50,
+    "tokens": 338,
+    "first": {
+     "name": "tests/test_lab_judge_patch.py",
+     "start": 60,
+     "end": 109
+    },
+    "others": [
+     {
+      "name": "tests/test_lab_nested_deliverables.py",
+      "start": 60,
+      "end": 109
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "class LabJudgePatchTests(unittest.TestCase):",
+      "    def setUp(self):",
+      "        temporary = tempfile.TemporaryDirectory()",
+      "        self.addCleanup(temporary.cleanup)",
+      "        self.root = Path(temporary.name)",
+      "        provenance = json.loads((FIXTURE / \"PROVENANCE.json\").read_text())",
+      "        self.assertEqual(provenance[\"commit\"], config.DEPENDENCY_PINS[\"harvey-labs\"])",
+      "        for name, expected in provenance[\"sha256\"].items():",
+      "            self.assertEqual(hashlib.sha256((FIXTURE / name).read_bytes()).hexdigest(), expected)",
+      "        assets = json.loads((ROOT / \"dependencies/ASSETS.json\").read_text())"
+     ],
+     "total": 50
+    },
+    "kind": "tests"
+   },
+   {
+    "format": "python",
+    "lines": 27,
+    "tokens": 326,
+    "first": {
+     "name": "harness2/core/prompts.py",
+     "start": 167,
+     "end": 193
+    },
+    "others": [
+     {
+      "name": "harness2/core/prompts.py",
+      "start": 266,
+      "end": 292
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "   provides in the workspace.",
+      "",
+      "THE DELIVERABLE'S SHAPE BELONGS TO THE REQUEST, NOT TO YOU. A harness changes HOW the agent",
+      "works; it must never change WHAT SHAPE it delivers. Where the task names fields, columns, sheets,",
+      "sections or an order, that shape is part of what was asked for. A component that tells the agent",
+      "to add explanatory columns, restate a derivation inside the artifact, rename a header for",
+      "clarity, or surface intermediate values so a reviewer can check them is CHANGING THE DELIVERABLE",
+      "-- and a downstream reader or importer keys on exact names and positions. Guidance that makes the",
+      "agent's reasoning visible belongs in the harness text or the trajectory, never in the artifact.",
+      "A value the task asks for must be delivered AS A VALUE: a formula, a placeholder or a"
+     ],
+     "total": 27
+    },
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 45,
+    "tokens": 242,
+    "first": {
+     "name": "tests/test_lab_judge_patch.py",
+     "start": 16,
+     "end": 60
+    },
+    "others": [
+     {
+      "name": "tests/test_lab_nested_deliverables.py",
+      "start": 16,
+      "end": 60
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "\"\"\"Apply the shipped LAB patch to its exact MIT upstream and replay grading offline.\"\"\"",
+      "",
+      "import ast",
+      "import contextlib",
+      "import hashlib",
+      "import io",
+      "import json",
+      "import os",
+      "import re",
+      "import shutil"
+     ],
+     "total": 45
+    },
+    "kind": "tests"
+   },
+   {
+    "format": "bash",
+    "lines": 19,
+    "tokens": 102,
+    "first": {
+     "name": "scripts/run_jobbench.sh",
+     "start": 27,
+     "end": 45
+    },
+    "others": [
+     {
+      "name": "scripts/run_lab.sh",
+      "start": 27,
+      "end": 45
+     },
+     {
+      "name": "scripts/run_workbuddy.sh",
+      "start": 28,
+      "end": 46
+     }
+    ],
+    "copies": 3,
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 16,
+    "tokens": 175,
+    "first": {
+     "name": "harness2/core/prompts.py",
+     "start": 124,
+     "end": 139
+    },
+    "others": [
+     {
+      "name": "harness2/core/prompts.py",
+      "start": 232,
+      "end": 247
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 7,
+    "tokens": 66,
+    "first": {
+     "name": "tests/test_jobbench_worker_failure.py",
+     "start": 40,
+     "end": 46
+    },
+    "others": [
+     {
+      "name": "tests/test_lab_judge_patch.py",
+      "start": 60,
+      "end": 66
+     },
+     {
+      "name": "tests/test_lab_nested_deliverables.py",
+      "start": 60,
+      "end": 66
+     }
+    ],
+    "copies": 3,
+    "kind": "tests"
+   },
+   {
+    "format": "python",
+    "lines": 37,
+    "tokens": 130,
+    "first": {
+     "name": "tests/test_lab_judge_patch.py",
+     "start": 109,
+     "end": 145
+    },
+    "others": [
+     {
+      "name": "tests/test_lab_nested_deliverables.py",
+      "start": 112,
+      "end": 148
+     }
+    ],
+    "copies": 2,
+    "kind": "tests"
+   },
+   {
+    "format": "python",
+    "lines": 7,
+    "tokens": 110,
+    "first": {
+     "name": "harness2/core/prompts.py",
+     "start": 452,
+     "end": 458
+    },
+    "others": [
+     {
+      "name": "harness2/core/prompts.py",
+      "start": 500,
+      "end": 506
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 15,
+    "tokens": 108,
+    "first": {
+     "name": "harness2/benchmarks/jobbench.py",
+     "start": 77,
+     "end": 91
+    },
+    "others": [
+     {
+      "name": "harness2/benchmarks/workbuddy.py",
+      "start": 149,
+      "end": 163
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 18,
+    "tokens": 105,
+    "first": {
+     "name": "harness2/benchmarks/jobbench.py",
+     "start": 55,
+     "end": 72
+    },
+    "others": [
+     {
+      "name": "harness2/benchmarks/lab.py",
+      "start": 423,
+      "end": 440
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   }
+  ],
+  "code": {
+   "sources": 42,
+   "lines": 13426,
+   "tokens": 78841,
+   "clones": 23,
+   "duplicatedLines": 272,
+   "duplicatedTokens": 2047,
+   "percentage": 2.03,
+   "percentageTokens": 2.6,
+   "formats": [
+    {
+     "format": "python",
+     "sources": 39,
+     "lines": 13269,
+     "clones": 19,
+     "duplicatedLines": 218,
+     "percentage": 1.64
+    },
+    {
+     "format": "bash",
+     "sources": 3,
+     "lines": 157,
+     "clones": 4,
+     "duplicatedLines": 54,
+     "percentage": 34.39
+    }
+   ],
+   "topClones": [
+    {
+     "format": "python",
+     "lines": 27,
+     "tokens": 326,
+     "first": {
+      "name": "harness2/core/prompts.py",
+      "start": 167,
+      "end": 193
+     },
+     "others": [
+      {
+       "name": "harness2/core/prompts.py",
+       "start": 266,
+       "end": 292
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "   provides in the workspace.",
+       "",
+       "THE DELIVERABLE'S SHAPE BELONGS TO THE REQUEST, NOT TO YOU. A harness changes HOW the agent",
+       "works; it must never change WHAT SHAPE it delivers. Where the task names fields, columns, sheets,",
+       "sections or an order, that shape is part of what was asked for. A component that tells the agent",
+       "to add explanatory columns, restate a derivation inside the artifact, rename a header for",
+       "clarity, or surface intermediate values so a reviewer can check them is CHANGING THE DELIVERABLE",
+       "-- and a downstream reader or importer keys on exact names and positions. Guidance that makes the",
+       "agent's reasoning visible belongs in the harness text or the trajectory, never in the artifact.",
+       "A value the task asks for must be delivered AS A VALUE: a formula, a placeholder or a"
+      ],
+      "total": 27
+     },
+     "kind": "code"
+    },
+    {
+     "format": "bash",
+     "lines": 19,
+     "tokens": 102,
+     "first": {
+      "name": "scripts/run_jobbench.sh",
+      "start": 27,
+      "end": 45
+     },
+     "others": [
+      {
+       "name": "scripts/run_lab.sh",
+       "start": 27,
+       "end": 45
+      },
+      {
+       "name": "scripts/run_workbuddy.sh",
+       "start": 28,
+       "end": 46
+      }
+     ],
+     "copies": 3,
+     "excerpt": {
+      "lines": [
+       "run=(--bench jb --substrate \"$SUBSTRATE\" --k \"$K\" --mode \"$MODE\")",
+       "",
+       "# Keep refinement, judging and reporting in the same seeded namespace.",
+       "seed_value=\"\"",
+       "has_seed=0",
+       "expect_seed=0",
+       "for arg in \"$@\"; do",
+       "  if ((expect_seed)); then",
+       "    seed_value=$arg; has_seed=1; expect_seed=0",
+       "    continue"
+      ],
+      "total": 19
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 16,
+     "tokens": 175,
+     "first": {
+      "name": "harness2/core/prompts.py",
+      "start": 124,
+      "end": 139
+     },
+     "others": [
+      {
+       "name": "harness2/core/prompts.py",
+       "start": 232,
+       "end": 247
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "reading; a hook cannot.",
+       "",
+       "Change only what a trajectory shows needs changing -- but WHERE you change something, the FORM",
+       "matters as much as the content, and the cheap form is not the obvious one.",
+       "",
+       "ALWAYS-ON PROSE IS THE EXPENSIVE OPTION. Every word of it is in context on every run, competing",
+       "with the agent's own output budget -- and the most costly failure on this work is a run that",
+       "reasons until the budget is gone and produces nothing. Adding prose makes that MORE likely, not",
+       "less. An on-demand component costs nothing until the moment it is invoked.",
+       ""
+      ],
+      "total": 16
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 7,
+     "tokens": 110,
+     "first": {
+      "name": "harness2/core/prompts.py",
+      "start": 452,
+      "end": 458
+     },
+     "others": [
+      {
+       "name": "harness2/core/prompts.py",
+       "start": 500,
+       "end": 506
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 15,
+     "tokens": 108,
+     "first": {
+      "name": "harness2/benchmarks/jobbench.py",
+      "start": 77,
+      "end": 91
+     },
+     "others": [
+      {
+       "name": "harness2/benchmarks/workbuddy.py",
+       "start": 149,
+       "end": 163
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 18,
+     "tokens": 105,
+     "first": {
+      "name": "harness2/benchmarks/jobbench.py",
+      "start": 55,
+      "end": 72
+     },
+     "others": [
+      {
+       "name": "harness2/benchmarks/lab.py",
+       "start": 423,
+       "end": 440
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "bash",
+     "lines": 8,
+     "tokens": 52,
+     "first": {
+      "name": "scripts/run_jobbench.sh",
+      "start": 45,
+      "end": 52
+     },
+     "others": [
+      {
+       "name": "scripts/run_lab.sh",
+       "start": 45,
+       "end": 52
+      },
+      {
+       "name": "scripts/run_workbuddy.sh",
+       "start": 46,
+       "end": 53
+      }
+     ],
+     "copies": 3,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 11,
+     "tokens": 95,
+     "first": {
+      "name": "harness2/benchmarks/jobbench.py",
+      "start": 81,
+      "end": 91
+     },
+     "others": [
+      {
+       "name": "harness2/benchmarks/lab.py",
+       "start": 268,
+       "end": 278
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 10,
+     "tokens": 82,
+     "first": {
+      "name": "harness2/core/judge.py",
+      "start": 115,
+      "end": 124
+     },
+     "others": [
+      {
+       "name": "harness2/core/judge.py",
+       "start": 147,
+       "end": 156
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 20,
+     "tokens": 78,
+     "first": {
+      "name": "harness2/core/recursion.py",
+      "start": 394,
+      "end": 413
+     },
+     "others": [
+      {
+       "name": "harness2/core/recursion.py",
+       "start": 520,
+       "end": 539
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 0,
+    "minified": 0,
+    "sample": []
+   }
+  },
+  "health": {
+   "score": 72.2,
+   "grade": "B",
+   "size": {
+    "lines": 16164,
+    "files": 57,
+    "class": "M"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 2.9,
+     "adjusted": 3,
+     "lines": 469,
+     "halfLife": 8.5,
+     "formats": [
+      "python",
+      "bash"
+     ],
+     "excluded": [
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 78.5
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 0.1,
+     "adjusted": 0.5,
+     "lines": 21,
+     "halfLife": 7.5,
+     "coverage": 99.6,
+     "weight": 0.996,
+     "score": 95.8
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 53.2,
+     "adjusted": 49.6,
+     "lines": 8600,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 50.2
+    }
+   ]
+  },
+  "complexity": {
+   "total": 2474,
+   "mean": 43.4,
+   "files": [
+    {
+     "path": "harness2/core/schedule.py",
+     "complexity": 214,
+     "lines": 918,
+     "bytes": 33567
+    },
+    {
+     "path": "harness2/benchmarks/workbuddy.py",
+     "complexity": 180,
+     "lines": 1029,
+     "bytes": 41933
+    },
+    {
+     "path": "harness2/benchmarks/lab.py",
+     "complexity": 141,
+     "lines": 1025,
+     "bytes": 46045
+    },
+    {
+     "path": "harness2/core/tree.py",
+     "complexity": 135,
+     "lines": 427,
+     "bytes": 16265
+    },
+    {
+     "path": "harness2/substrate/codex.py",
+     "complexity": 116,
+     "lines": 480,
+     "bytes": 18094
+    },
+    {
+     "path": "harness2/core/proposer.py",
+     "complexity": 114,
+     "lines": 527,
+     "bytes": 18500
+    },
+    {
+     "path": "harness2/core/context.py",
+     "complexity": 113,
+     "lines": 546,
+     "bytes": 21597
+    },
+    {
+     "path": "harness2/core/selection.py",
+     "complexity": 89,
+     "lines": 505,
+     "bytes": 18262
+    },
+    {
+     "path": "harness2/benchmarks/wb_render.py",
+     "complexity": 87,
+     "lines": 577,
+     "bytes": 20690
+    },
+    {
+     "path": "harness2/core/recursion.py",
+     "complexity": 76,
+     "lines": 589,
+     "bytes": 19376
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 0.13,
+   "findings": 1,
+   "files": 59,
+   "byCategory": [
+    {
+     "category": "unused-export",
+     "count": 1
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-export",
+     "path": "harness2/substrate/codex.py",
+     "name": "final_message",
+     "line": 460,
+     "lines": 21
+    }
+   ]
+  }
+ }
+}

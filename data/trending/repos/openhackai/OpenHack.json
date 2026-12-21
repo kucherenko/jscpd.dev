@@ -1,0 +1,907 @@
+{
+ "name": "openhackai/OpenHack",
+ "url": "https://github.com/openhackai/OpenHack",
+ "appearances": [
+  {
+   "date": "2026-12-21",
+   "rank": 7,
+   "stars": 3168,
+   "starsToday": 511,
+   "headSha": "2789eadd8e41e8c15444a835f25f46a30a4cefe0",
+   "sources": 275,
+   "lines": 50830,
+   "clones": 78,
+   "duplicatedLines": 663,
+   "percentage": 1.3,
+   "codePercentage": 1.18,
+   "codeSources": 173,
+   "healthScore": 69.3,
+   "healthGrade": "C"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T05:23:46.058Z",
+  "name": "openhackai/OpenHack",
+  "url": "https://github.com/openhackai/OpenHack",
+  "description": "The #1 Open Source Pentest Harness",
+  "language": "TypeScript",
+  "stars": 3168,
+  "starsToday": 511,
+  "defaultBranch": "main",
+  "headSha": "2789eadd8e41e8c15444a835f25f46a30a4cefe0",
+  "durationMs": 1465,
+  "total": {
+   "sources": 275,
+   "lines": 50830,
+   "tokens": 500003,
+   "clones": 78,
+   "duplicatedLines": 663,
+   "duplicatedTokens": 6027,
+   "percentage": 1.3,
+   "percentageTokens": 1.21
+  },
+  "formats": [
+   {
+    "format": "typescript",
+    "sources": 121,
+    "lines": 15037,
+    "clones": 40,
+    "duplicatedLines": 284,
+    "percentage": 1.89
+   },
+   {
+    "format": "tsx",
+    "sources": 57,
+    "lines": 13388,
+    "clones": 23,
+    "duplicatedLines": 230,
+    "percentage": 1.72
+   },
+   {
+    "format": "python",
+    "sources": 56,
+    "lines": 12170,
+    "clones": 9,
+    "duplicatedLines": 93,
+    "percentage": 0.76
+   },
+   {
+    "format": "css",
+    "sources": 10,
+    "lines": 8085,
+    "clones": 5,
+    "duplicatedLines": 48,
+    "percentage": 0.59
+   },
+   {
+    "format": "yaml",
+    "sources": 4,
+    "lines": 205,
+    "clones": 1,
+    "duplicatedLines": 8,
+    "percentage": 3.9
+   },
+   {
+    "format": "markdown",
+    "sources": 9,
+    "lines": 968,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "json",
+    "sources": 6,
+    "lines": 493,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "bash",
+    "sources": 5,
+    "lines": 235,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "txt",
+    "sources": 1,
+    "lines": 92,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "docker",
+    "sources": 2,
+    "lines": 80,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   }
+  ],
+  "topClones": [
+   {
+    "format": "typescript",
+    "lines": 16,
+    "tokens": 205,
+    "first": {
+     "name": "src/harnesses/code-scanning/openai.ts",
+     "start": 73,
+     "end": 88
+    },
+    "others": [
+     {
+      "name": "src/providers/chat-completions.ts",
+      "start": 89,
+      "end": 104
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "  if (response.ok) return responseSchema.parse(await readJsonLimited(response, MAX_COMPLETION_BYTES, \"OpenAI\"));",
+      "} catch (error: any) {",
+      "  if (signal.aborted) throw signal.reason;",
+      "  const transient = error instanceof TypeError || [\"TimeoutError\", \"AbortError\"].includes(error?.name) || [\"ECONNRESET\", \"ETIMEDOUT\", \"ECONNREFUSED\", \"EPIPE\"].…",
+      "  if (!transient) throw new Error(`${this.label} returned an invalid response; this pass is incomplete.`);",
+      "  if (attempt === 2) throw new Error(`${this.label} request failed after 3 attempts (timeout or connection failure). The task can be resumed.`);",
+      "  onEvent?.(`Provider request interrupted; retry ${attempt + 2}/3 after ${2 ** attempt}s.`);",
+      "  await wait(2 ** attempt); continue;",
+      "}",
+      "if ((response.status === 429 || response.status >= 500) && attempt < 2) {"
+     ],
+     "total": 16
+    },
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 22,
+    "tokens": 182,
+    "first": {
+     "name": "src/harnesses/pentest/engine/src/ph4/issues.py",
+     "start": 184,
+     "end": 205
+    },
+    "others": [
+     {
+      "name": "src/harnesses/pentest/engine/src/ph4/review.py",
+      "start": 244,
+      "end": 265
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "usage: dict[str, int] = {}",
+      "last_error = \"\"",
+      "for attempt in range(3):",
+      "    # A run's time limit (monotonic deadline) bounds every attempt; past it, this stage fails open.",
+      "    attempt_timeout = timeout_seconds if deadline is None else min(timeout_seconds, deadline - time.monotonic())",
+      "    if attempt_timeout < 15:",
+      "        last_error = last_error or \"the pentest's time limit was reached\"",
+      "        break",
+      "    try:",
+      "        response = responses.create(timeout=attempt_timeout, **request)"
+     ],
+     "total": 22
+    },
+    "kind": "code"
+   },
+   {
+    "format": "typescript",
+    "lines": 18,
+    "tokens": 169,
+    "first": {
+     "name": "tests/chat-actions.test.ts",
+     "start": 8,
+     "end": 25
+    },
+    "others": [
+     {
+      "name": "tests/chat-edge-cases.test.ts",
+      "start": 8,
+      "end": 29
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "import { createEnvelopeSchema } from \"../src/providers/cli-protocol\";",
+      "import type { AgentClient, AgentOptions } from \"../src/harnesses/code-scanning/openai\";",
+      "import type { Chat } from \"../src/shared/chat\";",
+      "import type { Settings } from \"../src/shared/contracts\";",
+      "import { startDashboard } from \"../src/server\";",
+      "",
+      "const directories: string[] = [];",
+      "const workspaces: LocalWorkspace[] = [];",
+      "const servers: Bun.Server<void>[] = [];",
+      "afterEach(async () => {"
+     ],
+     "total": 18
+    },
+    "excerptSecond": {
+     "lines": [
+      "import type { Finding } from \"../src/harnesses/code-scanning/types\";",
+      "import type { AgentClient, AgentOptions } from \"../src/harnesses/code-scanning/openai\";",
+      "import type { Chat } from \"../src/shared/chat\";",
+      "import type { Settings } from \"../src/shared/contracts\";",
+      "import { startDashboard } from \"../src/server\";",
+      "",
+      "/**",
+      " * Home chat edge cases: project scope (and switching it mid-chat), switching",
+      " * provider and model mid-chat, failures, and action cards under both.",
+      " */"
+     ],
+     "total": 22
+    },
+    "kind": "tests"
+   },
+   {
+    "format": "typescript",
+    "lines": 9,
+    "tokens": 159,
+    "first": {
+     "name": "tests/harnesses/code-scanning/workspace.test.ts",
+     "start": 23,
+     "end": 31
+    },
+    "others": [
+     {
+      "name": "tests/server.test.ts",
+      "start": 272,
+      "end": 285
+     }
+    ],
+    "copies": 2,
+    "kind": "tests"
+   },
+   {
+    "format": "tsx",
+    "lines": 8,
+    "tokens": 51,
+    "first": {
+     "name": "web/src/components/Onboarding.tsx",
+     "start": 353,
+     "end": 360
+    },
+    "others": [
+     {
+      "name": "web/src/components/ProviderCredentials.tsx",
+      "start": 88,
+      "end": 95
+     },
+     {
+      "name": "web/src/pages/NewScanPage.tsx",
+      "start": 160,
+      "end": 167
+     },
+     {
+      "name": "web/src/pages/ScansPage.tsx",
+      "start": 86,
+      "end": 93
+     }
+    ],
+    "copies": 4,
+    "kind": "code"
+   },
+   {
+    "format": "typescript",
+    "lines": 15,
+    "tokens": 147,
+    "first": {
+     "name": "src/harnesses/code-scanning/openai.ts",
+     "start": 55,
+     "end": 69
+    },
+    "others": [
+     {
+      "name": "src/providers/chat-completions.ts",
+      "start": 71,
+      "end": 85
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "typescript",
+    "lines": 12,
+    "tokens": 142,
+    "first": {
+     "name": "tests/chat-actions.test.ts",
+     "start": 11,
+     "end": 22
+    },
+    "others": [
+     {
+      "name": "tests/chat.test.ts",
+      "start": 9,
+      "end": 21
+     }
+    ],
+    "copies": 2,
+    "kind": "tests"
+   },
+   {
+    "format": "tsx",
+    "lines": 16,
+    "tokens": 140,
+    "first": {
+     "name": "web/src/components/FindingsInbox.tsx",
+     "start": 580,
+     "end": 595
+    },
+    "others": [
+     {
+      "name": "web/src/components/PentestFindingDetail.tsx",
+      "start": 35,
+      "end": 50
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "typescript",
+    "lines": 8,
+    "tokens": 132,
+    "first": {
+     "name": "scripts/test-package.ts",
+     "start": 37,
+     "end": 44
+    },
+    "others": [
+     {
+      "name": "scripts/test-standalone.ts",
+      "start": 36,
+      "end": 43
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "tsx",
+    "lines": 23,
+    "tokens": 132,
+    "first": {
+     "name": "web/src/components/FindingsInbox.tsx",
+     "start": 747,
+     "end": 769
+    },
+    "others": [
+     {
+      "name": "web/src/components/PentestFindingDetail.tsx",
+      "start": 185,
+      "end": 207
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   }
+  ],
+  "code": {
+   "sources": 173,
+   "lines": 31442,
+   "tokens": 304251,
+   "clones": 40,
+   "duplicatedLines": 371,
+   "duplicatedTokens": 3213,
+   "percentage": 1.18,
+   "percentageTokens": 1.06,
+   "formats": [
+    {
+     "format": "tsx",
+     "sources": 57,
+     "lines": 13388,
+     "clones": 23,
+     "duplicatedLines": 230,
+     "percentage": 1.72
+    },
+    {
+     "format": "typescript",
+     "sources": 77,
+     "lines": 9415,
+     "clones": 11,
+     "duplicatedLines": 84,
+     "percentage": 0.89
+    },
+    {
+     "format": "python",
+     "sources": 36,
+     "lines": 8452,
+     "clones": 6,
+     "duplicatedLines": 57,
+     "percentage": 0.67
+    },
+    {
+     "format": "bash",
+     "sources": 2,
+     "lines": 164,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "javascript",
+     "sources": 1,
+     "lines": 23,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    }
+   ],
+   "topClones": [
+    {
+     "format": "typescript",
+     "lines": 16,
+     "tokens": 205,
+     "first": {
+      "name": "src/harnesses/code-scanning/openai.ts",
+      "start": 73,
+      "end": 88
+     },
+     "others": [
+      {
+       "name": "src/providers/chat-completions.ts",
+       "start": 89,
+       "end": 104
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "  if (response.ok) return responseSchema.parse(await readJsonLimited(response, MAX_COMPLETION_BYTES, \"OpenAI\"));",
+       "} catch (error: any) {",
+       "  if (signal.aborted) throw signal.reason;",
+       "  const transient = error instanceof TypeError || [\"TimeoutError\", \"AbortError\"].includes(error?.name) || [\"ECONNRESET\", \"ETIMEDOUT\", \"ECONNREFUSED\", \"EPIPE\"].…",
+       "  if (!transient) throw new Error(`${this.label} returned an invalid response; this pass is incomplete.`);",
+       "  if (attempt === 2) throw new Error(`${this.label} request failed after 3 attempts (timeout or connection failure). The task can be resumed.`);",
+       "  onEvent?.(`Provider request interrupted; retry ${attempt + 2}/3 after ${2 ** attempt}s.`);",
+       "  await wait(2 ** attempt); continue;",
+       "}",
+       "if ((response.status === 429 || response.status >= 500) && attempt < 2) {"
+      ],
+      "total": 16
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 22,
+     "tokens": 182,
+     "first": {
+      "name": "src/harnesses/pentest/engine/src/ph4/issues.py",
+      "start": 184,
+      "end": 205
+     },
+     "others": [
+      {
+       "name": "src/harnesses/pentest/engine/src/ph4/review.py",
+       "start": 244,
+       "end": 265
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "usage: dict[str, int] = {}",
+       "last_error = \"\"",
+       "for attempt in range(3):",
+       "    # A run's time limit (monotonic deadline) bounds every attempt; past it, this stage fails open.",
+       "    attempt_timeout = timeout_seconds if deadline is None else min(timeout_seconds, deadline - time.monotonic())",
+       "    if attempt_timeout < 15:",
+       "        last_error = last_error or \"the pentest's time limit was reached\"",
+       "        break",
+       "    try:",
+       "        response = responses.create(timeout=attempt_timeout, **request)"
+      ],
+      "total": 22
+     },
+     "kind": "code"
+    },
+    {
+     "format": "tsx",
+     "lines": 8,
+     "tokens": 51,
+     "first": {
+      "name": "web/src/components/Onboarding.tsx",
+      "start": 353,
+      "end": 360
+     },
+     "others": [
+      {
+       "name": "web/src/components/ProviderCredentials.tsx",
+       "start": 88,
+       "end": 95
+      },
+      {
+       "name": "web/src/pages/NewScanPage.tsx",
+       "start": 160,
+       "end": 167
+      },
+      {
+       "name": "web/src/pages/ScansPage.tsx",
+       "start": 86,
+       "end": 93
+      }
+     ],
+     "copies": 4,
+     "excerpt": {
+      "lines": [
+       "    await work(signal);",
+       "  } catch (failure) {",
+       "    if (action.owns(signal)) setError(errorMessage(failure));",
+       "  } finally {",
+       "    if (action.owns(signal)) setBusy(false);",
+       "    action.finish(signal);",
+       "  }",
+       "}"
+      ],
+      "total": 8
+     },
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 15,
+     "tokens": 147,
+     "first": {
+      "name": "src/harnesses/code-scanning/openai.ts",
+      "start": 55,
+      "end": 69
+     },
+     "others": [
+      {
+       "name": "src/providers/chat-completions.ts",
+       "start": 71,
+       "end": 85
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "tsx",
+     "lines": 16,
+     "tokens": 140,
+     "first": {
+      "name": "web/src/components/FindingsInbox.tsx",
+      "start": 580,
+      "end": 595
+     },
+     "others": [
+      {
+       "name": "web/src/components/PentestFindingDetail.tsx",
+       "start": 35,
+       "end": 50
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 8,
+     "tokens": 132,
+     "first": {
+      "name": "scripts/test-package.ts",
+      "start": 37,
+      "end": 44
+     },
+     "others": [
+      {
+       "name": "scripts/test-standalone.ts",
+       "start": 36,
+       "end": 43
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "tsx",
+     "lines": 23,
+     "tokens": 132,
+     "first": {
+      "name": "web/src/components/FindingsInbox.tsx",
+      "start": 747,
+      "end": 769
+     },
+     "others": [
+      {
+       "name": "web/src/components/PentestFindingDetail.tsx",
+       "start": 185,
+       "end": 207
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 10,
+     "tokens": 123,
+     "first": {
+      "name": "src/harnesses/pentest/engine/src/ph4/poc.py",
+      "start": 139,
+      "end": 148
+     },
+     "others": [
+      {
+       "name": "src/harnesses/pentest/engine/src/ph4/validate.py",
+       "start": 136,
+       "end": 145
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "tsx",
+     "lines": 6,
+     "tokens": 109,
+     "first": {
+      "name": "web/src/components/ChatMarkdown.tsx",
+      "start": 62,
+      "end": 67
+     },
+     "others": [
+      {
+       "name": "web/src/components/ChatMarkdown.tsx",
+       "start": 75,
+       "end": 80
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "tsx",
+     "lines": 16,
+     "tokens": 102,
+     "first": {
+      "name": "web/src/components/FindingsInbox.tsx",
+      "start": 672,
+      "end": 687
+     },
+     "others": [
+      {
+       "name": "web/src/components/PentestFindingDetail.tsx",
+       "start": 115,
+       "end": 130
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 0,
+    "minified": 0,
+    "sample": []
+   }
+  },
+  "health": {
+   "score": 69.3,
+   "grade": "C",
+   "size": {
+    "lines": 40862,
+    "files": 239,
+    "class": "M"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 1.5,
+     "adjusted": 1.6,
+     "lines": 607,
+     "halfLife": 8.5,
+     "formats": [
+      "typescript",
+      "tsx",
+      "python",
+      "bash",
+      "docker",
+      "javascript"
+     ],
+     "excluded": [
+      "markup",
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 87.9
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 0.5,
+     "adjusted": 0.6,
+     "lines": 195,
+     "halfLife": 7.5,
+     "coverage": 99.4,
+     "weight": 0.994,
+     "score": 94.6
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 68.1,
+     "adjusted": 65.9,
+     "lines": 27843,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 40.1
+    }
+   ]
+  },
+  "complexity": {
+   "total": 12828,
+   "mean": 53.7,
+   "files": [
+    {
+     "path": "web/src/pages/pentests/PentestRunPage.tsx",
+     "complexity": 600,
+     "lines": 1050,
+     "bytes": 61948
+    },
+    {
+     "path": "src/harnesses/pentest/pentests.ts",
+     "complexity": 426,
+     "lines": 852,
+     "bytes": 53991
+    },
+    {
+     "path": "web/src/pages/pentests/NewPentest.tsx",
+     "complexity": 391,
+     "lines": 1071,
+     "bytes": 48609
+    },
+    {
+     "path": "src/harnesses/code-scanning/scanner.ts",
+     "complexity": 368,
+     "lines": 568,
+     "bytes": 48482
+    },
+    {
+     "path": "web/src/components/Onboarding.tsx",
+     "complexity": 341,
+     "lines": 1052,
+     "bytes": 49001
+    },
+    {
+     "path": "src/harnesses/pentest/engine/src/ph4/pentest.py",
+     "complexity": 289,
+     "lines": 1005,
+     "bytes": 61329
+    },
+    {
+     "path": "src/core/chat-tools.ts",
+     "complexity": 255,
+     "lines": 469,
+     "bytes": 38298
+    },
+    {
+     "path": "src/harnesses/pentest/engine/src/ph4/source_map.py",
+     "complexity": 238,
+     "lines": 469,
+     "bytes": 23562
+    },
+    {
+     "path": "web/src/pages/HomePage.tsx",
+     "complexity": 237,
+     "lines": 601,
+     "bytes": 26945
+    },
+    {
+     "path": "src/core/workspace.ts",
+     "complexity": 227,
+     "lines": 492,
+     "bytes": 33461
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 0.48,
+   "findings": 20,
+   "files": 239,
+   "byCategory": [
+    {
+     "category": "unused-file",
+     "count": 1
+    },
+    {
+     "category": "unused-export",
+     "count": 9
+    },
+    {
+     "category": "unused-symbol",
+     "count": 1
+    },
+    {
+     "category": "unused-import",
+     "count": 9
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-export",
+     "path": "src/harnesses/pentest/engine/src/ph4/variants.py",
+     "name": "VARIANTS",
+     "line": 155,
+     "lines": 48
+    },
+    {
+     "category": "unused-file",
+     "path": "src/harnesses/pentest/engine/src/ph4/providers.py",
+     "name": "",
+     "line": 1,
+     "lines": 46
+    },
+    {
+     "category": "unused-export",
+     "path": "src/harnesses/pentest/runner.ts",
+     "name": "localLauncher",
+     "line": 215,
+     "lines": 45
+    },
+    {
+     "category": "unused-export",
+     "path": "src/harnesses/pentest/engine/src/ph4/variants.py",
+     "name": "RUN_OPTIONS",
+     "line": 137,
+     "lines": 17
+    },
+    {
+     "category": "unused-export",
+     "path": "web/src/components/nucleo-icons.tsx",
+     "name": "XCircle",
+     "line": 125,
+     "lines": 7
+    },
+    {
+     "category": "unused-export",
+     "path": "web/src/components/nucleo-icons.tsx",
+     "name": "Lock",
+     "line": 482,
+     "lines": 7
+    },
+    {
+     "category": "unused-symbol",
+     "path": "web/src/pages/ScanDetail.tsx",
+     "name": "compact",
+     "line": 59,
+     "lines": 7
+    },
+    {
+     "category": "unused-export",
+     "path": "web/src/components/nucleo-icons.tsx",
+     "name": "CheckCircle2",
+     "line": 134,
+     "lines": 6
+    },
+    {
+     "category": "unused-import",
+     "path": "src/cli/run.ts",
+     "name": "providerDefinitions",
+     "line": 3,
+     "lines": 1
+    },
+    {
+     "category": "unused-import",
+     "path": "src/harnesses/pentest/engine/scripts/watch_proxy.py",
+     "name": "sys",
+     "line": 18,
+     "lines": 1
+    }
+   ]
+  }
+ }
+}
