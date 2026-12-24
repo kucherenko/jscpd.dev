@@ -209,70 +209,86 @@
    "codeSources": 374,
    "healthScore": 50.5,
    "healthGrade": "D"
+  },
+  {
+   "date": "2026-12-24",
+   "rank": 10,
+   "stars": 60486,
+   "starsToday": 414,
+   "headSha": "647728e4db12ec7b74e60d0a04622d416e5c8024",
+   "sources": 1598,
+   "lines": 325940,
+   "clones": 1933,
+   "duplicatedLines": 44363,
+   "percentage": 13.61,
+   "codePercentage": 1.97,
+   "codeSources": 374,
+   "healthScore": 51.3,
+   "healthGrade": "D"
   }
  ],
  "latest": {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T05:21:55.048Z",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T05:22:20.046Z",
   "name": "alibaba/open-code-review",
   "url": "https://github.com/alibaba/open-code-review",
   "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
   "language": "Go",
-  "stars": 60089,
-  "starsToday": 63,
+  "stars": 60486,
+  "starsToday": 414,
   "defaultBranch": "main",
-  "headSha": "b4f617a60f22ba6f158e41b7a3884681cac18ce0",
-  "durationMs": 1964,
+  "headSha": "647728e4db12ec7b74e60d0a04622d416e5c8024",
+  "durationMs": 1776,
   "total": {
-   "sources": 1597,
-   "lines": 325362,
-   "tokens": 2425487,
-   "clones": 1932,
-   "duplicatedLines": 44311,
-   "duplicatedTokens": 256462,
-   "percentage": 13.62,
-   "percentageTokens": 10.57
+   "sources": 1598,
+   "lines": 325940,
+   "tokens": 2431144,
+   "clones": 1933,
+   "duplicatedLines": 44363,
+   "duplicatedTokens": 257094,
+   "percentage": 13.61,
+   "percentageTokens": 10.58
   },
   "formats": [
    {
     "format": "go",
-    "sources": 603,
-    "lines": 164210,
-    "clones": 1170,
-    "duplicatedLines": 11398,
+    "sources": 604,
+    "lines": 164571,
+    "clones": 1171,
+    "duplicatedLines": 11414,
     "percentage": 6.94
    },
    {
     "format": "markdown",
     "sources": 312,
-    "lines": 62667,
+    "lines": 62731,
     "clones": 181,
-    "duplicatedLines": 3659,
-    "percentage": 5.84
+    "duplicatedLines": 3681,
+    "percentage": 5.87
    },
    {
     "format": "bash",
     "sources": 170,
-    "lines": 4567,
+    "lines": 4624,
     "clones": 146,
-    "duplicatedLines": 2420,
-    "percentage": 52.99
+    "duplicatedLines": 2434,
+    "percentage": 52.64
    },
    {
     "format": "json",
     "sources": 93,
-    "lines": 21588,
+    "lines": 21594,
     "clones": 138,
     "duplicatedLines": 21752,
-    "percentage": 100.76
+    "percentage": 100.73
    },
    {
     "format": "javascript",
     "sources": 32,
-    "lines": 20460,
+    "lines": 20512,
     "clones": 87,
     "duplicatedLines": 929,
-    "percentage": 4.54
+    "percentage": 4.53
    },
    {
     "format": "text",
@@ -285,23 +301,23 @@
    {
     "format": "tsx",
     "sources": 55,
-    "lines": 7756,
+    "lines": 7770,
     "clones": 45,
     "duplicatedLines": 467,
-    "percentage": 6.02
+    "percentage": 6.01
    },
    {
     "format": "yaml",
     "sources": 56,
-    "lines": 4990,
+    "lines": 4985,
     "clones": 33,
     "duplicatedLines": 959,
-    "percentage": 19.22
+    "percentage": 19.24
    },
    {
     "format": "typescript",
     "sources": 84,
-    "lines": 12694,
+    "lines": 12718,
     "clones": 20,
     "duplicatedLines": 188,
     "percentage": 1.48
@@ -319,7 +335,7 @@
    {
     "format": "markdown",
     "lines": 213,
-    "tokens": 3236,
+    "tokens": 3294,
     "first": {
      "name": "plugins/open-code-review/codex/skills/open-code-review/SKILL.md",
      "start": 23,
@@ -396,6 +412,45 @@
    },
    {
     "format": "markdown",
+    "lines": 210,
+    "tokens": 2283,
+    "first": {
+     "name": "plugins/open-code-review/codex/skills/open-code-review-delegate/SKILL.md",
+     "start": 22,
+     "end": 231
+    },
+    "others": [
+     {
+      "name": "plugins/open-code-review/skills/open-code-review-delegate/SKILL.md",
+      "start": 22,
+      "end": 231
+     },
+     {
+      "name": "skills/open-code-review-delegate/SKILL.md",
+      "start": 22,
+      "end": 231
+     }
+    ],
+    "copies": 3,
+    "excerpt": {
+     "lines": [
+      "# Open Code Review — Delegation Mode",
+      "",
+      "## Workflow",
+      "",
+      "### Step 1: Preview — Determine What to Review",
+      "",
+      "Skip OCR provider setup and `ocr llm test`; the host agent's authentication, usage limits, and costs still apply.",
+      "",
+      "```bash",
+      "ocr delegate preview --format json [--from <ref> [--to <ref>]] [--commit <hash>] [--exclude <patterns>]"
+     ],
+     "total": 210
+    },
+    "kind": "docs"
+   },
+   {
+    "format": "markdown",
     "lines": 122,
     "tokens": 1520,
     "first": {
@@ -421,21 +476,6 @@
      }
     ],
     "copies": 4,
-    "excerpt": {
-     "lines": [
-      "caches, and build outputs:",
-      "",
-      "- `**/*_test.go`",
-      "- `**/src/test/java/**/*.java`",
-      "- `**/src/test/**/*.{kt,kts}`",
-      "- `**/*Test.fs`",
-      "- `**/*.test.{js,jsx,ts,tsx,mts,cts}`",
-      "- `**/*.spec.{js,jsx,ts,tsx,mts,cts}`",
-      "- `**/__tests__/**`",
-      "- `**/test/**/*_test.py`"
-     ],
-     "total": 122
-    },
     "kind": "docs"
    },
    {
@@ -465,30 +505,6 @@
      }
     ],
     "copies": 4,
-    "kind": "docs"
-   },
-   {
-    "format": "markdown",
-    "lines": 198,
-    "tokens": 2152,
-    "first": {
-     "name": "plugins/open-code-review/codex/skills/open-code-review-delegate/SKILL.md",
-     "start": 22,
-     "end": 219
-    },
-    "others": [
-     {
-      "name": "plugins/open-code-review/skills/open-code-review-delegate/SKILL.md",
-      "start": 22,
-      "end": 219
-     },
-     {
-      "name": "skills/open-code-review-delegate/SKILL.md",
-      "start": 22,
-      "end": 219
-     }
-    ],
-    "copies": 3,
     "kind": "docs"
    },
    {
@@ -674,26 +690,26 @@
   ],
   "code": {
    "sources": 374,
-   "lines": 78429,
-   "tokens": 478867,
-   "clones": 99,
-   "duplicatedLines": 1525,
-   "duplicatedTokens": 11661,
-   "percentage": 1.94,
-   "percentageTokens": 2.44,
+   "lines": 78515,
+   "tokens": 479365,
+   "clones": 100,
+   "duplicatedLines": 1547,
+   "duplicatedTokens": 11747,
+   "percentage": 1.97,
+   "percentageTokens": 2.45,
    "formats": [
     {
      "format": "go",
      "sources": 225,
-     "lines": 51809,
-     "clones": 60,
-     "duplicatedLines": 572,
-     "percentage": 1.1
+     "lines": 51874,
+     "clones": 61,
+     "duplicatedLines": 594,
+     "percentage": 1.15
     },
     {
      "format": "tsx",
      "sources": 43,
-     "lines": 5634,
+     "lines": 5642,
      "clones": 21,
      "duplicatedLines": 243,
      "percentage": 4.31
@@ -701,7 +717,7 @@
     {
      "format": "typescript",
      "sources": 39,
-     "lines": 6270,
+     "lines": 6273,
      "clones": 8,
      "duplicatedLines": 67,
      "percentage": 1.07
@@ -709,7 +725,7 @@
     {
      "format": "javascript",
      "sources": 22,
-     "lines": 6916,
+     "lines": 6921,
      "clones": 3,
      "duplicatedLines": 25,
      "percentage": 0.36
@@ -725,10 +741,10 @@
     {
      "format": "bash",
      "sources": 10,
-     "lines": 1156,
+     "lines": 1161,
      "clones": 2,
      "duplicatedLines": 31,
-     "percentage": 2.68
+     "percentage": 2.67
     },
     {
      "format": "python",
@@ -956,23 +972,47 @@
     },
     {
      "format": "go",
-     "lines": 11,
-     "tokens": 60,
+     "lines": 14,
+     "tokens": 61,
      "first": {
       "name": "internal/telemetry/exporter.go",
-      "start": 125,
-      "end": 135
+      "start": 108,
+      "end": 121
      },
      "others": [
       {
        "name": "internal/telemetry/exporter.go",
-       "start": 171,
-       "end": 181
+       "start": 161,
+       "end": 174
       },
       {
        "name": "internal/telemetry/exporter.go",
-       "start": 200,
-       "end": 210
+       "start": 195,
+       "end": 208
+      }
+     ],
+     "copies": 3,
+     "kind": "code"
+    },
+    {
+     "format": "go",
+     "lines": 11,
+     "tokens": 60,
+     "first": {
+      "name": "internal/telemetry/exporter.go",
+      "start": 129,
+      "end": 139
+     },
+     "others": [
+      {
+       "name": "internal/telemetry/exporter.go",
+       "start": 179,
+       "end": 189
+      },
+      {
+       "name": "internal/telemetry/exporter.go",
+       "start": 212,
+       "end": 222
       }
      ],
      "copies": 3,
@@ -990,35 +1030,16 @@
      "others": [
       {
        "name": "internal/scan/agent.go",
-       "start": 859,
-       "end": 864
+       "start": 861,
+       "end": 866
       },
       {
        "name": "internal/scan/agent.go",
-       "start": 912,
-       "end": 917
+       "start": 914,
+       "end": 919
       }
      ],
      "copies": 3,
-     "kind": "code"
-    },
-    {
-     "format": "go",
-     "lines": 16,
-     "tokens": 115,
-     "first": {
-      "name": "internal/agent/util.go",
-      "start": 92,
-      "end": 107
-     },
-     "others": [
-      {
-       "name": "internal/llmloop/compression.go",
-       "start": 105,
-       "end": 120
-      }
-     ],
-     "copies": 2,
      "kind": "code"
     }
    ],
@@ -1033,11 +1054,11 @@
    }
   },
   "health": {
-   "score": 50.5,
+   "score": 51.3,
    "grade": "D",
    "size": {
-    "lines": 223511,
-    "files": 855,
+    "lines": 224002,
+    "files": 856,
     "class": "L"
    },
    "dimensions": [
@@ -1046,7 +1067,7 @@
      "source": "jscpd",
      "value": 6.1,
      "adjusted": 6.1,
-     "lines": 13688,
+     "lines": 13704,
      "halfLife": 8.5,
      "formats": [
       "go",
@@ -1072,41 +1093,41 @@
     {
      "id": "dead-code",
      "source": "jscpd",
-     "value": 3.8,
-     "adjusted": 3.8,
-     "lines": 1853,
+     "value": 1.8,
+     "adjusted": 1.8,
+     "lines": 882,
      "halfLife": 7.5,
      "coverage": 21.9,
      "weight": 0.219,
-     "score": 70.7
+     "score": 84.3
     },
     {
      "id": "complexity",
      "source": "jscpd",
-     "value": 68.4,
-     "adjusted": 68,
-     "lines": 152883,
+     "value": 68.6,
+     "adjusted": 68.2,
+     "lines": 153649,
      "halfLife": 50,
      "weight": 1,
-     "score": 39
+     "score": 38.9
     }
    ]
   },
   "complexity": {
-   "total": 43309,
+   "total": 43422,
    "mean": 50.7,
    "files": [
     {
      "path": "scripts/github-actions/post-review-comments.js",
-     "complexity": 886,
-     "lines": 3480,
-     "bytes": 159436
+     "complexity": 887,
+     "lines": 3485,
+     "bytes": 159621
     },
     {
      "path": "scripts/github-actions/post-review-comments.test.js",
-     "complexity": 744,
-     "lines": 7320,
-     "bytes": 344198
+     "complexity": 755,
+     "lines": 7364,
+     "bytes": 346606
     },
     {
      "path": "cmd/opencodereview/provider_tui.go",
@@ -1159,13 +1180,13 @@
    ]
   },
   "deadCode": {
-   "percentage": 3.79,
-   "findings": 18,
+   "percentage": 1.8,
+   "findings": 17,
    "files": 198,
    "byCategory": [
     {
      "category": "unused-file",
-     "count": 11
+     "count": 10
     },
     {
      "category": "unused-export",
@@ -1181,13 +1202,6 @@
     }
    ],
    "largest": [
-    {
-     "category": "unused-file",
-     "path": "plugins/open-code-review/opencode/open-code-review.ts",
-     "name": "",
-     "line": 1,
-     "lines": 971
-    },
     {
      "category": "unused-file",
      "path": "internal/viewer/static/session.js",
@@ -1250,6 +1264,13 @@
      "name": "",
      "line": 1,
      "lines": 21
+    },
+    {
+     "category": "unused-export",
+     "path": "extensions/frontend/src/shared/providers.ts",
+     "name": "mergeModelLists",
+     "line": 36,
+     "lines": 13
     }
    ]
   }

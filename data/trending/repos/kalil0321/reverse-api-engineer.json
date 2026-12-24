@@ -1,0 +1,952 @@
+{
+ "name": "kalil0321/reverse-api-engineer",
+ "url": "https://github.com/kalil0321/reverse-api-engineer",
+ "appearances": [
+  {
+   "date": "2026-12-24",
+   "rank": 7,
+   "stars": 8875,
+   "starsToday": 851,
+   "headSha": "2fdabfae9fa7bd3ac85d8f502f8a91ac22ffc639",
+   "sources": 255,
+   "lines": 66008,
+   "clones": 170,
+   "duplicatedLines": 1812,
+   "percentage": 2.75,
+   "codePercentage": 1.45,
+   "codeSources": 88,
+   "healthScore": 57.4,
+   "healthGrade": "C"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T05:22:20.046Z",
+  "name": "kalil0321/reverse-api-engineer",
+  "url": "https://github.com/kalil0321/reverse-api-engineer",
+  "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+  "language": "Python",
+  "stars": 8875,
+  "starsToday": 851,
+  "defaultBranch": "main",
+  "headSha": "2fdabfae9fa7bd3ac85d8f502f8a91ac22ffc639",
+  "durationMs": 1008,
+  "total": {
+   "sources": 255,
+   "lines": 66008,
+   "tokens": 466490,
+   "clones": 170,
+   "duplicatedLines": 1812,
+   "duplicatedTokens": 11614,
+   "percentage": 2.75,
+   "percentageTokens": 2.49
+  },
+  "formats": [
+   {
+    "format": "python",
+    "sources": 137,
+    "lines": 54276,
+    "clones": 160,
+    "duplicatedLines": 1708,
+    "percentage": 3.15
+   },
+   {
+    "format": "markdown",
+    "sources": 47,
+    "lines": 6300,
+    "clones": 5,
+    "duplicatedLines": 44,
+    "percentage": 0.7
+   },
+   {
+    "format": "tsx",
+    "sources": 34,
+    "lines": 2418,
+    "clones": 2,
+    "duplicatedLines": 31,
+    "percentage": 1.28
+   },
+   {
+    "format": "css",
+    "sources": 1,
+    "lines": 873,
+    "clones": 2,
+    "duplicatedLines": 15,
+    "percentage": 1.72
+   },
+   {
+    "format": "json",
+    "sources": 13,
+    "lines": 672,
+    "clones": 1,
+    "duplicatedLines": 14,
+    "percentage": 2.08
+   },
+   {
+    "format": "typescript",
+    "sources": 7,
+    "lines": 531,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "yaml",
+    "sources": 3,
+    "lines": 258,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "toml",
+    "sources": 1,
+    "lines": 197,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "javascript",
+    "sources": 1,
+    "lines": 183,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "txt",
+    "sources": 1,
+    "lines": 143,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   }
+  ],
+  "topClones": [
+   {
+    "format": "python",
+    "lines": 34,
+    "tokens": 289,
+    "first": {
+     "name": "src/reverse_api/opencode_ui.py",
+     "start": 285,
+     "end": 318
+    },
+    "others": [
+     {
+      "name": "src/reverse_api/tui.py",
+      "start": 143,
+      "end": 176
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "\"\"\"Display todo list updates.\"\"\"",
+      "if not self.verbose or not todos:",
+      "    return",
+      "",
+      "icons = {",
+      "    \"pending\": \"○\",",
+      "    \"in_progress\": \"›\",",
+      "    \"completed\": \"✓\",",
+      "    \"cancelled\": \"✗\",",
+      "}"
+     ],
+     "total": 34
+    },
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 8,
+    "tokens": 68,
+    "first": {
+     "name": "tests/test_opencode_turn.py",
+     "start": 462,
+     "end": 469
+    },
+    "others": [
+     {
+      "name": "tests/test_opencode_turn.py",
+      "start": 1000,
+      "end": 1007
+     },
+     {
+      "name": "tests/test_opencode_turn.py",
+      "start": 1021,
+      "end": 1028
+     },
+     {
+      "name": "tests/test_opencode_turn.py",
+      "start": 1138,
+      "end": 1145
+     },
+     {
+      "name": "tests/test_opencode_turn.py",
+      "start": 1217,
+      "end": 1224
+     }
+    ],
+    "copies": 5,
+    "excerpt": {
+     "lines": [
+      "fake = FakeOpenCode(turn=[event(\"session.created\", sessionID=child, parentID=SESSION)], hold=True).install(monkeypatch)",
+      "eng = make(tmp_path, monkeypatch)",
+      "",
+      "task = asyncio.create_task(eng.analyze_and_generate())",
+      "await asyncio.wait_for(fake.prompted.wait(), 5)",
+      "await asyncio.sleep(0.05)",
+      "task.cancel()",
+      "with pytest.raises(asyncio.CancelledError) as stopped:"
+     ],
+     "total": 8
+    },
+    "excerptSecond": {
+     "lines": [
+      "fake = FakeOpenCode(turn=[started(), jobs(SHELL, unseen)], hold=True).install(monkeypatch)",
+      "eng = make(tmp_path, monkeypatch)",
+      "",
+      "task = asyncio.create_task(eng.analyze_and_generate())",
+      "await asyncio.wait_for(fake.prompted.wait(), 5)",
+      "await asyncio.sleep(0.05)",
+      "task.cancel()",
+      "with pytest.raises(asyncio.CancelledError):"
+     ],
+     "total": 8
+    },
+    "kind": "tests"
+   },
+   {
+    "format": "python",
+    "lines": 7,
+    "tokens": 61,
+    "first": {
+     "name": "tests/test_base_engineer.py",
+     "start": 307,
+     "end": 313
+    },
+    "others": [
+     {
+      "name": "tests/test_base_engineer.py",
+      "start": 339,
+      "end": 345
+     },
+     {
+      "name": "tests/test_base_engineer.py",
+      "start": 375,
+      "end": 381
+     },
+     {
+      "name": "tests/test_base_engineer.py",
+      "start": 407,
+      "end": 413
+     },
+     {
+      "name": "tests/test_base_engineer.py",
+      "start": 482,
+      "end": 488
+     }
+    ],
+    "copies": 5,
+    "excerpt": {
+     "lines": [
+      "def test_get_run_command_java_resolves_relative_output_dir(self, tmp_path):",
+      "    \"\"\"A relative scripts_dir must be resolved to an absolute path before",
+      "    being embedded in the command — otherwise, once the agent's cwd",
+      "    moves to scripts_dir.parent.parent, the same relative string gets",
+      "    re-interpreted from there and points at the wrong, doubly-nested",
+      "    location.\"\"\"",
+      "    eng = self._make_engineer(tmp_path, output_language=\"java\")"
+     ],
+     "total": 7
+    },
+    "excerptSecond": {
+     "lines": [
+      "def test_get_run_command_csharp_resolves_relative_output_dir(self, tmp_path):",
+      "    \"\"\"A relative scripts_dir must be resolved to an absolute path before",
+      "    being embedded in the command — otherwise, once the agent's cwd",
+      "    moves to scripts_dir.parent.parent, the same relative string gets",
+      "    re-interpreted from there and points at the wrong, doubly-nested",
+      "    location.\"\"\"",
+      "    eng = self._make_engineer(tmp_path, output_language=\"csharp\")"
+     ],
+     "total": 7
+    },
+    "kind": "tests"
+   },
+   {
+    "format": "python",
+    "lines": 7,
+    "tokens": 56,
+    "first": {
+     "name": "tests/test_cli_followups.py",
+     "start": 440,
+     "end": 446
+    },
+    "others": [
+     {
+      "name": "tests/test_cli_followups.py",
+      "start": 458,
+      "end": 464
+     },
+     {
+      "name": "tests/test_cli_followups.py",
+      "start": 479,
+      "end": 486
+     },
+     {
+      "name": "tests/test_cli_followups.py",
+      "start": 537,
+      "end": 543
+     },
+     {
+      "name": "tests/test_cli_followups.py",
+      "start": 566,
+      "end": 572
+     }
+    ],
+    "copies": 5,
+    "kind": "tests"
+   },
+   {
+    "format": "python",
+    "lines": 26,
+    "tokens": 210,
+    "first": {
+     "name": "src/reverse_api/opencode_ui.py",
+     "start": 379,
+     "end": 404
+    },
+    "others": [
+     {
+      "name": "src/reverse_api/tui.py",
+      "start": 289,
+      "end": 313
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 16,
+    "tokens": 92,
+    "first": {
+     "name": "tests/test_auto_engineer.py",
+     "start": 627,
+     "end": 642
+    },
+    "others": [
+     {
+      "name": "tests/test_auto_engineer.py",
+      "start": 655,
+      "end": 670
+     },
+     {
+      "name": "tests/test_auto_engineer.py",
+      "start": 691,
+      "end": 705
+     }
+    ],
+    "copies": 3,
+    "kind": "tests"
+   },
+   {
+    "format": "markdown",
+    "lines": 14,
+    "tokens": 145,
+    "first": {
+     "name": "src/reverse_api/prompts/partials/_language_javascript.md",
+     "start": 8,
+     "end": 21
+    },
+    "others": [
+     {
+      "name": "src/reverse_api/prompts/partials/_language_typescript.md",
+      "start": 8,
+      "end": 21
+     }
+    ],
+    "copies": 2,
+    "kind": "docs"
+   },
+   {
+    "format": "python",
+    "lines": 26,
+    "tokens": 143,
+    "first": {
+     "name": "src/reverse_api/agy_engineer.py",
+     "start": 557,
+     "end": 582
+    },
+    "others": [
+     {
+      "name": "src/reverse_api/hermes_engineer.py",
+      "start": 381,
+      "end": 406
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 11,
+    "tokens": 69,
+    "first": {
+     "name": "tests/test_cli_followups.py",
+     "start": 417,
+     "end": 427
+    },
+    "others": [
+     {
+      "name": "tests/test_cli_followups.py",
+      "start": 436,
+      "end": 446
+     },
+     {
+      "name": "tests/test_cli_followups.py",
+      "start": 454,
+      "end": 464
+     }
+    ],
+    "copies": 3,
+    "kind": "tests"
+   },
+   {
+    "format": "python",
+    "lines": 16,
+    "tokens": 68,
+    "first": {
+     "name": "tests/test_engineer.py",
+     "start": 183,
+     "end": 198
+    },
+    "others": [
+     {
+      "name": "tests/test_engineer.py",
+      "start": 393,
+      "end": 408
+     },
+     {
+      "name": "tests/test_engineer.py",
+      "start": 1259,
+      "end": 1274
+     }
+    ],
+    "copies": 3,
+    "kind": "tests"
+   }
+  ],
+  "code": {
+   "sources": 88,
+   "lines": 24329,
+   "tokens": 160230,
+   "clones": 27,
+   "duplicatedLines": 353,
+   "duplicatedTokens": 2135,
+   "percentage": 1.45,
+   "percentageTokens": 1.33,
+   "formats": [
+    {
+     "format": "python",
+     "sources": 55,
+     "lines": 21930,
+     "clones": 25,
+     "duplicatedLines": 322,
+     "percentage": 1.47
+    },
+    {
+     "format": "tsx",
+     "sources": 24,
+     "lines": 1654,
+     "clones": 2,
+     "duplicatedLines": 31,
+     "percentage": 1.87
+    },
+    {
+     "format": "typescript",
+     "sources": 7,
+     "lines": 531,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "javascript",
+     "sources": 1,
+     "lines": 183,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "bash",
+     "sources": 1,
+     "lines": 31,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    }
+   ],
+   "topClones": [
+    {
+     "format": "python",
+     "lines": 34,
+     "tokens": 289,
+     "first": {
+      "name": "src/reverse_api/opencode_ui.py",
+      "start": 285,
+      "end": 318
+     },
+     "others": [
+      {
+       "name": "src/reverse_api/tui.py",
+       "start": 143,
+       "end": 176
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "\"\"\"Display todo list updates.\"\"\"",
+       "if not self.verbose or not todos:",
+       "    return",
+       "",
+       "icons = {",
+       "    \"pending\": \"○\",",
+       "    \"in_progress\": \"›\",",
+       "    \"completed\": \"✓\",",
+       "    \"cancelled\": \"✗\",",
+       "}"
+      ],
+      "total": 34
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 26,
+     "tokens": 210,
+     "first": {
+      "name": "src/reverse_api/opencode_ui.py",
+      "start": 379,
+      "end": 404
+     },
+     "others": [
+      {
+       "name": "src/reverse_api/tui.py",
+       "start": 289,
+       "end": 313
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "if tool_lower.startswith(\"mcp\"):",
+       "    keys = (\"url\", \"path\", \"file_path\", \"command\", \"query\", \"pattern\", \"browserTab\", \"tabId\", \"text\")",
+       "    for k in keys:",
+       "        v = tool_input.get(k)",
+       "        if isinstance(v, str) and v.strip():",
+       "            vv = v.replace(\"\\n\", \" \").strip()",
+       "            cap = 72 if k in (\"url\", \"path\", \"file_path\") else 60",
+       "            return f\"[dim]{k}[/dim] [dim]{escape(vv[:cap])}{'…' if len(vv) > cap else ''}[/dim]\"",
+       "    args = tool_input.get(\"arguments\")",
+       "    if isinstance(args, str) and args.strip().startswith(\"{\"):"
+      ],
+      "total": 26
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 26,
+     "tokens": 143,
+     "first": {
+      "name": "src/reverse_api/agy_engineer.py",
+      "start": 557,
+      "end": 582
+     },
+     "others": [
+      {
+       "name": "src/reverse_api/hermes_engineer.py",
+       "start": 381,
+       "end": 406
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "    turn_prompt = follow",
+       "    self.message_store.save_prompt(turn_prompt)",
+       "    continue",
+       "",
+       "local_path = str(self.local_scripts_dir / self._get_client_filename()) if self.local_scripts_dir else None",
+       "self.usage_metadata.setdefault(\"estimated_cost_usd\", 0.0)",
+       "self.ui.success(str(client_path), local_path)",
+       "self._report_usage()",
+       "self._report_workspace()",
+       ""
+      ],
+      "total": 26
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 9,
+     "tokens": 98,
+     "first": {
+      "name": "src/reverse_api/json_output.py",
+      "start": 202,
+      "end": 210
+     },
+     "others": [
+      {
+       "name": "src/reverse_api/json_output.py",
+       "start": 251,
+       "end": 259
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 19,
+     "tokens": 86,
+     "first": {
+      "name": "src/reverse_api/cli.py",
+      "start": 247,
+      "end": 265
+     },
+     "others": [
+      {
+       "name": "src/reverse_api/cli.py",
+       "start": 479,
+       "end": 497
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "tsx",
+     "lines": 22,
+     "tokens": 80,
+     "first": {
+      "name": "website/src/app/error.tsx",
+      "start": 13,
+      "end": 34
+     },
+     "others": [
+      {
+       "name": "website/src/app/not-found.tsx",
+       "start": 5,
+       "end": 26
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 12,
+     "tokens": 77,
+     "first": {
+      "name": "src/reverse_api/agy_engineer.py",
+      "start": 387,
+      "end": 398
+     },
+     "others": [
+      {
+       "name": "src/reverse_api/hermes_engineer.py",
+       "start": 247,
+       "end": 258
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 14,
+     "tokens": 74,
+     "first": {
+      "name": "src/reverse_api/cli.py",
+      "start": 424,
+      "end": 437
+     },
+     "others": [
+      {
+       "name": "src/reverse_api/cli.py",
+       "start": 658,
+       "end": 671
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 12,
+     "tokens": 71,
+     "first": {
+      "name": "src/reverse_api/opencode_ui.py",
+      "start": 425,
+      "end": 436
+     },
+     "others": [
+      {
+       "name": "src/reverse_api/tui.py",
+       "start": 348,
+       "end": 359
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 13,
+     "tokens": 67,
+     "first": {
+      "name": "src/reverse_api/sync.py",
+      "start": 55,
+      "end": 67
+     },
+     "others": [
+      {
+       "name": "src/reverse_api/sync.py",
+       "start": 226,
+       "end": 238
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 0,
+    "minified": 0,
+    "sample": []
+   }
+  },
+  "health": {
+   "score": 57.4,
+   "grade": "C",
+   "size": {
+    "lines": 56850,
+    "files": 171,
+    "class": "M"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 3,
+     "adjusted": 3.1,
+     "lines": 1729,
+     "halfLife": 8.5,
+     "formats": [
+      "python",
+      "tsx",
+      "typescript",
+      "javascript",
+      "bash"
+     ],
+     "excluded": [
+      "markup",
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 77.9
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 4.6,
+     "adjusted": 4.5,
+     "lines": 2602,
+     "halfLife": 7.5,
+     "weight": 1,
+     "score": 65.8
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 73.6,
+     "adjusted": 71.8,
+     "lines": 41859,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 36.9
+    }
+   ]
+  },
+  "complexity": {
+   "total": 10219,
+   "mean": 59.8,
+   "files": [
+    {
+     "path": "src/reverse_api/traffic.py",
+     "complexity": 611,
+     "lines": 1259,
+     "bytes": 55150
+    },
+    {
+     "path": "tests/test_repl.py",
+     "complexity": 528,
+     "lines": 2872,
+     "bytes": 143936
+    },
+    {
+     "path": "src/reverse_api/repl/app.py",
+     "complexity": 498,
+     "lines": 1467,
+     "bytes": 67271
+    },
+    {
+     "path": "src/reverse_api/opencode_engineer.py",
+     "complexity": 440,
+     "lines": 1353,
+     "bytes": 68987
+    },
+    {
+     "path": "src/reverse_api/repl/bridge.py",
+     "complexity": 307,
+     "lines": 695,
+     "bytes": 32044
+    },
+    {
+     "path": "src/reverse_api/opencode_runtime.py",
+     "complexity": 299,
+     "lines": 930,
+     "bytes": 40762
+    },
+    {
+     "path": "tests/test_opencode_turn.py",
+     "complexity": 239,
+     "lines": 1657,
+     "bytes": 77845
+    },
+    {
+     "path": "src/reverse_api/agy_engineer.py",
+     "complexity": 183,
+     "lines": 628,
+     "bytes": 28392
+    },
+    {
+     "path": "src/reverse_api/base_engineer.py",
+     "complexity": 174,
+     "lines": 941,
+     "bytes": 43431
+    },
+    {
+     "path": "src/reverse_api/ollama_runtime.py",
+     "complexity": 168,
+     "lines": 574,
+     "bytes": 25044
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 4.57,
+   "findings": 26,
+   "files": 180,
+   "byCategory": [
+    {
+     "category": "unused-file",
+     "count": 8
+    },
+    {
+     "category": "unused-export",
+     "count": 13
+    },
+    {
+     "category": "unused-symbol",
+     "count": 4
+    },
+    {
+     "category": "unused-import",
+     "count": 1
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-file",
+     "path": "src/reverse_api/opencode_engineer.py",
+     "name": "",
+     "line": 1,
+     "lines": 1353
+    },
+    {
+     "category": "unused-file",
+     "path": "src/reverse_api/cursor_engineer.py",
+     "name": "",
+     "line": 1,
+     "lines": 511
+    },
+    {
+     "category": "unused-file",
+     "path": "src/reverse_api/copilot_engineer.py",
+     "name": "",
+     "line": 1,
+     "lines": 324
+    },
+    {
+     "category": "unused-file",
+     "path": "src/reverse_api/cursor_bridge/run.mjs",
+     "name": "",
+     "line": 1,
+     "lines": 183
+    },
+    {
+     "category": "unused-file",
+     "path": "src/reverse_api/auto_engineer.py",
+     "name": "",
+     "line": 1,
+     "lines": 95
+    },
+    {
+     "category": "unused-file",
+     "path": "website/src/components/feature-marquee.tsx",
+     "name": "",
+     "line": 1,
+     "lines": 47
+    },
+    {
+     "category": "unused-file",
+     "path": "website/src/components/hero-cycling-phrase.tsx",
+     "name": "",
+     "line": 1,
+     "lines": 37
+    },
+    {
+     "category": "unused-symbol",
+     "path": "src/reverse_api/agent_browser.py",
+     "name": "_AGENT_BROWSER_TOOLS",
+     "line": 26,
+     "lines": 13
+    },
+    {
+     "category": "unused-export",
+     "path": "src/reverse_api/tui.py",
+     "name": "TOOL_COLORS",
+     "line": 47,
+     "lines": 11
+    },
+    {
+     "category": "unused-export",
+     "path": "website/src/components/docs/mdx/code-block.tsx",
+     "name": "InlineCode",
+     "line": 61,
+     "lines": 7
+    }
+   ]
+  }
+ }
+}

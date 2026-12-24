@@ -1,0 +1,1575 @@
+{
+ "name": "apache/kafka",
+ "url": "https://github.com/apache/kafka",
+ "appearances": [
+  {
+   "date": "2026-12-24",
+   "rank": 1,
+   "stars": 34486,
+   "starsToday": 17,
+   "headSha": "473bb218109fea1718e416f99481beb3190ed827",
+   "sources": 7552,
+   "lines": 1882362,
+   "clones": 71535,
+   "duplicatedLines": 1013078,
+   "percentage": 53.82,
+   "codePercentage": 58.01,
+   "codeSources": 4086,
+   "healthScore": 7.6,
+   "healthGrade": "E"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T05:22:20.046Z",
+  "name": "apache/kafka",
+  "url": "https://github.com/apache/kafka",
+  "description": "Apache Kafka - A distributed event streaming platform",
+  "language": "Java",
+  "stars": 34486,
+  "starsToday": 17,
+  "defaultBranch": "trunk",
+  "headSha": "473bb218109fea1718e416f99481beb3190ed827",
+  "durationMs": 12844,
+  "total": {
+   "sources": 7552,
+   "lines": 1882362,
+   "tokens": 22664631,
+   "clones": 71535,
+   "duplicatedLines": 1013078,
+   "duplicatedTokens": 29929413,
+   "percentage": 53.82,
+   "percentageTokens": 132.05
+  },
+  "formats": [
+   {
+    "format": "java",
+    "sources": 6391,
+    "lines": 1631356,
+    "clones": 66848,
+    "duplicatedLines": 953789,
+    "percentage": 58.47
+   },
+   {
+    "format": "scala",
+    "sources": 246,
+    "lines": 135823,
+    "clones": 3242,
+    "duplicatedLines": 39214,
+    "percentage": 28.87
+   },
+   {
+    "format": "markdown",
+    "sources": 134,
+    "lines": 38252,
+    "clones": 691,
+    "duplicatedLines": 8343,
+    "percentage": 21.81
+   },
+   {
+    "format": "python",
+    "sources": 163,
+    "lines": 34466,
+    "clones": 216,
+    "duplicatedLines": 2704,
+    "percentage": 7.85
+   },
+   {
+    "format": "json",
+    "sources": 301,
+    "lines": 17868,
+    "clones": 143,
+    "duplicatedLines": 1579,
+    "percentage": 8.84
+   },
+   {
+    "format": "markup",
+    "sources": 35,
+    "lines": 4323,
+    "clones": 100,
+    "duplicatedLines": 2063,
+    "percentage": 47.72
+   },
+   {
+    "format": "properties",
+    "sources": 51,
+    "lines": 2516,
+    "clones": 98,
+    "duplicatedLines": 1529,
+    "percentage": 60.77
+   },
+   {
+    "format": "yaml",
+    "sources": 85,
+    "lines": 5918,
+    "clones": 76,
+    "duplicatedLines": 1648,
+    "percentage": 27.85
+   },
+   {
+    "format": "batch",
+    "sources": 37,
+    "lines": 901,
+    "clones": 67,
+    "duplicatedLines": 1090,
+    "percentage": 120.98
+   },
+   {
+    "format": "bash",
+    "sources": 68,
+    "lines": 4342,
+    "clones": 24,
+    "duplicatedLines": 580,
+    "percentage": 13.36
+   }
+  ],
+  "topClones": [
+   {
+    "format": "java",
+    "lines": 17,
+    "tokens": 788,
+    "first": {
+     "name": "api-checker/core/src/main/java/org/apache/kafka/apicheck/ApiSurface.java",
+     "start": 1,
+     "end": 17
+    },
+    "others": [
+     {
+      "name": "api-checker/gradle-plugins/src/main/java/org/apache/kafka/gradle/KafkaInternalApiCheckerExtension.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "api-checker/gradle-plugins/src/main/java/org/apache/kafka/gradle/KafkaInternalApiCheckerPlugin.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "api-checker/gradle-plugins/src/main/java/org/apache/kafka/gradle/KafkaInternalApiCheckerTask.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "api-checker/gradle-plugins/src/main/java/org/apache/kafka/gradle/KafkaPublicApiCheckerExtension.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "api-checker/gradle-plugins/src/main/java/org/apache/kafka/gradle/KafkaPublicApiCheckerPlugin.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "api-checker/gradle-plugins/src/main/java/org/apache/kafka/gradle/KafkaPublicApiCheckerTask.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "api-checker/gradle-plugins/src/test/java/org/apache/kafka/gradle/KafkaInternalApiCheckerPluginTest.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "api-checker/gradle-plugins/src/test/java/org/apache/kafka/gradle/KafkaInternalApiCheckerTaskTest.java",
+      "start": 1,
+      "end": 17
+     }
+    ],
+    "copies": 6293,
+    "excerpt": {
+     "lines": [
+      "/*",
+      " * Licensed to the Apache Software Foundation (ASF) under one or more",
+      " * contributor license agreements. See the NOTICE file distributed with",
+      " * this work for additional information regarding copyright ownership.",
+      " * The ASF licenses this file to You under the Apache License, Version 2.0",
+      " * (the \"License\"); you may not use this file except in compliance with",
+      " * the License. You may obtain a copy of the License at",
+      " *",
+      " *    http://www.apache.org/licenses/LICENSE-2.0",
+      " *"
+     ],
+     "total": 17
+    },
+    "kind": "code"
+   },
+   {
+    "format": "java",
+    "lines": 17,
+    "tokens": 792,
+    "first": {
+     "name": "streams/examples/src/main/java/org/apache/kafka/streams/examples/pageview/JsonTimestampExtractor.java",
+     "start": 1,
+     "end": 17
+    },
+    "others": [
+     {
+      "name": "streams/examples/src/main/java/org/apache/kafka/streams/examples/pipe/PipeDemo.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "streams/examples/src/main/java/org/apache/kafka/streams/examples/temperature/TemperatureDemo.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "streams/examples/src/main/java/org/apache/kafka/streams/examples/wordcount/WordCountDemo.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "streams/examples/src/main/java/org/apache/kafka/streams/examples/wordcount/WordCountProcessorDemo.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "streams/examples/src/main/java/org/apache/kafka/streams/examples/wordcount/WordCountTransformerDemo.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "streams/examples/src/test/java/org/apache/kafka/streams/examples/docs/DeveloperGuideTesting.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "streams/examples/src/test/java/org/apache/kafka/streams/examples/wordcount/WordCountDemoTest.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "streams/examples/src/test/java/org/apache/kafka/streams/examples/wordcount/WordCountProcessorTest.java",
+      "start": 1,
+      "end": 17
+     }
+    ],
+    "copies": 1520,
+    "excerpt": {
+     "lines": [
+      "/*",
+      " * Licensed to the Apache Software Foundation (ASF) under one or more",
+      " * contributor license agreements. See the NOTICE file distributed with",
+      " * this work for additional information regarding copyright ownership.",
+      " * The ASF licenses this file to You under the Apache License, Version 2.0",
+      " * (the \"License\"); you may not use this file except in compliance with",
+      " * the License. You may obtain a copy of the License at",
+      " *",
+      " *    http://www.apache.org/licenses/LICENSE-2.0",
+      " *"
+     ],
+     "total": 17
+    },
+    "kind": "docs"
+   },
+   {
+    "format": "java",
+    "lines": 17,
+    "tokens": 789,
+    "first": {
+     "name": "clients/clients-integration-tests/src/test/java/org/apache/kafka/common/SocketServerMemoryPoolTest.java",
+     "start": 1,
+     "end": 17
+    },
+    "others": [
+     {
+      "name": "clients/src/main/java/org/apache/kafka/common/acl/AccessControlEntry.java",
+      "start": 1,
+      "end": 18
+     },
+     {
+      "name": "clients/src/main/java/org/apache/kafka/common/acl/AccessControlEntryData.java",
+      "start": 1,
+      "end": 18
+     },
+     {
+      "name": "clients/src/main/java/org/apache/kafka/common/acl/AccessControlEntryFilter.java",
+      "start": 1,
+      "end": 18
+     },
+     {
+      "name": "clients/src/main/java/org/apache/kafka/common/acl/AclBinding.java",
+      "start": 1,
+      "end": 18
+     },
+     {
+      "name": "clients/src/main/java/org/apache/kafka/common/acl/AclBindingFilter.java",
+      "start": 1,
+      "end": 18
+     },
+     {
+      "name": "clients/src/main/java/org/apache/kafka/common/acl/AclOperation.java",
+      "start": 1,
+      "end": 18
+     },
+     {
+      "name": "clients/src/main/java/org/apache/kafka/common/acl/AclPermissionType.java",
+      "start": 1,
+      "end": 18
+     },
+     {
+      "name": "clients/src/main/java/org/apache/kafka/common/annotation/InterfaceAudience.java",
+      "start": 1,
+      "end": 17
+     }
+    ],
+    "copies": 1137,
+    "excerpt": {
+     "lines": [
+      "/*",
+      " * Licensed to the Apache Software Foundation (ASF) under one or more",
+      " * contributor license agreements. See the NOTICE file distributed with",
+      " * this work for additional information regarding copyright ownership.",
+      " * The ASF licenses this file to You under the Apache License, Version 2.0",
+      " * (the \"License\"); you may not use this file except in compliance with",
+      " * the License. You may obtain a copy of the License at",
+      " *",
+      " *    http://www.apache.org/licenses/LICENSE-2.0",
+      " *"
+     ],
+     "total": 17
+    },
+    "kind": "tests"
+   },
+   {
+    "format": "java",
+    "lines": 18,
+    "tokens": 790,
+    "first": {
+     "name": "clients/src/main/java/org/apache/kafka/common/acl/AccessControlEntry.java",
+     "start": 1,
+     "end": 18
+    },
+    "others": [
+     {
+      "name": "clients/src/main/java/org/apache/kafka/common/annotation/InterfaceAudience.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "clients/src/main/java/org/apache/kafka/common/annotation/InterfaceStability.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "clients/src/main/java/org/apache/kafka/common/annotation/SuppressKafkaInternalApiUsage.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "clients/src/main/java/org/apache/kafka/common/cache/Cache.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "clients/src/main/java/org/apache/kafka/common/cache/LRUCache.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "clients/src/main/java/org/apache/kafka/common/cache/SynchronizedCache.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "clients/src/main/java/org/apache/kafka/common/compress/Compression.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "clients/src/main/java/org/apache/kafka/common/compress/GzipCompression.java",
+      "start": 1,
+      "end": 17
+     }
+    ],
+    "copies": 1124,
+    "kind": "code"
+   },
+   {
+    "format": "java",
+    "lines": 17,
+    "tokens": 789,
+    "first": {
+     "name": "clients/clients-integration-tests/src/test/java/org/apache/kafka/clients/ClientRebootstrapTest.java",
+     "start": 1,
+     "end": 17
+    },
+    "others": [
+     {
+      "name": "clients/clients-integration-tests/src/test/java/org/apache/kafka/clients/admin/AddPartitionsTest.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "clients/clients-integration-tests/src/test/java/org/apache/kafka/clients/admin/AdminClientTimeoutIntegrationTest.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "clients/clients-integration-tests/src/test/java/org/apache/kafka/clients/admin/AdminClientWithPoliciesIntegrationTest.java",
+      "start": 1,
+      "end": 18
+     },
+     {
+      "name": "clients/clients-integration-tests/src/test/java/org/apache/kafka/clients/admin/AdminFenceProducersTest.java",
+      "start": 1,
+      "end": 18
+     },
+     {
+      "name": "clients/clients-integration-tests/src/test/java/org/apache/kafka/clients/admin/AdminMetadataTest.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "clients/clients-integration-tests/src/test/java/org/apache/kafka/clients/admin/AlterConfigsIntegrationTest.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "clients/clients-integration-tests/src/test/java/org/apache/kafka/clients/admin/AutoTopicCreationTest.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "clients/clients-integration-tests/src/test/java/org/apache/kafka/clients/admin/ClientTelemetryTest.java",
+      "start": 1,
+      "end": 18
+     }
+    ],
+    "copies": 703,
+    "kind": "tests"
+   },
+   {
+    "format": "java",
+    "lines": 18,
+    "tokens": 790,
+    "first": {
+     "name": "connect/api/src/main/java/org/apache/kafka/connect/components/ConnectPlugin.java",
+     "start": 1,
+     "end": 18
+    },
+    "others": [
+     {
+      "name": "connect/api/src/main/java/org/apache/kafka/connect/connector/ConnectRecord.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "connect/api/src/main/java/org/apache/kafka/connect/connector/Connector.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "connect/api/src/main/java/org/apache/kafka/connect/connector/ConnectorContext.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "connect/api/src/main/java/org/apache/kafka/connect/connector/Task.java",
+      "start": 1,
+      "end": 18
+     },
+     {
+      "name": "connect/api/src/main/java/org/apache/kafka/connect/connector/policy/ConnectorClientConfigOverridePolicy.java",
+      "start": 1,
+      "end": 18
+     },
+     {
+      "name": "connect/api/src/main/java/org/apache/kafka/connect/connector/policy/ConnectorClientConfigRequest.java",
+      "start": 1,
+      "end": 18
+     },
+     {
+      "name": "connect/api/src/main/java/org/apache/kafka/connect/data/ConnectSchema.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "connect/api/src/main/java/org/apache/kafka/connect/data/Date.java",
+      "start": 1,
+      "end": 17
+     }
+    ],
+    "copies": 597,
+    "kind": "code"
+   },
+   {
+    "format": "java",
+    "lines": 17,
+    "tokens": 790,
+    "first": {
+     "name": "clients/clients-integration-tests/src/test/java/org/apache/kafka/server/quota/CustomQuotaCallbackTest.java",
+     "start": 1,
+     "end": 17
+    },
+    "others": [
+     {
+      "name": "clients/src/main/java/org/apache/kafka/server/authorizer/AclCreateResult.java",
+      "start": 1,
+      "end": 18
+     },
+     {
+      "name": "clients/src/main/java/org/apache/kafka/server/authorizer/AclDeleteResult.java",
+      "start": 1,
+      "end": 18
+     },
+     {
+      "name": "clients/src/main/java/org/apache/kafka/server/authorizer/Action.java",
+      "start": 1,
+      "end": 18
+     },
+     {
+      "name": "clients/src/main/java/org/apache/kafka/server/authorizer/AuthorizableRequestContext.java",
+      "start": 1,
+      "end": 18
+     },
+     {
+      "name": "clients/src/main/java/org/apache/kafka/server/authorizer/AuthorizationResult.java",
+      "start": 1,
+      "end": 18
+     },
+     {
+      "name": "clients/src/main/java/org/apache/kafka/server/authorizer/Authorizer.java",
+      "start": 1,
+      "end": 18
+     },
+     {
+      "name": "clients/src/main/java/org/apache/kafka/server/authorizer/AuthorizerServerInfo.java",
+      "start": 1,
+      "end": 18
+     },
+     {
+      "name": "clients/src/main/java/org/apache/kafka/server/authorizer/internals/CidrUtils.java",
+      "start": 1,
+      "end": 18
+     }
+    ],
+    "copies": 512,
+    "kind": "tests"
+   },
+   {
+    "format": "java",
+    "lines": 17,
+    "tokens": 790,
+    "first": {
+     "name": "clients/clients-integration-tests/src/test/java/org/apache/kafka/clients/admin/AddPartitionsTest.java",
+     "start": 1,
+     "end": 17
+    },
+    "others": [
+     {
+      "name": "clients/clients-integration-tests/src/test/java/org/apache/kafka/clients/consumer/ConsumerAssignmentPoller.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "clients/clients-integration-tests/src/test/java/org/apache/kafka/clients/consumer/ConsumerBounceTest.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "clients/clients-integration-tests/src/test/java/org/apache/kafka/clients/consumer/ConsumerIntegrationTest.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "clients/clients-integration-tests/src/test/java/org/apache/kafka/clients/consumer/ConsumerTopicCreationTest.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "clients/clients-integration-tests/src/test/java/org/apache/kafka/clients/consumer/ConsumerWithLegacyMessageFormatIntegrationTest.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "clients/clients-integration-tests/src/test/java/org/apache/kafka/clients/consumer/PlaintextConsumerAssignTest.java",
+      "start": 1,
+      "end": 18
+     },
+     {
+      "name": "clients/clients-integration-tests/src/test/java/org/apache/kafka/clients/consumer/PlaintextConsumerAssignorsTest.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "clients/clients-integration-tests/src/test/java/org/apache/kafka/clients/consumer/PlaintextConsumerCallbackTest.java",
+      "start": 1,
+      "end": 17
+     }
+    ],
+    "copies": 466,
+    "kind": "tests"
+   },
+   {
+    "format": "java",
+    "lines": 17,
+    "tokens": 791,
+    "first": {
+     "name": "streams/src/main/java/org/apache/kafka/streams/state/AggregationWithHeaders.java",
+     "start": 1,
+     "end": 17
+    },
+    "others": [
+     {
+      "name": "streams/src/main/java/org/apache/kafka/streams/state/internals/AbstractColumnFamilyAccessor.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "streams/src/main/java/org/apache/kafka/streams/state/internals/AbstractDualSchemaRocksDBSegmentedBytesStore.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "streams/src/main/java/org/apache/kafka/streams/state/internals/AbstractMergedSortedCacheStoreIterator.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "streams/src/main/java/org/apache/kafka/streams/state/internals/AbstractMeteredIterator.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "streams/src/main/java/org/apache/kafka/streams/state/internals/AbstractRocksDBSegmentedBytesStore.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "streams/src/main/java/org/apache/kafka/streams/state/internals/AbstractRocksDBTimeOrderedSegmentedBytesStore.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "streams/src/main/java/org/apache/kafka/streams/state/internals/AbstractSegments.java",
+      "start": 1,
+      "end": 17
+     },
+     {
+      "name": "streams/src/main/java/org/apache/kafka/streams/state/internals/AbstractStoreBuilder.java",
+      "start": 1,
+      "end": 17
+     }
+    ],
+    "copies": 436,
+    "kind": "code"
+   },
+   {
+    "format": "java",
+    "lines": 19,
+    "tokens": 801,
+    "first": {
+     "name": "streams/src/main/java/org/apache/kafka/streams/state/internals/AbstractColumnFamilyAccessor.java",
+     "start": 1,
+     "end": 19
+    },
+    "others": [
+     {
+      "name": "streams/src/main/java/org/apache/kafka/streams/state/internals/AbstractDualSchemaRocksDBSegmentedBytesStore.java",
+      "start": 1,
+      "end": 19
+     },
+     {
+      "name": "streams/src/main/java/org/apache/kafka/streams/state/internals/AbstractMergedSortedCacheStoreIterator.java",
+      "start": 1,
+      "end": 19
+     },
+     {
+      "name": "streams/src/main/java/org/apache/kafka/streams/state/internals/AbstractMeteredIterator.java",
+      "start": 1,
+      "end": 19
+     },
+     {
+      "name": "streams/src/main/java/org/apache/kafka/streams/state/internals/AbstractRocksDBSegmentedBytesStore.java",
+      "start": 1,
+      "end": 19
+     },
+     {
+      "name": "streams/src/main/java/org/apache/kafka/streams/state/internals/AbstractRocksDBTimeOrderedSegmentedBytesStore.java",
+      "start": 1,
+      "end": 19
+     },
+     {
+      "name": "streams/src/main/java/org/apache/kafka/streams/state/internals/AbstractStoreBuilder.java",
+      "start": 1,
+      "end": 19
+     },
+     {
+      "name": "streams/src/main/java/org/apache/kafka/streams/state/internals/AbstractTransactionBuffer.java",
+      "start": 1,
+      "end": 19
+     },
+     {
+      "name": "streams/src/main/java/org/apache/kafka/streams/state/internals/AggregationWithHeadersDeserializer.java",
+      "start": 1,
+      "end": 19
+     }
+    ],
+    "copies": 374,
+    "kind": "code"
+   }
+  ],
+  "code": {
+   "sources": 4086,
+   "lines": 760629,
+   "tokens": 11888533,
+   "clones": 28335,
+   "duplicatedLines": 441243,
+   "duplicatedTokens": 16974983,
+   "percentage": 58.01,
+   "percentageTokens": 142.78,
+   "formats": [
+    {
+     "format": "java",
+     "sources": 3932,
+     "lines": 716249,
+     "clones": 27774,
+     "duplicatedLines": 434593,
+     "percentage": 60.68
+    },
+    {
+     "format": "scala",
+     "sources": 74,
+     "lines": 29334,
+     "clones": 508,
+     "duplicatedLines": 5533,
+     "percentage": 18.86
+    },
+    {
+     "format": "bash",
+     "sources": 42,
+     "lines": 2759,
+     "clones": 22,
+     "duplicatedLines": 569,
+     "percentage": 20.62
+    },
+    {
+     "format": "groovy",
+     "sources": 8,
+     "lines": 5408,
+     "clones": 21,
+     "duplicatedLines": 447,
+     "percentage": 8.27
+    },
+    {
+     "format": "python",
+     "sources": 29,
+     "lines": 6662,
+     "clones": 10,
+     "duplicatedLines": 101,
+     "percentage": 1.52
+    },
+    {
+     "format": "ruby",
+     "sources": 1,
+     "lines": 217,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    }
+   ],
+   "topClones": [
+    {
+     "format": "java",
+     "lines": 17,
+     "tokens": 788,
+     "first": {
+      "name": "api-checker/core/src/main/java/org/apache/kafka/apicheck/ApiSurface.java",
+      "start": 1,
+      "end": 17
+     },
+     "others": [
+      {
+       "name": "api-checker/gradle-plugins/src/main/java/org/apache/kafka/gradle/KafkaInternalApiCheckerExtension.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "api-checker/gradle-plugins/src/main/java/org/apache/kafka/gradle/KafkaInternalApiCheckerPlugin.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "api-checker/gradle-plugins/src/main/java/org/apache/kafka/gradle/KafkaInternalApiCheckerTask.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "api-checker/gradle-plugins/src/main/java/org/apache/kafka/gradle/KafkaPublicApiCheckerExtension.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "api-checker/gradle-plugins/src/main/java/org/apache/kafka/gradle/KafkaPublicApiCheckerPlugin.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "api-checker/gradle-plugins/src/main/java/org/apache/kafka/gradle/KafkaPublicApiCheckerTask.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "api-checker/maven-plugin/src/main/java/org/apache/kafka/maven/KafkaInternalApiCheckerMojo.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/clients/ApiVersions.java",
+       "start": 1,
+       "end": 17
+      }
+     ],
+     "copies": 3847,
+     "excerpt": {
+      "lines": [
+       "/*",
+       " * Licensed to the Apache Software Foundation (ASF) under one or more",
+       " * contributor license agreements. See the NOTICE file distributed with",
+       " * this work for additional information regarding copyright ownership.",
+       " * The ASF licenses this file to You under the Apache License, Version 2.0",
+       " * (the \"License\"); you may not use this file except in compliance with",
+       " * the License. You may obtain a copy of the License at",
+       " *",
+       " *    http://www.apache.org/licenses/LICENSE-2.0",
+       " *"
+      ],
+      "total": 17
+     },
+     "kind": "code"
+    },
+    {
+     "format": "java",
+     "lines": 18,
+     "tokens": 789,
+     "first": {
+      "name": "clients/src/main/java/org/apache/kafka/common/ClassicGroupState.java",
+      "start": 1,
+      "end": 18
+     },
+     "others": [
+      {
+       "name": "clients/src/main/java/org/apache/kafka/common/acl/AccessControlEntry.java",
+       "start": 1,
+       "end": 18
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/common/acl/AccessControlEntryData.java",
+       "start": 1,
+       "end": 18
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/common/acl/AccessControlEntryFilter.java",
+       "start": 1,
+       "end": 18
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/common/acl/AclBinding.java",
+       "start": 1,
+       "end": 18
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/common/acl/AclBindingFilter.java",
+       "start": 1,
+       "end": 18
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/common/acl/AclOperation.java",
+       "start": 1,
+       "end": 18
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/common/acl/AclPermissionType.java",
+       "start": 1,
+       "end": 18
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/common/annotation/InterfaceAudience.java",
+       "start": 1,
+       "end": 17
+      }
+     ],
+     "copies": 806,
+     "excerpt": {
+      "lines": [
+       "/*",
+       " * Licensed to the Apache Software Foundation (ASF) under one or more",
+       " * contributor license agreements. See the NOTICE file distributed with",
+       " * this work for additional information regarding copyright ownership.",
+       " * The ASF licenses this file to You under the Apache License, Version 2.0",
+       " * (the \"License\"); you may not use this file except in compliance with",
+       " * the License. You may obtain a copy of the License at",
+       " *",
+       " *    http://www.apache.org/licenses/LICENSE-2.0",
+       " *"
+      ],
+      "total": 18
+     },
+     "kind": "code"
+    },
+    {
+     "format": "java",
+     "lines": 18,
+     "tokens": 790,
+     "first": {
+      "name": "clients/src/main/java/org/apache/kafka/common/acl/AccessControlEntry.java",
+      "start": 1,
+      "end": 18
+     },
+     "others": [
+      {
+       "name": "clients/src/main/java/org/apache/kafka/common/annotation/InterfaceAudience.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/common/annotation/InterfaceStability.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/common/annotation/SuppressKafkaInternalApiUsage.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/common/cache/Cache.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/common/cache/LRUCache.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/common/cache/SynchronizedCache.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/common/compress/Compression.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/common/compress/GzipCompression.java",
+       "start": 1,
+       "end": 17
+      }
+     ],
+     "copies": 798,
+     "excerpt": {
+      "lines": [
+       "/*",
+       " * Licensed to the Apache Software Foundation (ASF) under one or more",
+       " * contributor license agreements. See the NOTICE file distributed with",
+       " * this work for additional information regarding copyright ownership.",
+       " * The ASF licenses this file to You under the Apache License, Version 2.0",
+       " * (the \"License\"); you may not use this file except in compliance with",
+       " * the License. You may obtain a copy of the License at",
+       " *",
+       " *    http://www.apache.org/licenses/LICENSE-2.0",
+       " *"
+      ],
+      "total": 18
+     },
+     "kind": "code"
+    },
+    {
+     "format": "java",
+     "lines": 17,
+     "tokens": 792,
+     "first": {
+      "name": "streams/src/main/java/org/apache/kafka/streams/errors/BrokerNotFoundException.java",
+      "start": 1,
+      "end": 17
+     },
+     "others": [
+      {
+       "name": "streams/src/main/java/org/apache/kafka/streams/errors/DefaultProductionExceptionHandler.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "streams/src/main/java/org/apache/kafka/streams/errors/DeserializationExceptionHandler.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "streams/src/main/java/org/apache/kafka/streams/errors/ErrorHandlerContext.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "streams/src/main/java/org/apache/kafka/streams/errors/InternalTopicsAlreadySetupException.java",
+       "start": 1,
+       "end": 18
+      },
+      {
+       "name": "streams/src/main/java/org/apache/kafka/streams/errors/InvalidStateStoreException.java",
+       "start": 1,
+       "end": 18
+      },
+      {
+       "name": "streams/src/main/java/org/apache/kafka/streams/errors/InvalidStateStorePartitionException.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "streams/src/main/java/org/apache/kafka/streams/errors/LockException.java",
+       "start": 1,
+       "end": 18
+      },
+      {
+       "name": "streams/src/main/java/org/apache/kafka/streams/errors/LogAndContinueExceptionHandler.java",
+       "start": 1,
+       "end": 17
+      }
+     ],
+     "copies": 751,
+     "kind": "code"
+    },
+    {
+     "format": "java",
+     "lines": 17,
+     "tokens": 789,
+     "first": {
+      "name": "streams/src/main/java/org/apache/kafka/streams/AutoOffsetReset.java",
+      "start": 1,
+      "end": 17
+     },
+     "others": [
+      {
+       "name": "streams/src/main/java/org/apache/kafka/streams/errors/BrokerNotFoundException.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "streams/src/main/java/org/apache/kafka/streams/errors/DefaultProductionExceptionHandler.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "streams/src/main/java/org/apache/kafka/streams/errors/DeserializationExceptionHandler.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "streams/src/main/java/org/apache/kafka/streams/errors/ErrorHandlerContext.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "streams/src/main/java/org/apache/kafka/streams/errors/InternalTopicsAlreadySetupException.java",
+       "start": 1,
+       "end": 18
+      },
+      {
+       "name": "streams/src/main/java/org/apache/kafka/streams/errors/InvalidStateStoreException.java",
+       "start": 1,
+       "end": 18
+      },
+      {
+       "name": "streams/src/main/java/org/apache/kafka/streams/errors/InvalidStateStorePartitionException.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "streams/src/main/java/org/apache/kafka/streams/errors/LockException.java",
+       "start": 1,
+       "end": 18
+      }
+     ],
+     "copies": 752,
+     "kind": "code"
+    },
+    {
+     "format": "java",
+     "lines": 17,
+     "tokens": 790,
+     "first": {
+      "name": "clients/src/main/java/org/apache/kafka/clients/ApiVersions.java",
+      "start": 1,
+      "end": 17
+     },
+     "others": [
+      {
+       "name": "clients/src/main/java/org/apache/kafka/clients/ConnectionState.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/clients/RequestCompletionHandler.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/clients/admin/AbortTransactionOptions.java",
+       "start": 1,
+       "end": 18
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/clients/admin/AbortTransactionResult.java",
+       "start": 1,
+       "end": 18
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/clients/admin/AbortTransactionSpec.java",
+       "start": 1,
+       "end": 18
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/clients/admin/AbstractOptions.java",
+       "start": 1,
+       "end": 18
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/clients/admin/AddRaftVoterOptions.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/clients/admin/AddRaftVoterResult.java",
+       "start": 1,
+       "end": 17
+      }
+     ],
+     "copies": 466,
+     "kind": "code"
+    },
+    {
+     "format": "java",
+     "lines": 18,
+     "tokens": 791,
+     "first": {
+      "name": "clients/src/main/java/org/apache/kafka/server/authorizer/AclCreateResult.java",
+      "start": 1,
+      "end": 18
+     },
+     "others": [
+      {
+       "name": "clients/src/main/java/org/apache/kafka/server/authorizer/internals/CidrUtils.java",
+       "start": 1,
+       "end": 18
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/server/authorizer/internals/HostPatterns.java",
+       "start": 1,
+       "end": 18
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/server/policy/AlterConfigPolicy.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/server/policy/CreateTopicPolicy.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/server/quota/ClientQuotaCallback.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/server/quota/ClientQuotaEntity.java",
+       "start": 1,
+       "end": 18
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/server/quota/ClientQuotaType.java",
+       "start": 1,
+       "end": 18
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/server/telemetry/ClientTelemetry.java",
+       "start": 1,
+       "end": 18
+      }
+     ],
+     "copies": 365,
+     "kind": "code"
+    },
+    {
+     "format": "java",
+     "lines": 18,
+     "tokens": 790,
+     "first": {
+      "name": "connect/api/src/main/java/org/apache/kafka/connect/components/ConnectPlugin.java",
+      "start": 1,
+      "end": 18
+     },
+     "others": [
+      {
+       "name": "connect/api/src/main/java/org/apache/kafka/connect/connector/ConnectRecord.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "connect/api/src/main/java/org/apache/kafka/connect/connector/Connector.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "connect/api/src/main/java/org/apache/kafka/connect/connector/ConnectorContext.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "connect/api/src/main/java/org/apache/kafka/connect/connector/Task.java",
+       "start": 1,
+       "end": 18
+      },
+      {
+       "name": "connect/api/src/main/java/org/apache/kafka/connect/connector/policy/ConnectorClientConfigOverridePolicy.java",
+       "start": 1,
+       "end": 18
+      },
+      {
+       "name": "connect/api/src/main/java/org/apache/kafka/connect/connector/policy/ConnectorClientConfigRequest.java",
+       "start": 1,
+       "end": 18
+      },
+      {
+       "name": "connect/api/src/main/java/org/apache/kafka/connect/data/ConnectSchema.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "connect/api/src/main/java/org/apache/kafka/connect/data/Date.java",
+       "start": 1,
+       "end": 17
+      }
+     ],
+     "copies": 362,
+     "kind": "code"
+    },
+    {
+     "format": "java",
+     "lines": 18,
+     "tokens": 792,
+     "first": {
+      "name": "clients/src/main/java/org/apache/kafka/clients/admin/AbortTransactionOptions.java",
+      "start": 1,
+      "end": 18
+     },
+     "others": [
+      {
+       "name": "clients/src/main/java/org/apache/kafka/clients/admin/ListClientMetricsResourcesOptions.java",
+       "start": 1,
+       "end": 18
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/clients/admin/internals/AbortTransactionHandler.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/clients/admin/internals/AdminApiDriver.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/clients/admin/internals/AdminApiFuture.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/clients/admin/internals/AdminApiHandler.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/clients/admin/internals/AdminApiLookupStrategy.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/clients/admin/internals/AdminFetchMetricsManager.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "clients/src/main/java/org/apache/kafka/clients/admin/internals/AdminMetadataManager.java",
+       "start": 1,
+       "end": 18
+      }
+     ],
+     "copies": 280,
+     "kind": "code"
+    },
+    {
+     "format": "java",
+     "lines": 17,
+     "tokens": 791,
+     "first": {
+      "name": "streams/src/main/java/org/apache/kafka/streams/state/AggregationWithHeaders.java",
+      "start": 1,
+      "end": 17
+     },
+     "others": [
+      {
+       "name": "streams/src/main/java/org/apache/kafka/streams/state/internals/AbstractColumnFamilyAccessor.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "streams/src/main/java/org/apache/kafka/streams/state/internals/AbstractDualSchemaRocksDBSegmentedBytesStore.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "streams/src/main/java/org/apache/kafka/streams/state/internals/AbstractMergedSortedCacheStoreIterator.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "streams/src/main/java/org/apache/kafka/streams/state/internals/AbstractMeteredIterator.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "streams/src/main/java/org/apache/kafka/streams/state/internals/AbstractRocksDBSegmentedBytesStore.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "streams/src/main/java/org/apache/kafka/streams/state/internals/AbstractRocksDBTimeOrderedSegmentedBytesStore.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "streams/src/main/java/org/apache/kafka/streams/state/internals/AbstractSegments.java",
+       "start": 1,
+       "end": 17
+      },
+      {
+       "name": "streams/src/main/java/org/apache/kafka/streams/state/internals/AbstractStoreBuilder.java",
+       "start": 1,
+       "end": 17
+      }
+     ],
+     "copies": 227,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 0,
+    "minified": 0,
+    "sample": []
+   }
+  },
+  "health": {
+   "score": 7.6,
+   "grade": "E",
+   "size": {
+    "lines": 1812009,
+    "files": 6890,
+    "class": "XL"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 55.1,
+     "adjusted": 55,
+     "lines": 997736,
+     "halfLife": 8.5,
+     "formats": [
+      "java",
+      "scala",
+      "python",
+      "groovy",
+      "bash",
+      "batch",
+      "docker",
+      "ruby"
+     ],
+     "excluded": [
+      "markup",
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 1.1
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 46.5,
+     "adjusted": 46.5,
+     "lines": 843470,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 52.5
+    }
+   ],
+   "skipped": [
+    {
+     "id": "dead-code",
+     "reason": "the languages dead code reads are under 5% of the code"
+    }
+   ]
+  },
+  "complexity": {
+   "total": 150154,
+   "mean": 21.8,
+   "files": [
+    {
+     "path": "group-coordinator/src/main/java/org/apache/kafka/coordinator/group/GroupMetadataManager.java",
+     "complexity": 1048,
+     "lines": 11043,
+     "bytes": 522733
+    },
+    {
+     "path": "clients/src/main/java/org/apache/kafka/clients/admin/KafkaAdminClient.java",
+     "complexity": 821,
+     "lines": 5399,
+     "bytes": 271542
+    },
+    {
+     "path": "core/src/main/scala/kafka/server/KafkaApis.scala",
+     "complexity": 710,
+     "lines": 4453,
+     "bytes": 225540
+    },
+    {
+     "path": "streams/src/main/java/org/apache/kafka/streams/processor/internals/InternalTopologyBuilder.java",
+     "complexity": 566,
+     "lines": 2312,
+     "bytes": 100355
+    },
+    {
+     "path": "core/src/test/scala/unit/kafka/server/KafkaApisTest.scala",
+     "complexity": 544,
+     "lines": 15671,
+     "bytes": 692758
+    },
+    {
+     "path": "clients/src/test/java/org/apache/kafka/common/requests/RequestResponseTest.java",
+     "complexity": 533,
+     "lines": 4364,
+     "bytes": 240016
+    },
+    {
+     "path": "raft/src/main/java/org/apache/kafka/raft/KafkaRaftClient.java",
+     "complexity": 531,
+     "lines": 4187,
+     "bytes": 174880
+    },
+    {
+     "path": "core/src/main/java/kafka/server/share/SharePartition.java",
+     "complexity": 478,
+     "lines": 3619,
+     "bytes": 199996
+    },
+    {
+     "path": "streams/src/main/java/org/apache/kafka/streams/kstream/internals/KTableImpl.java",
+     "complexity": 470,
+     "lines": 1519,
+     "bytes": 75273
+    },
+    {
+     "path": "tests/kafkatest/services/kafka/kafka.py",
+     "complexity": 466,
+     "lines": 2194,
+     "bytes": 115673
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 6.47,
+   "findings": 15,
+   "files": 188,
+   "byCategory": [
+    {
+     "category": "unused-file",
+     "count": 10
+    },
+    {
+     "category": "unused-symbol",
+     "count": 1
+    },
+    {
+     "category": "unused-import",
+     "count": 4
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-file",
+     "path": "release/contributors.py",
+     "name": "",
+     "line": 1,
+     "lines": 570
+    },
+    {
+     "category": "unused-file",
+     "path": "release/release.py",
+     "name": "",
+     "line": 1,
+     "lines": 541
+    },
+    {
+     "category": "unused-file",
+     "path": "release/templates.py",
+     "name": "",
+     "line": 1,
+     "lines": 441
+    },
+    {
+     "category": "unused-file",
+     "path": "release/runtime.py",
+     "name": "",
+     "line": 1,
+     "lines": 146
+    },
+    {
+     "category": "unused-file",
+     "path": "release/git.py",
+     "name": "",
+     "line": 1,
+     "lines": 137
+    },
+    {
+     "category": "unused-file",
+     "path": "release/gh_actions.py",
+     "name": "",
+     "line": 1,
+     "lines": 95
+    },
+    {
+     "category": "unused-file",
+     "path": "release/preferences.py",
+     "name": "",
+     "line": 1,
+     "lines": 91
+    },
+    {
+     "category": "unused-file",
+     "path": "release/gpg.py",
+     "name": "",
+     "line": 1,
+     "lines": 90
+    },
+    {
+     "category": "unused-file",
+     "path": "release/textfiles.py",
+     "name": "",
+     "line": 1,
+     "lines": 73
+    },
+    {
+     "category": "unused-file",
+     "path": "release/svn.py",
+     "name": "",
+     "line": 1,
+     "lines": 60
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,1038 @@
+{
+ "name": "evanw/esbuild",
+ "url": "https://github.com/evanw/esbuild",
+ "appearances": [
+  {
+   "date": "2026-12-24",
+   "rank": 11,
+   "stars": 40350,
+   "starsToday": 4,
+   "headSha": "f6058f8364fe7ab91ca57a83e02577ed74c9cae4",
+   "sources": 262,
+   "lines": 244872,
+   "clones": 2253,
+   "duplicatedLines": 28383,
+   "percentage": 11.59,
+   "codePercentage": 7.74,
+   "codeSources": 147,
+   "healthScore": 29.8,
+   "healthGrade": "E"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T05:22:20.046Z",
+  "name": "evanw/esbuild",
+  "url": "https://github.com/evanw/esbuild",
+  "description": "An extremely fast bundler for the web",
+  "language": "Go",
+  "stars": 40350,
+  "starsToday": 4,
+  "defaultBranch": "main",
+  "headSha": "f6058f8364fe7ab91ca57a83e02577ed74c9cae4",
+  "durationMs": 1578,
+  "total": {
+   "sources": 262,
+   "lines": 244872,
+   "tokens": 1712072,
+   "clones": 2253,
+   "duplicatedLines": 28383,
+   "duplicatedTokens": 219652,
+   "percentage": 11.59,
+   "percentageTokens": 12.83
+  },
+  "formats": [
+   {
+    "format": "go",
+    "sources": 150,
+    "lines": 149928,
+    "clones": 1039,
+    "duplicatedLines": 13579,
+    "percentage": 9.06
+   },
+   {
+    "format": "txt",
+    "sources": 15,
+    "lines": 26958,
+    "clones": 567,
+    "duplicatedLines": 6101,
+    "percentage": 22.63
+   },
+   {
+    "format": "javascript",
+    "sources": 21,
+    "lines": 32442,
+    "clones": 449,
+    "duplicatedLines": 6207,
+    "percentage": 19.13
+   },
+   {
+    "format": "typescript",
+    "sources": 17,
+    "lines": 10498,
+    "clones": 164,
+    "duplicatedLines": 2034,
+    "percentage": 19.38
+   },
+   {
+    "format": "markdown",
+    "sources": 15,
+    "lines": 20716,
+    "clones": 20,
+    "duplicatedLines": 319,
+    "percentage": 1.54
+   },
+   {
+    "format": "makefile",
+    "sources": 1,
+    "lines": 1148,
+    "clones": 7,
+    "duplicatedLines": 53,
+    "percentage": 4.62
+   },
+   {
+    "format": "markup",
+    "sources": 9,
+    "lines": 1768,
+    "clones": 3,
+    "duplicatedLines": 27,
+    "percentage": 1.53
+   },
+   {
+    "format": "yaml",
+    "sources": 4,
+    "lines": 393,
+    "clones": 3,
+    "duplicatedLines": 49,
+    "percentage": 12.47
+   },
+   {
+    "format": "json",
+    "sources": 28,
+    "lines": 904,
+    "clones": 1,
+    "duplicatedLines": 14,
+    "percentage": 1.55
+   },
+   {
+    "format": "css",
+    "sources": 1,
+    "lines": 95,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   }
+  ],
+  "topClones": [
+   {
+    "format": "go",
+    "lines": 128,
+    "tokens": 2229,
+    "first": {
+     "name": "internal/bundler_tests/bundler_dce_test.go",
+     "start": 4257,
+     "end": 4384
+    },
+    "others": [
+     {
+      "name": "internal/bundler_tests/bundler_dce_test.go",
+      "start": 4390,
+      "end": 4517
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "func TestNoSideEffectsCommentIgnoreAnnotations(t *testing.T) {",
+      "    dce_suite.expectBundled(t, bundled{",
+      "        files: map[string]string{",
+      "            \"/expr-fn.js\": `",
+      "                x([",
+      "                    /* #__NO_SIDE_EFFECTS__ */ function() {},",
+      "                    /* #__NO_SIDE_EFFECTS__ */ function y() {},",
+      "                    /* #__NO_SIDE_EFFECTS__ */ function*() {},",
+      "                    /* #__NO_SIDE_EFFECTS__ */ function* y() {},",
+      "                    /* #__NO_SIDE_EFFECTS__ */ async function() {},"
+     ],
+     "total": 128
+    },
+    "kind": "tests"
+   },
+   {
+    "format": "txt",
+    "lines": 270,
+    "tokens": 1950,
+    "first": {
+     "name": "internal/bundler_tests/snapshots/snapshots_lower.txt",
+     "start": 1178,
+     "end": 1447
+    },
+    "others": [
+     {
+      "name": "internal/bundler_tests/snapshots/snapshots_lower.txt",
+      "start": 1458,
+      "end": 1727
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "---------- /out/entry.js ----------",
+      "function foo() {",
+      "  return __asyncGenerator(this, null, function* () {",
+      "    var _stack2 = [];",
+      "    try {",
+      "      yield;",
+      "      yield x;",
+      "      yield* __yieldStar(x);",
+      "      const x = __using(_stack2, yield new __await(y), true);",
+      "      try {"
+     ],
+     "total": 270
+    },
+    "kind": "tests"
+   },
+   {
+    "format": "typescript",
+    "lines": 190,
+    "tokens": 1861,
+    "first": {
+     "name": "scripts/decorator-tests.ts",
+     "start": 2931,
+     "end": 3120
+    },
+    "others": [
+     {
+      "name": "scripts/decorator-tests.ts",
+      "start": 3389,
+      "end": 3578
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "'Initializer order (public members, class statement)': () => {",
+      "  const log: string[] = []",
+      "",
+      "  // Class decorators",
+      "  const classDec1 = (cls: { new(): Foo }, ctxClass: ClassDecoratorContext) => {",
+      "    log.push('c2')",
+      "    if (!assertEq(() => typeof ctxClass.addInitializer, 'function')) return",
+      "    ctxClass.addInitializer(() => log.push('c5'))",
+      "    ctxClass.addInitializer(() => log.push('c6'))",
+      "  }"
+     ],
+     "total": 190
+    },
+    "kind": "code"
+   },
+   {
+    "format": "typescript",
+    "lines": 190,
+    "tokens": 1857,
+    "first": {
+     "name": "scripts/decorator-tests.ts",
+     "start": 3160,
+     "end": 3349
+    },
+    "others": [
+     {
+      "name": "scripts/decorator-tests.ts",
+      "start": 3618,
+      "end": 3807
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "javascript",
+    "lines": 161,
+    "tokens": 1633,
+    "first": {
+     "name": "scripts/decorator-tests.js",
+     "start": 4518,
+     "end": 4678
+    },
+    "others": [
+     {
+      "name": "scripts/decorator-tests.js",
+      "start": 4917,
+      "end": 5077
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "javascript",
+    "lines": 159,
+    "tokens": 1612,
+    "first": {
+     "name": "scripts/decorator-tests.js",
+     "start": 4518,
+     "end": 4676
+    },
+    "others": [
+     {
+      "name": "scripts/decorator-tests.js",
+      "start": 4728,
+      "end": 4886
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "javascript",
+    "lines": 159,
+    "tokens": 1612,
+    "first": {
+     "name": "scripts/decorator-tests.js",
+     "start": 4917,
+     "end": 5075
+    },
+    "others": [
+     {
+      "name": "scripts/decorator-tests.js",
+      "start": 5133,
+      "end": 5291
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "txt",
+    "lines": 5,
+    "tokens": 124,
+    "first": {
+     "name": "internal/bundler_tests/snapshots/snapshots_dce.txt",
+     "start": 2267,
+     "end": 2271
+    },
+    "others": [
+     {
+      "name": "internal/bundler_tests/snapshots/snapshots_dce.txt",
+      "start": 2282,
+      "end": 2286
+     },
+     {
+      "name": "internal/bundler_tests/snapshots/snapshots_dce.txt",
+      "start": 2319,
+      "end": 2323
+     },
+     {
+      "name": "internal/bundler_tests/snapshots/snapshots_dce.txt",
+      "start": 2334,
+      "end": 2338
+     },
+     {
+      "name": "internal/bundler_tests/snapshots/snapshots_dce.txt",
+      "start": 2573,
+      "end": 2577
+     },
+     {
+      "name": "internal/bundler_tests/snapshots/snapshots_dce.txt",
+      "start": 2579,
+      "end": 2583
+     },
+     {
+      "name": "internal/bundler_tests/snapshots/snapshots_dce.txt",
+      "start": 2585,
+      "end": 2589
+     },
+     {
+      "name": "internal/bundler_tests/snapshots/snapshots_dce.txt",
+      "start": 2591,
+      "end": 2595
+     },
+     {
+      "name": "internal/bundler_tests/snapshots/snapshots_dce.txt",
+      "start": 2597,
+      "end": 2601
+     }
+    ],
+    "copies": 11,
+    "kind": "tests"
+   },
+   {
+    "format": "txt",
+    "lines": 5,
+    "tokens": 85,
+    "first": {
+     "name": "internal/bundler_tests/snapshots/snapshots_css.txt",
+     "start": 2034,
+     "end": 2038
+    },
+    "others": [
+     {
+      "name": "internal/bundler_tests/snapshots/snapshots_css.txt",
+      "start": 2297,
+      "end": 2301
+     },
+     {
+      "name": "internal/bundler_tests/snapshots/snapshots_css.txt",
+      "start": 3122,
+      "end": 3126
+     },
+     {
+      "name": "internal/bundler_tests/snapshots/snapshots_dce.txt",
+      "start": 2718,
+      "end": 2722
+     },
+     {
+      "name": "internal/bundler_tests/snapshots/snapshots_default.txt",
+      "start": 1141,
+      "end": 1145
+     },
+     {
+      "name": "internal/bundler_tests/snapshots/snapshots_default.txt",
+      "start": 3507,
+      "end": 3511
+     },
+     {
+      "name": "internal/bundler_tests/snapshots/snapshots_default.txt",
+      "start": 4041,
+      "end": 4045
+     },
+     {
+      "name": "internal/bundler_tests/snapshots/snapshots_default.txt",
+      "start": 5357,
+      "end": 5361
+     },
+     {
+      "name": "internal/bundler_tests/snapshots/snapshots_default.txt",
+      "start": 5890,
+      "end": 5894
+     }
+    ],
+    "copies": 15,
+    "kind": "tests"
+   },
+   {
+    "format": "go",
+    "lines": 33,
+    "tokens": 232,
+    "first": {
+     "name": "internal/bundler_tests/bundler_default_test.go",
+     "start": 3435,
+     "end": 3467
+    },
+    "others": [
+     {
+      "name": "internal/bundler_tests/bundler_default_test.go",
+      "start": 3472,
+      "end": 3504
+     },
+     {
+      "name": "internal/bundler_tests/bundler_default_test.go",
+      "start": 3509,
+      "end": 3541
+     },
+     {
+      "name": "internal/bundler_tests/bundler_default_test.go",
+      "start": 3546,
+      "end": 3578
+     },
+     {
+      "name": "internal/bundler_tests/bundler_default_test.go",
+      "start": 3583,
+      "end": 3615
+     }
+    ],
+    "copies": 5,
+    "kind": "tests"
+   }
+  ],
+  "code": {
+   "sources": 147,
+   "lines": 135410,
+   "tokens": 741717,
+   "clones": 830,
+   "duplicatedLines": 10486,
+   "duplicatedTokens": 78294,
+   "percentage": 7.74,
+   "percentageTokens": 10.56,
+   "formats": [
+    {
+     "format": "javascript",
+     "sources": 20,
+     "lines": 32318,
+     "clones": 448,
+     "duplicatedLines": 6197,
+     "percentage": 19.18
+    },
+    {
+     "format": "go",
+     "sources": 109,
+     "lines": 92572,
+     "clones": 218,
+     "duplicatedLines": 2255,
+     "percentage": 2.44
+    },
+    {
+     "format": "typescript",
+     "sources": 17,
+     "lines": 10498,
+     "clones": 164,
+     "duplicatedLines": 2034,
+     "percentage": 19.38
+    },
+    {
+     "format": "bash",
+     "sources": 1,
+     "lines": 22,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    }
+   ],
+   "topClones": [
+    {
+     "format": "typescript",
+     "lines": 190,
+     "tokens": 1861,
+     "first": {
+      "name": "scripts/decorator-tests.ts",
+      "start": 2931,
+      "end": 3120
+     },
+     "others": [
+      {
+       "name": "scripts/decorator-tests.ts",
+       "start": 3389,
+       "end": 3578
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "'Initializer order (public members, class statement)': () => {",
+       "  const log: string[] = []",
+       "",
+       "  // Class decorators",
+       "  const classDec1 = (cls: { new(): Foo }, ctxClass: ClassDecoratorContext) => {",
+       "    log.push('c2')",
+       "    if (!assertEq(() => typeof ctxClass.addInitializer, 'function')) return",
+       "    ctxClass.addInitializer(() => log.push('c5'))",
+       "    ctxClass.addInitializer(() => log.push('c6'))",
+       "  }"
+      ],
+      "total": 190
+     },
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 190,
+     "tokens": 1857,
+     "first": {
+      "name": "scripts/decorator-tests.ts",
+      "start": 3160,
+      "end": 3349
+     },
+     "others": [
+      {
+       "name": "scripts/decorator-tests.ts",
+       "start": 3618,
+       "end": 3807
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "'Initializer order (public members, class expression)': () => {",
+       "  const log: string[] = []",
+       "",
+       "  // Class decorators",
+       "  const classDec1 = (cls: { new(): Object }, ctxClass: ClassDecoratorContext) => {",
+       "    log.push('c2')",
+       "    if (!assertEq(() => typeof ctxClass.addInitializer, 'function')) return",
+       "    ctxClass.addInitializer(() => log.push('c5'))",
+       "    ctxClass.addInitializer(() => log.push('c6'))",
+       "  }"
+      ],
+      "total": 190
+     },
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 161,
+     "tokens": 1633,
+     "first": {
+      "name": "scripts/decorator-tests.js",
+      "start": 4518,
+      "end": 4678
+     },
+     "others": [
+      {
+       "name": "scripts/decorator-tests.js",
+       "start": 4917,
+       "end": 5077
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "var _accessor_dec, _accessor_dec2, _setter_dec, _setter_dec2, _getter_dec, _getter_dec2, _field_dec, _field_dec2, _method_dec, _method_dec2, _a, _Foo_decorator…",
+       "const log = [];",
+       "const classDec1 = (cls, ctxClass) => {",
+       "  log.push(\"c2\");",
+       "  if (!assertEq(() => typeof ctxClass.addInitializer, \"function\")) return;",
+       "  ctxClass.addInitializer(() => log.push(\"c5\"));",
+       "  ctxClass.addInitializer(() => log.push(\"c6\"));",
+       "};",
+       "const classDec2 = (cls, ctxClass) => {",
+       "  log.push(\"c1\");"
+      ],
+      "total": 161
+     },
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 159,
+     "tokens": 1612,
+     "first": {
+      "name": "scripts/decorator-tests.js",
+      "start": 4518,
+      "end": 4676
+     },
+     "others": [
+      {
+       "name": "scripts/decorator-tests.js",
+       "start": 4728,
+       "end": 4886
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 159,
+     "tokens": 1612,
+     "first": {
+      "name": "scripts/decorator-tests.js",
+      "start": 4917,
+      "end": 5075
+     },
+     "others": [
+      {
+       "name": "scripts/decorator-tests.js",
+       "start": 5133,
+       "end": 5291
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 13,
+     "tokens": 124,
+     "first": {
+      "name": "scripts/decorator-tests.js",
+      "start": 99,
+      "end": 111
+     },
+     "others": [
+      {
+       "name": "scripts/decorator-tests.js",
+       "start": 183,
+       "end": 195
+      },
+      {
+       "name": "scripts/decorator-tests.js",
+       "start": 205,
+       "end": 217
+      },
+      {
+       "name": "scripts/decorator-tests.js",
+       "start": 227,
+       "end": 239
+      },
+      {
+       "name": "scripts/decorator-tests.js",
+       "start": 249,
+       "end": 261
+      },
+      {
+       "name": "scripts/decorator-tests.js",
+       "start": 275,
+       "end": 287
+      },
+      {
+       "name": "scripts/decorator-tests.js",
+       "start": 299,
+       "end": 311
+      },
+      {
+       "name": "scripts/decorator-tests.js",
+       "start": 337,
+       "end": 349
+      }
+     ],
+     "copies": 8,
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 12,
+     "tokens": 121,
+     "first": {
+      "name": "scripts/decorator-tests.ts",
+      "start": 26,
+      "end": 37
+     },
+     "others": [
+      {
+       "name": "scripts/decorator-tests.ts",
+       "start": 115,
+       "end": 126
+      },
+      {
+       "name": "scripts/decorator-tests.ts",
+       "start": 134,
+       "end": 145
+      },
+      {
+       "name": "scripts/decorator-tests.ts",
+       "start": 153,
+       "end": 164
+      },
+      {
+       "name": "scripts/decorator-tests.ts",
+       "start": 172,
+       "end": 183
+      },
+      {
+       "name": "scripts/decorator-tests.ts",
+       "start": 195,
+       "end": 206
+      },
+      {
+       "name": "scripts/decorator-tests.ts",
+       "start": 216,
+       "end": 227
+      },
+      {
+       "name": "scripts/decorator-tests.ts",
+       "start": 239,
+       "end": 250
+      }
+     ],
+     "copies": 8,
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 41,
+     "tokens": 362,
+     "first": {
+      "name": "scripts/decorator-tests.js",
+      "start": 3808,
+      "end": 3848
+     },
+     "others": [
+      {
+       "name": "scripts/decorator-tests.js",
+       "start": 3896,
+       "end": 3936
+      },
+      {
+       "name": "scripts/decorator-tests.js",
+       "start": 3984,
+       "end": 4024
+      }
+     ],
+     "copies": 3,
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 18,
+     "tokens": 291,
+     "first": {
+      "name": "scripts/decorator-tests.js",
+      "start": 3868,
+      "end": 3885
+     },
+     "others": [
+      {
+       "name": "scripts/decorator-tests.js",
+       "start": 3951,
+       "end": 3968
+      },
+      {
+       "name": "scripts/decorator-tests.js",
+       "start": 4044,
+       "end": 4061
+      }
+     ],
+     "copies": 3,
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 14,
+     "tokens": 99,
+     "first": {
+      "name": "scripts/plugin-tests.js",
+      "start": 1876,
+      "end": 1889
+     },
+     "others": [
+      {
+       "name": "scripts/plugin-tests.js",
+       "start": 1902,
+       "end": 1915
+      },
+      {
+       "name": "scripts/plugin-tests.js",
+       "start": 1928,
+       "end": 1941
+      },
+      {
+       "name": "scripts/plugin-tests.js",
+       "start": 1981,
+       "end": 1994
+      },
+      {
+       "name": "scripts/plugin-tests.js",
+       "start": 2007,
+       "end": 2020
+      },
+      {
+       "name": "scripts/plugin-tests.js",
+       "start": 2033,
+       "end": 2046
+      }
+     ],
+     "copies": 6,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 5,
+    "minified": 0,
+    "sample": [
+     "internal/compat/css_table.go",
+     "internal/compat/js_table.go",
+     "internal/js_ast/unicode.go",
+     "pkg/api/api_js_table.go",
+     "pkg/cli/cli_js_table.go"
+    ]
+   }
+  },
+  "health": {
+   "score": 29.8,
+   "grade": "E",
+   "size": {
+    "lines": 193914,
+    "files": 189,
+    "class": "L"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 11.3,
+     "adjusted": 11.2,
+     "lines": 21863,
+     "halfLife": 8.5,
+     "formats": [
+      "go",
+      "javascript",
+      "typescript",
+      "makefile",
+      "bash"
+     ],
+     "excluded": [
+      "markup",
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 40.1
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 27.8,
+     "adjusted": 26.7,
+     "lines": 11907,
+     "halfLife": 7.5,
+     "coverage": 22.1,
+     "weight": 0.221,
+     "score": 8.5
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 89.4,
+     "adjusted": 88.7,
+     "lines": 173414,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 29.2
+    }
+   ]
+  },
+  "complexity": {
+   "total": 27611,
+   "mean": 146.1,
+   "files": [
+    {
+     "path": "internal/js_parser/js_parser.go",
+     "complexity": 4018,
+     "lines": 18846,
+     "bytes": 659098
+    },
+    {
+     "path": "scripts/decorator-tests.ts",
+     "complexity": 1961,
+     "lines": 3912,
+     "bytes": 152930
+    },
+    {
+     "path": "scripts/decorator-tests.js",
+     "complexity": 1832,
+     "lines": 5383,
+     "bytes": 216181
+    },
+    {
+     "path": "internal/js_printer/js_printer.go",
+     "complexity": 1205,
+     "lines": 5025,
+     "bytes": 135235
+    },
+    {
+     "path": "internal/linker/linker.go",
+     "complexity": 1189,
+     "lines": 7298,
+     "bytes": 269699
+    },
+    {
+     "path": "internal/js_ast/js_ast_helpers.go",
+     "complexity": 887,
+     "lines": 3016,
+     "bytes": 89329
+    },
+    {
+     "path": "internal/bundler/bundler.go",
+     "complexity": 644,
+     "lines": 3573,
+     "bytes": 129760
+    },
+    {
+     "path": "internal/resolver/resolver.go",
+     "complexity": 619,
+     "lines": 2972,
+     "bytes": 112991
+    },
+    {
+     "path": "lib/shared/common.ts",
+     "complexity": 551,
+     "lines": 1882,
+     "bytes": 78791
+    },
+    {
+     "path": "internal/js_lexer/js_lexer.go",
+     "complexity": 549,
+     "lines": 2665,
+     "bytes": 66485
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 27.81,
+   "findings": 40,
+   "files": 40,
+   "byCategory": [
+    {
+     "category": "unused-file",
+     "count": 9
+    },
+    {
+     "category": "unused-symbol",
+     "count": 31
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-symbol",
+     "path": "scripts/decorator-tests.js",
+     "name": "tests",
+     "line": 56,
+     "lines": 5261
+    },
+    {
+     "category": "unused-symbol",
+     "path": "scripts/decorator-tests.ts",
+     "name": "tests",
+     "line": 9,
+     "lines": 3839
+    },
+    {
+     "category": "unused-file",
+     "path": "lib/npm/node.ts",
+     "name": "",
+     "line": 1,
+     "lines": 643
+    },
+    {
+     "category": "unused-file",
+     "path": "lib/shared/stdio_protocol.ts",
+     "name": "",
+     "line": 1,
+     "lines": 462
+    },
+    {
+     "category": "unused-file",
+     "path": "lib/shared/uint8array_json_parser.ts",
+     "name": "",
+     "line": 1,
+     "lines": 415
+    },
+    {
+     "category": "unused-file",
+     "path": "scripts/destructuring-fuzzer.js",
+     "name": "",
+     "line": 1,
+     "lines": 402
+    },
+    {
+     "category": "unused-file",
+     "path": "lib/npm/node-install.ts",
+     "name": "",
+     "line": 1,
+     "lines": 325
+    },
+    {
+     "category": "unused-file",
+     "path": "lib/npm/browser.ts",
+     "name": "",
+     "line": 1,
+     "lines": 229
+    },
+    {
+     "category": "unused-file",
+     "path": "lib/shared/worker.ts",
+     "name": "",
+     "line": 1,
+     "lines": 102
+    },
+    {
+     "category": "unused-file",
+     "path": "scripts/parse-ts-files.js",
+     "name": "",
+     "line": 1,
+     "lines": 61
+    }
+   ]
+  }
+ }
+}

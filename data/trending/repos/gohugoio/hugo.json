@@ -1,0 +1,1227 @@
+{
+ "name": "gohugoio/hugo",
+ "url": "https://github.com/gohugoio/hugo",
+ "appearances": [
+  {
+   "date": "2026-12-24",
+   "rank": 5,
+   "stars": 90943,
+   "starsToday": 14,
+   "headSha": "ee4f6ed622e945f1472c51726d3af7579e046ee1",
+   "sources": 2521,
+   "lines": 398851,
+   "clones": 2058,
+   "duplicatedLines": 27976,
+   "percentage": 7.01,
+   "codePercentage": 2.88,
+   "codeSources": 543,
+   "healthScore": 42.1,
+   "healthGrade": "D"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T05:22:20.046Z",
+  "name": "gohugoio/hugo",
+  "url": "https://github.com/gohugoio/hugo",
+  "description": "The world’s fastest framework for building websites.",
+  "language": "Go",
+  "stars": 90943,
+  "starsToday": 14,
+  "defaultBranch": "master",
+  "headSha": "ee4f6ed622e945f1472c51726d3af7579e046ee1",
+  "durationMs": 1859,
+  "total": {
+   "sources": 2521,
+   "lines": 398851,
+   "tokens": 2673309,
+   "clones": 2058,
+   "duplicatedLines": 27976,
+   "duplicatedTokens": 191530,
+   "percentage": 7.01,
+   "percentageTokens": 7.16
+  },
+  "formats": [
+   {
+    "format": "go",
+    "sources": 937,
+    "lines": 271438,
+    "clones": 1395,
+    "duplicatedLines": 18500,
+    "percentage": 6.82
+   },
+   {
+    "format": "markdown",
+    "sources": 709,
+    "lines": 60163,
+    "clones": 214,
+    "duplicatedLines": 3667,
+    "percentage": 6.1
+   },
+   {
+    "format": "text",
+    "sources": 373,
+    "lines": 10816,
+    "clones": 180,
+    "duplicatedLines": 1963,
+    "percentage": 18.15
+   },
+   {
+    "format": "javascript",
+    "sources": 53,
+    "lines": 31158,
+    "clones": 179,
+    "duplicatedLines": 2609,
+    "percentage": 8.37
+   },
+   {
+    "format": "markup",
+    "sources": 153,
+    "lines": 6156,
+    "clones": 45,
+    "duplicatedLines": 390,
+    "percentage": 6.34
+   },
+   {
+    "format": "c",
+    "sources": 3,
+    "lines": 4241,
+    "clones": 23,
+    "duplicatedLines": 448,
+    "percentage": 10.56
+   },
+   {
+    "format": "txt",
+    "sources": 86,
+    "lines": 3353,
+    "clones": 19,
+    "duplicatedLines": 252,
+    "percentage": 7.52
+   },
+   {
+    "format": "yaml",
+    "sources": 154,
+    "lines": 7538,
+    "clones": 1,
+    "duplicatedLines": 7,
+    "percentage": 0.09
+   },
+   {
+    "format": "csv",
+    "sources": 3,
+    "lines": 549,
+    "clones": 1,
+    "duplicatedLines": 129,
+    "percentage": 23.5
+   },
+   {
+    "format": "makefile",
+    "sources": 4,
+    "lines": 391,
+    "clones": 1,
+    "duplicatedLines": 11,
+    "percentage": 2.81
+   }
+  ],
+  "topClones": [
+   {
+    "format": "text",
+    "lines": 12,
+    "tokens": 163,
+    "first": {
+     "name": "docs/content/en/commands/hugo_completion.md",
+     "start": 25,
+     "end": 36
+    },
+    "others": [
+     {
+      "name": "docs/content/en/commands/hugo_completion_bash.md",
+      "start": 48,
+      "end": 59
+     },
+     {
+      "name": "docs/content/en/commands/hugo_config.md",
+      "start": 35,
+      "end": 46
+     },
+     {
+      "name": "docs/content/en/commands/hugo_convert.md",
+      "start": 27,
+      "end": 38
+     },
+     {
+      "name": "docs/content/en/commands/hugo_env.md",
+      "start": 27,
+      "end": 38
+     },
+     {
+      "name": "docs/content/en/commands/hugo_gen.md",
+      "start": 23,
+      "end": 34
+     },
+     {
+      "name": "docs/content/en/commands/hugo_gen_doc.md",
+      "start": 33,
+      "end": 44
+     },
+     {
+      "name": "docs/content/en/commands/hugo_gen_man.md",
+      "start": 30,
+      "end": 41
+     },
+     {
+      "name": "docs/content/en/commands/hugo_import.md",
+      "start": 25,
+      "end": 36
+     }
+    ],
+    "copies": 24,
+    "excerpt": {
+     "lines": [
+      "    --clock string               set the clock used by Hugo, e.g. --clock 2021-11-06T22:30:00.00+09:00",
+      "    --config string              config file (default is hugo.yaml|json|toml)",
+      "    --configDir string           config dir (default \"config\")",
+      "-d, --destination string         filesystem path to write files to",
+      "-e, --environment string         build environment",
+      "    --ignoreVendorPaths string   ignores any _vendor for module paths matching the given Glob pattern",
+      "    --logLevel string            log level (debug|info|warn|error)",
+      "    --noBuildLock                don't create .hugo_build.lock file",
+      "    --quiet                      build in quiet mode",
+      "-M, --renderToMemory             render to memory (mostly useful when running the server)"
+     ],
+     "total": 12
+    },
+    "kind": "docs"
+   },
+   {
+    "format": "go",
+    "lines": 40,
+    "tokens": 516,
+    "first": {
+     "name": "markup/asciidocext/asciidoc_integration_test.go",
+     "start": 590,
+     "end": 629
+    },
+    "others": [
+     {
+      "name": "markup/asciidocext/asciidoc_integration_test.go",
+      "start": 638,
+      "end": 677
+     },
+     {
+      "name": "markup/asciidocext/asciidoc_integration_test.go",
+      "start": 782,
+      "end": 821
+     },
+     {
+      "name": "markup/asciidocext/asciidoc_integration_test.go",
+      "start": 830,
+      "end": 869
+     },
+     {
+      "name": "markup/asciidocext/asciidoc_integration_test.go",
+      "start": 974,
+      "end": 1013
+     },
+     {
+      "name": "markup/asciidocext/asciidoc_integration_test.go",
+      "start": 1022,
+      "end": 1061
+     }
+    ],
+    "copies": 6,
+    "excerpt": {
+     "lines": [
+      "{`public/de/straßen/frühling/müll-brücke/index.html`, `src=\"Straßen_Frühling_Müll_Brücke_de.svg\"`},",
+      "{`public/de/straßen/index.html`, `src=\"Straßen_de.svg\"`},",
+      "{`public/en/index.html`, `src=\"home_en.svg\"`},",
+      "{`public/en/s1/index.html`, `src=\"s1_en.svg\"`},",
+      "{`public/en/s1/p1/index.html`, `src=\"s1_p1_en.svg\"`},",
+      "{`public/en/s1/p2/index.html`, `src=\"s1_p2_en.svg\"`},",
+      "{`public/en/s2/index.html`, `src=\"s2_en.svg\"`},",
+      "{`public/en/s2/p1/index.html`, `src=\"s2_p1_en.svg\"`},",
+      "{`public/en/straßen/frühling/index.html`, `src=\"Straßen_Frühling_en.svg\"`},",
+      "{`public/en/straßen/frühling/müll-brücke/index.html`, `src=\"Straßen_Frühling_Müll_Brücke_en.svg\"`},"
+     ],
+     "total": 40
+    },
+    "kind": "tests"
+   },
+   {
+    "format": "csv",
+    "lines": 129,
+    "tokens": 2451,
+    "first": {
+     "name": "hugolib/testdata/cities.csv",
+     "start": 1,
+     "end": 129
+    },
+    "others": [
+     {
+      "name": "media/testdata/resource.csv",
+      "start": 1,
+      "end": 129
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "\"LatD\", \"LatM\", \"LatS\", \"NS\", \"LonD\", \"LonM\", \"LonS\", \"EW\", \"City\", \"State\"",
+      "   41,    5,   59, \"N\",     80,   39,    0, \"W\", \"Youngstown\", OH",
+      "   42,   52,   48, \"N\",     97,   23,   23, \"W\", \"Yankton\", SD",
+      "   46,   35,   59, \"N\",    120,   30,   36, \"W\", \"Yakima\", WA",
+      "   42,   16,   12, \"N\",     71,   48,    0, \"W\", \"Worcester\", MA",
+      "   43,   37,   48, \"N\",     89,   46,   11, \"W\", \"Wisconsin Dells\", WI",
+      "   36,    5,   59, \"N\",     80,   15,    0, \"W\", \"Winston-Salem\", NC",
+      "   49,   52,   48, \"N\",     97,    9,    0, \"W\", \"Winnipeg\", MB",
+      "   39,   11,   23, \"N\",     78,    9,   36, \"W\", \"Winchester\", VA",
+      "   34,   14,   24, \"N\",     77,   55,   11, \"W\", \"Wilmington\", NC"
+     ],
+     "total": 129
+    },
+    "kind": "tests"
+   },
+   {
+    "format": "go",
+    "lines": 65,
+    "tokens": 350,
+    "first": {
+     "name": "hugolib/resource_chain_test.go",
+     "start": 463,
+     "end": 527
+    },
+    "others": [
+     {
+      "name": "hugolib/resource_chain_test.go",
+      "start": 542,
+      "end": 606
+     },
+     {
+      "name": "hugolib/resource_chain_test.go",
+      "start": 647,
+      "end": 711
+     },
+     {
+      "name": "hugolib/resource_chain_test.go",
+      "start": 723,
+      "end": 787
+     },
+     {
+      "name": "hugolib/resource_chain_test.go",
+      "start": 793,
+      "end": 859
+     },
+     {
+      "name": "hugolib/resource_chain_test.go",
+      "start": 869,
+      "end": 933
+     },
+     {
+      "name": "hugolib/resource_chain_test.go",
+      "start": 1021,
+      "end": 1085
+     },
+     {
+      "name": "hugolib/resource_chain_test.go",
+      "start": 1105,
+      "end": 1169
+     }
+    ],
+    "copies": 8,
+    "kind": "tests"
+   },
+   {
+    "format": "go",
+    "lines": 39,
+    "tokens": 469,
+    "first": {
+     "name": "markup/asciidocext/asciidoc_integration_test.go",
+     "start": 687,
+     "end": 725
+    },
+    "others": [
+     {
+      "name": "markup/asciidocext/asciidoc_integration_test.go",
+      "start": 735,
+      "end": 773
+     },
+     {
+      "name": "markup/asciidocext/asciidoc_integration_test.go",
+      "start": 879,
+      "end": 917
+     },
+     {
+      "name": "markup/asciidocext/asciidoc_integration_test.go",
+      "start": 927,
+      "end": 965
+     },
+     {
+      "name": "markup/asciidocext/asciidoc_integration_test.go",
+      "start": 1071,
+      "end": 1109
+     }
+    ],
+    "copies": 5,
+    "kind": "tests"
+   },
+   {
+    "format": "text",
+    "lines": 19,
+    "tokens": 197,
+    "first": {
+     "name": "docs/content/en/commands/hugo_config.md",
+     "start": 28,
+     "end": 46
+    },
+    "others": [
+     {
+      "name": "docs/content/en/commands/hugo_config_mounts.md",
+      "start": 21,
+      "end": 39
+     },
+     {
+      "name": "docs/content/en/commands/hugo_mod_clean.md",
+      "start": 27,
+      "end": 45
+     },
+     {
+      "name": "docs/content/en/commands/hugo_mod_graph.md",
+      "start": 28,
+      "end": 46
+     },
+     {
+      "name": "docs/content/en/commands/hugo_mod_init.md",
+      "start": 32,
+      "end": 50
+     },
+     {
+      "name": "docs/content/en/commands/hugo_mod_npm_pack.md",
+      "start": 33,
+      "end": 51
+     },
+     {
+      "name": "docs/content/en/commands/hugo_mod_tidy.md",
+      "start": 21,
+      "end": 39
+     },
+     {
+      "name": "docs/content/en/commands/hugo_mod_vendor.md",
+      "start": 27,
+      "end": 45
+     },
+     {
+      "name": "docs/content/en/commands/hugo_mod_verify.md",
+      "start": 26,
+      "end": 44
+     }
+    ],
+    "copies": 10,
+    "kind": "docs"
+   },
+   {
+    "format": "go",
+    "lines": 12,
+    "tokens": 215,
+    "first": {
+     "name": "markup/asciidocext/asciidoc_integration_test.go",
+     "start": 389,
+     "end": 400
+    },
+    "others": [
+     {
+      "name": "markup/asciidocext/asciidoc_integration_test.go",
+      "start": 581,
+      "end": 592
+     },
+     {
+      "name": "markup/asciidocext/asciidoc_integration_test.go",
+      "start": 629,
+      "end": 640
+     },
+     {
+      "name": "markup/asciidocext/asciidoc_integration_test.go",
+      "start": 773,
+      "end": 784
+     },
+     {
+      "name": "markup/asciidocext/asciidoc_integration_test.go",
+      "start": 821,
+      "end": 832
+     },
+     {
+      "name": "markup/asciidocext/asciidoc_integration_test.go",
+      "start": 965,
+      "end": 976
+     },
+     {
+      "name": "markup/asciidocext/asciidoc_integration_test.go",
+      "start": 1013,
+      "end": 1024
+     }
+    ],
+    "copies": 7,
+    "kind": "tests"
+   },
+   {
+    "format": "go",
+    "lines": 13,
+    "tokens": 69,
+    "first": {
+     "name": "tpl/encoding/encoding_test.go",
+     "start": 41,
+     "end": 53
+    },
+    "others": [
+     {
+      "name": "tpl/encoding/encoding_test.go",
+      "start": 68,
+      "end": 80
+     },
+     {
+      "name": "tpl/encoding/encoding_test.go",
+      "start": 95,
+      "end": 107
+     },
+     {
+      "name": "tpl/encoding/encoding_test.go",
+      "start": 122,
+      "end": 134
+     },
+     {
+      "name": "tpl/math/math_test.go",
+      "start": 54,
+      "end": 66
+     },
+     {
+      "name": "tpl/math/math_test.go",
+      "start": 81,
+      "end": 93
+     },
+     {
+      "name": "tpl/math/math_test.go",
+      "start": 266,
+      "end": 278
+     },
+     {
+      "name": "tpl/path/path_test.go",
+      "start": 50,
+      "end": 62
+     },
+     {
+      "name": "tpl/path/path_test.go",
+      "start": 176,
+      "end": 188
+     }
+    ],
+    "copies": 19,
+    "kind": "tests"
+   },
+   {
+    "format": "go",
+    "lines": 139,
+    "tokens": 1219,
+    "first": {
+     "name": "tpl/internal/go_templates/htmltemplate/exec_test.go",
+     "start": 1545,
+     "end": 1683
+    },
+    "others": [
+     {
+      "name": "tpl/internal/go_templates/texttemplate/exec_test.go",
+      "start": 1700,
+      "end": 1838
+     }
+    ],
+    "copies": 2,
+    "kind": "tests"
+   },
+   {
+    "format": "go",
+    "lines": 11,
+    "tokens": 194,
+    "first": {
+     "name": "markup/asciidocext/asciidoc_integration_test.go",
+     "start": 486,
+     "end": 496
+    },
+    "others": [
+     {
+      "name": "markup/asciidocext/asciidoc_integration_test.go",
+      "start": 678,
+      "end": 688
+     },
+     {
+      "name": "markup/asciidocext/asciidoc_integration_test.go",
+      "start": 726,
+      "end": 736
+     },
+     {
+      "name": "markup/asciidocext/asciidoc_integration_test.go",
+      "start": 870,
+      "end": 880
+     },
+     {
+      "name": "markup/asciidocext/asciidoc_integration_test.go",
+      "start": 918,
+      "end": 928
+     },
+     {
+      "name": "markup/asciidocext/asciidoc_integration_test.go",
+      "start": 1062,
+      "end": 1072
+     },
+     {
+      "name": "markup/asciidocext/asciidoc_integration_test.go",
+      "start": 1110,
+      "end": 1120
+     }
+    ],
+    "copies": 7,
+    "kind": "tests"
+   }
+  ],
+  "code": {
+   "sources": 543,
+   "lines": 167681,
+   "tokens": 873753,
+   "clones": 348,
+   "duplicatedLines": 4825,
+   "duplicatedTokens": 28647,
+   "percentage": 2.88,
+   "percentageTokens": 3.28,
+   "formats": [
+    {
+     "format": "javascript",
+     "sources": 42,
+     "lines": 30399,
+     "clones": 179,
+     "duplicatedLines": 2609,
+     "percentage": 8.58
+    },
+    {
+     "format": "go",
+     "sources": 492,
+     "lines": 132547,
+     "clones": 146,
+     "duplicatedLines": 1768,
+     "percentage": 1.33
+    },
+    {
+     "format": "c",
+     "sources": 3,
+     "lines": 4241,
+     "clones": 23,
+     "duplicatedLines": 448,
+     "percentage": 10.56
+    },
+    {
+     "format": "c-header",
+     "sources": 1,
+     "lines": 274,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "bash",
+     "sources": 5,
+     "lines": 220,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    }
+   ],
+   "topClones": [
+    {
+     "format": "go",
+     "lines": 10,
+     "tokens": 74,
+     "first": {
+      "name": "tpl/collections/init.go",
+      "start": 25,
+      "end": 34
+     },
+     "others": [
+      {
+       "name": "tpl/debug/init.go",
+       "start": 25,
+       "end": 34
+      },
+      {
+       "name": "tpl/fmt/init.go",
+       "start": 25,
+       "end": 34
+      },
+      {
+       "name": "tpl/images/init.go",
+       "start": 25,
+       "end": 34
+      },
+      {
+       "name": "tpl/os/init.go",
+       "start": 25,
+       "end": 34
+      },
+      {
+       "name": "tpl/path/init.go",
+       "start": 27,
+       "end": 36
+      },
+      {
+       "name": "tpl/strings/init.go",
+       "start": 25,
+       "end": 35
+      },
+      {
+       "name": "tpl/transform/init.go",
+       "start": 25,
+       "end": 34
+      },
+      {
+       "name": "tpl/urls/init.go",
+       "start": 25,
+       "end": 34
+      }
+     ],
+     "copies": 9,
+     "excerpt": {
+      "lines": [
+       "func init() {",
+       "    f := func(d *deps.Deps) *internal.TemplateFuncsNamespace {",
+       "        ctx := New(d)",
+       "",
+       "        ns := &internal.TemplateFuncsNamespace{",
+       "            Name:    name,",
+       "            Context: func(cctx context.Context, args ...any) (any, error) { return ctx, nil },",
+       "        }",
+       "",
+       "        ns.AddMethodMapping(ctx.After,"
+      ],
+      "total": 10
+     },
+     "excerptSecond": {
+      "lines": [
+       "func init() {",
+       "    f := func(d *deps.Deps) *internal.TemplateFuncsNamespace {",
+       "        ctx := New(d)",
+       "",
+       "        ns := &internal.TemplateFuncsNamespace{",
+       "            Name:    name,",
+       "            Context: func(cctx context.Context, args ...any) (any, error) { return ctx, nil },",
+       "        }",
+       "",
+       "        ns.AddMethodMapping(ctx.Dump,"
+      ],
+      "total": 10
+     },
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 7,
+     "tokens": 288,
+     "first": {
+      "name": "livereload/livereload.js",
+      "start": 2257,
+      "end": 2263
+     },
+     "others": [
+      {
+       "name": "livereload/livereload.js",
+       "start": 2563,
+       "end": 2570
+      },
+      {
+       "name": "livereload/livereload.js",
+       "start": 2831,
+       "end": 2837
+      }
+     ],
+     "copies": 3,
+     "excerpt": {
+      "lines": [
+       "function _typeof(o) { \"@babel/helpers - typeof\"; return _typeof = \"function\" == typeof Symbol && \"symbol\" == typeof Symbol.iterator ? function (o) { return typ…",
+       "function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError(\"Cannot call a class as a function\"); } }",
+       "function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable |…",
+       "function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _definePro…",
+       "function _toPropertyKey(arg) { var key = _toPrimitive(arg, \"string\"); return _typeof(key) === \"symbol\" ? key : String(key); }",
+       "function _toPrimitive(input, hint) { if (_typeof(input) !== \"object\" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefi…",
+       "var _require = require('./protocol'),"
+      ],
+      "total": 7
+     },
+     "excerptSecond": {
+      "lines": [
+       "function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = ar…",
+       "function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError(\"Cannot call a class as a function\"); } }",
+       "function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable |…",
+       "function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _definePro…",
+       "function _toPropertyKey(arg) { var key = _toPrimitive(arg, \"string\"); return _typeof(key) === \"symbol\" ? key : String(key); }",
+       "function _toPrimitive(input, hint) { if (_typeof(input) !== \"object\" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefi…",
+       "/* global alert */",
+       "var _require = require('./connector'),"
+      ],
+      "total": 8
+     },
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 7,
+     "tokens": 456,
+     "first": {
+      "name": "livereload/livereload.js",
+      "start": 2825,
+      "end": 2831
+     },
+     "others": [
+      {
+       "name": "livereload/livereload.js",
+       "start": 2964,
+       "end": 2970
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }",
+       "function _nonIterableRest() { throw new TypeError(\"Invalid attempt to destructure non-iterable instance.\\nIn order to be iterable, non-array objects must have …",
+       "function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === \"string\") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toSt…",
+       "function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = ar…",
+       "function _iterableToArrayLimit(r, l) { var t = null == r ? null : \"undefined\" != typeof Symbol && r[Symbol.iterator] || r[\"@@iterator\"]; if (null != t) { var e…",
+       "function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }",
+       "function _typeof(o) { \"@babel/helpers - typeof\"; return _typeof = \"function\" == typeof Symbol && \"symbol\" == typeof Symbol.iterator ? function (o) { return typ…"
+      ],
+      "total": 7
+     },
+     "excerptSecond": {
+      "lines": [
+       "function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }",
+       "function _nonIterableRest() { throw new TypeError(\"Invalid attempt to destructure non-iterable instance.\\nIn order to be iterable, non-array objects must have …",
+       "function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === \"string\") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toSt…",
+       "function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) arr2[i] = ar…",
+       "function _iterableToArrayLimit(r, l) { var t = null == r ? null : \"undefined\" != typeof Symbol && r[Symbol.iterator] || r[\"@@iterator\"]; if (null != t) { var e…",
+       "function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }",
+       "function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable |…"
+      ],
+      "total": 7
+     },
+     "kind": "code"
+    },
+    {
+     "format": "go",
+     "lines": 10,
+     "tokens": 73,
+     "first": {
+      "name": "tpl/cast/init.go",
+      "start": 25,
+      "end": 34
+     },
+     "others": [
+      {
+       "name": "tpl/crypto/init.go",
+       "start": 25,
+       "end": 34
+      },
+      {
+       "name": "tpl/encoding/init.go",
+       "start": 25,
+       "end": 34
+      },
+      {
+       "name": "tpl/hash/hash.go",
+       "start": 58,
+       "end": 67
+      },
+      {
+       "name": "tpl/inflect/init.go",
+       "start": 25,
+       "end": 34
+      },
+      {
+       "name": "tpl/reflect/init.go",
+       "start": 26,
+       "end": 35
+      },
+      {
+       "name": "tpl/safe/init.go",
+       "start": 25,
+       "end": 34
+      }
+     ],
+     "copies": 7,
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 9,
+     "tokens": 361,
+     "first": {
+      "name": "livereload/livereload.js",
+      "start": 2480,
+      "end": 2488
+     },
+     "others": [
+      {
+       "name": "livereload/livereload.js",
+       "start": 3747,
+       "end": 3755
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "c",
+     "lines": 49,
+     "tokens": 356,
+     "first": {
+      "name": "internal/warpc/genavif/avif.c",
+      "start": 80,
+      "end": 128
+     },
+     "others": [
+      {
+       "name": "internal/warpc/genwebp/webp.c",
+       "start": 327,
+       "end": 375
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 8,
+     "tokens": 356,
+     "first": {
+      "name": "livereload/livereload.js",
+      "start": 2256,
+      "end": 2263
+     },
+     "others": [
+      {
+       "name": "livereload/livereload.js",
+       "start": 2481,
+       "end": 2488
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "c",
+     "lines": 60,
+     "tokens": 318,
+     "first": {
+      "name": "internal/warpc/genavif/avif.c",
+      "start": 292,
+      "end": 351
+     },
+     "others": [
+      {
+       "name": "internal/warpc/genwebp/webp.c",
+       "start": 544,
+       "end": 603
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 11,
+     "tokens": 60,
+     "first": {
+      "name": "search/internal/client/snowball/greek.js",
+      "start": 1371,
+      "end": 1381
+     },
+     "others": [
+      {
+       "name": "search/internal/client/snowball/greek.js",
+       "start": 1446,
+       "end": 1456
+      },
+      {
+       "name": "search/internal/client/snowball/greek.js",
+       "start": 1567,
+       "end": 1577
+      },
+      {
+       "name": "search/internal/client/snowball/greek.js",
+       "start": 1720,
+       "end": 1730
+      },
+      {
+       "name": "search/internal/client/snowball/greek.js",
+       "start": 1831,
+       "end": 1841
+      },
+      {
+       "name": "search/internal/client/snowball/greek.js",
+       "start": 1860,
+       "end": 1870
+      }
+     ],
+     "copies": 6,
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 6,
+     "tokens": 283,
+     "first": {
+      "name": "livereload/livereload.js",
+      "start": 2257,
+      "end": 2262
+     },
+     "others": [
+      {
+       "name": "livereload/livereload.js",
+       "start": 3090,
+       "end": 3095
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 52,
+    "minified": 1,
+    "sample": [
+     "common/paths/type_string.go",
+     "hugolib/doctree/nodetransformstate_string.go",
+     "livereload/livereload.min.js",
+     "parser/pageparser/itemtype_string.go",
+     "resources/page/page_marshaljson.autogen.go",
+     "resources/page/page_wrappers.autogen.go",
+     "resources/page/zero_file.autogen.go",
+     "search/internal/snowball/lang/arabic/arabic_stemmer.go",
+     "search/internal/snowball/lang/armenian/armenian_stemmer.go",
+     "search/internal/snowball/lang/basque/basque_stemmer.go",
+     "search/internal/snowball/lang/catalan/catalan_stemmer.go",
+     "search/internal/snowball/lang/czech/czech_stemmer.go",
+     "search/internal/snowball/lang/danish/danish_stemmer.go",
+     "search/internal/snowball/lang/dutch/dutch_stemmer.go",
+     "search/internal/snowball/lang/english/english_stemmer.go",
+     "search/internal/snowball/lang/esperanto/esperanto_stemmer.go",
+     "search/internal/snowball/lang/estonian/estonian_stemmer.go",
+     "search/internal/snowball/lang/finnish/finnish_stemmer.go",
+     "search/internal/snowball/lang/french/french_stemmer.go",
+     "search/internal/snowball/lang/german/german_stemmer.go"
+    ]
+   }
+  },
+  "health": {
+   "score": 42.1,
+   "grade": "D",
+   "size": {
+    "lines": 307940,
+    "files": 1004,
+    "class": "L"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 7,
+     "adjusted": 7,
+     "lines": 21568,
+     "halfLife": 8.5,
+     "formats": [
+      "go",
+      "javascript",
+      "c",
+      "makefile",
+      "bash",
+      "c-header",
+      "docker"
+     ],
+     "excluded": [
+      "markup",
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 56.6
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 96.2,
+     "adjusted": 90.6,
+     "lines": 30009,
+     "halfLife": 7.5,
+     "coverage": 10.1,
+     "weight": 0.101,
+     "score": 0
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 56.9,
+     "adjusted": 56.7,
+     "lines": 175210,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 45.6
+    }
+   ]
+  },
+  "complexity": {
+   "total": 42742,
+   "mean": 42.6,
+   "files": [
+    {
+     "path": "internal/warpc/js/renderkatex.bundle.js",
+     "complexity": 1911,
+     "lines": 259,
+     "bytes": 301752
+    },
+    {
+     "path": "livereload/livereload.js",
+     "complexity": 1547,
+     "lines": 3795,
+     "bytes": 155762
+    },
+    {
+     "path": "internal/warpc/deps/parson/parson.c",
+     "complexity": 641,
+     "lines": 2487,
+     "bytes": 83338
+    },
+    {
+     "path": "tpl/tplimpl/templatestore.go",
+     "complexity": 520,
+     "lines": 2438,
+     "bytes": 63554
+    },
+    {
+     "path": "search/internal/snowball/lang/serbian/serbian_stemmer.go",
+     "complexity": 403,
+     "lines": 3321,
+     "bytes": 108501
+    },
+    {
+     "path": "search/internal/snowball/lang/turkish/turkish_stemmer.go",
+     "complexity": 394,
+     "lines": 2030,
+     "bytes": 41279
+    },
+    {
+     "path": "search/internal/client/search.js",
+     "complexity": 357,
+     "lines": 918,
+     "bytes": 26945
+    },
+    {
+     "path": "search/internal/client/snowball/serbian.js",
+     "complexity": 345,
+     "lines": 3600,
+     "bytes": 88128
+    },
+    {
+     "path": "search/internal/snowball/lang/dutch/dutch_stemmer.go",
+     "complexity": 344,
+     "lines": 1552,
+     "bytes": 27939
+    },
+    {
+     "path": "hugolib/site.go",
+     "complexity": 330,
+     "lines": 1811,
+     "bytes": 45350
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 96.24,
+   "findings": 43,
+   "files": 60,
+   "byCategory": [
+    {
+     "category": "unused-file",
+     "count": 42
+    },
+    {
+     "category": "unused-symbol",
+     "count": 1
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-file",
+     "path": "livereload/livereload.js",
+     "name": "",
+     "line": 1,
+     "lines": 3795
+    },
+    {
+     "category": "unused-file",
+     "path": "search/internal/client/snowball/serbian.js",
+     "name": "",
+     "line": 1,
+     "lines": 3601
+    },
+    {
+     "category": "unused-file",
+     "path": "search/internal/client/snowball/greek.js",
+     "name": "",
+     "line": 1,
+     "lines": 2109
+    },
+    {
+     "category": "unused-file",
+     "path": "search/internal/client/snowball/turkish.js",
+     "name": "",
+     "line": 1,
+     "lines": 1607
+    },
+    {
+     "category": "unused-file",
+     "path": "search/internal/client/snowball/dutch.js",
+     "name": "",
+     "line": 1,
+     "lines": 1296
+    },
+    {
+     "category": "unused-file",
+     "path": "search/internal/client/snowball/arabic.js",
+     "name": "",
+     "line": 1,
+     "lines": 1148
+    },
+    {
+     "category": "unused-file",
+     "path": "search/internal/client/snowball/french.js",
+     "name": "",
+     "line": 1,
+     "lines": 1025
+    },
+    {
+     "category": "unused-file",
+     "path": "search/internal/client/snowball/tamil.js",
+     "name": "",
+     "line": 1,
+     "lines": 934
+    },
+    {
+     "category": "unused-file",
+     "path": "search/internal/client/search.js",
+     "name": "",
+     "line": 1,
+     "lines": 918
+    },
+    {
+     "category": "unused-file",
+     "path": "search/internal/client/snowball/estonian.js",
+     "name": "",
+     "line": 1,
+     "lines": 836
+    }
+   ]
+  }
+ }
+}
