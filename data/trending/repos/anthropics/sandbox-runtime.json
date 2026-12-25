@@ -1,0 +1,825 @@
+{
+ "name": "anthropics/sandbox-runtime",
+ "url": "https://github.com/anthropics/sandbox-runtime",
+ "appearances": [
+  {
+   "date": "2026-12-25",
+   "rank": 9,
+   "stars": 8463,
+   "starsToday": 435,
+   "headSha": "47408b1994099a3c42dbb849e95d225dbfabaf2b",
+   "sources": 214,
+   "lines": 120471,
+   "clones": 451,
+   "duplicatedLines": 6926,
+   "percentage": 5.75,
+   "codePercentage": 0.5,
+   "codeSources": 52,
+   "healthScore": 61,
+   "healthGrade": "C"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T05:22:36.211Z",
+  "name": "anthropics/sandbox-runtime",
+  "url": "https://github.com/anthropics/sandbox-runtime",
+  "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+  "language": "TypeScript",
+  "stars": 8463,
+  "starsToday": 435,
+  "defaultBranch": "main",
+  "headSha": "47408b1994099a3c42dbb849e95d225dbfabaf2b",
+  "durationMs": 1410,
+  "total": {
+   "sources": 214,
+   "lines": 120471,
+   "tokens": 654018,
+   "clones": 451,
+   "duplicatedLines": 6926,
+   "duplicatedTokens": 42315,
+   "percentage": 5.75,
+   "percentageTokens": 6.47
+  },
+  "formats": [
+   {
+    "format": "typescript",
+    "sources": 197,
+    "lines": 114752,
+    "clones": 438,
+    "duplicatedLines": 5461,
+    "percentage": 4.76
+   },
+   {
+    "format": "yaml",
+    "sources": 2,
+    "lines": 2646,
+    "clones": 13,
+    "duplicatedLines": 1465,
+    "percentage": 55.37
+   },
+   {
+    "format": "markdown",
+    "sources": 4,
+    "lines": 1793,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "javascript",
+    "sources": 3,
+    "lines": 847,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "json",
+    "sources": 4,
+    "lines": 296,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "bash",
+    "sources": 1,
+    "lines": 52,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "java",
+    "sources": 1,
+    "lines": 49,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "text",
+    "sources": 1,
+    "lines": 21,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "txt",
+    "sources": 1,
+    "lines": 15,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   }
+  ],
+  "topClones": [
+   {
+    "format": "yaml",
+    "lines": 283,
+    "tokens": 2600,
+    "first": {
+     "name": ".github/workflows/release.yml",
+     "start": 580,
+     "end": 862
+    },
+    "others": [
+     {
+      "name": ".github/workflows/release.yml",
+      "start": 1245,
+      "end": 1527
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "env:",
+      "  # Node and git read the CA file that the first step writes.",
+      "  NODE_OPTIONS: --use-openssl-ca",
+      "  SSL_CERT_FILE: C:/ca-file/certificates.pem",
+      "  SSL_CERT_DIR: C:/ca-file/none",
+      "  GIT_SSL_CAINFO: C:/ca-file/certificates.pem",
+      "  GIT_CONFIG_COUNT: '1'",
+      "  GIT_CONFIG_KEY_0: http.sslBackend",
+      "  GIT_CONFIG_VALUE_0: openssl",
+      "steps:"
+     ],
+     "total": 283
+    },
+    "kind": "data"
+   },
+   {
+    "format": "yaml",
+    "lines": 261,
+    "tokens": 2098,
+    "first": {
+     "name": ".github/workflows/release.yml",
+     "start": 28,
+     "end": 288
+    },
+    "others": [
+     {
+      "name": ".github/workflows/release.yml",
+      "start": 299,
+      "end": 559
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "env:",
+      "  # Node reads the trust store of the system.",
+      "  NODE_OPTIONS: --use-openssl-ca",
+      "steps:",
+      "  - name: Drop the listed CA certificates from the trust store",
+      "    timeout-minutes: 5",
+      "    env:",
+      "      LISTED: |",
+      "        86a1ecba089c4a8d3bbe2734c612ba341d813e043cf9e8a862cd5c57a36bbe6b 8d417db2dd8bf5e3084d1e3f196d583849d81bdd4c00c70b9d39369e96b8c782",
+      "        bc4d809b15189d78db3e1d8cf4f9726a795da1643ca5f1358e1ddb0edc0d7eb3 eabc185c4e82d942b1a5978ba3c0181487d6b3b9974e5c49f72f6d0bd9637150"
+     ],
+     "total": 261
+    },
+    "kind": "data"
+   },
+   {
+    "format": "yaml",
+    "lines": 257,
+    "tokens": 2078,
+    "first": {
+     "name": ".github/workflows/release.yml",
+     "start": 298,
+     "end": 554
+    },
+    "others": [
+     {
+      "name": ".github/workflows/release.yml",
+      "start": 886,
+      "end": 1142
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "runs-on: ubuntu-24.04",
+      "env:",
+      "  # Node reads the trust store of the system.",
+      "  NODE_OPTIONS: --use-openssl-ca",
+      "steps:",
+      "  - name: Drop the listed CA certificates from the trust store",
+      "    timeout-minutes: 5",
+      "    env:",
+      "      LISTED: |",
+      "        86a1ecba089c4a8d3bbe2734c612ba341d813e043cf9e8a862cd5c57a36bbe6b 8d417db2dd8bf5e3084d1e3f196d583849d81bdd4c00c70b9d39369e96b8c782"
+     ],
+     "total": 257
+    },
+    "kind": "data"
+   },
+   {
+    "format": "yaml",
+    "lines": 256,
+    "tokens": 2066,
+    "first": {
+     "name": ".github/workflows/release.yml",
+     "start": 28,
+     "end": 283
+    },
+    "others": [
+     {
+      "name": ".github/workflows/release.yml",
+      "start": 1574,
+      "end": 1829
+     }
+    ],
+    "copies": 2,
+    "kind": "data"
+   },
+   {
+    "format": "yaml",
+    "lines": 128,
+    "tokens": 908,
+    "first": {
+     "name": ".github/workflows/integration-tests.yml",
+     "start": 601,
+     "end": 728
+    },
+    "others": [
+     {
+      "name": ".github/workflows/release.yml",
+      "start": 32,
+      "end": 159
+     }
+    ],
+    "copies": 2,
+    "kind": "data"
+   },
+   {
+    "format": "yaml",
+    "lines": 127,
+    "tokens": 897,
+    "first": {
+     "name": ".github/workflows/integration-tests.yml",
+     "start": 51,
+     "end": 177
+    },
+    "others": [
+     {
+      "name": ".github/workflows/integration-tests.yml",
+      "start": 602,
+      "end": 728
+     }
+    ],
+    "copies": 2,
+    "kind": "data"
+   },
+   {
+    "format": "typescript",
+    "lines": 78,
+    "tokens": 488,
+    "first": {
+     "name": "test/sandbox/proxy-only.test.ts",
+     "start": 1775,
+     "end": 1852
+    },
+    "others": [
+     {
+      "name": "test/sandbox/tls-terminate-in-process.test.ts",
+      "start": 329,
+      "end": 406
+     }
+    ],
+    "copies": 2,
+    "kind": "tests"
+   },
+   {
+    "format": "typescript",
+    "lines": 12,
+    "tokens": 51,
+    "first": {
+     "name": "test/sandbox/macos-seatbelt.test.ts",
+     "start": 86,
+     "end": 97
+    },
+    "others": [
+     {
+      "name": "test/sandbox/macos-seatbelt.test.ts",
+      "start": 185,
+      "end": 196
+     },
+     {
+      "name": "test/sandbox/macos-seatbelt.test.ts",
+      "start": 290,
+      "end": 301
+     },
+     {
+      "name": "test/sandbox/macos-seatbelt.test.ts",
+      "start": 333,
+      "end": 344
+     },
+     {
+      "name": "test/sandbox/macos-seatbelt.test.ts",
+      "start": 466,
+      "end": 477
+     },
+     {
+      "name": "test/sandbox/macos-seatbelt.test.ts",
+      "start": 498,
+      "end": 509
+     },
+     {
+      "name": "test/sandbox/macos-seatbelt.test.ts",
+      "start": 596,
+      "end": 607
+     },
+     {
+      "name": "test/sandbox/macos-seatbelt.test.ts",
+      "start": 639,
+      "end": 650
+     },
+     {
+      "name": "test/sandbox/macos-seatbelt.test.ts",
+      "start": 734,
+      "end": 742
+     }
+    ],
+    "copies": 9,
+    "kind": "tests"
+   },
+   {
+    "format": "yaml",
+    "lines": 46,
+    "tokens": 380,
+    "first": {
+     "name": ".github/workflows/integration-tests.yml",
+     "start": 179,
+     "end": 224
+    },
+    "others": [
+     {
+      "name": ".github/workflows/release.yml",
+      "start": 654,
+      "end": 699
+     }
+    ],
+    "copies": 2,
+    "kind": "data"
+   },
+   {
+    "format": "typescript",
+    "lines": 16,
+    "tokens": 72,
+    "first": {
+     "name": "test/sandbox/macos-seatbelt.test.ts",
+     "start": 425,
+     "end": 440
+    },
+    "others": [
+     {
+      "name": "test/sandbox/macos-seatbelt.test.ts",
+      "start": 459,
+      "end": 474
+     },
+     {
+      "name": "test/sandbox/macos-seatbelt.test.ts",
+      "start": 491,
+      "end": 506
+     },
+     {
+      "name": "test/sandbox/macos-seatbelt.test.ts",
+      "start": 589,
+      "end": 604
+     },
+     {
+      "name": "test/sandbox/macos-seatbelt.test.ts",
+      "start": 632,
+      "end": 647
+     },
+     {
+      "name": "test/sandbox/macos-seatbelt.test.ts",
+      "start": 727,
+      "end": 741
+     }
+    ],
+    "copies": 6,
+    "kind": "tests"
+   }
+  ],
+  "code": {
+   "sources": 52,
+   "lines": 34218,
+   "tokens": 121837,
+   "clones": 10,
+   "duplicatedLines": 170,
+   "duplicatedTokens": 714,
+   "percentage": 0.5,
+   "percentageTokens": 0.59,
+   "formats": [
+    {
+     "format": "typescript",
+     "sources": 51,
+     "lines": 34046,
+     "clones": 10,
+     "duplicatedLines": 170,
+     "percentage": 0.5
+    },
+    {
+     "format": "javascript",
+     "sources": 1,
+     "lines": 172,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    }
+   ],
+   "topClones": [
+    {
+     "format": "typescript",
+     "lines": 26,
+     "tokens": 106,
+     "first": {
+      "name": "src/sandbox/http-proxy.ts",
+      "start": 1327,
+      "end": 1352
+     },
+     "others": [
+      {
+       "name": "src/sandbox/http-proxy.ts",
+       "start": 1413,
+       "end": 1438
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "  path: absUrl,",
+       "  method: req.method,",
+       "  headers: fwdHeaders,",
+       "},",
+       "proxyRes => {",
+       "  // The response stream errors independently of proxyReq (e.g.",
+       "  // upstream reset mid-body after headers); pipe() does not",
+       "  // handle source errors.",
+       "  proxyRes.on('error', err => {",
+       "    logForDebugging("
+      ],
+      "total": 26
+     },
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 24,
+     "tokens": 99,
+     "first": {
+      "name": "src/sandbox/http-proxy.ts",
+      "start": 1329,
+      "end": 1352
+     },
+     "others": [
+      {
+       "name": "src/sandbox/http-proxy.ts",
+       "start": 1367,
+       "end": 1390
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "  headers: fwdHeaders,",
+       "},",
+       "proxyRes => {",
+       "  // The response stream errors independently of proxyReq (e.g.",
+       "  // upstream reset mid-body after headers); pipe() does not",
+       "  // handle source errors.",
+       "  proxyRes.on('error', err => {",
+       "    logForDebugging(",
+       "      `Upstream response error: ${describeError(err)}`,",
+       "      {"
+      ],
+      "total": 24
+     },
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 14,
+     "tokens": 78,
+     "first": {
+      "name": "src/sandbox/request-filter.ts",
+      "start": 181,
+      "end": 194
+     },
+     "others": [
+      {
+       "name": "src/sandbox/tls-terminate-proxy.ts",
+       "start": 967,
+       "end": 980
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "function destroyAfterResponse(req: IncomingMessage, res: ServerResponse): void {",
+       "  if (res.destroyed) {",
+       "    req.destroy()",
+       "    return",
+       "  }",
+       "  if (res.writableFinished) {",
+       "    endRequestAfterResponse(req)",
+       "    return",
+       "  }",
+       "  res.once('finish', () => endRequestAfterResponse(req))"
+      ],
+      "total": 14
+     },
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 10,
+     "tokens": 72,
+     "first": {
+      "name": "src/sandbox/windows-sandbox-utils.ts",
+      "start": 2382,
+      "end": 2391
+     },
+     "others": [
+      {
+       "name": "src/sandbox/windows-sandbox-utils.ts",
+       "start": 2423,
+       "end": 2432
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 16,
+     "tokens": 70,
+     "first": {
+      "name": "src/sandbox/linux-sandbox-utils.ts",
+      "start": 3579,
+      "end": 3594
+     },
+     "others": [
+      {
+       "name": "src/sandbox/macos-sandbox-utils.ts",
+       "start": 1552,
+       "end": 1567
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 38,
+     "tokens": 70,
+     "first": {
+      "name": "src/sandbox/sandbox-manager.ts",
+      "start": 3215,
+      "end": 3252
+     },
+     "others": [
+      {
+       "name": "src/sandbox/sandbox-manager.ts",
+       "start": 3501,
+       "end": 3522
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 14,
+     "tokens": 58,
+     "first": {
+      "name": "src/sandbox/windows-sandbox-utils.ts",
+      "start": 1018,
+      "end": 1031
+     },
+     "others": [
+      {
+       "name": "src/sandbox/windows-sandbox-utils.ts",
+       "start": 3933,
+       "end": 3946
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 9,
+     "tokens": 57,
+     "first": {
+      "name": "src/sandbox/windows-sandbox-utils.ts",
+      "start": 1043,
+      "end": 1051
+     },
+     "others": [
+      {
+       "name": "src/sandbox/windows-sandbox-utils.ts",
+       "start": 1078,
+       "end": 1086
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 8,
+     "tokens": 54,
+     "first": {
+      "name": "src/sandbox/sandbox-manager.ts",
+      "start": 3198,
+      "end": 3205
+     },
+     "others": [
+      {
+       "name": "src/sandbox/sandbox-manager.ts",
+       "start": 4062,
+       "end": 4069
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 11,
+     "tokens": 50,
+     "first": {
+      "name": "src/sandbox/windows-sandbox-utils.ts",
+      "start": 4772,
+      "end": 4782
+     },
+     "others": [
+      {
+       "name": "src/sandbox/windows-sandbox-utils.ts",
+       "start": 4801,
+       "end": 4808
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 0,
+    "minified": 0,
+    "sample": []
+   }
+  },
+  "health": {
+   "score": 61,
+   "grade": "C",
+   "size": {
+    "lines": 115565,
+    "files": 200,
+    "class": "L"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 4.7,
+     "adjusted": 4.7,
+     "lines": 5461,
+     "halfLife": 8.5,
+     "formats": [
+      "typescript",
+      "javascript",
+      "java"
+     ],
+     "excluded": [
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 68.1
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 0,
+     "adjusted": 0.1,
+     "lines": 16,
+     "halfLife": 7.5,
+     "coverage": 100,
+     "weight": 1,
+     "score": 99.4
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 79.7,
+     "adjusted": 78.7,
+     "lines": 92161,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 33.6
+    }
+   ]
+  },
+  "complexity": {
+   "total": 15341,
+   "mean": 76.7,
+   "files": [
+    {
+     "path": "test/sandbox/winsrt.test.ts",
+     "complexity": 1162,
+     "lines": 9739,
+     "bytes": 363204
+    },
+    {
+     "path": "src/sandbox/windows-sandbox-utils.ts",
+     "complexity": 687,
+     "lines": 4814,
+     "bytes": 175889
+    },
+    {
+     "path": "src/sandbox/sandbox-manager.ts",
+     "complexity": 607,
+     "lines": 4210,
+     "bytes": 159761
+    },
+    {
+     "path": "src/sandbox/linux-sandbox-utils.ts",
+     "complexity": 585,
+     "lines": 3939,
+     "bytes": 169104
+    },
+    {
+     "path": "test/sandbox/proxy-only.test.ts",
+     "complexity": 479,
+     "lines": 1946,
+     "bytes": 68007
+    },
+    {
+     "path": "test/sandbox/glob-expand.test.ts",
+     "complexity": 431,
+     "lines": 3751,
+     "bytes": 136633
+    },
+    {
+     "path": "src/sandbox/sandbox-utils.ts",
+     "complexity": 375,
+     "lines": 2057,
+     "bytes": 84291
+    },
+    {
+     "path": "test/sandbox/request-rewriting.test.ts",
+     "complexity": 309,
+     "lines": 1477,
+     "bytes": 49768
+    },
+    {
+     "path": "src/sandbox/tls-terminate-proxy.ts",
+     "complexity": 287,
+     "lines": 1530,
+     "bytes": 57462
+    },
+    {
+     "path": "src/sandbox/macos-sandbox-utils.ts",
+     "complexity": 274,
+     "lines": 1847,
+     "bytes": 68584
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 0.01,
+   "findings": 2,
+   "files": 201,
+   "byCategory": [
+    {
+     "category": "unused-export",
+     "count": 2
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-export",
+     "path": "src/sandbox/read-deny-glob.ts",
+     "name": "expandReadDenyGlobLinux",
+     "line": 79,
+     "lines": 15
+    },
+    {
+     "category": "unused-export",
+     "path": "src/sandbox/credential-mask-files.ts",
+     "name": "MASKED_FILE_STORE_PREFIX",
+     "line": 358,
+     "lines": 1
+    }
+   ]
+  }
+ }
+}
