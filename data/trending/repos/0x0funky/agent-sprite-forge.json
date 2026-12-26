@@ -1,0 +1,1021 @@
+{
+ "name": "0x0funky/agent-sprite-forge",
+ "url": "https://github.com/0x0funky/agent-sprite-forge",
+ "appearances": [
+  {
+   "date": "2026-12-26",
+   "rank": 8,
+   "stars": 7520,
+   "starsToday": 142,
+   "headSha": "dfdb45086a2a660443215f5780d73c1b0bae401a",
+   "sources": 761,
+   "lines": 252964,
+   "clones": 551,
+   "duplicatedLines": 55358,
+   "percentage": 21.88,
+   "codePercentage": 24.71,
+   "codeSources": 145,
+   "healthScore": 30.7,
+   "healthGrade": "E"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T05:21:41.904Z",
+  "name": "0x0funky/agent-sprite-forge",
+  "url": "https://github.com/0x0funky/agent-sprite-forge",
+  "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+  "language": "Python",
+  "stars": 7520,
+  "starsToday": 142,
+  "defaultBranch": "main",
+  "headSha": "dfdb45086a2a660443215f5780d73c1b0bae401a",
+  "durationMs": 2540,
+  "total": {
+   "sources": 761,
+   "lines": 252964,
+   "tokens": 2772482,
+   "clones": 551,
+   "duplicatedLines": 55358,
+   "duplicatedTokens": 494712,
+   "percentage": 21.88,
+   "percentageTokens": 17.84
+  },
+  "formats": [
+   {
+    "format": "python",
+    "sources": 236,
+    "lines": 183590,
+    "clones": 351,
+    "duplicatedLines": 34131,
+    "percentage": 18.59
+   },
+   {
+    "format": "json",
+    "sources": 362,
+    "lines": 47330,
+    "clones": 170,
+    "duplicatedLines": 20973,
+    "percentage": 44.31
+   },
+   {
+    "format": "markdown",
+    "sources": 71,
+    "lines": 13120,
+    "clones": 11,
+    "duplicatedLines": 97,
+    "percentage": 0.74
+   },
+   {
+    "format": "javascript",
+    "sources": 33,
+    "lines": 8008,
+    "clones": 10,
+    "duplicatedLines": 60,
+    "percentage": 0.75
+   },
+   {
+    "format": "markup",
+    "sources": 7,
+    "lines": 239,
+    "clones": 5,
+    "duplicatedLines": 45,
+    "percentage": 18.83
+   },
+   {
+    "format": "text",
+    "sources": 24,
+    "lines": 372,
+    "clones": 2,
+    "duplicatedLines": 37,
+    "percentage": 9.95
+   },
+   {
+    "format": "bash",
+    "sources": 19,
+    "lines": 129,
+    "clones": 2,
+    "duplicatedLines": 15,
+    "percentage": 11.63
+   },
+   {
+    "format": "yaml",
+    "sources": 6,
+    "lines": 101,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "txt",
+    "sources": 1,
+    "lines": 43,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "glsl",
+    "sources": 1,
+    "lines": 19,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   }
+  ],
+  "topClones": [
+   {
+    "format": "python",
+    "lines": 1867,
+    "tokens": 18399,
+    "first": {
+     "name": "shared/forge_core.py",
+     "start": 1,
+     "end": 1867
+    },
+    "others": [
+     {
+      "name": "skills/codeart2d/scripts/forge_core.py",
+      "start": 1,
+      "end": 1867
+     },
+     {
+      "name": "skills/generate2dmap/scripts/forge_core.py",
+      "start": 1,
+      "end": 1867
+     },
+     {
+      "name": "skills/generate2dsprite/scripts/forge_core.py",
+      "start": 1,
+      "end": 1867
+     },
+     {
+      "name": "skills/video2dsprite/scripts/forge_core.py",
+      "start": 1,
+      "end": 1867
+     }
+    ],
+    "copies": 5,
+    "excerpt": {
+     "lines": [
+      "\"\"\"Shared core for the Agent Sprite Forge skills (API version 1.1).",
+      "",
+      "Canonical home of the helpers every skill needs: no-replace publication, image",
+      "I/O, connected components, alpha hygiene, anchors and grids, premultiplied",
+      "resampling, and timing/seam metrics.",
+      "",
+      "API 1.1 (Phase 3 integration, D30) adds, without changing any 1.0 name or",
+      "behaviour:",
+      "",
+      "* CLI and time: ``run_cli`` (D26/D27 error convention), ``utc_timestamp``,"
+     ],
+     "total": 1867
+    },
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 1558,
+    "tokens": 21889,
+    "first": {
+     "name": "shared/forge_pixelgrid.py",
+     "start": 1,
+     "end": 1558
+    },
+    "others": [
+     {
+      "name": "skills/generate2dmap/scripts/forge_pixelgrid.py",
+      "start": 1,
+      "end": 1558
+     },
+     {
+      "name": "skills/generate2dsprite/scripts/forge_pixelgrid.py",
+      "start": 1,
+      "end": 1558
+     },
+     {
+      "name": "skills/video2dsprite/scripts/forge_pixelgrid.py",
+      "start": 1,
+      "end": 1558
+     }
+    ],
+    "copies": 4,
+    "excerpt": {
+     "lines": [
+      "\"\"\"Pixel looks: a generated \"pixel art\" picture -> a real 1x sprite, and video frames -> that sprite's own grid.",
+      "",
+      "An image model paints pixel art as big squares that are not all the same size and do not sit on an integer",
+      "lattice; a video model then moves the figure off whatever grid it had. This module makes real pixels of both:",
+      "",
+      "1. ``snap_picture``: the picture's own grid is found (edge profiles; each axis's cell from their FFT, a harmonic",
+      "   doubled back and a whole multiple of the other axis divided, then a comb to a few thousandths of a px; the",
+      "   finest strong autocorrelation period when the FFT finds no clear peak; an elastic walk along the profile's",
+      "   peaks or a regular lattice that bends) and every cell gives one colour: the median of its",
+      "   inner part; a cell that is mostly key colour is transparent. ``merge_palette`` then merges the cell colours"
+     ],
+     "total": 1558
+    },
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 1585,
+    "tokens": 18772,
+    "first": {
+     "name": "shared/forge_matte.py",
+     "start": 1,
+     "end": 1585
+    },
+    "others": [
+     {
+      "name": "skills/generate2dmap/scripts/forge_matte.py",
+      "start": 1,
+      "end": 1585
+     },
+     {
+      "name": "skills/generate2dsprite/scripts/forge_matte.py",
+      "start": 1,
+      "end": 1585
+     },
+     {
+      "name": "skills/video2dsprite/scripts/forge_matte.py",
+      "start": 1,
+      "end": 1585
+     }
+    ],
+    "copies": 4,
+    "excerpt": {
+     "lines": [
+      "\"\"\"Shared chroma keyer for the Agent Sprite Forge skills (API version 1.2).",
+      "",
+      "One canonical keyer replaces the three diverged copies (S11, MAP-12):",
+      "",
+      "* ``legacy_hard_key`` and ``legacy_border_flood_key`` reproduce the cfed170",
+      "  sprite/prop-pack and video keyers bit for bit, vectorised (S03, MAP-13).",
+      "* ``soft_matte`` is the frozen v13 known-key matting keyer of the 2026-10-05",
+      "  edge audit (report v2 P0-1/P0-2): weighted-YCbCr matting, candidate alpha,",
+      "  inward monotonicity, un-mixing, a colour-clean band, optional interior",
+      "  despill and speck removal. Enclosed key holes are background by colour, so"
+     ],
+     "total": 1585
+    },
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 1818,
+    "tokens": 22439,
+    "first": {
+     "name": "shared/forge_nav.py",
+     "start": 1,
+     "end": 1818
+    },
+    "others": [
+     {
+      "name": "skills/codeart2d/scripts/forge_nav.py",
+      "start": 1,
+      "end": 1818
+     },
+     {
+      "name": "skills/generate2dmap/scripts/forge_nav.py",
+      "start": 1,
+      "end": 1818
+     }
+    ],
+    "copies": 3,
+    "kind": "code"
+   },
+   {
+    "format": "json",
+    "lines": 3050,
+    "tokens": 19395,
+    "first": {
+     "name": "shared/schemas/map.schema.json",
+     "start": 1,
+     "end": 3050
+    },
+    "others": [
+     {
+      "name": "skills/codeart2d/references/schemas/map.schema.json",
+      "start": 1,
+      "end": 3050
+     },
+     {
+      "name": "skills/generate2dmap/references/schemas/map.schema.json",
+      "start": 1,
+      "end": 3050
+     }
+    ],
+    "copies": 3,
+    "kind": "data"
+   },
+   {
+    "format": "python",
+    "lines": 1406,
+    "tokens": 15160,
+    "first": {
+     "name": "shared/forge_palette.py",
+     "start": 1,
+     "end": 1406
+    },
+    "others": [
+     {
+      "name": "skills/generate2dsprite/scripts/forge_palette.py",
+      "start": 1,
+      "end": 1406
+     },
+     {
+      "name": "skills/video2dsprite/scripts/forge_palette.py",
+      "start": 1,
+      "end": 1406
+     }
+    ],
+    "copies": 3,
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 1033,
+    "tokens": 9418,
+    "first": {
+     "name": "shared/forge_av.py",
+     "start": 1,
+     "end": 1033
+    },
+    "others": [
+     {
+      "name": "skills/generate2dmap/scripts/forge_av.py",
+      "start": 1,
+      "end": 1033
+     },
+     {
+      "name": "skills/generate2dsprite/scripts/forge_av.py",
+      "start": 1,
+      "end": 1033
+     },
+     {
+      "name": "skills/video2dsprite/scripts/forge_av.py",
+      "start": 1,
+      "end": 1033
+     }
+    ],
+    "copies": 4,
+    "kind": "code"
+   },
+   {
+    "format": "json",
+    "lines": 1723,
+    "tokens": 10815,
+    "first": {
+     "name": "shared/schemas/sprite.schema.json",
+     "start": 1,
+     "end": 1723
+    },
+    "others": [
+     {
+      "name": "skills/codeart2d/references/schemas/sprite.schema.json",
+      "start": 1,
+      "end": 1723
+     },
+     {
+      "name": "skills/generate2dsprite/references/schemas/sprite.schema.json",
+      "start": 1,
+      "end": 1723
+     }
+    ],
+    "copies": 3,
+    "kind": "data"
+   },
+   {
+    "format": "python",
+    "lines": 507,
+    "tokens": 5157,
+    "first": {
+     "name": "shared/forge_index.py",
+     "start": 1,
+     "end": 507
+    },
+    "others": [
+     {
+      "name": "skills/generate2dmap/scripts/forge_index.py",
+      "start": 1,
+      "end": 507
+     },
+     {
+      "name": "skills/generate2dmedia/scripts/forge_index.py",
+      "start": 1,
+      "end": 507
+     },
+     {
+      "name": "skills/generate2dsprite/scripts/forge_index.py",
+      "start": 1,
+      "end": 507
+     },
+     {
+      "name": "skills/video2dsprite/scripts/forge_index.py",
+      "start": 1,
+      "end": 507
+     }
+    ],
+    "copies": 5,
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 377,
+    "tokens": 4929,
+    "first": {
+     "name": "shared/forge_hibit.py",
+     "start": 1,
+     "end": 377
+    },
+    "others": [
+     {
+      "name": "skills/generate2dmap/scripts/forge_hibit.py",
+      "start": 1,
+      "end": 377
+     },
+     {
+      "name": "skills/generate2dsprite/scripts/forge_hibit.py",
+      "start": 1,
+      "end": 377
+     },
+     {
+      "name": "skills/video2dsprite/scripts/forge_hibit.py",
+      "start": 1,
+      "end": 377
+     }
+    ],
+    "copies": 4,
+    "kind": "code"
+   }
+  ],
+  "code": {
+   "sources": 145,
+   "lines": 133174,
+   "tokens": 1504624,
+   "clones": 204,
+   "duplicatedLines": 32908,
+   "duplicatedTokens": 362453,
+   "percentage": 24.71,
+   "percentageTokens": 24.09,
+   "formats": [
+    {
+     "format": "python",
+     "sources": 119,
+     "lines": 126851,
+     "clones": 197,
+     "duplicatedLines": 32864,
+     "percentage": 25.91
+    },
+    {
+     "format": "javascript",
+     "sources": 26,
+     "lines": 6323,
+     "clones": 7,
+     "duplicatedLines": 44,
+     "percentage": 0.7
+    }
+   ],
+   "topClones": [
+    {
+     "format": "python",
+     "lines": 1867,
+     "tokens": 18399,
+     "first": {
+      "name": "shared/forge_core.py",
+      "start": 1,
+      "end": 1867
+     },
+     "others": [
+      {
+       "name": "skills/codeart2d/scripts/forge_core.py",
+       "start": 1,
+       "end": 1867
+      },
+      {
+       "name": "skills/generate2dmap/scripts/forge_core.py",
+       "start": 1,
+       "end": 1867
+      },
+      {
+       "name": "skills/generate2dsprite/scripts/forge_core.py",
+       "start": 1,
+       "end": 1867
+      },
+      {
+       "name": "skills/video2dsprite/scripts/forge_core.py",
+       "start": 1,
+       "end": 1867
+      }
+     ],
+     "copies": 5,
+     "excerpt": {
+      "lines": [
+       "\"\"\"Shared core for the Agent Sprite Forge skills (API version 1.1).",
+       "",
+       "Canonical home of the helpers every skill needs: no-replace publication, image",
+       "I/O, connected components, alpha hygiene, anchors and grids, premultiplied",
+       "resampling, and timing/seam metrics.",
+       "",
+       "API 1.1 (Phase 3 integration, D30) adds, without changing any 1.0 name or",
+       "behaviour:",
+       "",
+       "* CLI and time: ``run_cli`` (D26/D27 error convention), ``utc_timestamp``,"
+      ],
+      "total": 1867
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 1558,
+     "tokens": 21889,
+     "first": {
+      "name": "shared/forge_pixelgrid.py",
+      "start": 1,
+      "end": 1558
+     },
+     "others": [
+      {
+       "name": "skills/generate2dmap/scripts/forge_pixelgrid.py",
+       "start": 1,
+       "end": 1558
+      },
+      {
+       "name": "skills/generate2dsprite/scripts/forge_pixelgrid.py",
+       "start": 1,
+       "end": 1558
+      },
+      {
+       "name": "skills/video2dsprite/scripts/forge_pixelgrid.py",
+       "start": 1,
+       "end": 1558
+      }
+     ],
+     "copies": 4,
+     "excerpt": {
+      "lines": [
+       "\"\"\"Pixel looks: a generated \"pixel art\" picture -> a real 1x sprite, and video frames -> that sprite's own grid.",
+       "",
+       "An image model paints pixel art as big squares that are not all the same size and do not sit on an integer",
+       "lattice; a video model then moves the figure off whatever grid it had. This module makes real pixels of both:",
+       "",
+       "1. ``snap_picture``: the picture's own grid is found (edge profiles; each axis's cell from their FFT, a harmonic",
+       "   doubled back and a whole multiple of the other axis divided, then a comb to a few thousandths of a px; the",
+       "   finest strong autocorrelation period when the FFT finds no clear peak; an elastic walk along the profile's",
+       "   peaks or a regular lattice that bends) and every cell gives one colour: the median of its",
+       "   inner part; a cell that is mostly key colour is transparent. ``merge_palette`` then merges the cell colours"
+      ],
+      "total": 1558
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 1585,
+     "tokens": 18772,
+     "first": {
+      "name": "shared/forge_matte.py",
+      "start": 1,
+      "end": 1585
+     },
+     "others": [
+      {
+       "name": "skills/generate2dmap/scripts/forge_matte.py",
+       "start": 1,
+       "end": 1585
+      },
+      {
+       "name": "skills/generate2dsprite/scripts/forge_matte.py",
+       "start": 1,
+       "end": 1585
+      },
+      {
+       "name": "skills/video2dsprite/scripts/forge_matte.py",
+       "start": 1,
+       "end": 1585
+      }
+     ],
+     "copies": 4,
+     "excerpt": {
+      "lines": [
+       "\"\"\"Shared chroma keyer for the Agent Sprite Forge skills (API version 1.2).",
+       "",
+       "One canonical keyer replaces the three diverged copies (S11, MAP-12):",
+       "",
+       "* ``legacy_hard_key`` and ``legacy_border_flood_key`` reproduce the cfed170",
+       "  sprite/prop-pack and video keyers bit for bit, vectorised (S03, MAP-13).",
+       "* ``soft_matte`` is the frozen v13 known-key matting keyer of the 2026-10-05",
+       "  edge audit (report v2 P0-1/P0-2): weighted-YCbCr matting, candidate alpha,",
+       "  inward monotonicity, un-mixing, a colour-clean band, optional interior",
+       "  despill and speck removal. Enclosed key holes are background by colour, so"
+      ],
+      "total": 1585
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 1818,
+     "tokens": 22439,
+     "first": {
+      "name": "shared/forge_nav.py",
+      "start": 1,
+      "end": 1818
+     },
+     "others": [
+      {
+       "name": "skills/codeart2d/scripts/forge_nav.py",
+       "start": 1,
+       "end": 1818
+      },
+      {
+       "name": "skills/generate2dmap/scripts/forge_nav.py",
+       "start": 1,
+       "end": 1818
+      }
+     ],
+     "copies": 3,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 1406,
+     "tokens": 15160,
+     "first": {
+      "name": "shared/forge_palette.py",
+      "start": 1,
+      "end": 1406
+     },
+     "others": [
+      {
+       "name": "skills/generate2dsprite/scripts/forge_palette.py",
+       "start": 1,
+       "end": 1406
+      },
+      {
+       "name": "skills/video2dsprite/scripts/forge_palette.py",
+       "start": 1,
+       "end": 1406
+      }
+     ],
+     "copies": 3,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 1033,
+     "tokens": 9418,
+     "first": {
+      "name": "shared/forge_av.py",
+      "start": 1,
+      "end": 1033
+     },
+     "others": [
+      {
+       "name": "skills/generate2dmap/scripts/forge_av.py",
+       "start": 1,
+       "end": 1033
+      },
+      {
+       "name": "skills/generate2dsprite/scripts/forge_av.py",
+       "start": 1,
+       "end": 1033
+      },
+      {
+       "name": "skills/video2dsprite/scripts/forge_av.py",
+       "start": 1,
+       "end": 1033
+      }
+     ],
+     "copies": 4,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 507,
+     "tokens": 5157,
+     "first": {
+      "name": "shared/forge_index.py",
+      "start": 1,
+      "end": 507
+     },
+     "others": [
+      {
+       "name": "skills/generate2dmap/scripts/forge_index.py",
+       "start": 1,
+       "end": 507
+      },
+      {
+       "name": "skills/generate2dmedia/scripts/forge_index.py",
+       "start": 1,
+       "end": 507
+      },
+      {
+       "name": "skills/generate2dsprite/scripts/forge_index.py",
+       "start": 1,
+       "end": 507
+      },
+      {
+       "name": "skills/video2dsprite/scripts/forge_index.py",
+       "start": 1,
+       "end": 507
+      }
+     ],
+     "copies": 5,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 377,
+     "tokens": 4929,
+     "first": {
+      "name": "shared/forge_hibit.py",
+      "start": 1,
+      "end": 377
+     },
+     "others": [
+      {
+       "name": "skills/generate2dmap/scripts/forge_hibit.py",
+       "start": 1,
+       "end": 377
+      },
+      {
+       "name": "skills/generate2dsprite/scripts/forge_hibit.py",
+       "start": 1,
+       "end": 377
+      },
+      {
+       "name": "skills/video2dsprite/scripts/forge_hibit.py",
+       "start": 1,
+       "end": 377
+      }
+     ],
+     "copies": 4,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 525,
+     "tokens": 4716,
+     "first": {
+      "name": "shared/forge_schema.py",
+      "start": 1,
+      "end": 525
+     },
+     "others": [
+      {
+       "name": "skills/codeart2d/scripts/forge_schema.py",
+       "start": 1,
+       "end": 525
+      },
+      {
+       "name": "skills/generate2dmap/scripts/forge_schema.py",
+       "start": 1,
+       "end": 525
+      },
+      {
+       "name": "skills/video2dsprite/scripts/forge_schema.py",
+       "start": 1,
+       "end": 525
+      }
+     ],
+     "copies": 4,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 30,
+     "tokens": 344,
+     "first": {
+      "name": "shared/forge_nav.py",
+      "start": 1021,
+      "end": 1050
+     },
+     "others": [
+      {
+       "name": "skills/generate2dmap/scripts/map_bundle.py",
+       "start": 246,
+       "end": 275
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 0,
+    "minified": 0,
+    "sample": []
+   }
+  },
+  "health": {
+   "score": 30.7,
+   "grade": "E",
+   "size": {
+    "lines": 191520,
+    "files": 265,
+    "class": "L"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 17.9,
+     "adjusted": 17.7,
+     "lines": 34191,
+     "halfLife": 8.5,
+     "formats": [
+      "python",
+      "javascript"
+     ],
+     "excluded": [
+      "markup",
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 23.6
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 8.3,
+     "adjusted": 8.3,
+     "lines": 15925,
+     "halfLife": 7.5,
+     "weight": 1,
+     "score": 46.6
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 96.9,
+     "adjusted": 96.1,
+     "lines": 185516,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 26.4
+    }
+   ]
+  },
+  "complexity": {
+   "total": 52515,
+   "mean": 198.2,
+   "files": [
+    {
+     "path": "skills/video2dsprite/scripts/sprite_set.py",
+     "complexity": 1132,
+     "lines": 3475,
+     "bytes": 199345
+    },
+    {
+     "path": "skills/generate2dmedia/scripts/cli_media.py",
+     "complexity": 882,
+     "lines": 2571,
+     "bytes": 141920
+    },
+    {
+     "path": "skills/codeart2d/scripts/codeart_core.py",
+     "complexity": 830,
+     "lines": 2301,
+     "bytes": 121672
+    },
+    {
+     "path": "skills/codeart2d/scripts/rig_animate.py",
+     "complexity": 797,
+     "lines": 2346,
+     "bytes": 120948
+    },
+    {
+     "path": "skills/generate2dmap/references/runtime/map-runtime.mjs",
+     "complexity": 742,
+     "lines": 1799,
+     "bytes": 83076
+    },
+    {
+     "path": "skills/generate2dmap/scripts/top_down.py",
+     "complexity": 740,
+     "lines": 1995,
+     "bytes": 134068
+    },
+    {
+     "path": "skills/video2dsprite/scripts/pixel_motion.py",
+     "complexity": 675,
+     "lines": 2087,
+     "bytes": 135390
+    },
+    {
+     "path": "skills/generate2dmap/scripts/export_godot.py",
+     "complexity": 666,
+     "lines": 1659,
+     "bytes": 87642
+    },
+    {
+     "path": "skills/codeart2d/scripts/layout_build.py",
+     "complexity": 628,
+     "lines": 2016,
+     "bytes": 109147
+    },
+    {
+     "path": "skills/generate2dsprite/scripts/generate2dsprite.py",
+     "complexity": 623,
+     "lines": 2794,
+     "bytes": 140852
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 8.31,
+   "findings": 45,
+   "files": 265,
+   "byCategory": [
+    {
+     "category": "unused-file",
+     "count": 32
+    },
+    {
+     "category": "unused-symbol",
+     "count": 4
+    },
+    {
+     "category": "unused-import",
+     "count": 9
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-file",
+     "path": "shared/forge_nav.py",
+     "name": "",
+     "line": 1,
+     "lines": 1818
+    },
+    {
+     "category": "unused-file",
+     "path": "skills/generate2dmap/references/runtime/map-runtime.mjs",
+     "name": "",
+     "line": 1,
+     "lines": 1799
+    },
+    {
+     "category": "unused-file",
+     "path": "shared/forge_matte.py",
+     "name": "",
+     "line": 1,
+     "lines": 1585
+    },
+    {
+     "category": "unused-file",
+     "path": "shared/forge_pixelgrid.py",
+     "name": "",
+     "line": 1,
+     "lines": 1558
+    },
+    {
+     "category": "unused-file",
+     "path": "shared/forge_palette.py",
+     "name": "",
+     "line": 1,
+     "lines": 1406
+    },
+    {
+     "category": "unused-file",
+     "path": "skills/generate2dmap/scripts/hd2d_kit.py",
+     "name": "",
+     "line": 1,
+     "lines": 1051
+    },
+    {
+     "category": "unused-file",
+     "path": "shared/forge_av.py",
+     "name": "",
+     "line": 1,
+     "lines": 1033
+    },
+    {
+     "category": "unused-file",
+     "path": "skills/video2dsprite/references/runtime/forge-runtime.mjs",
+     "name": "",
+     "line": 1,
+     "lines": 849
+    },
+    {
+     "category": "unused-file",
+     "path": "skills/generate2dmap/scripts/hd2d_bake.py",
+     "name": "",
+     "line": 1,
+     "lines": 600
+    },
+    {
+     "category": "unused-file",
+     "path": "skills/video2dsprite/references/runtime/packed-alpha-webgl.mjs",
+     "name": "",
+     "line": 1,
+     "lines": 541
+    }
+   ]
+  }
+ }
+}
