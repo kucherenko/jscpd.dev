@@ -1,0 +1,892 @@
+{
+ "name": "agegr/pi-web",
+ "url": "https://github.com/agegr/pi-web",
+ "appearances": [
+  {
+   "date": "2026-12-27",
+   "rank": 10,
+   "stars": 9361,
+   "starsToday": 157,
+   "headSha": "7e668475b98810b91d8ef0e86b1136018d30f837",
+   "sources": 1556,
+   "lines": 329154,
+   "clones": 2060,
+   "duplicatedLines": 37028,
+   "percentage": 11.25,
+   "codePercentage": 0.79,
+   "codeSources": 562,
+   "healthScore": 54.9,
+   "healthGrade": "D"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T05:21:41.260Z",
+  "name": "agegr/pi-web",
+  "url": "https://github.com/agegr/pi-web",
+  "description": "Web UI for the pi coding agent",
+  "language": "TypeScript",
+  "stars": 9361,
+  "starsToday": 157,
+  "defaultBranch": "main",
+  "headSha": "7e668475b98810b91d8ef0e86b1136018d30f837",
+  "durationMs": 1991,
+  "total": {
+   "sources": 1556,
+   "lines": 329154,
+   "tokens": 2604892,
+   "clones": 2060,
+   "duplicatedLines": 37028,
+   "duplicatedTokens": 253046,
+   "percentage": 11.25,
+   "percentageTokens": 9.71
+  },
+  "formats": [
+   {
+    "format": "tsx",
+    "sources": 127,
+    "lines": 71705,
+    "clones": 810,
+    "duplicatedLines": 15805,
+    "percentage": 22.04
+   },
+   {
+    "format": "javascript",
+    "sources": 650,
+    "lines": 118607,
+    "clones": 711,
+    "duplicatedLines": 6616,
+    "percentage": 5.58
+   },
+   {
+    "format": "typescript",
+    "sources": 604,
+    "lines": 111802,
+    "clones": 394,
+    "duplicatedLines": 10602,
+    "percentage": 9.48
+   },
+   {
+    "format": "css",
+    "sources": 15,
+    "lines": 15340,
+    "clones": 98,
+    "duplicatedLines": 3531,
+    "percentage": 23.02
+   },
+   {
+    "format": "markup",
+    "sources": 65,
+    "lines": 782,
+    "clones": 34,
+    "duplicatedLines": 259,
+    "percentage": 33.12
+   },
+   {
+    "format": "bash",
+    "sources": 8,
+    "lines": 487,
+    "clones": 5,
+    "duplicatedLines": 51,
+    "percentage": 10.47
+   },
+   {
+    "format": "markdown",
+    "sources": 52,
+    "lines": 5796,
+    "clones": 3,
+    "duplicatedLines": 26,
+    "percentage": 0.45
+   },
+   {
+    "format": "json",
+    "sources": 15,
+    "lines": 1674,
+    "clones": 3,
+    "duplicatedLines": 100,
+    "percentage": 5.97
+   },
+   {
+    "format": "yaml",
+    "sources": 7,
+    "lines": 572,
+    "clones": 2,
+    "duplicatedLines": 38,
+    "percentage": 6.64
+   },
+   {
+    "format": "csharp",
+    "sources": 2,
+    "lines": 1242,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   }
+  ],
+  "topClones": [
+   {
+    "format": "typescript",
+    "lines": 340,
+    "tokens": 2772,
+    "first": {
+     "name": "demo/lib/model-catalog.ts",
+     "start": 75,
+     "end": 414
+    },
+    "others": [
+     {
+      "name": "lib/model-catalog.ts",
+      "start": 72,
+      "end": 411
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "function cleanString(value: unknown): string | undefined {",
+      "  return typeof value === \"string\" && value.trim() ? value.trim() : undefined;",
+      "}",
+      "",
+      "function optionalNonNegativeNumber(value: unknown): number | undefined {",
+      "  return typeof value === \"number\" && Number.isFinite(value) && value >= 0 ? value : undefined;",
+      "}",
+      "",
+      "function optionalPositiveNumber(value: unknown): number | undefined {",
+      "  return typeof value === \"number\" && Number.isFinite(value) && value > 0 ? value : undefined;"
+     ],
+     "total": 340
+    },
+    "kind": "docs"
+   },
+   {
+    "format": "typescript",
+    "lines": 268,
+    "tokens": 1673,
+    "first": {
+     "name": "demo/lib/enabled-models.ts",
+     "start": 79,
+     "end": 346
+    },
+    "others": [
+     {
+      "name": "lib/enabled-models.ts",
+      "start": 83,
+      "end": 350
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "  enabled: boolean;",
+      "  /** Thinking level pinned by a `:level` pattern; read-only in pi-web. */",
+      "  thinkingPin?: string;",
+      "}",
+      "",
+      "export interface EnabledModelsProviderView {",
+      "  id: string;",
+      "  name: string;",
+      "  /**",
+      "   * `builtin` covers pi's own providers and any provider an extension"
+     ],
+     "total": 268
+    },
+    "kind": "docs"
+   },
+   {
+    "format": "typescript",
+    "lines": 200,
+    "tokens": 1366,
+    "first": {
+     "name": "demo/lib/apply-patch.ts",
+     "start": 60,
+     "end": 259
+    },
+    "others": [
+     {
+      "name": "lib/apply-patch.ts",
+      "start": 57,
+      "end": 256
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "  return typeof value === \"object\" && value !== null && !Array.isArray(value);",
+      "}",
+      "",
+      "/**",
+      " * pi-apply-patch reports per-file failures on a normal tool result",
+      " * (`details.result.failures`) instead of setting `isError`.",
+      " */",
+      "export function applyPatchResultHasFailures(details: unknown): boolean {",
+      "  if (!isRecord(details) || !isRecord(details.result)) return false;",
+      "  const failures = details.result.failures;"
+     ],
+     "total": 200
+    },
+    "kind": "docs"
+   },
+   {
+    "format": "css",
+    "lines": 233,
+    "tokens": 1331,
+    "first": {
+     "name": "app/globals.css",
+     "start": 2170,
+     "end": 2402
+    },
+    "others": [
+     {
+      "name": "demo/app/globals.css",
+      "start": 1164,
+      "end": 1396
+     }
+    ],
+    "copies": 2,
+    "kind": "styles"
+   },
+   {
+    "format": "css",
+    "lines": 73,
+    "tokens": 1327,
+    "first": {
+     "name": "app/globals.css",
+     "start": 1083,
+     "end": 1155
+    },
+    "others": [
+     {
+      "name": "demo/app/globals.css",
+      "start": 433,
+      "end": 505
+     }
+    ],
+    "copies": 2,
+    "kind": "styles"
+   },
+   {
+    "format": "css",
+    "lines": 177,
+    "tokens": 1270,
+    "first": {
+     "name": "app/globals.css",
+     "start": 3347,
+     "end": 3523
+    },
+    "others": [
+     {
+      "name": "demo/app/globals.css",
+      "start": 1531,
+      "end": 1707
+     }
+    ],
+    "copies": 2,
+    "kind": "styles"
+   },
+   {
+    "format": "tsx",
+    "lines": 72,
+    "tokens": 1225,
+    "first": {
+     "name": "components/ModelsConfig.tsx",
+     "start": 2014,
+     "end": 2085
+    },
+    "others": [
+     {
+      "name": "demo/components/ModelsConfig.tsx",
+      "start": 1759,
+      "end": 1830
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "css",
+    "lines": 123,
+    "tokens": 1209,
+    "first": {
+     "name": "app/globals.css",
+     "start": 3606,
+     "end": 3728
+    },
+    "others": [
+     {
+      "name": "demo/app/globals.css",
+      "start": 1762,
+      "end": 1884
+     }
+    ],
+    "copies": 2,
+    "kind": "styles"
+   },
+   {
+    "format": "css",
+    "lines": 56,
+    "tokens": 1045,
+    "first": {
+     "name": "app/globals.css",
+     "start": 334,
+     "end": 389
+    },
+    "others": [
+     {
+      "name": "demo/app/globals.css",
+      "start": 121,
+      "end": 176
+     }
+    ],
+    "copies": 2,
+    "kind": "styles"
+   },
+   {
+    "format": "css",
+    "lines": 83,
+    "tokens": 1041,
+    "first": {
+     "name": "app/globals.css",
+     "start": 1819,
+     "end": 1901
+    },
+    "others": [
+     {
+      "name": "demo/app/globals.css",
+      "start": 941,
+      "end": 1023
+     }
+    ],
+    "copies": 2,
+    "kind": "styles"
+   }
+  ],
+  "code": {
+   "sources": 562,
+   "lines": 130289,
+   "tokens": 845442,
+   "clones": 97,
+   "duplicatedLines": 1023,
+   "duplicatedTokens": 7029,
+   "percentage": 0.79,
+   "percentageTokens": 0.83,
+   "formats": [
+    {
+     "format": "tsx",
+     "sources": 86,
+     "lines": 45736,
+     "clones": 51,
+     "duplicatedLines": 581,
+     "percentage": 1.27
+    },
+    {
+     "format": "typescript",
+     "sources": 447,
+     "lines": 79272,
+     "clones": 44,
+     "duplicatedLines": 421,
+     "percentage": 0.53
+    },
+    {
+     "format": "bash",
+     "sources": 2,
+     "lines": 325,
+     "clones": 2,
+     "duplicatedLines": 21,
+     "percentage": 6.46
+    },
+    {
+     "format": "javascript",
+     "sources": 20,
+     "lines": 2658,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "csharp",
+     "sources": 2,
+     "lines": 1242,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "swift",
+     "sources": 5,
+     "lines": 1056,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    }
+   ],
+   "topClones": [
+    {
+     "format": "tsx",
+     "lines": 32,
+     "tokens": 236,
+     "first": {
+      "name": "components/FileViewer.tsx",
+      "start": 838,
+      "end": 869
+     },
+     "others": [
+      {
+       "name": "components/FileViewer.tsx",
+       "start": 921,
+       "end": 952
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "function AudioViewer({ filePath, cwd, sourceSessionId, watchEnabled = true }: Props) {",
+       "  const { t } = useI18n();",
+       "  const [duration, setDuration] = useState<number | null>(null);",
+       "  const ext = getFileName(filePath).toLowerCase().split(\".\").pop() ?? \"\";",
+       "  const { watching, bust, size, error, setError } = useFileWatch({",
+       "    filePath,",
+       "    sourceSessionId,",
+       "    enabled: watchEnabled,",
+       "    onNewContent: () => setDuration(null),",
+       "  });"
+      ],
+      "total": 32
+     },
+     "kind": "code"
+    },
+    {
+     "format": "tsx",
+     "lines": 29,
+     "tokens": 196,
+     "first": {
+      "name": "components/FileViewer.tsx",
+      "start": 869,
+      "end": 897
+     },
+     "others": [
+      {
+       "name": "components/FileViewer.tsx",
+       "start": 952,
+       "end": 980
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "<span style={{ marginLeft: \"auto\" }}>{ext || \"audio\"}</span>",
+       "{duration != null && <span>{formatDuration(duration)}</span>}",
+       "{size != null && <span>{formatSize(size)}</span>}",
+       "<span",
+       "  title={watching ? t(\"i18n.liveSync\") : t(\"i18n.notWatching\")}",
+       "  style={{ display: \"flex\", alignItems: \"center\", gap: 4, color: watching ? \"var(--success)\" : \"var(--text-dim)\" }}",
+       ">",
+       "  <span",
+       "    style={{",
+       "      width: 7,"
+      ],
+      "total": 29
+     },
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 14,
+     "tokens": 85,
+     "first": {
+      "name": "app/api/http-proxy/route.ts",
+      "start": 29,
+      "end": 42
+     },
+     "others": [
+      {
+       "name": "app/api/notices/route.ts",
+       "start": 28,
+       "end": 41
+      },
+      {
+       "name": "app/api/queue-modes/route.ts",
+       "start": 39,
+       "end": 52
+      }
+     ],
+     "copies": 3,
+     "excerpt": {
+      "lines": [
+       "    return proxyResponse(proxyUrl);",
+       "  } catch (error) {",
+       "    return errorResponse(error);",
+       "  }",
+       "}",
+       "",
+       "export async function PUT(req: Request) {",
+       "  if (!isApiRequestAllowed(req)) {",
+       "    return NextResponse.json({ error: \"Untrusted API request\" }, { status: 403 });",
+       "  }"
+      ],
+      "total": 14
+     },
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 10,
+     "tokens": 69,
+     "first": {
+      "name": "app/api/plugins/route.ts",
+      "start": 499,
+      "end": 508
+     },
+     "others": [
+      {
+       "name": "app/api/skills/install/route.ts",
+       "start": 12,
+       "end": 21
+      },
+      {
+       "name": "app/api/subagents/settings/route.ts",
+       "start": 25,
+       "end": 34
+      }
+     ],
+     "copies": 3,
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 17,
+     "tokens": 137,
+     "first": {
+      "name": "app/api/file-index/route.ts",
+      "start": 138,
+      "end": 154
+     },
+     "others": [
+      {
+       "name": "app/api/git/status/route.ts",
+       "start": 14,
+       "end": 30
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "tsx",
+     "lines": 22,
+     "tokens": 137,
+     "first": {
+      "name": "components/FileViewer.tsx",
+      "start": 771,
+      "end": 792
+     },
+     "others": [
+      {
+       "name": "components/FileViewer.tsx",
+       "start": 871,
+       "end": 892
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "tsx",
+     "lines": 7,
+     "tokens": 135,
+     "first": {
+      "name": "components/ModelsConfig.tsx",
+      "start": 2061,
+      "end": 2067
+     },
+     "others": [
+      {
+       "name": "components/ModelsConfig.tsx",
+       "start": 2078,
+       "end": 2084
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "tsx",
+     "lines": 7,
+     "tokens": 128,
+     "first": {
+      "name": "components/ModelsConfig.tsx",
+      "start": 2040,
+      "end": 2046
+     },
+     "others": [
+      {
+       "name": "components/ModelsConfig.tsx",
+       "start": 2061,
+       "end": 2067
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "typescript",
+     "lines": 20,
+     "tokens": 121,
+     "first": {
+      "name": "app/api/notices/route.ts",
+      "start": 28,
+      "end": 47
+     },
+     "others": [
+      {
+       "name": "app/api/queue-modes/route.ts",
+       "start": 39,
+       "end": 58
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "tsx",
+     "lines": 21,
+     "tokens": 121,
+     "first": {
+      "name": "components/FileViewer.tsx",
+      "start": 749,
+      "end": 769
+     },
+     "others": [
+      {
+       "name": "components/FileViewer.tsx",
+       "start": 849,
+       "end": 869
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 2,
+    "minified": 0,
+    "sample": [
+     "components/session-catalog-helpers.ts",
+     "demo/components/session-catalog-helpers.ts"
+    ]
+   }
+  },
+  "health": {
+   "score": 54.9,
+   "grade": "D",
+   "size": {
+    "lines": 304715,
+    "files": 1387,
+    "class": "L"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 10.8,
+     "adjusted": 10.8,
+     "lines": 33044,
+     "halfLife": 8.5,
+     "formats": [
+      "javascript",
+      "typescript",
+      "tsx",
+      "csharp",
+      "swift",
+      "bash",
+      "docker"
+     ],
+     "excluded": [
+      "markup",
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 41.5
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 0.8,
+     "adjusted": 0.9,
+     "lines": 2564,
+     "halfLife": 7.5,
+     "coverage": 99.2,
+     "weight": 0.992,
+     "score": 92.3
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 60.4,
+     "adjusted": 60.1,
+     "lines": 184056,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 43.4
+    }
+   ]
+  },
+  "complexity": {
+   "total": 64002,
+   "mean": 46.1,
+   "files": [
+    {
+     "path": "components/AppShell.tsx",
+     "complexity": 1165,
+     "lines": 3508,
+     "bytes": 176133
+    },
+    {
+     "path": "components/ChatInput.tsx",
+     "complexity": 897,
+     "lines": 3239,
+     "bytes": 147819
+    },
+    {
+     "path": "components/SessionSidebar.tsx",
+     "complexity": 895,
+     "lines": 3129,
+     "bytes": 150042
+    },
+    {
+     "path": "components/ModelsConfig.tsx",
+     "complexity": 862,
+     "lines": 2915,
+     "bytes": 133805
+    },
+    {
+     "path": "hooks/useAgentSession.ts",
+     "complexity": 859,
+     "lines": 2819,
+     "bytes": 138352
+    },
+    {
+     "path": "demo/components/ChatInput.tsx",
+     "complexity": 816,
+     "lines": 2766,
+     "bytes": 118196
+    },
+    {
+     "path": "demo/components/AppShell.tsx",
+     "complexity": 774,
+     "lines": 2595,
+     "bytes": 121043
+    },
+    {
+     "path": "demo/hooks/useAgentSession.ts",
+     "complexity": 756,
+     "lines": 2463,
+     "bytes": 103048
+    },
+    {
+     "path": "components/MessageView.tsx",
+     "complexity": 721,
+     "lines": 2517,
+     "bytes": 105498
+    },
+    {
+     "path": "components/ChatWindow.tsx",
+     "complexity": 705,
+     "lines": 2608,
+     "bytes": 125261
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 0.85,
+   "findings": 145,
+   "files": 1405,
+   "byCategory": [
+    {
+     "category": "unused-file",
+     "count": 11
+    },
+    {
+     "category": "unused-export",
+     "count": 32
+    },
+    {
+     "category": "unused-symbol",
+     "count": 102
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-file",
+     "path": "site/scene/src/scene.js",
+     "name": "",
+     "line": 1,
+     "lines": 408
+    },
+    {
+     "category": "unused-file",
+     "path": "public/sw.js",
+     "name": "",
+     "line": 1,
+     "lines": 209
+    },
+    {
+     "category": "unused-file",
+     "path": "hooks/__fixtures__/agent-session-harness.mjs",
+     "name": "",
+     "line": 1,
+     "lines": 182
+    },
+    {
+     "category": "unused-file",
+     "path": "lib/session-list-scanner.bench.mjs",
+     "name": "",
+     "line": 1,
+     "lines": 179
+    },
+    {
+     "category": "unused-file",
+     "path": "lib/__fixtures__/mcp-env-server.mjs",
+     "name": "",
+     "line": 1,
+     "lines": 150
+    },
+    {
+     "category": "unused-file",
+     "path": "lib/__fixtures__/mcp-oauth-server.mjs",
+     "name": "",
+     "line": 1,
+     "lines": 131
+    },
+    {
+     "category": "unused-file",
+     "path": "demo/lib/subagent-input.ts",
+     "name": "",
+     "line": 1,
+     "lines": 114
+    },
+    {
+     "category": "unused-file",
+     "path": "hooks/__fixtures__/react-hook-shim.mjs",
+     "name": "",
+     "line": 1,
+     "lines": 82
+    },
+    {
+     "category": "unused-export",
+     "path": "demo/lib/pi-types.ts",
+     "name": "AgentSessionLike",
+     "line": 126,
+     "lines": 73
+    },
+    {
+     "category": "unused-symbol",
+     "path": "demo/lib/model-catalog.ts",
+     "name": "consensusPrice",
+     "line": 243,
+     "lines": 47
+    }
+   ]
+  }
+ }
+}
