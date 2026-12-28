@@ -10,7 +10,7 @@ tags:
 navigation: false
 seo:
   title: What's new in jscpd 5.5.0
-  description: "jscpd 5.5.0 explained with examples: a scan with half the memory, faster JSON, XML, SARIF and Code Climate reports, reports that never follow links, --ignore with folders and braces, and more renamed clones in JavaScript and TypeScript."
+  description: "jscpd 5.5.0 explained with examples: a scan with half the memory, faster JSON, XML, SARIF and Code Climate reports, reports that are never written through a link at their path, --ignore with folders and braces, and more renamed clones in JavaScript and TypeScript."
 ---
 
 jscpd 5.5.0 needs about half the memory of 5.4.4, and on big repositories much less than that. It also writes big reports faster and closes a security hole that matters if you scan code you did not write. Most of the other changes are fixes from people who use jscpd every day, and ten contributors sent the code and the docs.
@@ -43,7 +43,7 @@ For every clone the JSON, XML, SARIF and Code Climate reports walked the file fr
 
 The reports are the same, byte for byte apart from the dates. This one is from [@lkjsxc](https://github.com/lkjsxc) too ([#1412](https://github.com/kucherenko/jscpd/pull/1412)).
 
-## A security fix: reports don't follow links
+## A security fix: a report never goes through a link at its path
 
 Update if you run jscpd on repositories you don't trust. A repository could commit `report/jscpd-report.csv` as a link to a file in `.git`. jscpd wrote the report through the link, and the next `git status` ran a command of the repository's author.
 
@@ -80,14 +80,22 @@ A glob that is not valid prints a warning now. [@arturict](https://github.com/ar
 
 `--ignore-identifiers` finds copies where only the names differ. But a variable named `from`, `type`, `get` or `match` was kept as if it were a keyword, so it matched no other name. Here are two functions that differ only in names:
 
-```ts
-// range.ts
-const [from, to] = limits.edges;
-const inside = points.filter((point) => point >= from && point <= to);
+```ts [src/range.ts]
+export function clampRange(points: number[], limits: Limits): Range {
+  const [from, to] = limits.edges;
+  const inside = points.filter((point) => point >= from && point <= to);
+  const total = inside.reduce((sum, point) => sum + point, 0);
+  return { from, to, mean: inside.length ? total / inside.length : from };
+}
+```
 
-// window.ts
-const [first, last] = bounds.edges;
-const kept = samples.filter((sample) => sample >= first && sample <= last);
+```ts [src/window.ts]
+export function clampWindow(samples: number[], bounds: Limits): Range {
+  const [first, last] = bounds.edges;
+  const kept = samples.filter((sample) => sample >= first && sample <= last);
+  const sum = kept.reduce((acc, sample) => acc + sample, 0);
+  return { first, last, mean: kept.length ? sum / kept.length : first };
+}
 ```
 
 ```bash
