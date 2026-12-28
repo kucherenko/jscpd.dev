@@ -1,0 +1,950 @@
+{
+ "name": "NVIDIA/warp",
+ "url": "https://github.com/NVIDIA/warp",
+ "appearances": [
+  {
+   "date": "2026-12-28",
+   "rank": 11,
+   "stars": 8203,
+   "starsToday": 230,
+   "headSha": "39433fae3470d30b0de570652ebedbf2595583b2",
+   "sources": 1246,
+   "lines": 619695,
+   "clones": 5316,
+   "duplicatedLines": 73816,
+   "percentage": 11.91,
+   "codePercentage": 11.85,
+   "codeSources": 487,
+   "healthScore": 48,
+   "healthGrade": "D"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T05:24:27.851Z",
+  "name": "NVIDIA/warp",
+  "url": "https://github.com/NVIDIA/warp",
+  "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+  "language": "Python",
+  "stars": 8203,
+  "starsToday": 230,
+  "defaultBranch": "main",
+  "headSha": "39433fae3470d30b0de570652ebedbf2595583b2",
+  "durationMs": 3704,
+  "total": {
+   "sources": 1246,
+   "lines": 619695,
+   "tokens": 4781575,
+   "clones": 5316,
+   "duplicatedLines": 73816,
+   "duplicatedTokens": 630595,
+   "percentage": 11.91,
+   "percentageTokens": 13.19
+  },
+  "formats": [
+   {
+    "format": "python",
+    "sources": 757,
+    "lines": 436720,
+    "clones": 3952,
+    "duplicatedLines": 48836,
+    "percentage": 11.18
+   },
+   {
+    "format": "c-header",
+    "sources": 112,
+    "lines": 78131,
+    "clones": 974,
+    "duplicatedLines": 11954,
+    "percentage": 15.3
+   },
+   {
+    "format": "yaml",
+    "sources": 31,
+    "lines": 6208,
+    "clones": 96,
+    "duplicatedLines": 1286,
+    "percentage": 20.72
+   },
+   {
+    "format": "txt",
+    "sources": 19,
+    "lines": 5757,
+    "clones": 85,
+    "duplicatedLines": 3991,
+    "percentage": 69.32
+   },
+   {
+    "format": "rest",
+    "sources": 67,
+    "lines": 26025,
+    "clones": 51,
+    "duplicatedLines": 500,
+    "percentage": 1.92
+   },
+   {
+    "format": "markdown",
+    "sources": 121,
+    "lines": 31195,
+    "clones": 49,
+    "duplicatedLines": 5473,
+    "percentage": 17.54
+   },
+   {
+    "format": "markup",
+    "sources": 12,
+    "lines": 8528,
+    "clones": 47,
+    "duplicatedLines": 886,
+    "percentage": 10.39
+   },
+   {
+    "format": "cpp",
+    "sources": 35,
+    "lines": 19702,
+    "clones": 44,
+    "duplicatedLines": 452,
+    "percentage": 2.29
+   },
+   {
+    "format": "makefile",
+    "sources": 5,
+    "lines": 678,
+    "clones": 6,
+    "duplicatedLines": 80,
+    "percentage": 11.8
+   },
+   {
+    "format": "bash",
+    "sources": 27,
+    "lines": 1341,
+    "clones": 5,
+    "duplicatedLines": 191,
+    "percentage": 14.24
+   }
+  ],
+  "topClones": [
+   {
+    "format": "txt",
+    "lines": 1720,
+    "tokens": 12209,
+    "first": {
+     "name": "licenses/cuda-LICENSE.txt",
+     "start": 1,
+     "end": 1720
+    },
+    "others": [
+     {
+      "name": "licenses/nvrtc-LICENSE.txt",
+      "start": 3,
+      "end": 1722
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "End User License Agreement",
+      "--------------------------",
+      "",
+      "NVIDIA Software License Agreement and CUDA Supplement to",
+      "Software License Agreement.",
+      "",
+      "The CUDA Toolkit End User License Agreement applies to the",
+      "NVIDIA CUDA Toolkit, the NVIDIA CUDA Samples, the NVIDIA",
+      "Display Driver, NVIDIA Nsight tools (Visual Studio Edition),",
+      "and the associated documentation on CUDA APIs, programming"
+     ],
+     "total": 1720
+    },
+    "kind": "docs"
+   },
+   {
+    "format": "markdown",
+    "lines": 495,
+    "tokens": 7648,
+    "first": {
+     "name": ".claude/skills/warp-release-audit/SKILL.md",
+     "start": 9,
+     "end": 503
+    },
+    "others": [
+     {
+      "name": ".codex/skills/warp-release-audit/SKILL.md",
+      "start": 9,
+      "end": 503
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "# Release Audit",
+      "",
+      "Generates a markdown audit of the upcoming Warp release for keep/defer decisions. Runs in two modes (auto-detected): a **pre-release** spot-check while work is…",
+      "",
+      "**Output:** a single markdown report, filed according to the destination chosen in Phase 1:",
+      "- **Secret gist** (default when `gh` is available and authenticated): stable filename `warp-<version-string>-<prerelease|rc>-report.md`, stable description `Wa…",
+      "- **Local markdown file** (fallback when `gh` unavailable, or opt-in when `gh` available): dated path at `$(git rev-parse --show-toplevel)/warp-<version-string…",
+      "",
+      "**Inputs inferred from repo state:** target version from `VERSION.md`, checked against `warp/config.py`; base from the latest previous-minor tag; head from `up…",
+      ""
+     ],
+     "total": 495
+    },
+    "kind": "docs"
+   },
+   {
+    "format": "markdown",
+    "lines": 286,
+    "tokens": 5481,
+    "first": {
+     "name": ".claude/skills/warp-release-notes/SKILL.md",
+     "start": 9,
+     "end": 294
+    },
+    "others": [
+     {
+      "name": ".codex/skills/warp-release-notes/SKILL.md",
+      "start": 9,
+      "end": 294
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "# Release Notes Draft",
+      "",
+      "Generates a markdown draft of the impending Warp release's GitHub release notes, written",
+      "in GitHub Flavored Markdown. Auto-detects feature vs bugfix release from the version,",
+      "picks the correct prior tag for diffing, and produces a digestible user-facing summary",
+      "that the release manager edits and posts to the release page.",
+      "",
+      "**Output:** a single markdown report, filed according to the destination chosen in Phase 1:",
+      "- **Secret gist** (default when `gh` is available and authenticated): stable filename `warp-<version-string>-release-notes.md`, stable description `Warp <versi…",
+      "- **Local markdown file** (fallback when `gh` unavailable, or opt-in when `gh` available): dated path at `$(pwd)/warp-<version-string>-release-notes-<YYYY-MM-D…"
+     ],
+     "total": 286
+    },
+    "kind": "docs"
+   },
+   {
+    "format": "markdown",
+    "lines": 663,
+    "tokens": 5308,
+    "first": {
+     "name": ".claude/skills/warp-release-notes/references/style-rules.md",
+     "start": 1,
+     "end": 663
+    },
+    "others": [
+     {
+      "name": ".codex/skills/warp-release-notes/references/style-rules.md",
+      "start": 1,
+      "end": 663
+     }
+    ],
+    "copies": 2,
+    "kind": "docs"
+   },
+   {
+    "format": "python",
+    "lines": 740,
+    "tokens": 5166,
+    "first": {
+     "name": ".claude/skills/warp-release-audit/scripts/diff_public_api.py",
+     "start": 1,
+     "end": 740
+    },
+    "others": [
+     {
+      "name": ".codex/skills/warp-release-audit/scripts/diff_public_api.py",
+      "start": 1,
+      "end": 740
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 656,
+    "tokens": 4047,
+    "first": {
+     "name": ".claude/skills/warp-release-notes/scripts/list_contributors.py",
+     "start": 1,
+     "end": 656
+    },
+    "others": [
+     {
+      "name": ".codex/skills/warp-release-notes/scripts/list_contributors.py",
+      "start": 1,
+      "end": 656
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "markdown",
+    "lines": 385,
+    "tokens": 3782,
+    "first": {
+     "name": ".claude/skills/warp-changelog-audit/SKILL.md",
+     "start": 9,
+     "end": 393
+    },
+    "others": [
+     {
+      "name": ".codex/skills/warp-changelog-audit/SKILL.md",
+      "start": 9,
+      "end": 393
+     }
+    ],
+    "copies": 2,
+    "kind": "docs"
+   },
+   {
+    "format": "markdown",
+    "lines": 290,
+    "tokens": 3545,
+    "first": {
+     "name": ".claude/skills/warp-changelog-audit/references/language-conventions.md",
+     "start": 1,
+     "end": 290
+    },
+    "others": [
+     {
+      "name": ".codex/skills/warp-changelog-audit/references/language-conventions.md",
+      "start": 1,
+      "end": 290
+     }
+    ],
+    "copies": 2,
+    "kind": "docs"
+   },
+   {
+    "format": "txt",
+    "lines": 191,
+    "tokens": 1763,
+    "first": {
+     "name": "licenses/cubql-LICENSE.txt",
+     "start": 1,
+     "end": 191
+    },
+    "others": [
+     {
+      "name": "licenses/openvdb-LICENSE.txt",
+      "start": 2,
+      "end": 192
+     },
+     {
+      "name": "licenses/packman-LICENSE.txt",
+      "start": 1,
+      "end": 191
+     }
+    ],
+    "copies": 3,
+    "kind": "docs"
+   },
+   {
+    "format": "markdown",
+    "lines": 326,
+    "tokens": 3357,
+    "first": {
+     "name": ".claude/skills/warp-closing-issue/SKILL.md",
+     "start": 9,
+     "end": 334
+    },
+    "others": [
+     {
+      "name": ".codex/skills/warp-closing-issue/SKILL.md",
+      "start": 9,
+      "end": 334
+     }
+    ],
+    "copies": 2,
+    "kind": "docs"
+   }
+  ],
+  "code": {
+   "sources": 487,
+   "lines": 291068,
+   "tokens": 2034265,
+   "clones": 2419,
+   "duplicatedLines": 34503,
+   "duplicatedTokens": 305342,
+   "percentage": 11.85,
+   "percentageTokens": 15.01,
+   "formats": [
+    {
+     "format": "python",
+     "sources": 338,
+     "lines": 194615,
+     "clones": 1400,
+     "duplicatedLines": 22000,
+     "percentage": 11.3
+    },
+    {
+     "format": "c-header",
+     "sources": 111,
+     "lines": 76135,
+     "clones": 974,
+     "duplicatedLines": 11954,
+     "percentage": 15.7
+    },
+    {
+     "format": "cpp",
+     "sources": 29,
+     "lines": 18891,
+     "clones": 44,
+     "duplicatedLines": 452,
+     "percentage": 2.39
+    },
+    {
+     "format": "bash",
+     "sources": 8,
+     "lines": 794,
+     "clones": 1,
+     "duplicatedLines": 97,
+     "percentage": 12.22
+    },
+    {
+     "format": "powershell",
+     "sources": 1,
+     "lines": 633,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    }
+   ],
+   "topClones": [
+    {
+     "format": "python",
+     "lines": 740,
+     "tokens": 5166,
+     "first": {
+      "name": ".claude/skills/warp-release-audit/scripts/diff_public_api.py",
+      "start": 1,
+      "end": 740
+     },
+     "others": [
+      {
+       "name": ".codex/skills/warp-release-audit/scripts/diff_public_api.py",
+       "start": 1,
+       "end": 740
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "#!/usr/bin/env python3",
+       "# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.",
+       "# SPDX-License-Identifier: Apache-2.0",
+       "\"\"\"Emit deterministic public runtime/stub API diffs for release audits.",
+       "",
+       "This helper is intentionally static and stdlib-only. It reads source files from",
+       "git refs, parses them with ``ast``, and emits JSON facts for the warp-release-audit",
+       "skill to interpret. It does not import Warp or build native libraries.",
+       "\"\"\"",
+       ""
+      ],
+      "total": 740
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 656,
+     "tokens": 4047,
+     "first": {
+      "name": ".claude/skills/warp-release-notes/scripts/list_contributors.py",
+      "start": 1,
+      "end": 656
+     },
+     "others": [
+      {
+       "name": ".codex/skills/warp-release-notes/scripts/list_contributors.py",
+       "start": 1,
+       "end": 656
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "#!/usr/bin/env python3",
+       "# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.",
+       "# SPDX-License-Identifier: Apache-2.0",
+       "\"\"\"Emit a JSON contributor list for Warp release-notes drafting.",
+       "",
+       "Deterministic, stdlib-only. Enumerates commits in <base>..<head>, extracts GH",
+       "refs and author identity, resolves GitHub usernames best-effort, and classifies",
+       "each unique contributor as ``nvidia`` / ``external`` per the rules in",
+       "``../references/contributor-attribution.md``.",
+       ""
+      ],
+      "total": 656
+     },
+     "kind": "code"
+    },
+    {
+     "format": "c-header",
+     "lines": 125,
+     "tokens": 1737,
+     "first": {
+      "name": "warp/native/cuBQL/builder/cuda/radix.h",
+      "start": 28,
+      "end": 152
+     },
+     "others": [
+      {
+       "name": "warp/native/cuBQL/builder/cuda/rebinMortonBuilder.h",
+       "start": 25,
+       "end": 148
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "template<int D>",
+       "struct Quantizer<float,D> {",
+       "  using vec_t = cuBQL::vec_t<float,D>;",
+       "  using box_t = cuBQL::box_t<float,D>;",
+       "",
+       "  inline __device__ void init(cuBQL::box_t<float,D> centBounds)",
+       "  {",
+       "    quantizeBias",
+       "      = centBounds.lower;",
+       "    quantizeScale"
+      ],
+      "total": 125
+     },
+     "kind": "code"
+    },
+    {
+     "format": "c-header",
+     "lines": 43,
+     "tokens": 1729,
+     "first": {
+      "name": "warp/native/cuBQL/builder/cuda/radix.h",
+      "start": 230,
+      "end": 272
+     },
+     "others": [
+      {
+       "name": "warp/native/cuBQL/builder/cuda/rebinMortonBuilder.h",
+       "start": 262,
+       "end": 304
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 40,
+     "tokens": 567,
+     "first": {
+      "name": "warp/_src/builtins.py",
+      "start": 13684,
+      "end": 13723
+     },
+     "others": [
+      {
+       "name": "warp/_src/builtins.py",
+       "start": 13748,
+       "end": 13788
+      },
+      {
+       "name": "warp/_src/builtins.py",
+       "start": 13831,
+       "end": 13870
+      },
+      {
+       "name": "warp/_src/builtins.py",
+       "start": 13898,
+       "end": 13938
+      }
+     ],
+     "copies": 4,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 307,
+     "tokens": 1641,
+     "first": {
+      "name": ".claude/skills/warp-release-audit/scripts/list_commits.py",
+      "start": 1,
+      "end": 307
+     },
+     "others": [
+      {
+       "name": ".codex/skills/warp-release-audit/scripts/list_commits.py",
+       "start": 1,
+       "end": 307
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "c-header",
+     "lines": 15,
+     "tokens": 811,
+     "first": {
+      "name": "warp/native/cuBQL/traversal/shrinkingRadiusQuery.h",
+      "start": 128,
+      "end": 142
+     },
+     "others": [
+      {
+       "name": "warp/native/cuBQL/traversal/shrinkingRadiusQuery.h",
+       "start": 168,
+       "end": 180
+      },
+      {
+       "name": "warp/native/cuBQL/traversal/shrinkingRadiusQuery.h",
+       "start": 370,
+       "end": 382
+      }
+     ],
+     "copies": 3,
+     "kind": "code"
+    },
+    {
+     "format": "c-header",
+     "lines": 29,
+     "tokens": 315,
+     "first": {
+      "name": "warp/native/mat.h",
+      "start": 988,
+      "end": 1016
+     },
+     "others": [
+      {
+       "name": "warp/native/mat.h",
+       "start": 1409,
+       "end": 1437
+      },
+      {
+       "name": "warp/native/mat.h",
+       "start": 1830,
+       "end": 1858
+      },
+      {
+       "name": "warp/native/mat.h",
+       "start": 2018,
+       "end": 2046
+      },
+      {
+       "name": "warp/native/mat.h",
+       "start": 2206,
+       "end": 2234
+      },
+      {
+       "name": "warp/native/mat.h",
+       "start": 2394,
+       "end": 2422
+      }
+     ],
+     "copies": 6,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 6,
+     "tokens": 197,
+     "first": {
+      "name": "warp/__init__.pyi",
+      "start": 7514,
+      "end": 7519
+     },
+     "others": [
+      {
+       "name": "warp/__init__.pyi",
+       "start": 7580,
+       "end": 7585
+      },
+      {
+       "name": "warp/__init__.pyi",
+       "start": 7890,
+       "end": 7895
+      },
+      {
+       "name": "warp/__init__.pyi",
+       "start": 7935,
+       "end": 7940
+      },
+      {
+       "name": "warp/__init__.pyi",
+       "start": 7990,
+       "end": 7995
+      },
+      {
+       "name": "warp/__init__.pyi",
+       "start": 8228,
+       "end": 8233
+      },
+      {
+       "name": "warp/__init__.pyi",
+       "start": 8633,
+       "end": 8638
+      },
+      {
+       "name": "warp/__init__.pyi",
+       "start": 8745,
+       "end": 8750
+      }
+     ],
+     "copies": 8,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 97,
+     "tokens": 1221,
+     "first": {
+      "name": "warp/__init__.pyi",
+      "start": 11831,
+      "end": 11927
+     },
+     "others": [
+      {
+       "name": "warp/_src/builtins.py",
+       "start": 19651,
+       "end": 19747
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 1,
+    "minified": 0,
+    "sample": [
+     "warp/native/exports.h"
+    ]
+   }
+  },
+  "health": {
+   "score": 48,
+   "grade": "D",
+   "size": {
+    "lines": 537971,
+    "files": 908,
+    "class": "L"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 11.4,
+     "adjusted": 11.4,
+     "lines": 61411,
+     "halfLife": 8.5,
+     "formats": [
+      "python",
+      "c-header",
+      "cpp",
+      "cmake",
+      "bash",
+      "makefile",
+      "powershell",
+      "batch",
+      "docker",
+      "javascript"
+     ],
+     "excluded": [
+      "markup",
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 39.5
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 0.3,
+     "adjusted": 0.4,
+     "lines": 1511,
+     "halfLife": 7.5,
+     "coverage": 81.1,
+     "weight": 0.811,
+     "score": 96.7
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 80.2,
+     "adjusted": 80,
+     "lines": 431683,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 33
+    }
+   ]
+  },
+  "complexity": {
+   "total": 64793,
+   "mean": 71.4,
+   "files": [
+    {
+     "path": "warp/_src/context.py",
+     "complexity": 2895,
+     "lines": 18599,
+     "bytes": 817007
+    },
+    {
+     "path": "warp/_src/codegen.py",
+     "complexity": 2127,
+     "lines": 9640,
+     "bytes": 422462
+    },
+    {
+     "path": "warp/_src/types.py",
+     "complexity": 2101,
+     "lines": 10075,
+     "bytes": 413407
+    },
+    {
+     "path": "warp/native/exports.h",
+     "complexity": 1980,
+     "lines": 1996,
+     "bytes": 199846
+    },
+    {
+     "path": "warp/_src/builtins.py",
+     "complexity": 1274,
+     "lines": 21097,
+     "bytes": 785248
+    },
+    {
+     "path": "warp/native/apic.cpp",
+     "complexity": 1183,
+     "lines": 4919,
+     "bytes": 214827
+    },
+    {
+     "path": "warp/native/mat.h",
+     "complexity": 1082,
+     "lines": 5279,
+     "bytes": 157486
+    },
+    {
+     "path": "warp/native/tile.h",
+     "complexity": 978,
+     "lines": 6449,
+     "bytes": 216841
+    },
+    {
+     "path": "warp/native/nanovdb/NanoVDB.h",
+     "complexity": 951,
+     "lines": 6512,
+     "bytes": 294107
+    },
+    {
+     "path": "warp/_src/sparse.py",
+     "complexity": 945,
+     "lines": 5702,
+     "bytes": 208004
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 0.35,
+   "findings": 74,
+   "files": 781,
+   "byCategory": [
+    {
+     "category": "unused-file",
+     "count": 18
+    },
+    {
+     "category": "unused-export",
+     "count": 43
+    },
+    {
+     "category": "unused-symbol",
+     "count": 5
+    },
+    {
+     "category": "unused-import",
+     "count": 8
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-file",
+     "path": "tools/llvm/conanfile.py",
+     "name": "",
+     "line": 1,
+     "lines": 313
+    },
+    {
+     "category": "unused-file",
+     "path": "warp/_src/render/imgui_manager.py",
+     "name": "",
+     "line": 1,
+     "lines": 278
+    },
+    {
+     "category": "unused-file",
+     "path": "tools/packman/packmanconf.py",
+     "name": "",
+     "line": 1,
+     "lines": 139
+    },
+    {
+     "category": "unused-file",
+     "path": "docs/_ext/wp_function_tags.py",
+     "name": "",
+     "line": 1,
+     "lines": 124
+    },
+    {
+     "category": "unused-file",
+     "path": "docs/_ext/wp_signature_notation.py",
+     "name": "",
+     "line": 1,
+     "lines": 117
+    },
+    {
+     "category": "unused-file",
+     "path": "docs/_static/copy-page-source.js",
+     "name": "",
+     "line": 1,
+     "lines": 95
+    },
+    {
+     "category": "unused-file",
+     "path": "warp/_src/lang.py",
+     "name": "",
+     "line": 1,
+     "lines": 53
+    },
+    {
+     "category": "unused-symbol",
+     "path": "warp/_src/sparse.py",
+     "name": "_as_1d_block_array",
+     "line": 934,
+     "lines": 37
+    },
+    {
+     "category": "unused-file",
+     "path": "docs/_ext/wp_doctest_shard.py",
+     "name": "",
+     "line": 1,
+     "lines": 30
+    },
+    {
+     "category": "unused-file",
+     "path": "skills/warp-eval/evals/files/gate-a-required-portability/neighbors.py",
+     "name": "",
+     "line": 1,
+     "lines": 27
+    }
+   ]
+  }
+ }
+}

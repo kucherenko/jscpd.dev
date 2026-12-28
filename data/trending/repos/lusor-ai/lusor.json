@@ -1,0 +1,1503 @@
+{
+ "name": "lusor-ai/lusor",
+ "url": "https://github.com/lusor-ai/lusor",
+ "appearances": [
+  {
+   "date": "2026-12-28",
+   "rank": 10,
+   "stars": 1954,
+   "starsToday": 58,
+   "headSha": "0903ed7a8aa5c4b081a4e904cf3aa7d625a50509",
+   "sources": 2649,
+   "lines": 472925,
+   "clones": 6059,
+   "duplicatedLines": 114427,
+   "percentage": 24.2,
+   "codePercentage": 22.73,
+   "codeSources": 1630,
+   "healthScore": 28.2,
+   "healthGrade": "E"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T05:24:27.851Z",
+  "name": "lusor-ai/lusor",
+  "url": "https://github.com/lusor-ai/lusor",
+  "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+  "language": "TypeScript",
+  "stars": 1954,
+  "starsToday": 58,
+  "defaultBranch": "main",
+  "headSha": "0903ed7a8aa5c4b081a4e904cf3aa7d625a50509",
+  "durationMs": 3008,
+  "total": {
+   "sources": 2649,
+   "lines": 472925,
+   "tokens": 3400402,
+   "clones": 6059,
+   "duplicatedLines": 114427,
+   "duplicatedTokens": 712130,
+   "percentage": 24.2,
+   "percentageTokens": 20.94
+  },
+  "formats": [
+   {
+    "format": "python",
+    "sources": 843,
+    "lines": 115324,
+    "clones": 3484,
+    "duplicatedLines": 72383,
+    "percentage": 62.76
+   },
+   {
+    "format": "typescript",
+    "sources": 645,
+    "lines": 168335,
+    "clones": 1637,
+    "duplicatedLines": 24577,
+    "percentage": 14.6
+   },
+   {
+    "format": "c-header",
+    "sources": 176,
+    "lines": 11090,
+    "clones": 227,
+    "duplicatedLines": 2115,
+    "percentage": 19.07
+   },
+   {
+    "format": "objectivec",
+    "sources": 88,
+    "lines": 29387,
+    "clones": 146,
+    "duplicatedLines": 1612,
+    "percentage": 5.49
+   },
+   {
+    "format": "yaml",
+    "sources": 171,
+    "lines": 21153,
+    "clones": 129,
+    "duplicatedLines": 2086,
+    "percentage": 9.86
+   },
+   {
+    "format": "json",
+    "sources": 99,
+    "lines": 19878,
+    "clones": 110,
+    "duplicatedLines": 5811,
+    "percentage": 29.23
+   },
+   {
+    "format": "javascript",
+    "sources": 64,
+    "lines": 23796,
+    "clones": 98,
+    "duplicatedLines": 3177,
+    "percentage": 13.35
+   },
+   {
+    "format": "markdown",
+    "sources": 327,
+    "lines": 17927,
+    "clones": 82,
+    "duplicatedLines": 1064,
+    "percentage": 5.94
+   },
+   {
+    "format": "rust",
+    "sources": 65,
+    "lines": 34784,
+    "clones": 61,
+    "duplicatedLines": 595,
+    "percentage": 1.71
+   },
+   {
+    "format": "java",
+    "sources": 65,
+    "lines": 17131,
+    "clones": 53,
+    "duplicatedLines": 643,
+    "percentage": 3.75
+   }
+  ],
+  "topClones": [
+   {
+    "format": "python",
+    "lines": 15,
+    "tokens": 109,
+    "first": {
+     "name": "packages/sdk-python/src/lusor/rest/models/abandon_number_order_response_200.py",
+     "start": 53,
+     "end": 67
+    },
+    "others": [
+     {
+      "name": "packages/sdk-python/src/lusor/rest/models/add_email_address_response_200.py",
+      "start": 53,
+      "end": 67
+     },
+     {
+      "name": "packages/sdk-python/src/lusor/rest/models/agent.py",
+      "start": 241,
+      "end": 255
+     },
+     {
+      "name": "packages/sdk-python/src/lusor/rest/models/agent_detail.py",
+      "start": 303,
+      "end": 317
+     },
+     {
+      "name": "packages/sdk-python/src/lusor/rest/models/agent_detail_response.py",
+      "start": 53,
+      "end": 67
+     },
+     {
+      "name": "packages/sdk-python/src/lusor/rest/models/agent_device.py",
+      "start": 92,
+      "end": 106
+     },
+     {
+      "name": "packages/sdk-python/src/lusor/rest/models/agent_device_error.py",
+      "start": 68,
+      "end": 82
+     },
+     {
+      "name": "packages/sdk-python/src/lusor/rest/models/agent_device_input.py",
+      "start": 98,
+      "end": 112
+     },
+     {
+      "name": "packages/sdk-python/src/lusor/rest/models/agent_list_response.py",
+      "start": 92,
+      "end": 106
+     }
+    ],
+    "copies": 416,
+    "excerpt": {
+     "lines": [
+      "@property",
+      "def additional_keys(self) -> list[str]:",
+      "    return list(self.additional_properties.keys())",
+      "",
+      "def __getitem__(self, key: str) -> Any:",
+      "    return self.additional_properties[key]",
+      "",
+      "def __setitem__(self, key: str, value: Any) -> None:",
+      "    self.additional_properties[key] = value",
+      ""
+     ],
+     "total": 15
+    },
+    "kind": "code"
+   },
+   {
+    "format": "objectivec",
+    "lines": 9,
+    "tokens": 206,
+    "first": {
+     "name": "apps/ios-wda/WebDriverAgentLib/Categories/NSDictionary+FBUtf8SafeDictionary.m",
+     "start": 1,
+     "end": 9
+    },
+    "others": [
+     {
+      "name": "apps/ios-wda/WebDriverAgentLib/Categories/NSString+FBVisualLength.m",
+      "start": 1,
+      "end": 9
+     },
+     {
+      "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCAXClient_iOS+FBSnapshotReqParams.m",
+      "start": 1,
+      "end": 9
+     },
+     {
+      "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCTIssue+FBPatcher.m",
+      "start": 1,
+      "end": 9
+     },
+     {
+      "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCUIApplication+FBHelpers.m",
+      "start": 1,
+      "end": 9
+     },
+     {
+      "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCUIApplication+FBQuiescence.m",
+      "start": 1,
+      "end": 9
+     },
+     {
+      "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCUIApplication+FBUIInterruptions.m",
+      "start": 1,
+      "end": 9
+     },
+     {
+      "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCUIApplicationProcess+FBQuiescence.m",
+      "start": 1,
+      "end": 9
+     },
+     {
+      "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCUIDevice+FBHelpers.m",
+      "start": 1,
+      "end": 9
+     }
+    ],
+    "copies": 58,
+    "excerpt": {
+     "lines": [
+      "/**",
+      " * Copyright (c) 2015-present, Facebook, Inc.",
+      " * All rights reserved.",
+      " *",
+      " * This source code is licensed under the BSD-style license found in the",
+      " * LICENSE file in the root directory of this source tree.",
+      " */",
+      "",
+      "#import \"NSDictionary+FBUtf8SafeDictionary.h\""
+     ],
+     "total": 9
+    },
+    "excerptSecond": {
+     "lines": [
+      "/**",
+      " * Copyright (c) 2015-present, Facebook, Inc.",
+      " * All rights reserved.",
+      " *",
+      " * This source code is licensed under the BSD-style license found in the",
+      " * LICENSE file in the root directory of this source tree.",
+      " */",
+      "",
+      "#import \"NSString+FBVisualLength.h\""
+     ],
+     "total": 9
+    },
+    "kind": "code"
+   },
+   {
+    "format": "c-header",
+    "lines": 9,
+    "tokens": 213,
+    "first": {
+     "name": "apps/ios-wda/WebDriverAgentLib/Categories/NSDictionary+FBUtf8SafeDictionary.h",
+     "start": 1,
+     "end": 9
+    },
+    "others": [
+     {
+      "name": "apps/ios-wda/WebDriverAgentLib/Categories/NSString+FBVisualLength.h",
+      "start": 1,
+      "end": 9
+     },
+     {
+      "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCAXClient_iOS+FBSnapshotReqParams.h",
+      "start": 1,
+      "end": 9
+     },
+     {
+      "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCTIssue+FBPatcher.h",
+      "start": 1,
+      "end": 9
+     },
+     {
+      "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCUIApplication+FBHelpers.h",
+      "start": 1,
+      "end": 9
+     },
+     {
+      "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCUIApplication+FBQuiescence.h",
+      "start": 1,
+      "end": 9
+     },
+     {
+      "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCUIApplication+FBUIInterruptions.h",
+      "start": 1,
+      "end": 9
+     },
+     {
+      "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCUIApplicationProcess+FBQuiescence.h",
+      "start": 1,
+      "end": 9
+     },
+     {
+      "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCUIDevice+FBHelpers.h",
+      "start": 1,
+      "end": 9
+     }
+    ],
+    "copies": 54,
+    "excerpt": {
+     "lines": [
+      "/**",
+      " * Copyright (c) 2015-present, Facebook, Inc.",
+      " * All rights reserved.",
+      " *",
+      " * This source code is licensed under the BSD-style license found in the",
+      " * LICENSE file in the root directory of this source tree.",
+      " */",
+      "",
+      "#import <Foundation/Foundation.h>"
+     ],
+     "total": 9
+    },
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 221,
+    "tokens": 1323,
+    "first": {
+     "name": "examples/agno/lusor_tools.py",
+     "start": 1,
+     "end": 221
+    },
+    "others": [
+     {
+      "name": "examples/aws-strands/lusor_tools.py",
+      "start": 1,
+      "end": 221
+     },
+     {
+      "name": "examples/google-adk/lusor_tools.py",
+      "start": 1,
+      "end": 221
+     },
+     {
+      "name": "examples/langgraph/lusor_tools.py",
+      "start": 1,
+      "end": 221
+     },
+     {
+      "name": "examples/llamaindex/lusor_tools.py",
+      "start": 1,
+      "end": 221
+     },
+     {
+      "name": "examples/microsoft-agent-framework/lusor_tools.py",
+      "start": 1,
+      "end": 221
+     },
+     {
+      "name": "examples/pydantic-ai/lusor_tools.py",
+      "start": 1,
+      "end": 221
+     }
+    ],
+    "copies": 7,
+    "kind": "docs"
+   },
+   {
+    "format": "python",
+    "lines": 258,
+    "tokens": 1336,
+    "first": {
+     "name": "examples/agno/lusor_tools.py",
+     "start": 221,
+     "end": 478
+    },
+    "others": [
+     {
+      "name": "examples/aws-strands/lusor_tools.py",
+      "start": 221,
+      "end": 478
+     },
+     {
+      "name": "examples/google-adk/lusor_tools.py",
+      "start": 221,
+      "end": 478
+     },
+     {
+      "name": "examples/langgraph/lusor_tools.py",
+      "start": 221,
+      "end": 478
+     },
+     {
+      "name": "examples/microsoft-agent-framework/lusor_tools.py",
+      "start": 221,
+      "end": 478
+     },
+     {
+      "name": "examples/pydantic-ai/lusor_tools.py",
+      "start": 221,
+      "end": 478
+     }
+    ],
+    "copies": 6,
+    "kind": "docs"
+   },
+   {
+    "format": "python",
+    "lines": 18,
+    "tokens": 104,
+    "first": {
+     "name": "packages/sdk-python/src/lusor/rest/models/abandon_number_order_response_200.py",
+     "start": 24,
+     "end": 41
+    },
+    "others": [
+     {
+      "name": "packages/sdk-python/src/lusor/rest/models/add_email_address_response_200.py",
+      "start": 24,
+      "end": 41
+     },
+     {
+      "name": "packages/sdk-python/src/lusor/rest/models/agent_detail_response.py",
+      "start": 24,
+      "end": 41
+     },
+     {
+      "name": "packages/sdk-python/src/lusor/rest/models/agent_turn_dispatch_response.py",
+      "start": 24,
+      "end": 41
+     },
+     {
+      "name": "packages/sdk-python/src/lusor/rest/models/agent_turn_page_response.py",
+      "start": 24,
+      "end": 41
+     },
+     {
+      "name": "packages/sdk-python/src/lusor/rest/models/answer_hitl_result.py",
+      "start": 24,
+      "end": 41
+     },
+     {
+      "name": "packages/sdk-python/src/lusor/rest/models/app_store_install_response.py",
+      "start": 24,
+      "end": 41
+     },
+     {
+      "name": "packages/sdk-python/src/lusor/rest/models/archive_agent_response.py",
+      "start": 24,
+      "end": 41
+     },
+     {
+      "name": "packages/sdk-python/src/lusor/rest/models/cancel_agent_turn_response_200.py",
+      "start": 24,
+      "end": 41
+     }
+    ],
+    "copies": 63,
+    "kind": "code"
+   },
+   {
+    "format": "javascript",
+    "lines": 582,
+    "tokens": 6242,
+    "first": {
+     "name": "integrations/herdr/lusor-layout/mods/lusor-phones-screen/main.js",
+     "start": 1,
+     "end": 582
+    },
+    "others": [
+     {
+      "name": "integrations/herdr/lusor-phones/mods/lusor-phones-screen/main.js",
+      "start": 1,
+      "end": 582
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "typescript",
+    "lines": 16,
+    "tokens": 115,
+    "first": {
+     "name": "packages/sdk/src/api/resources/agentTasks/client/Client.ts",
+     "start": 83,
+     "end": 98
+    },
+    "others": [
+     {
+      "name": "packages/sdk/src/api/resources/agents/client/Client.ts",
+      "start": 162,
+      "end": 177
+     },
+     {
+      "name": "packages/sdk/src/api/resources/agents/client/Client.ts",
+      "start": 660,
+      "end": 675
+     },
+     {
+      "name": "packages/sdk/src/api/resources/agents/client/Client.ts",
+      "start": 849,
+      "end": 864
+     },
+     {
+      "name": "packages/sdk/src/api/resources/agents/resources/turns/client/Client.ts",
+      "start": 195,
+      "end": 210
+     },
+     {
+      "name": "packages/sdk/src/api/resources/agents/resources/turns/client/Client.ts",
+      "start": 295,
+      "end": 310
+     },
+     {
+      "name": "packages/sdk/src/api/resources/appInstalls/client/Client.ts",
+      "start": 181,
+      "end": 196
+     },
+     {
+      "name": "packages/sdk/src/api/resources/appInstalls/client/Client.ts",
+      "start": 487,
+      "end": 502
+     },
+     {
+      "name": "packages/sdk/src/api/resources/appInstalls/client/Client.ts",
+      "start": 779,
+      "end": 794
+     }
+    ],
+    "copies": 54,
+    "kind": "code"
+   },
+   {
+    "format": "typescript",
+    "lines": 45,
+    "tokens": 296,
+    "first": {
+     "name": "packages/sdk/src/api/resources/data/resources/amazon/client/Client.ts",
+     "start": 96,
+     "end": 140
+    },
+    "others": [
+     {
+      "name": "packages/sdk/src/api/resources/data/resources/amazon/client/Client.ts",
+      "start": 212,
+      "end": 256
+     },
+     {
+      "name": "packages/sdk/src/api/resources/data/resources/appStore/client/Client.ts",
+      "start": 94,
+      "end": 138
+     },
+     {
+      "name": "packages/sdk/src/api/resources/data/resources/appStore/client/Client.ts",
+      "start": 208,
+      "end": 252
+     },
+     {
+      "name": "packages/sdk/src/api/resources/data/resources/appStore/client/Client.ts",
+      "start": 321,
+      "end": 365
+     },
+     {
+      "name": "packages/sdk/src/api/resources/data/resources/appStore/client/Client.ts",
+      "start": 435,
+      "end": 479
+     },
+     {
+      "name": "packages/sdk/src/api/resources/data/resources/googleMaps/client/Client.ts",
+      "start": 95,
+      "end": 139
+     },
+     {
+      "name": "packages/sdk/src/api/resources/data/resources/googleShopping/client/Client.ts",
+      "start": 100,
+      "end": 147
+     },
+     {
+      "name": "packages/sdk/src/api/resources/data/resources/instagram/client/Client.ts",
+      "start": 97,
+      "end": 141
+     }
+    ],
+    "copies": 21,
+    "kind": "code"
+   },
+   {
+    "format": "typescript",
+    "lines": 23,
+    "tokens": 173,
+    "first": {
+     "name": "packages/sdk/src/api/resources/agents/resources/turns/client/Client.ts",
+     "start": 210,
+     "end": 232
+    },
+    "others": [
+     {
+      "name": "packages/sdk/src/api/resources/appInstalls/client/Client.ts",
+      "start": 196,
+      "end": 218
+     },
+     {
+      "name": "packages/sdk/src/api/resources/data/resources/amazon/client/Client.ts",
+      "start": 96,
+      "end": 118
+     },
+     {
+      "name": "packages/sdk/src/api/resources/data/resources/amazon/client/Client.ts",
+      "start": 212,
+      "end": 234
+     },
+     {
+      "name": "packages/sdk/src/api/resources/data/resources/appStore/client/Client.ts",
+      "start": 94,
+      "end": 116
+     },
+     {
+      "name": "packages/sdk/src/api/resources/data/resources/appStore/client/Client.ts",
+      "start": 208,
+      "end": 230
+     },
+     {
+      "name": "packages/sdk/src/api/resources/data/resources/appStore/client/Client.ts",
+      "start": 321,
+      "end": 343
+     },
+     {
+      "name": "packages/sdk/src/api/resources/data/resources/appStore/client/Client.ts",
+      "start": 435,
+      "end": 457
+     },
+     {
+      "name": "packages/sdk/src/api/resources/data/resources/googleMaps/client/Client.ts",
+      "start": 95,
+      "end": 117
+     }
+    ],
+    "copies": 33,
+    "kind": "code"
+   }
+  ],
+  "code": {
+   "sources": 1630,
+   "lines": 335684,
+   "tokens": 2421026,
+   "clones": 4138,
+   "duplicatedLines": 76306,
+   "duplicatedTokens": 471623,
+   "percentage": 22.73,
+   "percentageTokens": 19.48,
+   "formats": [
+    {
+     "format": "python",
+     "sources": 812,
+     "lines": 104044,
+     "clones": 3296,
+     "duplicatedLines": 64828,
+     "percentage": 62.31
+    },
+    {
+     "format": "typescript",
+     "sources": 354,
+     "lines": 112725,
+     "clones": 277,
+     "duplicatedLines": 3704,
+     "percentage": 3.29
+    },
+    {
+     "format": "c-header",
+     "sources": 176,
+     "lines": 11090,
+     "clones": 227,
+     "duplicatedLines": 2115,
+     "percentage": 19.07
+    },
+    {
+     "format": "objectivec",
+     "sources": 88,
+     "lines": 29387,
+     "clones": 146,
+     "duplicatedLines": 1612,
+     "percentage": 5.49
+    },
+    {
+     "format": "rust",
+     "sources": 59,
+     "lines": 33532,
+     "clones": 60,
+     "duplicatedLines": 585,
+     "percentage": 1.74
+    },
+    {
+     "format": "javascript",
+     "sources": 51,
+     "lines": 17769,
+     "clones": 60,
+     "duplicatedLines": 2590,
+     "percentage": 14.58
+    },
+    {
+     "format": "java",
+     "sources": 65,
+     "lines": 17131,
+     "clones": 53,
+     "duplicatedLines": 643,
+     "percentage": 3.75
+    },
+    {
+     "format": "bash",
+     "sources": 16,
+     "lines": 5478,
+     "clones": 18,
+     "duplicatedLines": 220,
+     "percentage": 4.02
+    },
+    {
+     "format": "swift",
+     "sources": 1,
+     "lines": 1285,
+     "clones": 1,
+     "duplicatedLines": 9,
+     "percentage": 0.7
+    },
+    {
+     "format": "tsx",
+     "sources": 5,
+     "lines": 2509,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    }
+   ],
+   "topClones": [
+    {
+     "format": "python",
+     "lines": 15,
+     "tokens": 109,
+     "first": {
+      "name": "packages/sdk-python/src/lusor/rest/models/abandon_number_order_response_200.py",
+      "start": 53,
+      "end": 67
+     },
+     "others": [
+      {
+       "name": "packages/sdk-python/src/lusor/rest/models/add_email_address_response_200.py",
+       "start": 53,
+       "end": 67
+      },
+      {
+       "name": "packages/sdk-python/src/lusor/rest/models/agent.py",
+       "start": 241,
+       "end": 255
+      },
+      {
+       "name": "packages/sdk-python/src/lusor/rest/models/agent_detail.py",
+       "start": 303,
+       "end": 317
+      },
+      {
+       "name": "packages/sdk-python/src/lusor/rest/models/agent_detail_response.py",
+       "start": 53,
+       "end": 67
+      },
+      {
+       "name": "packages/sdk-python/src/lusor/rest/models/agent_device.py",
+       "start": 92,
+       "end": 106
+      },
+      {
+       "name": "packages/sdk-python/src/lusor/rest/models/agent_device_error.py",
+       "start": 68,
+       "end": 82
+      },
+      {
+       "name": "packages/sdk-python/src/lusor/rest/models/agent_device_input.py",
+       "start": 98,
+       "end": 112
+      },
+      {
+       "name": "packages/sdk-python/src/lusor/rest/models/agent_list_response.py",
+       "start": 92,
+       "end": 106
+      }
+     ],
+     "copies": 416,
+     "excerpt": {
+      "lines": [
+       "@property",
+       "def additional_keys(self) -> list[str]:",
+       "    return list(self.additional_properties.keys())",
+       "",
+       "def __getitem__(self, key: str) -> Any:",
+       "    return self.additional_properties[key]",
+       "",
+       "def __setitem__(self, key: str, value: Any) -> None:",
+       "    self.additional_properties[key] = value",
+       ""
+      ],
+      "total": 15
+     },
+     "kind": "code"
+    },
+    {
+     "format": "objectivec",
+     "lines": 9,
+     "tokens": 206,
+     "first": {
+      "name": "apps/ios-wda/WebDriverAgentLib/Categories/NSDictionary+FBUtf8SafeDictionary.m",
+      "start": 1,
+      "end": 9
+     },
+     "others": [
+      {
+       "name": "apps/ios-wda/WebDriverAgentLib/Categories/NSString+FBVisualLength.m",
+       "start": 1,
+       "end": 9
+      },
+      {
+       "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCAXClient_iOS+FBSnapshotReqParams.m",
+       "start": 1,
+       "end": 9
+      },
+      {
+       "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCTIssue+FBPatcher.m",
+       "start": 1,
+       "end": 9
+      },
+      {
+       "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCUIApplication+FBHelpers.m",
+       "start": 1,
+       "end": 9
+      },
+      {
+       "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCUIApplication+FBQuiescence.m",
+       "start": 1,
+       "end": 9
+      },
+      {
+       "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCUIApplication+FBUIInterruptions.m",
+       "start": 1,
+       "end": 9
+      },
+      {
+       "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCUIApplicationProcess+FBQuiescence.m",
+       "start": 1,
+       "end": 9
+      },
+      {
+       "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCUIDevice+FBHelpers.m",
+       "start": 1,
+       "end": 9
+      }
+     ],
+     "copies": 58,
+     "excerpt": {
+      "lines": [
+       "/**",
+       " * Copyright (c) 2015-present, Facebook, Inc.",
+       " * All rights reserved.",
+       " *",
+       " * This source code is licensed under the BSD-style license found in the",
+       " * LICENSE file in the root directory of this source tree.",
+       " */",
+       "",
+       "#import \"NSDictionary+FBUtf8SafeDictionary.h\""
+      ],
+      "total": 9
+     },
+     "excerptSecond": {
+      "lines": [
+       "/**",
+       " * Copyright (c) 2015-present, Facebook, Inc.",
+       " * All rights reserved.",
+       " *",
+       " * This source code is licensed under the BSD-style license found in the",
+       " * LICENSE file in the root directory of this source tree.",
+       " */",
+       "",
+       "#import \"NSString+FBVisualLength.h\""
+      ],
+      "total": 9
+     },
+     "kind": "code"
+    },
+    {
+     "format": "c-header",
+     "lines": 9,
+     "tokens": 213,
+     "first": {
+      "name": "apps/ios-wda/WebDriverAgentLib/Categories/NSDictionary+FBUtf8SafeDictionary.h",
+      "start": 1,
+      "end": 9
+     },
+     "others": [
+      {
+       "name": "apps/ios-wda/WebDriverAgentLib/Categories/NSString+FBVisualLength.h",
+       "start": 1,
+       "end": 9
+      },
+      {
+       "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCAXClient_iOS+FBSnapshotReqParams.h",
+       "start": 1,
+       "end": 9
+      },
+      {
+       "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCTIssue+FBPatcher.h",
+       "start": 1,
+       "end": 9
+      },
+      {
+       "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCUIApplication+FBHelpers.h",
+       "start": 1,
+       "end": 9
+      },
+      {
+       "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCUIApplication+FBQuiescence.h",
+       "start": 1,
+       "end": 9
+      },
+      {
+       "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCUIApplication+FBUIInterruptions.h",
+       "start": 1,
+       "end": 9
+      },
+      {
+       "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCUIApplicationProcess+FBQuiescence.h",
+       "start": 1,
+       "end": 9
+      },
+      {
+       "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCUIDevice+FBHelpers.h",
+       "start": 1,
+       "end": 9
+      }
+     ],
+     "copies": 54,
+     "excerpt": {
+      "lines": [
+       "/**",
+       " * Copyright (c) 2015-present, Facebook, Inc.",
+       " * All rights reserved.",
+       " *",
+       " * This source code is licensed under the BSD-style license found in the",
+       " * LICENSE file in the root directory of this source tree.",
+       " */",
+       "",
+       "#import <Foundation/Foundation.h>"
+      ],
+      "total": 9
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 18,
+     "tokens": 104,
+     "first": {
+      "name": "packages/sdk-python/src/lusor/rest/models/abandon_number_order_response_200.py",
+      "start": 24,
+      "end": 41
+     },
+     "others": [
+      {
+       "name": "packages/sdk-python/src/lusor/rest/models/add_email_address_response_200.py",
+       "start": 24,
+       "end": 41
+      },
+      {
+       "name": "packages/sdk-python/src/lusor/rest/models/agent_detail_response.py",
+       "start": 24,
+       "end": 41
+      },
+      {
+       "name": "packages/sdk-python/src/lusor/rest/models/agent_turn_dispatch_response.py",
+       "start": 24,
+       "end": 41
+      },
+      {
+       "name": "packages/sdk-python/src/lusor/rest/models/agent_turn_page_response.py",
+       "start": 24,
+       "end": 41
+      },
+      {
+       "name": "packages/sdk-python/src/lusor/rest/models/answer_hitl_result.py",
+       "start": 24,
+       "end": 41
+      },
+      {
+       "name": "packages/sdk-python/src/lusor/rest/models/app_store_install_response.py",
+       "start": 24,
+       "end": 41
+      },
+      {
+       "name": "packages/sdk-python/src/lusor/rest/models/archive_agent_response.py",
+       "start": 24,
+       "end": 41
+      },
+      {
+       "name": "packages/sdk-python/src/lusor/rest/models/cancel_agent_turn_response_200.py",
+       "start": 24,
+       "end": 41
+      }
+     ],
+     "copies": 63,
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 582,
+     "tokens": 6242,
+     "first": {
+      "name": "integrations/herdr/lusor-layout/mods/lusor-phones-screen/main.js",
+      "start": 1,
+      "end": 582
+     },
+     "others": [
+      {
+       "name": "integrations/herdr/lusor-phones/mods/lusor-phones-screen/main.js",
+       "start": 1,
+       "end": 582
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 58,
+     "tokens": 254,
+     "first": {
+      "name": "packages/sdk-python/src/lusor/rest/api/data/data_amazon_product.py",
+      "start": 41,
+      "end": 98
+     },
+     "others": [
+      {
+       "name": "packages/sdk-python/src/lusor/rest/api/data/data_amazon_search.py",
+       "start": 41,
+       "end": 98
+      },
+      {
+       "name": "packages/sdk-python/src/lusor/rest/api/data/data_app_store_app.py",
+       "start": 41,
+       "end": 98
+      },
+      {
+       "name": "packages/sdk-python/src/lusor/rest/api/data/data_app_store_charts.py",
+       "start": 41,
+       "end": 98
+      },
+      {
+       "name": "packages/sdk-python/src/lusor/rest/api/data/data_app_store_reviews.py",
+       "start": 41,
+       "end": 98
+      },
+      {
+       "name": "packages/sdk-python/src/lusor/rest/api/data/data_app_store_search.py",
+       "start": 41,
+       "end": 98
+      },
+      {
+       "name": "packages/sdk-python/src/lusor/rest/api/data/data_google_maps_search.py",
+       "start": 41,
+       "end": 98
+      },
+      {
+       "name": "packages/sdk-python/src/lusor/rest/api/data/data_google_shopping_search.py",
+       "start": 41,
+       "end": 98
+      },
+      {
+       "name": "packages/sdk-python/src/lusor/rest/api/data/data_instagram_profile.py",
+       "start": 41,
+       "end": 98
+      }
+     ],
+     "copies": 21,
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 551,
+     "tokens": 4594,
+     "first": {
+      "name": "integrations/herdr/lusor-layout/mods/lusor-phones-screen/stream.mjs",
+      "start": 1,
+      "end": 551
+     },
+     "others": [
+      {
+       "name": "integrations/herdr/lusor-phones/mods/lusor-phones-screen/stream.mjs",
+       "start": 1,
+       "end": 551
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "javascript",
+     "lines": 299,
+     "tokens": 3628,
+     "first": {
+      "name": "integrations/herdr/lusor-layout/mods/lusor-phones/main.js",
+      "start": 1,
+      "end": 299
+     },
+     "others": [
+      {
+       "name": "integrations/herdr/lusor-phones/mods/lusor-phones/main.js",
+       "start": 1,
+       "end": 299
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 45,
+     "tokens": 222,
+     "first": {
+      "name": "packages/sdk-python/src/lusor/rest/models/data_app_store_app_response.py",
+      "start": 35,
+      "end": 79
+     },
+     "others": [
+      {
+       "name": "packages/sdk-python/src/lusor/rest/models/data_app_store_charts_response.py",
+       "start": 35,
+       "end": 79
+      },
+      {
+       "name": "packages/sdk-python/src/lusor/rest/models/data_app_store_reviews_response.py",
+       "start": 35,
+       "end": 79
+      },
+      {
+       "name": "packages/sdk-python/src/lusor/rest/models/data_app_store_search_response.py",
+       "start": 35,
+       "end": 79
+      },
+      {
+       "name": "packages/sdk-python/src/lusor/rest/models/data_google_maps_search_response.py",
+       "start": 35,
+       "end": 79
+      },
+      {
+       "name": "packages/sdk-python/src/lusor/rest/models/data_play_store_app_response.py",
+       "start": 35,
+       "end": 79
+      },
+      {
+       "name": "packages/sdk-python/src/lusor/rest/models/data_play_store_reviews_response.py",
+       "start": 35,
+       "end": 79
+      },
+      {
+       "name": "packages/sdk-python/src/lusor/rest/models/data_play_store_search_response.py",
+       "start": 35,
+       "end": 79
+      },
+      {
+       "name": "packages/sdk-python/src/lusor/rest/models/data_tiktok_profile_response.py",
+       "start": 35,
+       "end": 79
+      }
+     ],
+     "copies": 15,
+     "kind": "code"
+    },
+    {
+     "format": "c-header",
+     "lines": 9,
+     "tokens": 213,
+     "first": {
+      "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCAXClient_iOS+FBSnapshotReqParams.h",
+      "start": 1,
+      "end": 9
+     },
+     "others": [
+      {
+       "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCTIssue+FBPatcher.h",
+       "start": 1,
+       "end": 9
+      },
+      {
+       "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCUIApplication+FBUIInterruptions.h",
+       "start": 1,
+       "end": 9
+      },
+      {
+       "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCUIElement+FBCaching.h",
+       "start": 1,
+       "end": 9
+      },
+      {
+       "name": "apps/ios-wda/WebDriverAgentLib/Categories/XCUIElement+FBResolve.h",
+       "start": 1,
+       "end": 9
+      },
+      {
+       "name": "apps/ios-wda/WebDriverAgentLib/Routing/FBExceptions.h",
+       "start": 1,
+       "end": 9
+      },
+      {
+       "name": "apps/ios-wda/WebDriverAgentLib/Routing/FBXCAccessibilityElement.h",
+       "start": 1,
+       "end": 9
+      },
+      {
+       "name": "apps/ios-wda/WebDriverAgentLib/Routing/FBXCDeviceEvent.h",
+       "start": 1,
+       "end": 9
+      },
+      {
+       "name": "apps/ios-wda/WebDriverAgentLib/Utilities/FBAccessibilityTraits.h",
+       "start": 1,
+       "end": 9
+      }
+     ],
+     "copies": 15,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 633,
+    "minified": 0,
+    "sample": [
+     "packages/sdk-python/src/lusor/_surface.py",
+     "packages/sdk/src/api/errors/BadRequestError.ts",
+     "packages/sdk/src/api/errors/ConflictError.ts",
+     "packages/sdk/src/api/errors/ContentTooLargeError.ts",
+     "packages/sdk/src/api/errors/ForbiddenError.ts",
+     "packages/sdk/src/api/errors/GoneError.ts",
+     "packages/sdk/src/api/errors/InternalServerError.ts",
+     "packages/sdk/src/api/errors/LengthRequiredError.ts",
+     "packages/sdk/src/api/errors/NotFoundError.ts",
+     "packages/sdk/src/api/errors/PaymentRequiredError.ts",
+     "packages/sdk/src/api/errors/PreconditionFailedError.ts",
+     "packages/sdk/src/api/errors/RequestTimeoutError.ts",
+     "packages/sdk/src/api/errors/ServiceUnavailableError.ts",
+     "packages/sdk/src/api/errors/TooManyRequestsError.ts",
+     "packages/sdk/src/api/errors/UnauthorizedError.ts",
+     "packages/sdk/src/api/errors/UnprocessableEntityError.ts",
+     "packages/sdk/src/api/resources/agents/client/Client.ts",
+     "packages/sdk/src/api/resources/agents/client/requests/AgentSkillInput.ts",
+     "packages/sdk/src/api/resources/agents/client/requests/ArchiveAgentsRequest.ts",
+     "packages/sdk/src/api/resources/agents/client/requests/CreateAgentInput.ts"
+    ]
+   }
+  },
+  "health": {
+   "score": 28.2,
+   "grade": "E",
+   "size": {
+    "lines": 409559,
+    "files": 1962,
+    "class": "L"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 25.7,
+     "adjusted": 25.6,
+     "lines": 105253,
+     "halfLife": 8.5,
+     "formats": [
+      "typescript",
+      "python",
+      "rust",
+      "objectivec",
+      "javascript",
+      "java",
+      "c-header",
+      "bash",
+      "tsx",
+      "swift",
+      "c",
+      "lua",
+      "makefile",
+      "batch",
+      "groovy"
+     ],
+     "excluded": [
+      "markup",
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 12.4
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 8.6,
+     "adjusted": 8.6,
+     "lines": 27165,
+     "halfLife": 7.5,
+     "coverage": 77.1,
+     "weight": 0.771,
+     "score": 45.3
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 58.4,
+     "adjusted": 58.2,
+     "lines": 239141,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 44.6
+    }
+   ]
+  },
+  "complexity": {
+   "total": 84400,
+   "mean": 43,
+   "files": [
+    {
+     "path": "packages/local/src/crawl-walk.ts",
+     "complexity": 3486,
+     "lines": 3850,
+     "bytes": 271083
+    },
+    {
+     "path": "apps/agent-service/src/extensions/device-tools.ts",
+     "complexity": 2527,
+     "lines": 4927,
+     "bytes": 270168
+    },
+    {
+     "path": "packages/local/src/element-ids.ts",
+     "complexity": 1260,
+     "lines": 1465,
+     "bytes": 78288
+    },
+    {
+     "path": "packages/pi/roam/live-stream.ts",
+     "complexity": 1073,
+     "lines": 3122,
+     "bytes": 108713
+    },
+    {
+     "path": "apps/agent-service/src/scrape.ts",
+     "complexity": 1052,
+     "lines": 2149,
+     "bytes": 103266
+    },
+    {
+     "path": "apps/ios-wda/WebDriverAgentLib/Vendor/CocoaAsyncSocket/GCDAsyncSocket.m",
+     "complexity": 928,
+     "lines": 8796,
+     "bytes": 247617
+    },
+    {
+     "path": "apps/ios-wda/Lusor/LusorAgentCommands.m",
+     "complexity": 904,
+     "lines": 4575,
+     "bytes": 214603
+    },
+    {
+     "path": "apps/agent-service/src/extensions/mobile-use/session.ts",
+     "complexity": 873,
+     "lines": 2797,
+     "bytes": 142367
+    },
+    {
+     "path": "packages/local/src/interact-engine.ts",
+     "complexity": 806,
+     "lines": 2645,
+     "bytes": 104346
+    },
+    {
+     "path": "apps/agent-service/src/extensions/mobile-use/interact.ts",
+     "complexity": 786,
+     "lines": 1845,
+     "bytes": 80902
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 8.6,
+   "findings": 475,
+   "files": 2163,
+   "byCategory": [
+    {
+     "category": "unused-file",
+     "count": 141
+    },
+    {
+     "category": "unused-export",
+     "count": 24
+    },
+    {
+     "category": "unused-symbol",
+     "count": 304
+    },
+    {
+     "category": "unused-import",
+     "count": 6
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-file",
+     "path": "integrations/n8n/nodes/Lusor/descriptions.ts",
+     "name": "",
+     "line": 1,
+     "lines": 1865
+    },
+    {
+     "category": "unused-file",
+     "path": "packages/local/src/send-guard.ts",
+     "name": "",
+     "line": 1,
+     "lines": 1236
+    },
+    {
+     "category": "unused-file",
+     "path": "packages/local/src/crawl-tool.ts",
+     "name": "",
+     "line": 1,
+     "lines": 1109
+    },
+    {
+     "category": "unused-file",
+     "path": "integrations/raycast/src/task-format.ts",
+     "name": "",
+     "line": 1,
+     "lines": 1071
+    },
+    {
+     "category": "unused-file",
+     "path": "integrations/n8n/nodes/Lusor/Lusor.node.ts",
+     "name": "",
+     "line": 1,
+     "lines": 923
+    },
+    {
+     "category": "unused-file",
+     "path": "integrations/n8n/nodes/LusorTrigger/LusorTrigger.node.ts",
+     "name": "",
+     "line": 1,
+     "lines": 847
+    },
+    {
+     "category": "unused-file",
+     "path": "integrations/raycast/src/task.tsx",
+     "name": "",
+     "line": 1,
+     "lines": 712
+    },
+    {
+     "category": "unused-file",
+     "path": "packages/pi/roam/live-view-pane.tsx",
+     "name": "",
+     "line": 1,
+     "lines": 641
+    },
+    {
+     "category": "unused-file",
+     "path": "integrations/raycast/src/control-phone.tsx",
+     "name": "",
+     "line": 1,
+     "lines": 616
+    },
+    {
+     "category": "unused-file",
+     "path": "challenges/submissions/JESREAL1JDL7LUSTRE/custom-app-eval/test.mjs",
+     "name": "",
+     "line": 1,
+     "lines": 556
+    }
+   ]
+  }
+ }
+}

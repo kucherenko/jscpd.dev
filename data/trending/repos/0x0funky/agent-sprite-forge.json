@@ -33,86 +33,102 @@
    "codeSources": 145,
    "healthScore": 30.7,
    "healthGrade": "E"
+  },
+  {
+   "date": "2026-12-28",
+   "rank": 2,
+   "stars": 9423,
+   "starsToday": 770,
+   "headSha": "6b4e565a14712af701d94acd13cdbbeb1633d14a",
+   "sources": 816,
+   "lines": 262964,
+   "clones": 576,
+   "duplicatedLines": 55695,
+   "percentage": 21.18,
+   "codePercentage": 23.92,
+   "codeSources": 148,
+   "healthScore": 31.4,
+   "healthGrade": "E"
   }
  ],
  "latest": {
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T05:21:41.260Z",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T05:24:27.851Z",
   "name": "0x0funky/agent-sprite-forge",
   "url": "https://github.com/0x0funky/agent-sprite-forge",
   "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
   "language": "Python",
-  "stars": 8198,
-  "starsToday": 512,
+  "stars": 9423,
+  "starsToday": 770,
   "defaultBranch": "main",
-  "headSha": "dfdb45086a2a660443215f5780d73c1b0bae401a",
-  "durationMs": 2629,
+  "headSha": "6b4e565a14712af701d94acd13cdbbeb1633d14a",
+  "durationMs": 2713,
   "total": {
-   "sources": 761,
-   "lines": 252964,
-   "tokens": 2772482,
-   "clones": 551,
-   "duplicatedLines": 55358,
-   "duplicatedTokens": 494712,
-   "percentage": 21.88,
-   "percentageTokens": 17.84
+   "sources": 816,
+   "lines": 262964,
+   "tokens": 2929786,
+   "clones": 576,
+   "duplicatedLines": 55695,
+   "duplicatedTokens": 498555,
+   "percentage": 21.18,
+   "percentageTokens": 17.02
   },
   "formats": [
    {
     "format": "python",
-    "sources": 236,
-    "lines": 183590,
-    "clones": 351,
-    "duplicatedLines": 34131,
-    "percentage": 18.59
+    "sources": 243,
+    "lines": 190342,
+    "clones": 358,
+    "duplicatedLines": 34320,
+    "percentage": 18.03
    },
    {
     "format": "json",
     "sources": 362,
-    "lines": 47330,
-    "clones": 170,
-    "duplicatedLines": 20973,
-    "percentage": 44.31
-   },
-   {
-    "format": "markdown",
-    "sources": 71,
-    "lines": 13120,
-    "clones": 11,
-    "duplicatedLines": 97,
-    "percentage": 0.74
+    "lines": 47389,
+    "clones": 172,
+    "duplicatedLines": 20985,
+    "percentage": 44.28
    },
    {
     "format": "javascript",
-    "sources": 33,
-    "lines": 8008,
+    "sources": 34,
+    "lines": 8094,
     "clones": 10,
     "duplicatedLines": 60,
-    "percentage": 0.75
+    "percentage": 0.74
    },
    {
     "format": "markup",
-    "sources": 7,
-    "lines": 239,
-    "clones": 5,
-    "duplicatedLines": 45,
-    "percentage": 18.83
+    "sources": 9,
+    "lines": 553,
+    "clones": 10,
+    "duplicatedLines": 88,
+    "percentage": 15.91
    },
    {
     "format": "text",
-    "sources": 24,
-    "lines": 372,
-    "clones": 2,
-    "duplicatedLines": 37,
-    "percentage": 9.95
+    "sources": 35,
+    "lines": 464,
+    "clones": 9,
+    "duplicatedLines": 110,
+    "percentage": 23.71
    },
    {
     "format": "bash",
-    "sources": 19,
-    "lines": 129,
-    "clones": 2,
-    "duplicatedLines": 15,
-    "percentage": 11.63
+    "sources": 26,
+    "lines": 164,
+    "clones": 9,
+    "duplicatedLines": 57,
+    "percentage": 34.76
+   },
+   {
+    "format": "markdown",
+    "sources": 98,
+    "lines": 15782,
+    "clones": 8,
+    "duplicatedLines": 75,
+    "percentage": 0.48
    },
    {
     "format": "yaml",
@@ -142,39 +158,39 @@
   "topClones": [
    {
     "format": "python",
-    "lines": 1867,
-    "tokens": 18399,
+    "lines": 1891,
+    "tokens": 18575,
     "first": {
      "name": "shared/forge_core.py",
      "start": 1,
-     "end": 1867
+     "end": 1891
     },
     "others": [
      {
       "name": "skills/codeart2d/scripts/forge_core.py",
       "start": 1,
-      "end": 1867
+      "end": 1891
      },
      {
       "name": "skills/generate2dmap/scripts/forge_core.py",
       "start": 1,
-      "end": 1867
+      "end": 1891
      },
      {
       "name": "skills/generate2dsprite/scripts/forge_core.py",
       "start": 1,
-      "end": 1867
+      "end": 1891
      },
      {
       "name": "skills/video2dsprite/scripts/forge_core.py",
       "start": 1,
-      "end": 1867
+      "end": 1891
      }
     ],
     "copies": 5,
     "excerpt": {
      "lines": [
-      "\"\"\"Shared core for the Agent Sprite Forge skills (API version 1.1).",
+      "\"\"\"Shared core for the Agent Sprite Forge skills (API version 1.2).",
       "",
       "Canonical home of the helpers every skill needs: no-replace publication, image",
       "I/O, connected components, alpha hygiene, anchors and grids, premultiplied",
@@ -185,7 +201,7 @@
       "",
       "* CLI and time: ``run_cli`` (D26/D27 error convention), ``utc_timestamp``,"
      ],
-     "total": 1867
+     "total": 1891
     },
     "kind": "code"
    },
@@ -235,28 +251,28 @@
    },
    {
     "format": "python",
-    "lines": 1585,
-    "tokens": 18772,
+    "lines": 1586,
+    "tokens": 18748,
     "first": {
      "name": "shared/forge_matte.py",
      "start": 1,
-     "end": 1585
+     "end": 1586
     },
     "others": [
      {
       "name": "skills/generate2dmap/scripts/forge_matte.py",
       "start": 1,
-      "end": 1585
+      "end": 1586
      },
      {
       "name": "skills/generate2dsprite/scripts/forge_matte.py",
       "start": 1,
-      "end": 1585
+      "end": 1586
      },
      {
       "name": "skills/video2dsprite/scripts/forge_matte.py",
       "start": 1,
-      "end": 1585
+      "end": 1586
      }
     ],
     "copies": 4,
@@ -273,7 +289,7 @@
       "  inward monotonicity, un-mixing, a colour-clean band, optional interior",
       "  despill and speck removal. Enclosed key holes are background by colour, so"
      ],
-     "total": 1585
+     "total": 1586
     },
     "kind": "code"
    },
@@ -467,27 +483,27 @@
    }
   ],
   "code": {
-   "sources": 145,
-   "lines": 133174,
-   "tokens": 1504624,
-   "clones": 204,
-   "duplicatedLines": 32908,
-   "duplicatedTokens": 362453,
-   "percentage": 24.71,
-   "percentageTokens": 24.09,
+   "sources": 148,
+   "lines": 138407,
+   "tokens": 1582036,
+   "clones": 212,
+   "duplicatedLines": 33108,
+   "duplicatedTokens": 363724,
+   "percentage": 23.92,
+   "percentageTokens": 22.99,
    "formats": [
     {
      "format": "python",
-     "sources": 119,
-     "lines": 126851,
-     "clones": 197,
-     "duplicatedLines": 32864,
-     "percentage": 25.91
+     "sources": 122,
+     "lines": 132082,
+     "clones": 205,
+     "duplicatedLines": 33064,
+     "percentage": 25.03
     },
     {
      "format": "javascript",
      "sources": 26,
-     "lines": 6323,
+     "lines": 6325,
      "clones": 7,
      "duplicatedLines": 44,
      "percentage": 0.7
@@ -496,39 +512,39 @@
    "topClones": [
     {
      "format": "python",
-     "lines": 1867,
-     "tokens": 18399,
+     "lines": 1891,
+     "tokens": 18575,
      "first": {
       "name": "shared/forge_core.py",
       "start": 1,
-      "end": 1867
+      "end": 1891
      },
      "others": [
       {
        "name": "skills/codeart2d/scripts/forge_core.py",
        "start": 1,
-       "end": 1867
+       "end": 1891
       },
       {
        "name": "skills/generate2dmap/scripts/forge_core.py",
        "start": 1,
-       "end": 1867
+       "end": 1891
       },
       {
        "name": "skills/generate2dsprite/scripts/forge_core.py",
        "start": 1,
-       "end": 1867
+       "end": 1891
       },
       {
        "name": "skills/video2dsprite/scripts/forge_core.py",
        "start": 1,
-       "end": 1867
+       "end": 1891
       }
      ],
      "copies": 5,
      "excerpt": {
       "lines": [
-       "\"\"\"Shared core for the Agent Sprite Forge skills (API version 1.1).",
+       "\"\"\"Shared core for the Agent Sprite Forge skills (API version 1.2).",
        "",
        "Canonical home of the helpers every skill needs: no-replace publication, image",
        "I/O, connected components, alpha hygiene, anchors and grids, premultiplied",
@@ -539,7 +555,7 @@
        "",
        "* CLI and time: ``run_cli`` (D26/D27 error convention), ``utc_timestamp``,"
       ],
-      "total": 1867
+      "total": 1891
      },
      "kind": "code"
     },
@@ -589,28 +605,28 @@
     },
     {
      "format": "python",
-     "lines": 1585,
-     "tokens": 18772,
+     "lines": 1586,
+     "tokens": 18748,
      "first": {
       "name": "shared/forge_matte.py",
       "start": 1,
-      "end": 1585
+      "end": 1586
      },
      "others": [
       {
        "name": "skills/generate2dmap/scripts/forge_matte.py",
        "start": 1,
-       "end": 1585
+       "end": 1586
       },
       {
        "name": "skills/generate2dsprite/scripts/forge_matte.py",
        "start": 1,
-       "end": 1585
+       "end": 1586
       },
       {
        "name": "skills/video2dsprite/scripts/forge_matte.py",
        "start": 1,
-       "end": 1585
+       "end": 1586
       }
      ],
      "copies": 4,
@@ -627,7 +643,7 @@
        "  inward monotonicity, un-mixing, a colour-clean band, optional interior",
        "  despill and speck removal. Enclosed key holes are background by colour, so"
       ],
-      "total": 1585
+      "total": 1586
      },
      "kind": "code"
     },
@@ -827,20 +843,20 @@
    }
   },
   "health": {
-   "score": 30.7,
+   "score": 31.4,
    "grade": "E",
    "size": {
-    "lines": 191520,
-    "files": 265,
+    "lines": 198358,
+    "files": 273,
     "class": "L"
    },
    "dimensions": [
     {
      "id": "duplication",
      "source": "jscpd",
-     "value": 17.9,
-     "adjusted": 17.7,
-     "lines": 34191,
+     "value": 17.3,
+     "adjusted": 17.2,
+     "lines": 34380,
      "halfLife": 8.5,
      "formats": [
       "python",
@@ -852,24 +868,24 @@
       "data"
      ],
      "weight": 1,
-     "score": 23.6
+     "score": 24.6
     },
     {
      "id": "dead-code",
      "source": "jscpd",
-     "value": 8.3,
-     "adjusted": 8.3,
-     "lines": 15925,
+     "value": 8,
+     "adjusted": 8,
+     "lines": 15928,
      "halfLife": 7.5,
      "weight": 1,
-     "score": 46.6
+     "score": 47.8
     },
     {
      "id": "complexity",
      "source": "jscpd",
      "value": 96.9,
      "adjusted": 96.1,
-     "lines": 185516,
+     "lines": 192218,
      "halfLife": 50,
      "weight": 1,
      "score": 26.4
@@ -877,8 +893,8 @@
    ]
   },
   "complexity": {
-   "total": 52515,
-   "mean": 198.2,
+   "total": 54665,
+   "mean": 200.2,
    "files": [
     {
      "path": "skills/video2dsprite/scripts/sprite_set.py",
@@ -888,9 +904,9 @@
     },
     {
      "path": "skills/generate2dmedia/scripts/cli_media.py",
-     "complexity": 882,
-     "lines": 2571,
-     "bytes": 141920
+     "complexity": 896,
+     "lines": 2608,
+     "bytes": 143941
     },
     {
      "path": "skills/codeart2d/scripts/codeart_core.py",
@@ -905,16 +921,16 @@
      "bytes": 120948
     },
     {
+     "path": "skills/generate2dmap/scripts/top_down.py",
+     "complexity": 760,
+     "lines": 2026,
+     "bytes": 136454
+    },
+    {
      "path": "skills/generate2dmap/references/runtime/map-runtime.mjs",
      "complexity": 742,
      "lines": 1799,
      "bytes": 83076
-    },
-    {
-     "path": "skills/generate2dmap/scripts/top_down.py",
-     "complexity": 740,
-     "lines": 1995,
-     "bytes": 134068
     },
     {
      "path": "skills/video2dsprite/scripts/pixel_motion.py",
@@ -929,23 +945,23 @@
      "bytes": 87642
     },
     {
+     "path": "skills/generate2dsprite/scripts/painted_motion.py",
+     "complexity": 660,
+     "lines": 2470,
+     "bytes": 160362
+    },
+    {
      "path": "skills/codeart2d/scripts/layout_build.py",
      "complexity": 628,
      "lines": 2016,
      "bytes": 109147
-    },
-    {
-     "path": "skills/generate2dsprite/scripts/generate2dsprite.py",
-     "complexity": 623,
-     "lines": 2794,
-     "bytes": 140852
     }
    ]
   },
   "deadCode": {
-   "percentage": 8.31,
+   "percentage": 8.03,
    "findings": 45,
-   "files": 265,
+   "files": 273,
    "byCategory": [
     {
      "category": "unused-file",
@@ -980,7 +996,7 @@
      "path": "shared/forge_matte.py",
      "name": "",
      "line": 1,
-     "lines": 1585
+     "lines": 1586
     },
     {
      "category": "unused-file",
