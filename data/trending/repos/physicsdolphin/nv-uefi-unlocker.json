@@ -1,0 +1,1081 @@
+{
+ "name": "physicsdolphin/nv-uefi-unlocker",
+ "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+ "appearances": [
+  {
+   "date": "2026-12-31",
+   "rank": 8,
+   "stars": 6283,
+   "starsToday": 1170,
+   "headSha": "bf3555826887273160ed0095fce556d7def78ac7",
+   "sources": 1484,
+   "lines": 524408,
+   "clones": 5950,
+   "duplicatedLines": 158038,
+   "percentage": 30.14,
+   "codePercentage": 3.72,
+   "codeSources": 127,
+   "healthScore": 47.4,
+   "healthGrade": "D"
+  }
+ ],
+ "latest": {
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T05:22:31.533Z",
+  "name": "physicsdolphin/nv-uefi-unlocker",
+  "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+  "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+  "language": "Rust",
+  "stars": 6283,
+  "starsToday": 1170,
+  "defaultBranch": "main",
+  "headSha": "bf3555826887273160ed0095fce556d7def78ac7",
+  "durationMs": 4721,
+  "total": {
+   "sources": 1484,
+   "lines": 524408,
+   "tokens": 9786705,
+   "clones": 5950,
+   "duplicatedLines": 158038,
+   "duplicatedTokens": 2204043,
+   "percentage": 30.14,
+   "percentageTokens": 22.52
+  },
+  "formats": [
+   {
+    "format": "txt",
+    "sources": 292,
+    "lines": 109696,
+    "clones": 3669,
+    "duplicatedLines": 112094,
+    "percentage": 102.19
+   },
+   {
+    "format": "log",
+    "sources": 356,
+    "lines": 154846,
+    "clones": 1297,
+    "duplicatedLines": 32471,
+    "percentage": 20.97
+   },
+   {
+    "format": "rust",
+    "sources": 128,
+    "lines": 114329,
+    "clones": 604,
+    "duplicatedLines": 6235,
+    "percentage": 5.45
+   },
+   {
+    "format": "text",
+    "sources": 124,
+    "lines": 4728,
+    "clones": 121,
+    "duplicatedLines": 1598,
+    "percentage": 33.8
+   },
+   {
+    "format": "markdown",
+    "sources": 403,
+    "lines": 58924,
+    "clones": 99,
+    "duplicatedLines": 2584,
+    "percentage": 4.39
+   },
+   {
+    "format": "python",
+    "sources": 40,
+    "lines": 23543,
+    "clones": 73,
+    "duplicatedLines": 657,
+    "percentage": 2.79
+   },
+   {
+    "format": "json",
+    "sources": 56,
+    "lines": 14945,
+    "clones": 69,
+    "duplicatedLines": 2091,
+    "percentage": 13.99
+   },
+   {
+    "format": "powershell",
+    "sources": 17,
+    "lines": 3613,
+    "clones": 6,
+    "duplicatedLines": 72,
+    "percentage": 1.99
+   },
+   {
+    "format": "bash",
+    "sources": 22,
+    "lines": 3599,
+    "clones": 5,
+    "duplicatedLines": 32,
+    "percentage": 0.89
+   },
+   {
+    "format": "markup",
+    "sources": 7,
+    "lines": 925,
+    "clones": 4,
+    "duplicatedLines": 149,
+    "percentage": 16.11
+   }
+  ],
+  "topClones": [
+   {
+    "format": "txt",
+    "lines": 502,
+    "tokens": 6423,
+    "first": {
+     "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222106-A-poke.txt",
+     "start": 102,
+     "end": 603
+    },
+    "others": [
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222106-A-state.txt",
+      "start": 102,
+      "end": 603
+     },
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222843-C-state.txt",
+      "start": 102,
+      "end": 603
+     },
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222847-O-poke.txt",
+      "start": 102,
+      "end": 603
+     },
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222847-O-state.txt",
+      "start": 102,
+      "end": 603
+     },
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222856-D-poke.txt",
+      "start": 102,
+      "end": 603
+     },
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222856-D-state.txt",
+      "start": 102,
+      "end": 603
+     },
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222859-G-poke.txt",
+      "start": 102,
+      "end": 603
+     },
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222859-G-state.txt",
+      "start": 102,
+      "end": 603
+     }
+    ],
+    "copies": 9,
+    "excerpt": {
+     "lines": [
+      "  turing 0x4096xx      SS1       0x0040966c= 0x00000008 [0*]",
+      "  0x823xxx amp/ada/gb  PLM       0x00823804= 0xbadf5040 (closed (non-standard))",
+      "  0x823xxx amp/ada/gb  SS0       0x0082381c= 0xbadf5040 [. r4 . r5 ?7* ?5* 1/4* 1/8*]",
+      "  0x823xxx amp/ada/gb  SS1       0x00823820= 0xbadf5040 [.]",
+      "  0x823xxx amp/ada/gb  READOUT_1 0x00823818= 0xbadf5040 [PRIV_VIOLATION]",
+      "--- family-specific lines (safe reads; badf on the wrong die is expected) ---",
+      "  ada 4-write     WPR_PLM                0x001fa7c4= 0xbadf5040 (closed (non-standard))",
+      "  ada 4-write     WPR_CFG_PLM            0x001fa7cc= 0xbadf5040 (closed (non-standard))",
+      "  ada 4-write     FBPA_PLM               0x009a0148= 0xffffffcf (closed (non-standard))",
+      "  ad1x 64g-bar1   AD1X_CYA               0x00088724= 0x00000008"
+     ],
+     "total": 502
+    },
+    "kind": "docs"
+   },
+   {
+    "format": "txt",
+    "lines": 503,
+    "tokens": 6470,
+    "first": {
+     "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222256-C-state.txt",
+     "start": 86,
+     "end": 588
+    },
+    "others": [
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222843-C-state.txt",
+      "start": 86,
+      "end": 588
+     },
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222847-O-poke.txt",
+      "start": 86,
+      "end": 588
+     },
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222847-O-state.txt",
+      "start": 86,
+      "end": 588
+     },
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222856-D-poke.txt",
+      "start": 86,
+      "end": 588
+     },
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222856-D-state.txt",
+      "start": 86,
+      "end": 588
+     },
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222859-G-poke.txt",
+      "start": 86,
+      "end": 588
+     },
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222859-G-state.txt",
+      "start": 86,
+      "end": 588
+     }
+    ],
+    "copies": 8,
+    "excerpt": {
+     "lines": [
+      "MMU_PLM                0x001fa7c8= 0xbadf5040 [PRIV_VIOLATION]",
+      "MMU_LOCK_LO            0x001fa82c= 0x00100000",
+      "MMU_LOCK_HI            0x001fa830= 0x00effff0",
+      "GSP_CPUCTL             0x00110100= 0x00000010",
+      "GSP_EXCI               0x001100d0= 0x00000000",
+      "SEC2_CPUCTL            0x00840100= 0x00000000",
+      "SEC2_MBOX0             0x00840040= 0x00000031",
+      "SEC2_MBOX1             0x00840044= 0x00000008",
+      "SEC2_EXCI              0x008400d0= 0x00900100",
+      "FUSE_VER_DECODE        0x008241c0= 0xbadf5040 [PRIV_VIOLATION]"
+     ],
+     "total": 503
+    },
+    "kind": "docs"
+   },
+   {
+    "format": "txt",
+    "lines": 506,
+    "tokens": 6486,
+    "first": {
+     "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222106-A-state.txt",
+     "start": 100,
+     "end": 605
+    },
+    "others": [
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222241-B-state.txt",
+      "start": 100,
+      "end": 605
+     },
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222843-C-state.txt",
+      "start": 100,
+      "end": 605
+     },
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222847-O-state.txt",
+      "start": 100,
+      "end": 605
+     },
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222856-D-state.txt",
+      "start": 100,
+      "end": 605
+     },
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222859-G-state.txt",
+      "start": 100,
+      "end": 605
+     }
+    ],
+    "copies": 6,
+    "excerpt": {
+     "lines": [
+      "  turing 0x4096xx      SS0       0x00409664= 0x00000000 [. . . . . . . .]",
+      "  turing 0x4096xx      READOUT   0x00409668= 0x00000000 [full speed]",
+      "  turing 0x4096xx      SS1       0x0040966c= 0x00000000 [.]",
+      "  0x823xxx amp/ada/gb  PLM       0x00823804= 0xbadf5040 (closed (non-standard))",
+      "  0x823xxx amp/ada/gb  SS0       0x0082381c= 0xbadf5040 [. r4 . r5 ?7* ?5* 1/4* 1/8*]",
+      "  0x823xxx amp/ada/gb  SS1       0x00823820= 0xbadf5040 [.]",
+      "  0x823xxx amp/ada/gb  READOUT_1 0x00823818= 0xbadf5040 [PRIV_VIOLATION]",
+      "--- family-specific lines (safe reads; badf on the wrong die is expected) ---",
+      "  ada 4-write     WPR_PLM                0x001fa7c4= 0xbadf5040 (closed (non-standard))",
+      "  ada 4-write     WPR_CFG_PLM            0x001fa7cc= 0xbadf5040 (closed (non-standard))"
+     ],
+     "total": 506
+    },
+    "kind": "docs"
+   },
+   {
+    "format": "log",
+    "lines": 535,
+    "tokens": 15292,
+    "first": {
+     "name": "docs/evidence/tu106-1f07/pivot-attempts/attempt5-l3-cmp50-SUCCESS.log",
+     "start": 1,
+     "end": 535
+    },
+    "others": [
+     {
+      "name": "docs/evidence/tu106-1f07/pivot-attempts/attempt6-stock-differential-FULL.log",
+      "start": 1,
+      "end": 535
+     },
+     {
+      "name": "docs/evidence/tu106-1f07/pivot-attempts/attempt6-stock-differential.log",
+      "start": 1,
+      "end": 535
+     }
+    ],
+    "copies": 3,
+    "kind": "docs"
+   },
+   {
+    "format": "log",
+    "lines": 149,
+    "tokens": 2850,
+    "first": {
+     "name": "docs/evidence/m3-tu106/attempt1-layout-eio.log",
+     "start": 1,
+     "end": 149
+    },
+    "others": [
+     {
+      "name": "docs/evidence/m3-tu106/attempt11-booter-executed-sanitize.log",
+      "start": 1,
+      "end": 149
+     },
+     {
+      "name": "docs/evidence/m3-tu106/attempt12-sanitize-at-sample0.log",
+      "start": 1,
+      "end": 149
+     },
+     {
+      "name": "docs/evidence/m3-tu106/attempt3-bcr-valid-timeout.log",
+      "start": 1,
+      "end": 149
+     },
+     {
+      "name": "docs/evidence/m3-tu106/attempt4-fwsec-up-fuse-eio.log",
+      "start": 1,
+      "end": 149
+     },
+     {
+      "name": "docs/evidence/m3-tu106/attempt5-single-sig-erange.log",
+      "start": 1,
+      "end": 149
+     },
+     {
+      "name": "docs/evidence/m3-tu106/attempt6-booter-halted-mailbox-input.log",
+      "start": 1,
+      "end": 149
+     },
+     {
+      "name": "docs/evidence/m3-tu106/attempt7-full-chain-complete.log",
+      "start": 1,
+      "end": 149
+     },
+     {
+      "name": "docs/evidence/m3-tu106/attempt8-payload-meta-rejected.log",
+      "start": 1,
+      "end": 149
+     }
+    ],
+    "copies": 10,
+    "kind": "docs"
+   },
+   {
+    "format": "txt",
+    "lines": 6,
+    "tokens": 78,
+    "first": {
+     "name": "docs/evidence/issue359-1f11-dell-g7-tpc/ssdiag.txt",
+     "start": 63,
+     "end": 68
+    },
+    "others": [
+     {
+      "name": "docs/evidence/issue359-1f11-dell-g7-tpc/ssdiag.txt",
+      "start": 95,
+      "end": 100
+     },
+     {
+      "name": "docs/evidence/issue359-1f11-dell-g7-tpc/ssdiag.txt",
+      "start": 97,
+      "end": 102
+     },
+     {
+      "name": "docs/evidence/issue359-1f11-dell-g7-tpc/ssdiag.txt",
+      "start": 99,
+      "end": 104
+     },
+     {
+      "name": "docs/evidence/issue359-1f11-dell-g7-tpc/ssdiag.txt",
+      "start": 101,
+      "end": 106
+     },
+     {
+      "name": "docs/evidence/issue359-1f11-dell-g7-tpc/ssdiag.txt",
+      "start": 103,
+      "end": 108
+     },
+     {
+      "name": "docs/evidence/issue359-1f11-dell-g7-tpc/ssdiag.txt",
+      "start": 105,
+      "end": 110
+     },
+     {
+      "name": "docs/evidence/issue359-1f11-dell-g7-tpc/ssdiag.txt",
+      "start": 107,
+      "end": 112
+     },
+     {
+      "name": "docs/evidence/issue359-1f11-dell-g7-tpc/ssdiag.txt",
+      "start": 109,
+      "end": 114
+     }
+    ],
+    "copies": 286,
+    "kind": "docs"
+   },
+   {
+    "format": "txt",
+    "lines": 84,
+    "tokens": 1291,
+    "first": {
+     "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222106-A-poke.txt",
+     "start": 1,
+     "end": 84
+    },
+    "others": [
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222106-A-state.txt",
+      "start": 1,
+      "end": 84
+     },
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222241-B-poke.txt",
+      "start": 1,
+      "end": 84
+     },
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222241-B-state.txt",
+      "start": 1,
+      "end": 84
+     },
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222256-C-poke.txt",
+      "start": 1,
+      "end": 84
+     },
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222256-C-state.txt",
+      "start": 1,
+      "end": 84
+     },
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222721-A-poke.txt",
+      "start": 1,
+      "end": 84
+     },
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222721-A-state.txt",
+      "start": 1,
+      "end": 84
+     },
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222810-B-poke.txt",
+      "start": 1,
+      "end": 84
+     }
+    ],
+    "copies": 18,
+    "kind": "docs"
+   },
+   {
+    "format": "txt",
+    "lines": 506,
+    "tokens": 6478,
+    "first": {
+     "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222241-B-poke.txt",
+     "start": 100,
+     "end": 605
+    },
+    "others": [
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222256-C-poke.txt",
+      "start": 100,
+      "end": 605
+     },
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222843-C-poke.txt",
+      "start": 100,
+      "end": 605
+     },
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222847-O-poke.txt",
+      "start": 100,
+      "end": 605
+     }
+    ],
+    "copies": 4,
+    "kind": "docs"
+   },
+   {
+    "format": "txt",
+    "lines": 505,
+    "tokens": 6476,
+    "first": {
+     "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222106-A-state.txt",
+     "start": 100,
+     "end": 604
+    },
+    "others": [
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222847-O-poke.txt",
+      "start": 100,
+      "end": 604
+     },
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222856-D-poke.txt",
+      "start": 100,
+      "end": 604
+     },
+     {
+      "name": "docs/evidence/tu117-1f83/exp-logs/20261123-222859-G-poke.txt",
+      "start": 100,
+      "end": 604
+     }
+    ],
+    "copies": 4,
+    "kind": "docs"
+   },
+   {
+    "format": "log",
+    "lines": 611,
+    "tokens": 17168,
+    "first": {
+     "name": "docs/evidence/ad103-2730-ovr-race-1229/loader-redacted.log",
+     "start": 1,
+     "end": 611
+    },
+    "others": [
+     {
+      "name": "docs/evidence/issue379-2730-ad103-laptop-ovr-1230/loader-redacted.log",
+      "start": 1,
+      "end": 611
+     }
+    ],
+    "copies": 2,
+    "kind": "docs"
+   }
+  ],
+  "code": {
+   "sources": 127,
+   "lines": 120809,
+   "tokens": 781623,
+   "clones": 410,
+   "duplicatedLines": 4490,
+   "duplicatedTokens": 34271,
+   "percentage": 3.72,
+   "percentageTokens": 4.38,
+   "formats": [
+    {
+     "format": "rust",
+     "sources": 100,
+     "lines": 97625,
+     "clones": 378,
+     "duplicatedLines": 4167,
+     "percentage": 4.27
+    },
+    {
+     "format": "python",
+     "sources": 13,
+     "lines": 16360,
+     "clones": 27,
+     "duplicatedLines": 295,
+     "percentage": 1.8
+    },
+    {
+     "format": "powershell",
+     "sources": 9,
+     "lines": 3483,
+     "clones": 3,
+     "duplicatedLines": 17,
+     "percentage": 0.49
+    },
+    {
+     "format": "bash",
+     "sources": 5,
+     "lines": 3341,
+     "clones": 2,
+     "duplicatedLines": 11,
+     "percentage": 0.33
+    }
+   ],
+   "topClones": [
+    {
+     "format": "rust",
+     "lines": 162,
+     "tokens": 718,
+     "first": {
+      "name": "loader/src/console_auto_core.rs",
+      "start": 7,
+      "end": 168
+     },
+     "others": [
+      {
+       "name": "sim/src/console_auto.rs",
+       "start": 8,
+       "end": 169
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "//!",
+       "//! Model: `DualLogger::log` measures ONLY the console mirror call of each",
+       "//! actually-mirrored line (ms via the rdtsc clock) and feeds the last",
+       "//! `WINDOW_LINES` samples into this sliding window. Once the window is full",
+       "//! (16 samples), a median above `threshold_ms` latches the trigger: the",
+       "//! caller disables the console mirror for the rest of the run (file log",
+       "//! continues). The median makes isolated slow outliers harmless: one 5 s",
+       "//! hiccup among fast lines does not move the median.",
+       "//!",
+       "//! Modes (`console = on|auto|off`):"
+      ],
+      "total": 162
+     },
+     "kind": "code"
+    },
+    {
+     "format": "rust",
+     "lines": 86,
+     "tokens": 588,
+     "first": {
+      "name": "loader/src/gop_order.rs",
+      "start": 103,
+      "end": 188
+     },
+     "others": [
+      {
+       "name": "sim/src/gop_order.rs",
+       "start": 15,
+       "end": 100
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "/// One GOP handle in LocateHandleBuffer order: (carries EDID, is the",
+       "/// verified console child).",
+       "pub type GopEntry = (bool, bool);",
+       "",
+       "#[derive(Debug, PartialEq)]",
+       "pub enum OrderDecision {",
+       "    /// Already first - nothing to do.",
+       "    Noop,",
+       "    /// Demote these indices (children to disconnect [+ recreate]) so the",
+       "    /// console child sorts first."
+      ],
+      "total": 86
+     },
+     "kind": "code"
+    },
+    {
+     "format": "rust",
+     "lines": 64,
+     "tokens": 487,
+     "first": {
+      "name": "loader/src/cmp_fuse_host.rs",
+      "start": 118,
+      "end": 181
+     },
+     "others": [
+      {
+       "name": "loader/src/tu11x_fuse_host.rs",
+       "start": 114,
+       "end": 177
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "fn find_upstream_port(",
+       "    gpu: &PciIo,",
+       ") -> Result<(ScopedProtocol<PciIo>, (usize, usize, usize, usize)), &'static str> {",
+       "    let Some(gpu_loc) = gpu.get_location() else {",
+       "        return Err(\"GPU location unavailable\");",
+       "    };",
+       "    let (seg, gpu_bus, _, _) = gpu_loc;",
+       "    if gpu_bus == 0 {",
+       "        return Err(\"GPU on bus 0 (no immediate upstream port)\");",
+       "    }"
+      ],
+      "total": 64
+     },
+     "kind": "code"
+    },
+    {
+     "format": "rust",
+     "lines": 47,
+     "tokens": 479,
+     "first": {
+      "name": "loader/src/keywait.rs",
+      "start": 128,
+      "end": 174
+     },
+     "others": [
+      {
+       "name": "sim/src/keygate.rs",
+       "start": 110,
+       "end": 156
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "rust",
+     "lines": 41,
+     "tokens": 476,
+     "first": {
+      "name": "tools/falcgen/src/synth.rs",
+      "start": 2138,
+      "end": 2178
+     },
+     "others": [
+      {
+       "name": "tools/pe-sbat/src/hash.rs",
+       "start": 40,
+       "end": 80
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "rust",
+     "lines": 27,
+     "tokens": 323,
+     "first": {
+      "name": "assets/src/booter.rs",
+      "start": 69,
+      "end": 95
+     },
+     "others": [
+      {
+       "name": "assets/src/booter.rs",
+       "start": 152,
+       "end": 177
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "rust",
+     "lines": 39,
+     "tokens": 319,
+     "first": {
+      "name": "loader/src/chainload.rs",
+      "start": 1241,
+      "end": 1279
+     },
+     "others": [
+      {
+       "name": "sim/src/chain_scope.rs",
+       "start": 76,
+       "end": 114
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "rust",
+     "lines": 9,
+     "tokens": 56,
+     "first": {
+      "name": "tools/ssdiag/main.rs",
+      "start": 17674,
+      "end": 17682
+     },
+     "others": [
+      {
+       "name": "tools/ssdiag/main.rs",
+       "start": 20028,
+       "end": 20036
+      },
+      {
+       "name": "tools/ssdiag/main.rs",
+       "start": 20246,
+       "end": 20254
+      },
+      {
+       "name": "tools/ssdiag/main.rs",
+       "start": 20304,
+       "end": 20312
+      },
+      {
+       "name": "tools/ssdiag/main.rs",
+       "start": 20370,
+       "end": 20378
+      },
+      {
+       "name": "tools/ssdiag/main.rs",
+       "start": 20534,
+       "end": 20542
+      }
+     ],
+     "copies": 6,
+     "kind": "code"
+    },
+    {
+     "format": "rust",
+     "lines": 21,
+     "tokens": 275,
+     "first": {
+      "name": "tools/falcgen/src/synth.rs",
+      "start": 2118,
+      "end": 2138
+     },
+     "others": [
+      {
+       "name": "tools/pe-sbat/src/hash.rs",
+       "start": 20,
+       "end": 40
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "rust",
+     "lines": 22,
+     "tokens": 274,
+     "first": {
+      "name": "loader/src/chainload.rs",
+      "start": 458,
+      "end": 479
+     },
+     "others": [
+      {
+       "name": "sim/src/gate_parse.rs",
+       "start": 12,
+       "end": 33
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 0,
+    "minified": 0,
+    "sample": []
+   }
+  },
+  "health": {
+   "score": 47.4,
+   "grade": "D",
+   "size": {
+    "lines": 144778,
+    "files": 183,
+    "class": "L"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 4.8,
+     "adjusted": 4.8,
+     "lines": 6965,
+     "halfLife": 8.5,
+     "formats": [
+      "rust",
+      "python",
+      "powershell",
+      "bash"
+     ],
+     "excluded": [
+      "markup",
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 67.6
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 1,
+     "adjusted": 1.2,
+     "lines": 241,
+     "halfLife": 7.5,
+     "coverage": 16.3,
+     "weight": 0.163,
+     "score": 89.6
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 88,
+     "adjusted": 87.1,
+     "lines": 127390,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 29.9
+    }
+   ]
+  },
+  "complexity": {
+   "total": 22591,
+   "mean": 123.4,
+   "files": [
+    {
+     "path": "tools/ssdiag/main.rs",
+     "complexity": 3390,
+     "lines": 21693,
+     "bytes": 890282
+    },
+    {
+     "path": "tools/acpi_patch_gen.py",
+     "complexity": 963,
+     "lines": 2681,
+     "bytes": 103931
+    },
+    {
+     "path": "loader/src/acpi_crs_core.rs",
+     "complexity": 902,
+     "lines": 2882,
+     "bytes": 105577
+    },
+    {
+     "path": "loader/src/cmp_fuse_core.rs",
+     "complexity": 892,
+     "lines": 4962,
+     "bytes": 194231
+    },
+    {
+     "path": "loader/src/acpi_scan_core.rs",
+     "complexity": 846,
+     "lines": 3205,
+     "bytes": 117242
+    },
+    {
+     "path": "loader/src/tx.rs",
+     "complexity": 710,
+     "lines": 4931,
+     "bytes": 242722
+    },
+    {
+     "path": "tools/diag-unlock.py",
+     "complexity": 678,
+     "lines": 9321,
+     "bytes": 409428
+    },
+    {
+     "path": "loader/src/acpi_call_core.rs",
+     "complexity": 481,
+     "lines": 1724,
+     "bytes": 60663
+    },
+    {
+     "path": "tools/acpi_autoscan.py",
+     "complexity": 468,
+     "lines": 1982,
+     "bytes": 79974
+    },
+    {
+     "path": "txini/src/lib.rs",
+     "complexity": 439,
+     "lines": 2826,
+     "bytes": 120349
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 1.02,
+   "findings": 8,
+   "files": 40,
+   "byCategory": [
+    {
+     "category": "unused-file",
+     "count": 2
+    },
+    {
+     "category": "unused-symbol",
+     "count": 4
+    },
+    {
+     "category": "unused-import",
+     "count": 2
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-file",
+     "path": "docs/evidence/issue401-2805-win11-sb-ovr/benchmark-precision-sweep.py",
+     "name": "",
+     "line": 1,
+     "lines": 139
+    },
+    {
+     "category": "unused-file",
+     "path": "docs/evidence/issue401-2805-win11-sb-ovr/benchmark-matched-series.py",
+     "name": "",
+     "line": 1,
+     "lines": 81
+    },
+    {
+     "category": "unused-symbol",
+     "path": "tools/acpi_patch_gen.py",
+     "name": "_split_name_str",
+     "line": 329,
+     "lines": 8
+    },
+    {
+     "category": "unused-symbol",
+     "path": "docs/evidence/booter-secure-re/extract_image_dbg.py",
+     "name": "_xor_round",
+     "line": 46,
+     "lines": 4
+    },
+    {
+     "category": "unused-symbol",
+     "path": "tools/diag-unlock.py",
+     "name": "_Win",
+     "line": 6975,
+     "lines": 4
+    },
+    {
+     "category": "unused-symbol",
+     "path": "docs/evidence/booter-secure-re/extract_image_dbg.py",
+     "name": "_shift_rows",
+     "line": 51,
+     "lines": 3
+    },
+    {
+     "category": "unused-import",
+     "path": "docs/evidence/booter-secure-re/produce_plaintexts.py",
+     "name": "sys",
+     "line": 6,
+     "lines": 1
+    },
+    {
+     "category": "unused-import",
+     "path": "docs/evidence/ebswatch-qemu-smoke/harness.py",
+     "name": "time",
+     "line": 8,
+     "lines": 1
+    }
+   ]
+  }
+ }
+}
