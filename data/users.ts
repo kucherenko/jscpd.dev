@@ -19,15 +19,6 @@ export interface JscpdUser {
 
 export const jscpdUsers: JscpdUser[] = [
   {
-    name: 'JetBrains',
-    project: 'IntelliJ IDEA',
-    how: 'Bazel pins jscpd 5.4.2 and runs it as the copy-paste test of several areas.',
-    url: 'https://github.com/JetBrains/intellij-community/blob/master/tools/jscpd.MODULE.bazel',
-    logo: 'jetbrains',
-    color: '#000000',
-    dark: '#ffffff',
-  },
-  {
     name: 'Microsoft',
     project: 'MSTest',
     how: 'A workflow scans the C# sources with jscpd and has a model review the top findings.',
