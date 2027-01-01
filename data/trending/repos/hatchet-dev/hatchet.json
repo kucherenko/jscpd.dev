@@ -1,0 +1,1587 @@
+{
+ "name": "hatchet-dev/hatchet",
+ "url": "https://github.com/hatchet-dev/hatchet",
+ "appearances": [
+  {
+   "date": "2027-01-01",
+   "rank": 6,
+   "stars": 8823,
+   "starsToday": 35,
+   "headSha": "9cd8eebfae55a60f83ee1bb47457e34c1e54ec63",
+   "sources": 5356,
+   "lines": 1113967,
+   "clones": 12436,
+   "duplicatedLines": 302010,
+   "percentage": 27.11,
+   "codePercentage": 26.87,
+   "codeSources": 2611,
+   "healthScore": 26.5,
+   "healthGrade": "E"
+  }
+ ],
+ "latest": {
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T05:24:31.867Z",
+  "name": "hatchet-dev/hatchet",
+  "url": "https://github.com/hatchet-dev/hatchet",
+  "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+  "language": "Go",
+  "stars": 8823,
+  "starsToday": 35,
+  "defaultBranch": "main",
+  "headSha": "9cd8eebfae55a60f83ee1bb47457e34c1e54ec63",
+  "durationMs": 3645,
+  "total": {
+   "sources": 5356,
+   "lines": 1113967,
+   "tokens": 5924285,
+   "clones": 12436,
+   "duplicatedLines": 302010,
+   "duplicatedTokens": 1554093,
+   "percentage": 27.11,
+   "percentageTokens": 26.23
+  },
+  "formats": [
+   {
+    "format": "python",
+    "sources": 927,
+    "lines": 157694,
+    "clones": 4739,
+    "duplicatedLines": 109042,
+    "percentage": 69.15
+   },
+   {
+    "format": "go",
+    "sources": 1583,
+    "lines": 446034,
+    "clones": 3313,
+    "duplicatedLines": 48225,
+    "percentage": 10.81
+   },
+   {
+    "format": "typescript",
+    "sources": 1086,
+    "lines": 180427,
+    "clones": 1514,
+    "duplicatedLines": 45791,
+    "percentage": 25.38
+   },
+   {
+    "format": "ruby",
+    "sources": 656,
+    "lines": 118546,
+    "clones": 1273,
+    "duplicatedLines": 51255,
+    "percentage": 43.24
+   },
+   {
+    "format": "sql",
+    "sources": 227,
+    "lines": 58002,
+    "clones": 668,
+    "duplicatedLines": 32326,
+    "percentage": 55.73
+   },
+   {
+    "format": "yaml",
+    "sources": 124,
+    "lines": 25513,
+    "clones": 460,
+    "duplicatedLines": 7886,
+    "percentage": 30.91
+   },
+   {
+    "format": "tsx",
+    "sources": 486,
+    "lines": 87898,
+    "clones": 230,
+    "duplicatedLines": 3573,
+    "percentage": 4.06
+   },
+   {
+    "format": "css",
+    "sources": 26,
+    "lines": 4726,
+    "clones": 129,
+    "duplicatedLines": 1861,
+    "percentage": 39.38
+   },
+   {
+    "format": "json",
+    "sources": 33,
+    "lines": 8428,
+    "clones": 32,
+    "duplicatedLines": 1070,
+    "percentage": 12.7
+   },
+   {
+    "format": "markdown",
+    "sources": 65,
+    "lines": 13607,
+    "clones": 29,
+    "duplicatedLines": 337,
+    "percentage": 2.48
+   }
+  ],
+  "topClones": [
+   {
+    "format": "ruby",
+    "lines": 118,
+    "tokens": 599,
+    "first": {
+     "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/accept_invite_request.rb",
+     "start": 138,
+     "end": 255
+    },
+    "others": [
+     {
+      "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/api_error.rb",
+      "start": 151,
+      "end": 268
+     },
+     {
+      "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/api_errors.rb",
+      "start": 122,
+      "end": 239
+     },
+     {
+      "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/api_meta.rb",
+      "start": 222,
+      "end": 339
+     },
+     {
+      "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/api_meta_auth.rb",
+      "start": 106,
+      "end": 223
+     },
+     {
+      "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/api_meta_integration.rb",
+      "start": 148,
+      "end": 265
+     },
+     {
+      "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/api_meta_posthog.rb",
+      "start": 114,
+      "end": 231
+     },
+     {
+      "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/api_resource_meta.rb",
+      "start": 193,
+      "end": 310
+     },
+     {
+      "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/api_token.rb",
+      "start": 222,
+      "end": 339
+     }
+    ],
+    "copies": 143,
+    "excerpt": {
+     "lines": [
+      "  [invite].hash",
+      "end",
+      "",
+      "# Builds the object from hash",
+      "# @param [Hash] attributes Model attributes in the form of hash",
+      "# @return [Object] Returns the model itself",
+      "def self.build_from_hash(attributes)",
+      "  return nil unless attributes.is_a?(Hash)",
+      "  attributes = attributes.transform_keys(&:to_sym)",
+      "  transformed_hash = {}"
+     ],
+     "total": 118
+    },
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 25,
+    "tokens": 142,
+    "first": {
+     "name": "sdks/python/hatchet_sdk/clients/rest/models/accept_invite_request.py",
+     "start": 51,
+     "end": 75
+    },
+    "others": [
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/models/api_error.py",
+      "start": 62,
+      "end": 86
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/models/api_meta_auth.py",
+      "start": 52,
+      "end": 76
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/models/api_meta_integration.py",
+      "start": 53,
+      "end": 77
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/models/api_meta_posthog.py",
+      "start": 55,
+      "end": 79
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/models/api_resource_meta.py",
+      "start": 60,
+      "end": 84
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/models/cancel_event_request.py",
+      "start": 53,
+      "end": 77
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/models/concurrency_setting.py",
+      "start": 75,
+      "end": 99
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/models/concurrency_stat.py",
+      "start": 52,
+      "end": 76
+     }
+    ],
+    "copies": 120,
+    "excerpt": {
+     "lines": [
+      "    \"\"\"Create an instance of AcceptInviteRequest from a JSON string\"\"\"",
+      "    return cls.from_dict(json.loads(json_str))",
+      "",
+      "def to_dict(self) -> Dict[str, Any]:",
+      "    \"\"\"Return the dictionary representation of the model using alias.",
+      "",
+      "    This has the following differences from calling pydantic's",
+      "    `self.model_dump(by_alias=True)`:",
+      "",
+      "    * `None` is only added to the output dict for nullable fields that"
+     ],
+     "total": 25
+    },
+    "kind": "code"
+   },
+   {
+    "format": "ruby",
+    "lines": 167,
+    "tokens": 753,
+    "first": {
+     "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/event_key_list.rb",
+     "start": 65,
+     "end": 231
+    },
+    "others": [
+     {
+      "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/event_list.rb",
+      "start": 65,
+      "end": 231
+     },
+     {
+      "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/list_api_tokens_response.rb",
+      "start": 65,
+      "end": 231
+     },
+     {
+      "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/log_line_list.rb",
+      "start": 65,
+      "end": 231
+     },
+     {
+      "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/rate_limit_list.rb",
+      "start": 65,
+      "end": 231
+     },
+     {
+      "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/step_run_archive_list.rb",
+      "start": 65,
+      "end": 231
+     },
+     {
+      "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/step_run_event_list.rb",
+      "start": 65,
+      "end": 231
+     },
+     {
+      "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/tenant_alert_email_group_list.rb",
+      "start": 65,
+      "end": 231
+     },
+     {
+      "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/tenant_invite_list.rb",
+      "start": 65,
+      "end": 231
+     }
+    ],
+    "copies": 21,
+    "excerpt": {
+     "lines": [
+      "    fail ArgumentError, \"`#{k}` is not a valid attribute in `HatchetSdkRest::EventKeyList`. Please check the name to make sure it's valid. List of attributes: …",
+      "  end",
+      "  h[k.to_sym] = v",
+      "}",
+      "",
+      "if attributes.key?(:'pagination')",
+      "  self.pagination = attributes[:'pagination']",
+      "end",
+      "",
+      "if attributes.key?(:'rows')"
+     ],
+     "total": 167
+    },
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 20,
+    "tokens": 113,
+    "first": {
+     "name": "sdks/python/hatchet_sdk/clients/rest/models/accept_invite_request.py",
+     "start": 51,
+     "end": 70
+    },
+    "others": [
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/models/api_errors.py",
+      "start": 51,
+      "end": 70
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/models/api_meta.py",
+      "start": 120,
+      "end": 139
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/models/api_token.py",
+      "start": 73,
+      "end": 92
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/models/bulk_create_event_request.py",
+      "start": 51,
+      "end": 70
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/models/cron_workflows.py",
+      "start": 79,
+      "end": 98
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/models/cron_workflows_list.py",
+      "start": 53,
+      "end": 72
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/models/event.py",
+      "start": 79,
+      "end": 98
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/models/event_key_list.py",
+      "start": 52,
+      "end": 71
+     }
+    ],
+    "copies": 116,
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 19,
+    "tokens": 59,
+    "first": {
+     "name": "sdks/python/hatchet_sdk/clients/rest/models/accept_invite_request.py",
+     "start": 1,
+     "end": 19
+    },
+    "others": [
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/models/api_error.py",
+      "start": 1,
+      "end": 19
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/models/api_errors.py",
+      "start": 1,
+      "end": 19
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/models/api_meta.py",
+      "start": 1,
+      "end": 19
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/models/api_meta_auth.py",
+      "start": 1,
+      "end": 19
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/models/api_meta_integration.py",
+      "start": 1,
+      "end": 19
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/models/api_meta_posthog.py",
+      "start": 1,
+      "end": 19
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/models/api_resource_meta.py",
+      "start": 1,
+      "end": 19
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/models/api_token.py",
+      "start": 1,
+      "end": 19
+     }
+    ],
+    "copies": 207,
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 23,
+    "tokens": 189,
+    "first": {
+     "name": "sdks/python/hatchet_sdk/clients/rest/api/api_token_api.py",
+     "start": 77,
+     "end": 99
+    },
+    "others": [
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/api/api_token_api.py",
+      "start": 346,
+      "end": 368
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/api/cel_api.py",
+      "start": 74,
+      "end": 96
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/api/concurrency_api.py",
+      "start": 103,
+      "end": 125
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/api/default_api.py",
+      "start": 76,
+      "end": 98
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/api/default_api.py",
+      "start": 892,
+      "end": 914
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/api/default_api.py",
+      "start": 1212,
+      "end": 1234
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/api/event_api.py",
+      "start": 95,
+      "end": 117
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/api/event_api.py",
+      "start": 392,
+      "end": 414
+     }
+    ],
+    "copies": 62,
+    "kind": "code"
+   },
+   {
+    "format": "typescript",
+    "lines": 4151,
+    "tokens": 10668,
+    "first": {
+     "name": "sdks/typescript/src/clients/rest/generated-fetch/Api.ts",
+     "start": 184,
+     "end": 4334
+    },
+    "others": [
+     {
+      "name": "sdks/typescript/src/clients/rest/generated/Api.ts",
+      "start": 184,
+      "end": 4334
+     }
+    ],
+    "copies": 2,
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 14,
+    "tokens": 113,
+    "first": {
+     "name": "sdks/python/hatchet_sdk/clients/rest/api/api_token_api.py",
+     "start": 202,
+     "end": 215
+    },
+    "others": [
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/api/concurrency_api.py",
+      "start": 288,
+      "end": 301
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/api/default_api.py",
+      "start": 179,
+      "end": 192
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/api/default_api.py",
+      "start": 1047,
+      "end": 1060
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/api/default_api.py",
+      "start": 1345,
+      "end": 1358
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/api/durable_tasks_api.py",
+      "start": 266,
+      "end": 279
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/api/event_api.py",
+      "start": 230,
+      "end": 243
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/api/event_api.py",
+      "start": 527,
+      "end": 540
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/api/event_api.py",
+      "start": 2071,
+      "end": 2084
+     }
+    ],
+    "copies": 92,
+    "kind": "code"
+   },
+   {
+    "format": "python",
+    "lines": 13,
+    "tokens": 112,
+    "first": {
+     "name": "sdks/python/hatchet_sdk/clients/rest/api/api_token_api.py",
+     "start": 130,
+     "end": 142
+    },
+    "others": [
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/api/concurrency_api.py",
+      "start": 180,
+      "end": 192
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/api/default_api.py",
+      "start": 119,
+      "end": 131
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/api/default_api.py",
+      "start": 958,
+      "end": 970
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/api/default_api.py",
+      "start": 1268,
+      "end": 1280
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/api/durable_tasks_api.py",
+      "start": 167,
+      "end": 179
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/api/event_api.py",
+      "start": 152,
+      "end": 164
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/api/event_api.py",
+      "start": 449,
+      "end": 461
+     },
+     {
+      "name": "sdks/python/hatchet_sdk/clients/rest/api/event_api.py",
+      "start": 1933,
+      "end": 1945
+     }
+    ],
+    "copies": 92,
+    "kind": "code"
+   },
+   {
+    "format": "go",
+    "lines": 9,
+    "tokens": 63,
+    "first": {
+     "name": "api/v1/server/oas/gen/openapi.gen.go",
+     "start": 10089,
+     "end": 10097
+    },
+    "others": [
+     {
+      "name": "api/v1/server/oas/gen/openapi.gen.go",
+      "start": 10135,
+      "end": 10143
+     },
+     {
+      "name": "api/v1/server/oas/gen/openapi.gen.go",
+      "start": 10179,
+      "end": 10187
+     },
+     {
+      "name": "api/v1/server/oas/gen/openapi.gen.go",
+      "start": 10249,
+      "end": 10257
+     },
+     {
+      "name": "api/v1/server/oas/gen/openapi.gen.go",
+      "start": 10294,
+      "end": 10302
+     },
+     {
+      "name": "api/v1/server/oas/gen/openapi.gen.go",
+      "start": 10354,
+      "end": 10362
+     },
+     {
+      "name": "api/v1/server/oas/gen/openapi.gen.go",
+      "start": 10389,
+      "end": 10397
+     },
+     {
+      "name": "api/v1/server/oas/gen/openapi.gen.go",
+      "start": 10442,
+      "end": 10450
+     },
+     {
+      "name": "api/v1/server/oas/gen/openapi.gen.go",
+      "start": 10495,
+      "end": 10503
+     }
+    ],
+    "copies": 151,
+    "kind": "generated"
+   }
+  ],
+  "code": {
+   "sources": 2611,
+   "lines": 594970,
+   "tokens": 2936750,
+   "clones": 6394,
+   "duplicatedLines": 159870,
+   "duplicatedTokens": 825733,
+   "percentage": 26.87,
+   "percentageTokens": 28.12,
+   "formats": [
+    {
+     "format": "python",
+     "sources": 424,
+     "lines": 111898,
+     "clones": 4175,
+     "duplicatedLines": 93960,
+     "percentage": 83.97
+    },
+    {
+     "format": "ruby",
+     "sources": 390,
+     "lines": 101644,
+     "clones": 1127,
+     "duplicatedLines": 48054,
+     "percentage": 47.28
+    },
+    {
+     "format": "go",
+     "sources": 915,
+     "lines": 222163,
+     "clones": 758,
+     "duplicatedLines": 12314,
+     "percentage": 5.54
+    },
+    {
+     "format": "tsx",
+     "sources": 425,
+     "lines": 75382,
+     "clones": 117,
+     "duplicatedLines": 1652,
+     "percentage": 2.19
+    },
+    {
+     "format": "sql",
+     "sources": 48,
+     "lines": 27490,
+     "clones": 111,
+     "duplicatedLines": 2316,
+     "percentage": 8.42
+    },
+    {
+     "format": "typescript",
+     "sources": 337,
+     "lines": 51134,
+     "clones": 89,
+     "duplicatedLines": 1336,
+     "percentage": 2.61
+    },
+    {
+     "format": "bash",
+     "sources": 52,
+     "lines": 3716,
+     "clones": 10,
+     "duplicatedLines": 104,
+     "percentage": 2.8
+    },
+    {
+     "format": "javascript",
+     "sources": 20,
+     "lines": 1543,
+     "clones": 7,
+     "duplicatedLines": 134,
+     "percentage": 8.68
+    }
+   ],
+   "topClones": [
+    {
+     "format": "ruby",
+     "lines": 118,
+     "tokens": 599,
+     "first": {
+      "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/accept_invite_request.rb",
+      "start": 138,
+      "end": 255
+     },
+     "others": [
+      {
+       "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/api_error.rb",
+       "start": 151,
+       "end": 268
+      },
+      {
+       "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/api_errors.rb",
+       "start": 122,
+       "end": 239
+      },
+      {
+       "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/api_meta.rb",
+       "start": 222,
+       "end": 339
+      },
+      {
+       "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/api_meta_auth.rb",
+       "start": 106,
+       "end": 223
+      },
+      {
+       "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/api_meta_integration.rb",
+       "start": 148,
+       "end": 265
+      },
+      {
+       "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/api_meta_posthog.rb",
+       "start": 114,
+       "end": 231
+      },
+      {
+       "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/api_resource_meta.rb",
+       "start": 193,
+       "end": 310
+      },
+      {
+       "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/api_token.rb",
+       "start": 222,
+       "end": 339
+      }
+     ],
+     "copies": 143,
+     "excerpt": {
+      "lines": [
+       "  [invite].hash",
+       "end",
+       "",
+       "# Builds the object from hash",
+       "# @param [Hash] attributes Model attributes in the form of hash",
+       "# @return [Object] Returns the model itself",
+       "def self.build_from_hash(attributes)",
+       "  return nil unless attributes.is_a?(Hash)",
+       "  attributes = attributes.transform_keys(&:to_sym)",
+       "  transformed_hash = {}"
+      ],
+      "total": 118
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 25,
+     "tokens": 142,
+     "first": {
+      "name": "sdks/python/hatchet_sdk/clients/rest/models/accept_invite_request.py",
+      "start": 51,
+      "end": 75
+     },
+     "others": [
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/models/api_error.py",
+       "start": 62,
+       "end": 86
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/models/api_meta_auth.py",
+       "start": 52,
+       "end": 76
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/models/api_meta_integration.py",
+       "start": 53,
+       "end": 77
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/models/api_meta_posthog.py",
+       "start": 55,
+       "end": 79
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/models/api_resource_meta.py",
+       "start": 60,
+       "end": 84
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/models/cancel_event_request.py",
+       "start": 53,
+       "end": 77
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/models/concurrency_setting.py",
+       "start": 75,
+       "end": 99
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/models/concurrency_stat.py",
+       "start": 52,
+       "end": 76
+      }
+     ],
+     "copies": 120,
+     "excerpt": {
+      "lines": [
+       "    \"\"\"Create an instance of AcceptInviteRequest from a JSON string\"\"\"",
+       "    return cls.from_dict(json.loads(json_str))",
+       "",
+       "def to_dict(self) -> Dict[str, Any]:",
+       "    \"\"\"Return the dictionary representation of the model using alias.",
+       "",
+       "    This has the following differences from calling pydantic's",
+       "    `self.model_dump(by_alias=True)`:",
+       "",
+       "    * `None` is only added to the output dict for nullable fields that"
+      ],
+      "total": 25
+     },
+     "kind": "code"
+    },
+    {
+     "format": "ruby",
+     "lines": 167,
+     "tokens": 753,
+     "first": {
+      "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/event_key_list.rb",
+      "start": 65,
+      "end": 231
+     },
+     "others": [
+      {
+       "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/event_list.rb",
+       "start": 65,
+       "end": 231
+      },
+      {
+       "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/list_api_tokens_response.rb",
+       "start": 65,
+       "end": 231
+      },
+      {
+       "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/log_line_list.rb",
+       "start": 65,
+       "end": 231
+      },
+      {
+       "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/rate_limit_list.rb",
+       "start": 65,
+       "end": 231
+      },
+      {
+       "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/step_run_archive_list.rb",
+       "start": 65,
+       "end": 231
+      },
+      {
+       "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/step_run_event_list.rb",
+       "start": 65,
+       "end": 231
+      },
+      {
+       "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/tenant_alert_email_group_list.rb",
+       "start": 65,
+       "end": 231
+      },
+      {
+       "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/models/tenant_invite_list.rb",
+       "start": 65,
+       "end": 231
+      }
+     ],
+     "copies": 21,
+     "excerpt": {
+      "lines": [
+       "    fail ArgumentError, \"`#{k}` is not a valid attribute in `HatchetSdkRest::EventKeyList`. Please check the name to make sure it's valid. List of attributes: …",
+       "  end",
+       "  h[k.to_sym] = v",
+       "}",
+       "",
+       "if attributes.key?(:'pagination')",
+       "  self.pagination = attributes[:'pagination']",
+       "end",
+       "",
+       "if attributes.key?(:'rows')"
+      ],
+      "total": 167
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 20,
+     "tokens": 113,
+     "first": {
+      "name": "sdks/python/hatchet_sdk/clients/rest/models/accept_invite_request.py",
+      "start": 51,
+      "end": 70
+     },
+     "others": [
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/models/api_errors.py",
+       "start": 51,
+       "end": 70
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/models/api_meta.py",
+       "start": 120,
+       "end": 139
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/models/api_token.py",
+       "start": 73,
+       "end": 92
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/models/bulk_create_event_request.py",
+       "start": 51,
+       "end": 70
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/models/cron_workflows.py",
+       "start": 79,
+       "end": 98
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/models/cron_workflows_list.py",
+       "start": 53,
+       "end": 72
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/models/event.py",
+       "start": 79,
+       "end": 98
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/models/event_key_list.py",
+       "start": 52,
+       "end": 71
+      }
+     ],
+     "copies": 116,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 19,
+     "tokens": 59,
+     "first": {
+      "name": "sdks/python/hatchet_sdk/clients/rest/models/accept_invite_request.py",
+      "start": 1,
+      "end": 19
+     },
+     "others": [
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/models/api_error.py",
+       "start": 1,
+       "end": 19
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/models/api_errors.py",
+       "start": 1,
+       "end": 19
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/models/api_meta.py",
+       "start": 1,
+       "end": 19
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/models/api_meta_auth.py",
+       "start": 1,
+       "end": 19
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/models/api_meta_integration.py",
+       "start": 1,
+       "end": 19
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/models/api_meta_posthog.py",
+       "start": 1,
+       "end": 19
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/models/api_resource_meta.py",
+       "start": 1,
+       "end": 19
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/models/api_token.py",
+       "start": 1,
+       "end": 19
+      }
+     ],
+     "copies": 207,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 23,
+     "tokens": 189,
+     "first": {
+      "name": "sdks/python/hatchet_sdk/clients/rest/api/api_token_api.py",
+      "start": 77,
+      "end": 99
+     },
+     "others": [
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/api_token_api.py",
+       "start": 346,
+       "end": 368
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/concurrency_api.py",
+       "start": 103,
+       "end": 125
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/default_api.py",
+       "start": 76,
+       "end": 98
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/default_api.py",
+       "start": 892,
+       "end": 914
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/default_api.py",
+       "start": 1212,
+       "end": 1234
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/event_api.py",
+       "start": 95,
+       "end": 117
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/event_api.py",
+       "start": 392,
+       "end": 414
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/event_api.py",
+       "start": 1834,
+       "end": 1856
+      }
+     ],
+     "copies": 58,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 14,
+     "tokens": 113,
+     "first": {
+      "name": "sdks/python/hatchet_sdk/clients/rest/api/api_token_api.py",
+      "start": 202,
+      "end": 215
+     },
+     "others": [
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/concurrency_api.py",
+       "start": 288,
+       "end": 301
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/default_api.py",
+       "start": 179,
+       "end": 192
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/default_api.py",
+       "start": 1047,
+       "end": 1060
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/default_api.py",
+       "start": 1345,
+       "end": 1358
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/durable_tasks_api.py",
+       "start": 266,
+       "end": 279
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/event_api.py",
+       "start": 230,
+       "end": 243
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/event_api.py",
+       "start": 527,
+       "end": 540
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/event_api.py",
+       "start": 2071,
+       "end": 2084
+      }
+     ],
+     "copies": 86,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 13,
+     "tokens": 112,
+     "first": {
+      "name": "sdks/python/hatchet_sdk/clients/rest/api/api_token_api.py",
+      "start": 130,
+      "end": 142
+     },
+     "others": [
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/concurrency_api.py",
+       "start": 180,
+       "end": 192
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/default_api.py",
+       "start": 119,
+       "end": 131
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/default_api.py",
+       "start": 958,
+       "end": 970
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/default_api.py",
+       "start": 1268,
+       "end": 1280
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/durable_tasks_api.py",
+       "start": 167,
+       "end": 179
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/event_api.py",
+       "start": 152,
+       "end": 164
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/event_api.py",
+       "start": 449,
+       "end": 461
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/event_api.py",
+       "start": 1933,
+       "end": 1945
+      }
+     ],
+     "copies": 86,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 20,
+     "tokens": 139,
+     "first": {
+      "name": "sdks/python/hatchet_sdk/clients/rest/api/api_token_api.py",
+      "start": 51,
+      "end": 70
+     },
+     "others": [
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/api_token_api.py",
+       "start": 123,
+       "end": 142
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/api_token_api.py",
+       "start": 195,
+       "end": 214
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/api_token_api.py",
+       "start": 608,
+       "end": 627
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/api_token_api.py",
+       "start": 680,
+       "end": 699
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/api_token_api.py",
+       "start": 752,
+       "end": 771
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/concurrency_api.py",
+       "start": 447,
+       "end": 466
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/concurrency_api.py",
+       "start": 518,
+       "end": 537
+      },
+      {
+       "name": "sdks/python/hatchet_sdk/clients/rest/api/concurrency_api.py",
+       "start": 589,
+       "end": 608
+      }
+     ],
+     "copies": 60,
+     "kind": "code"
+    },
+    {
+     "format": "ruby",
+     "lines": 12,
+     "tokens": 70,
+     "first": {
+      "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/api/api_token_api.rb",
+      "start": 77,
+      "end": 88
+     },
+     "others": [
+      {
+       "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/api/api_token_api.rb",
+       "start": 226,
+       "end": 237
+      },
+      {
+       "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/api/concurrency_api.rb",
+       "start": 101,
+       "end": 112
+      },
+      {
+       "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/api/concurrency_api.rb",
+       "start": 172,
+       "end": 183
+      },
+      {
+       "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/api/concurrency_api.rb",
+       "start": 243,
+       "end": 254
+      },
+      {
+       "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/api/default_api.rb",
+       "start": 63,
+       "end": 74
+      },
+      {
+       "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/api/default_api.rb",
+       "start": 535,
+       "end": 546
+      },
+      {
+       "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/api/default_api.rb",
+       "start": 606,
+       "end": 617
+      },
+      {
+       "name": "sdks/ruby/src/lib/hatchet/clients/rest/lib/hatchet-sdk-rest/api/durable_tasks_api.rb",
+       "start": 97,
+       "end": 108
+      }
+     ],
+     "copies": 100,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 166,
+    "minified": 0,
+    "sample": [
+     "api/v1/server/oas/gen/openapi.gen.go",
+     "frontend/app/.storybook/public/mockServiceWorker.js",
+     "frontend/app/src/lib/api/generated/Api.ts",
+     "frontend/app/src/lib/api/generated/cloud/Api.ts",
+     "frontend/app/src/lib/api/generated/cloud/data-contracts.ts",
+     "frontend/app/src/lib/api/generated/cloud/http-client.ts",
+     "frontend/app/src/lib/api/generated/control-plane/Api.ts",
+     "frontend/app/src/lib/api/generated/control-plane/data-contracts.ts",
+     "frontend/app/src/lib/api/generated/control-plane/http-client.ts",
+     "frontend/app/src/lib/api/generated/data-contracts.ts",
+     "frontend/app/src/lib/api/generated/http-client.ts",
+     "hack/proto/proto.sh",
+     "internal/services/admin/contracts/contractsconnect/workflows.connect.go",
+     "internal/services/admin/contracts/workflows_grpc.pb.go",
+     "internal/services/admin/contracts/workflows.pb.go",
+     "internal/services/admin/contracts/workflows/workflows_grpc.pb.go",
+     "internal/services/admin/contracts/workflows/workflows.pb.go",
+     "internal/services/dispatcher/contracts/contractsconnect/dispatcher.connect.go",
+     "internal/services/dispatcher/contracts/dispatcher_grpc.pb.go",
+     "internal/services/dispatcher/contracts/dispatcher.pb.go"
+    ]
+   }
+  },
+  "health": {
+   "score": 26.5,
+   "grade": "E",
+   "size": {
+    "lines": 1054342,
+    "files": 5037,
+    "class": "XL"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 27.5,
+     "adjusted": 27.5,
+     "lines": 290216,
+     "halfLife": 8.5,
+     "formats": [
+      "go",
+      "typescript",
+      "python",
+      "ruby",
+      "tsx",
+      "sql",
+      "bash",
+      "javascript",
+      "makefile"
+     ],
+     "excluded": [
+      "markup",
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 10.6
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 4.1,
+     "adjusted": 4.1,
+     "lines": 17595,
+     "halfLife": 7.5,
+     "coverage": 40.8,
+     "weight": 0.408,
+     "score": 68.5
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 57.7,
+     "adjusted": 57.6,
+     "lines": 608362,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 45
+    }
+   ]
+  },
+  "complexity": {
+   "total": 148297,
+   "mean": 29.4,
+   "files": [
+    {
+     "path": "api/v1/server/oas/gen/openapi.gen.go",
+     "complexity": 2247,
+     "lines": 23410,
+     "bytes": 888087
+    },
+    {
+     "path": "sdks/typescript-serverless/src/generated/proto/dispatcher.ts",
+     "complexity": 1335,
+     "lines": 5106,
+     "bytes": 153288
+    },
+    {
+     "path": "sdks/typescript/src/protoc/dispatcher/dispatcher.ts",
+     "complexity": 1335,
+     "lines": 5438,
+     "bytes": 165977
+    },
+    {
+     "path": "sdks/typescript-serverless/src/generated/proto/v1/workflows.ts",
+     "complexity": 1193,
+     "lines": 4330,
+     "bytes": 135768
+    },
+    {
+     "path": "sdks/typescript/src/protoc/v1/workflows.ts",
+     "complexity": 1193,
+     "lines": 4545,
+     "bytes": 142197
+    },
+    {
+     "path": "pkg/repository/task.go",
+     "complexity": 848,
+     "lines": 6160,
+     "bytes": 198932
+    },
+    {
+     "path": "sdks/typescript-serverless/src/generated/proto/v1/dispatcher.ts",
+     "complexity": 783,
+     "lines": 3017,
+     "bytes": 102018
+    },
+    {
+     "path": "sdks/typescript/src/protoc/v1/dispatcher.ts",
+     "complexity": 783,
+     "lines": 3251,
+     "bytes": 106401
+    },
+    {
+     "path": "pkg/repository/sqlcv1/olap.sql.go",
+     "complexity": 778,
+     "lines": 5070,
+     "bytes": 178735
+    },
+    {
+     "path": "internal/services/dispatcher/contracts/dispatcher.pb.go",
+     "complexity": 771,
+     "lines": 3936,
+     "bytes": 154586
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 4.09,
+   "findings": 491,
+   "files": 2680,
+   "byCategory": [
+    {
+     "category": "unused-file",
+     "count": 60
+    },
+    {
+     "category": "unused-export",
+     "count": 349
+    },
+    {
+     "category": "unused-symbol",
+     "count": 20
+    },
+    {
+     "category": "unused-import",
+     "count": 62
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-file",
+     "path": "sdks/python/hatchet_sdk/opentelemetry/instrumentor.py",
+     "name": "",
+     "line": 1,
+     "lines": 1166
+    },
+    {
+     "category": "unused-file",
+     "path": "sdks/typescript/src/protoc-es/v1/dispatcher_pb.ts",
+     "name": "",
+     "line": 1,
+     "lines": 847
+    },
+    {
+     "category": "unused-file",
+     "path": "frontend/docs/components/flow-animations/S3Pipeline.tsx",
+     "name": "",
+     "line": 1,
+     "lines": 823
+    },
+    {
+     "category": "unused-file",
+     "path": "sdks/typescript/src/protoc/google/protobuf/wrappers.ts",
+     "name": "",
+     "line": 1,
+     "lines": 661
+    },
+    {
+     "category": "unused-file",
+     "path": "sdks/typescript/src/protoc/workflows/v1-admin.ts",
+     "name": "",
+     "line": 1,
+     "lines": 647
+    },
+    {
+     "category": "unused-file",
+     "path": "frontend/docs/components/flow-animations/FairQueueing.tsx",
+     "name": "",
+     "line": 1,
+     "lines": 570
+    },
+    {
+     "category": "unused-file",
+     "path": "frontend/docs/components/flow-animations/SlotCost.tsx",
+     "name": "",
+     "line": 1,
+     "lines": 550
+    },
+    {
+     "category": "unused-file",
+     "path": "frontend/docs/components/flow-animations/DurableExecution.tsx",
+     "name": "",
+     "line": 1,
+     "lines": 536
+    },
+    {
+     "category": "unused-file",
+     "path": "sdks/python/hatchet_sdk/contracts/dispatcher_pb2.pyi",
+     "name": "",
+     "line": 1,
+     "lines": 501
+    },
+    {
+     "category": "unused-file",
+     "path": "frontend/docs/components/flow-animations/QueueBackpressure.tsx",
+     "name": "",
+     "line": 1,
+     "lines": 500
+    }
+   ]
+  }
+ }
+}

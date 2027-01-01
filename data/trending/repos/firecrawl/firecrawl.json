@@ -257,38 +257,54 @@
    "codeSources": 717,
    "healthScore": 55.5,
    "healthGrade": "C"
+  },
+  {
+   "date": "2027-01-01",
+   "rank": 4,
+   "stars": 227526,
+   "starsToday": 1189,
+   "headSha": "ec940138f15c4e46c958b498e635e1c55eb7bf74",
+   "sources": 1449,
+   "lines": 355413,
+   "clones": 2279,
+   "duplicatedLines": 36795,
+   "percentage": 10.35,
+   "codePercentage": 9.43,
+   "codeSources": 717,
+   "healthScore": 55.5,
+   "healthGrade": "C"
   }
  ],
  "latest": {
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T05:22:31.533Z",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T05:24:31.867Z",
   "name": "firecrawl/firecrawl",
   "url": "https://github.com/firecrawl/firecrawl",
   "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
   "language": "TypeScript",
-  "stars": 226602,
-  "starsToday": 515,
+  "stars": 227526,
+  "starsToday": 1189,
   "defaultBranch": "main",
-  "headSha": "35b0ed03c531acc38b9c101734a1ef421201c4b9",
-  "durationMs": 2117,
+  "headSha": "ec940138f15c4e46c958b498e635e1c55eb7bf74",
+  "durationMs": 1470,
   "total": {
-   "sources": 1448,
-   "lines": 353029,
-   "tokens": 2000110,
-   "clones": 2273,
-   "duplicatedLines": 36727,
-   "duplicatedTokens": 201706,
-   "percentage": 10.4,
-   "percentageTokens": 10.08
+   "sources": 1449,
+   "lines": 355413,
+   "tokens": 2046423,
+   "clones": 2279,
+   "duplicatedLines": 36795,
+   "duplicatedTokens": 202111,
+   "percentage": 10.35,
+   "percentageTokens": 9.88
   },
   "formats": [
    {
     "format": "typescript",
-    "sources": 551,
-    "lines": 179800,
-    "clones": 932,
-    "duplicatedLines": 14017,
-    "percentage": 7.8
+    "sources": 552,
+    "lines": 180104,
+    "clones": 936,
+    "duplicatedLines": 14068,
+    "percentage": 7.81
    },
    {
     "format": "python",
@@ -309,10 +325,10 @@
    {
     "format": "rust",
     "sources": 67,
-    "lines": 39412,
-    "clones": 117,
-    "duplicatedLines": 1265,
-    "percentage": 3.21
+    "lines": 41489,
+    "clones": 119,
+    "duplicatedLines": 1282,
+    "percentage": 3.09
    },
    {
     "format": "java",
@@ -834,18 +850,18 @@
   ],
   "code": {
    "sources": 717,
-   "lines": 198177,
-   "tokens": 1147694,
-   "clones": 1283,
-   "duplicatedLines": 18863,
-   "duplicatedTokens": 113483,
-   "percentage": 9.52,
-   "percentageTokens": 9.89,
+   "lines": 200306,
+   "tokens": 1192231,
+   "clones": 1285,
+   "duplicatedLines": 18880,
+   "duplicatedTokens": 113617,
+   "percentage": 9.43,
+   "percentageTokens": 9.53,
    "formats": [
     {
      "format": "typescript",
      "sources": 282,
-     "lines": 107837,
+     "lines": 107886,
      "clones": 548,
      "duplicatedLines": 9165,
      "percentage": 8.5
@@ -869,10 +885,10 @@
     {
      "format": "rust",
      "sources": 60,
-     "lines": 38061,
-     "clones": 114,
-     "duplicatedLines": 1239,
-     "percentage": 3.26
+     "lines": 40138,
+     "clones": 116,
+     "duplicatedLines": 1256,
+     "percentage": 3.13
     },
     {
      "format": "java",
@@ -1329,17 +1345,17 @@
    "score": 55.5,
    "grade": "C",
    "size": {
-    "lines": 316927,
-    "files": 1186,
+    "lines": 319311,
+    "files": 1187,
     "class": "L"
    },
    "dimensions": [
     {
      "id": "duplication",
      "source": "jscpd",
-     "value": 10.1,
+     "value": 10,
      "adjusted": 10,
-     "lines": 31875,
+     "lines": 31943,
      "halfLife": 8.5,
      "formats": [
       "typescript",
@@ -1365,7 +1381,7 @@
       "data"
      ],
      "weight": 1,
-     "score": 44.2
+     "score": 44.4
     },
     {
      "id": "dead-code",
@@ -1374,26 +1390,32 @@
      "adjusted": 1.3,
      "lines": 2883,
      "halfLife": 7.5,
-     "coverage": 73.4,
-     "weight": 0.734,
-     "score": 89
+     "coverage": 72.9,
+     "weight": 0.729,
+     "score": 89.1
     },
     {
      "id": "complexity",
      "source": "jscpd",
-     "value": 51.4,
-     "adjusted": 51.2,
-     "lines": 162850,
+     "value": 51.5,
+     "adjusted": 51.3,
+     "lines": 164461,
      "halfLife": 50,
      "weight": 1,
-     "score": 49.2
+     "score": 49.1
     }
    ]
   },
   "complexity": {
-   "total": 40233,
-   "mean": 33.9,
+   "total": 40623,
+   "mean": 34.2,
    "files": [
+    {
+     "path": "apps/api/native/crates/firecrawl-core/src/html.rs",
+     "complexity": 923,
+     "lines": 5409,
+     "bytes": 185555
+    },
     {
      "path": "apps/python-sdk/firecrawl/v1/client.py",
      "complexity": 865,
@@ -1401,10 +1423,10 @@
      "bytes": 231405
     },
     {
-     "path": "apps/api/native/crates/firecrawl-core/src/html.rs",
-     "complexity": 810,
-     "lines": 4507,
-     "bytes": 149715
+     "path": "apps/api/native/crates/firecrawl-core/src/main_content/dom.rs",
+     "complexity": 776,
+     "lines": 2907,
+     "bytes": 81493
     },
     {
      "path": "apps/api/src/scraper/scrapeURL/lib/imageAnalysis.ts",
@@ -1413,16 +1435,10 @@
      "bytes": 73136
     },
     {
-     "path": "apps/api/native/crates/firecrawl-core/src/main_content/dom.rs",
-     "complexity": 735,
-     "lines": 2796,
-     "bytes": 77972
-    },
-    {
      "path": "apps/api/native/crates/firecrawl-core/src/main_content/features.rs",
-     "complexity": 578,
-     "lines": 2332,
-     "bytes": 66833
+     "complexity": 718,
+     "lines": 2622,
+     "bytes": 75395
     },
     {
      "path": "apps/api/src/controllers/v2/types.ts",
@@ -1444,22 +1460,22 @@
     },
     {
      "path": "apps/api/src/services/worker/scrape-worker.ts",
-     "complexity": 339,
-     "lines": 2027,
-     "bytes": 64144
+     "complexity": 338,
+     "lines": 2030,
+     "bytes": 64147
     },
     {
      "path": "apps/api/src/scraper/scrapeURL/index.ts",
-     "complexity": 333,
-     "lines": 2121,
-     "bytes": 74691
+     "complexity": 327,
+     "lines": 2097,
+     "bytes": 73851
     }
    ]
   },
   "deadCode": {
    "percentage": 1.24,
    "findings": 59,
-   "files": 788,
+   "files": 789,
    "byCategory": [
     {
      "category": "unused-file",
