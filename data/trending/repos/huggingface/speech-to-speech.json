@@ -1,0 +1,896 @@
+{
+ "name": "huggingface/speech-to-speech",
+ "url": "https://github.com/huggingface/speech-to-speech",
+ "appearances": [
+  {
+   "date": "2027-01-02",
+   "rank": 6,
+   "stars": 14847,
+   "starsToday": 195,
+   "headSha": "b36689b4ca0001ddd77228e2247d77a47800eed3",
+   "sources": 454,
+   "lines": 132485,
+   "clones": 340,
+   "duplicatedLines": 3526,
+   "percentage": 2.66,
+   "codePercentage": 0.69,
+   "codeSources": 181,
+   "healthScore": 50.5,
+   "healthGrade": "D"
+  }
+ ],
+ "latest": {
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T05:21:53.536Z",
+  "name": "huggingface/speech-to-speech",
+  "url": "https://github.com/huggingface/speech-to-speech",
+  "description": "Build voice agents with open-source models",
+  "language": "Python",
+  "stars": 14847,
+  "starsToday": 195,
+  "defaultBranch": "main",
+  "headSha": "b36689b4ca0001ddd77228e2247d77a47800eed3",
+  "durationMs": 1108,
+  "total": {
+   "sources": 454,
+   "lines": 132485,
+   "tokens": 896988,
+   "clones": 340,
+   "duplicatedLines": 3526,
+   "duplicatedTokens": 23659,
+   "percentage": 2.66,
+   "percentageTokens": 2.64
+  },
+  "formats": [
+   {
+    "format": "python",
+    "sources": 361,
+    "lines": 113911,
+    "clones": 293,
+    "duplicatedLines": 3147,
+    "percentage": 2.76
+   },
+   {
+    "format": "javascript",
+    "sources": 34,
+    "lines": 8427,
+    "clones": 34,
+    "duplicatedLines": 272,
+    "percentage": 3.23
+   },
+   {
+    "format": "yaml",
+    "sources": 8,
+    "lines": 490,
+    "clones": 5,
+    "duplicatedLines": 55,
+    "percentage": 11.22
+   },
+   {
+    "format": "css",
+    "sources": 1,
+    "lines": 2570,
+    "clones": 4,
+    "duplicatedLines": 31,
+    "percentage": 1.21
+   },
+   {
+    "format": "markup",
+    "sources": 2,
+    "lines": 491,
+    "clones": 3,
+    "duplicatedLines": 15,
+    "percentage": 3.05
+   },
+   {
+    "format": "markdown",
+    "sources": 26,
+    "lines": 5656,
+    "clones": 1,
+    "duplicatedLines": 6,
+    "percentage": 0.11
+   },
+   {
+    "format": "bash",
+    "sources": 12,
+    "lines": 536,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "toml",
+    "sources": 1,
+    "lines": 181,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "json",
+    "sources": 4,
+    "lines": 86,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   },
+   {
+    "format": "mermaid",
+    "sources": 1,
+    "lines": 62,
+    "clones": 0,
+    "duplicatedLines": 0,
+    "percentage": 0
+   }
+  ],
+  "topClones": [
+   {
+    "format": "markup",
+    "lines": 5,
+    "tokens": 87,
+    "first": {
+     "name": "demo/index.html",
+     "start": 191,
+     "end": 195
+    },
+    "others": [
+     {
+      "name": "demo/index.html",
+      "start": 203,
+      "end": 208
+     },
+     {
+      "name": "demo/index.html",
+      "start": 249,
+      "end": 254
+     },
+     {
+      "name": "demo/index.html",
+      "start": 416,
+      "end": 421
+     }
+    ],
+    "copies": 4,
+    "excerpt": {
+     "lines": [
+      "  <button id=\"chat-panel-close\" class=\"icon-btn\" aria-label=\"Close\">",
+      "    <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=…",
+      "  </button>",
+      "</header>",
+      "<div id=\"chat-history\" class=\"chat-history\"></div>"
+     ],
+     "total": 5
+    },
+    "excerptSecond": {
+     "lines": [
+      "  <button id=\"about-close\" class=\"icon-btn\" aria-label=\"Close\">",
+      "    <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=…",
+      "  </button>",
+      "</header>",
+      "",
+      "<!-- General intro to the speech-to-speech project -->"
+     ],
+     "total": 6
+    },
+    "kind": "docs"
+   },
+   {
+    "format": "python",
+    "lines": 15,
+    "tokens": 126,
+    "first": {
+     "name": "tests/test_facebookmms_tts_latency.py",
+     "start": 215,
+     "end": 229
+    },
+    "others": [
+     {
+      "name": "tests/test_kitten_tts_latency.py",
+      "start": 178,
+      "end": 192
+     },
+     {
+      "name": "tests/test_supertonic_tts_latency.py",
+      "start": 167,
+      "end": 181
+     }
+    ],
+    "copies": 3,
+    "excerpt": {
+     "lines": [
+      "output = handler.process(TTSInput(text=\"hello\", response_key=\"old\", speech_stopped_at_s=9.0))",
+      "if cancel_at == \"after_first\":",
+      "    assert next(output).shape == (512,)",
+      "    handler.cancel_scope.cancel()",
+      "    assert list(output) == []",
+      "    assert tracker.tts_ttfa_s == pytest.approx(0.12)",
+      "    assert tracker.e2e_s == pytest.approx(1.12)",
+      "elif cancel_at == \"discard\":",
+      "    assert list(output)",
+      "    assert store.get_response(\"old\") is None"
+     ],
+     "total": 15
+    },
+    "kind": "tests"
+   },
+   {
+    "format": "javascript",
+    "lines": 17,
+    "tokens": 241,
+    "first": {
+     "name": "demo/tests/interrupted-reply-ui.test.mjs",
+     "start": 10,
+     "end": 26
+    },
+    "others": [
+     {
+      "name": "demo/tests/turn-latency-ui.test.mjs",
+      "start": 16,
+      "end": 32
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "test(\"history rewrites an interrupted reply to what the user heard\", async (t) => {",
+      "  const server = createServer(async (req, res) => {",
+      "    const name = new URL(req.url, \"http://localhost\").pathname;",
+      "    const file = path.resolve(root, `.${name === \"/\" ? \"/index.html\" : name}`);",
+      "    if (!file.startsWith(root + path.sep)) { res.writeHead(403).end(); return; }",
+      "    try {",
+      "      let content = await readFile(file, \"utf8\");",
+      "      // Render the actual demo shell without network/auth/audio startup.",
+      "      if (file.endsWith(\".html\")) content = content.replace(/<script\\b[^>]*>[\\s\\S]*?<\\/script>/gi, \"\");",
+      "      res.setHeader(\"Content-Type\", file.endsWith(\".js\") ? \"text/javascript\" : file.endsWith(\".css\") ? \"text/css\" : \"text/html\");"
+     ],
+     "total": 17
+    },
+    "kind": "tests"
+   },
+   {
+    "format": "python",
+    "lines": 19,
+    "tokens": 95,
+    "first": {
+     "name": "tests/test_omnivoice_tts_handler.py",
+     "start": 291,
+     "end": 309
+    },
+    "others": [
+     {
+      "name": "tests/test_qwen3_tts_handler_backend.py",
+      "start": 489,
+      "end": 507
+     },
+     {
+      "name": "tests/test_supertonic_tts_handler.py",
+      "start": 134,
+      "end": 152
+     }
+    ],
+    "copies": 3,
+    "kind": "tests"
+   },
+   {
+    "format": "python",
+    "lines": 12,
+    "tokens": 90,
+    "first": {
+     "name": "tests/test_chat.py",
+     "start": 1144,
+     "end": 1155
+    },
+    "others": [
+     {
+      "name": "tests/test_chat.py",
+      "start": 1291,
+      "end": 1301
+     },
+     {
+      "name": "tests/test_chat.py",
+      "start": 1311,
+      "end": 1321
+     }
+    ],
+    "copies": 3,
+    "kind": "tests"
+   },
+   {
+    "format": "python",
+    "lines": 11,
+    "tokens": 89,
+    "first": {
+     "name": "tests/openai_realtime/test_webrtc.py",
+     "start": 838,
+     "end": 848
+    },
+    "others": [
+     {
+      "name": "tests/openai_realtime/test_webrtc.py",
+      "start": 878,
+      "end": 888
+     },
+     {
+      "name": "tests/openai_realtime/test_webrtc.py",
+      "start": 999,
+      "end": 1009
+     }
+    ],
+    "copies": 3,
+    "kind": "tests"
+   },
+   {
+    "format": "python",
+    "lines": 11,
+    "tokens": 51,
+    "first": {
+     "name": "tests/openai_realtime/test_realtime_service.py",
+     "start": 960,
+     "end": 970
+    },
+    "others": [
+     {
+      "name": "tests/openai_realtime/test_realtime_service.py",
+      "start": 1024,
+      "end": 1034
+     },
+     {
+      "name": "tests/openai_realtime/test_realtime_service.py",
+      "start": 1095,
+      "end": 1105
+     },
+     {
+      "name": "tests/openai_realtime/test_realtime_service.py",
+      "start": 1256,
+      "end": 1266
+     }
+    ],
+    "copies": 4,
+    "kind": "tests"
+   },
+   {
+    "format": "python",
+    "lines": 20,
+    "tokens": 152,
+    "first": {
+     "name": "tests/test_omnivoice_tts_latency.py",
+     "start": 139,
+     "end": 158
+    },
+    "others": [
+     {
+      "name": "tests/test_supertonic_tts_latency.py",
+      "start": 139,
+      "end": 158
+     }
+    ],
+    "copies": 2,
+    "kind": "tests"
+   },
+   {
+    "format": "javascript",
+    "lines": 13,
+    "tokens": 150,
+    "first": {
+     "name": "demo/tests/agents-webrtc.test.mjs",
+     "start": 50,
+     "end": 62
+    },
+    "others": [
+     {
+      "name": "demo/tests/agents-webrtc.test.mjs",
+      "start": 151,
+      "end": 163
+     }
+    ],
+    "copies": 2,
+    "kind": "tests"
+   },
+   {
+    "format": "python",
+    "lines": 9,
+    "tokens": 50,
+    "first": {
+     "name": "src/speech_to_speech/LLM/language_model.py",
+     "start": 296,
+     "end": 304
+    },
+    "others": [
+     {
+      "name": "src/speech_to_speech/LLM/language_model.py",
+      "start": 975,
+      "end": 983
+     },
+     {
+      "name": "src/speech_to_speech/LLM/language_model.py",
+      "start": 1166,
+      "end": 1174
+     },
+     {
+      "name": "tests/test_chat_turn_order.py",
+      "start": 51,
+      "end": 59
+     }
+    ],
+    "copies": 4,
+    "kind": "code"
+   }
+  ],
+  "code": {
+   "sources": 181,
+   "lines": 43644,
+   "tokens": 257608,
+   "clones": 31,
+   "duplicatedLines": 303,
+   "duplicatedTokens": 1857,
+   "percentage": 0.69,
+   "percentageTokens": 0.72,
+   "formats": [
+    {
+     "format": "python",
+     "sources": 181,
+     "lines": 43644,
+     "clones": 31,
+     "duplicatedLines": 303,
+     "percentage": 0.69
+    }
+   ],
+   "topClones": [
+    {
+     "format": "python",
+     "lines": 7,
+     "tokens": 54,
+     "first": {
+      "name": "src/speech_to_speech/STT/paraformer_handler.py",
+      "start": 12,
+      "end": 18
+     },
+     "others": [
+      {
+       "name": "src/speech_to_speech/STT/qwen3_asr_handler.py",
+       "start": 13,
+       "end": 19
+      },
+      {
+       "name": "src/speech_to_speech/STT/whisper_stt_handler.py",
+       "start": 12,
+       "end": 18
+      }
+     ],
+     "copies": 3,
+     "excerpt": {
+      "lines": [
+       "from speech_to_speech.pipeline.console import console",
+       "from speech_to_speech.pipeline.handler_types import STTIn, STTOut",
+       "from speech_to_speech.pipeline.messages import PartialTranscription, Transcription",
+       "from speech_to_speech.STT.base_stt_handler import BaseSTTHandler",
+       "from speech_to_speech.utils.utils import TORCH_DEVICES, resolve_device",
+       "",
+       "logger = logging.getLogger(__name__)"
+      ],
+      "total": 7
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 9,
+     "tokens": 50,
+     "first": {
+      "name": "src/speech_to_speech/LLM/language_model.py",
+      "start": 296,
+      "end": 304
+     },
+     "others": [
+      {
+       "name": "src/speech_to_speech/LLM/language_model.py",
+       "start": 975,
+       "end": 983
+      },
+      {
+       "name": "src/speech_to_speech/LLM/language_model.py",
+       "start": 1166,
+       "end": 1174
+      }
+     ],
+     "copies": 3,
+     "excerpt": {
+      "lines": [
+       "def _generate(",
+       "    self,",
+       "    chat: Chat,",
+       "    language_code: Optional[str],",
+       "    gen: int | None,",
+       "    ctx: StreamContext,",
+       "    runtime_config: RuntimeConfig | None = None,",
+       "    response: RealtimeResponseCreateParams | None = None,",
+       ") -> Iterator[LLMResponseChunk]:"
+      ],
+      "total": 9
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 11,
+     "tokens": 86,
+     "first": {
+      "name": "src/speech_to_speech/pipeline/messages.py",
+      "start": 183,
+      "end": 193
+     },
+     "others": [
+      {
+       "name": "src/speech_to_speech/pipeline/messages.py",
+       "start": 253,
+       "end": 263
+      }
+     ],
+     "copies": 2,
+     "excerpt": {
+      "lines": [
+       "tools: list[ResponseFunctionToolCall] = Field(default_factory=list)",
+       "runtime_config: RuntimeConfig | None = None",
+       "response: RealtimeResponseCreateParams | None = None",
+       "turn_id: str | None = None",
+       "turn_revision: int | None = None",
+       "speech_stopped_at_s: float | None = None",
+       "cancel_generation: int | None = None",
+       "response_key: str | None = Field(default=None, exclude=True, repr=False)",
+       "prefetch_transaction: Any = Field(default=None, exclude=True, repr=False)",
+       ""
+      ],
+      "total": 11
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 14,
+     "tokens": 85,
+     "first": {
+      "name": "src/speech_to_speech/TTS/kokoro_handler.py",
+      "start": 389,
+      "end": 402
+     },
+     "others": [
+      {
+       "name": "src/speech_to_speech/TTS/kokoro_handler.py",
+       "start": 454,
+       "end": 467
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 17,
+     "tokens": 78,
+     "first": {
+      "name": "src/speech_to_speech/LLM/language_model.py",
+      "start": 1017,
+      "end": 1033
+     },
+     "others": [
+      {
+       "name": "src/speech_to_speech/LLM/language_model.py",
+       "start": 1215,
+       "end": 1231
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 13,
+     "tokens": 78,
+     "first": {
+      "name": "src/speech_to_speech/LLM/tool_call/tool_prompt.py",
+      "start": 29,
+      "end": 41
+     },
+     "others": [
+      {
+       "name": "src/speech_to_speech/LLM/tool_call/tool_prompt.py",
+       "start": 50,
+       "end": 62
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 16,
+     "tokens": 73,
+     "first": {
+      "name": "src/speech_to_speech/VAD/vad_handler.py",
+      "start": 843,
+      "end": 858
+     },
+     "others": [
+      {
+       "name": "src/speech_to_speech/VAD/vad_handler.py",
+       "start": 916,
+       "end": 931
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 15,
+     "tokens": 71,
+     "first": {
+      "name": "src/speech_to_speech/LLM/base_openai_compatible_language_model.py",
+      "start": 1268,
+      "end": 1282
+     },
+     "others": [
+      {
+       "name": "src/speech_to_speech/LLM/language_model.py",
+       "start": 769,
+       "end": 782
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 5,
+     "tokens": 69,
+     "first": {
+      "name": "src/speech_to_speech/LLM/chat.py",
+      "start": 1516,
+      "end": 1520
+     },
+     "others": [
+      {
+       "name": "src/speech_to_speech/LLM/chat.py",
+       "start": 1577,
+       "end": 1581
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 6,
+     "tokens": 66,
+     "first": {
+      "name": "src/speech_to_speech/LLM/tool_call/tool_prompt.py",
+      "start": 41,
+      "end": 46
+     },
+     "others": [
+      {
+       "name": "src/speech_to_speech/LLM/tool_call/tool_prompt.py",
+       "start": 63,
+       "end": 68
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 0,
+    "minified": 0,
+    "sample": []
+   }
+  },
+  "health": {
+   "score": 50.5,
+   "grade": "D",
+   "size": {
+    "lines": 122327,
+    "files": 394,
+    "class": "L"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 2.8,
+     "adjusted": 2.8,
+     "lines": 3419,
+     "halfLife": 8.5,
+     "formats": [
+      "python",
+      "javascript",
+      "docker"
+     ],
+     "excluded": [
+      "markup",
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 79.5
+    },
+    {
+     "id": "dead-code",
+     "source": "jscpd",
+     "value": 9.9,
+     "adjusted": 9.8,
+     "lines": 12065,
+     "halfLife": 7.5,
+     "weight": 1,
+     "score": 40.6
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 67.2,
+     "adjusted": 66.5,
+     "lines": 82256,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 39.8
+    }
+   ]
+  },
+  "complexity": {
+   "total": 19737,
+   "mean": 50.1,
+   "files": [
+    {
+     "path": "src/speech_to_speech/LLM/chat.py",
+     "complexity": 628,
+     "lines": 2104,
+     "bytes": 101482
+    },
+    {
+     "path": "tests/openai_realtime/test_realtime_service.py",
+     "complexity": 618,
+     "lines": 5515,
+     "bytes": 241407
+    },
+    {
+     "path": "src/speech_to_speech/api/openai_realtime/audio_client.py",
+     "complexity": 478,
+     "lines": 1718,
+     "bytes": 74568
+    },
+    {
+     "path": "src/speech_to_speech/api/openai_realtime/handlers/response.py",
+     "complexity": 400,
+     "lines": 1968,
+     "bytes": 95871
+    },
+    {
+     "path": "demo/main.js",
+     "complexity": 383,
+     "lines": 1808,
+     "bytes": 73426
+    },
+    {
+     "path": "demo/s2s-realtime-client.js",
+     "complexity": 358,
+     "lines": 1254,
+     "bytes": 52359
+    },
+    {
+     "path": "src/speech_to_speech/api/openai_realtime/websocket_router.py",
+     "complexity": 356,
+     "lines": 1440,
+     "bytes": 68543
+    },
+    {
+     "path": "tests/test_streaming_stt_handler.py",
+     "complexity": 321,
+     "lines": 2084,
+     "bytes": 81841
+    },
+    {
+     "path": "tests/openai_realtime/test_audio_client.py",
+     "complexity": 306,
+     "lines": 2780,
+     "bytes": 103046
+    },
+    {
+     "path": "tests/test_responses_api_language_model.py",
+     "complexity": 301,
+     "lines": 1979,
+     "bytes": 74657
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 9.86,
+   "findings": 45,
+   "files": 418,
+   "byCategory": [
+    {
+     "category": "unused-file",
+     "count": 43
+    },
+    {
+     "category": "unused-export",
+     "count": 1
+    },
+    {
+     "category": "unused-import",
+     "count": 1
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-file",
+     "path": "src/speech_to_speech/LLM/base_openai_compatible_language_model.py",
+     "name": "",
+     "line": 1,
+     "lines": 1360
+    },
+    {
+     "category": "unused-file",
+     "path": "src/speech_to_speech/LLM/language_model.py",
+     "name": "",
+     "line": 1,
+     "lines": 1307
+    },
+    {
+     "category": "unused-file",
+     "path": "src/speech_to_speech/STT/streaming_handler.py",
+     "name": "",
+     "line": 1,
+     "lines": 1079
+    },
+    {
+     "category": "unused-file",
+     "path": "src/speech_to_speech/STT/openai_compatible_handler.py",
+     "name": "",
+     "line": 1,
+     "lines": 829
+    },
+    {
+     "category": "unused-file",
+     "path": "src/speech_to_speech/TTS/openai_compatible_handler.py",
+     "name": "",
+     "line": 1,
+     "lines": 776
+    },
+    {
+     "category": "unused-file",
+     "path": "src/speech_to_speech/STT/parakeet_tdt_handler.py",
+     "name": "",
+     "line": 1,
+     "lines": 544
+    },
+    {
+     "category": "unused-file",
+     "path": "src/speech_to_speech/zerogpu/_worker.py",
+     "name": "",
+     "line": 1,
+     "lines": 480
+    },
+    {
+     "category": "unused-file",
+     "path": "src/speech_to_speech/LLM/chat_completions_language_model.py",
+     "name": "",
+     "line": 1,
+     "lines": 475
+    },
+    {
+     "category": "unused-file",
+     "path": "src/speech_to_speech/LLM/responses_api_language_model.py",
+     "name": "",
+     "line": 1,
+     "lines": 334
+    },
+    {
+     "category": "unused-file",
+     "path": "src/speech_to_speech/STT/base_stt_handler.py",
+     "name": "",
+     "line": 1,
+     "lines": 311
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,874 @@
+{
+ "name": "google/osv-scanner",
+ "url": "https://github.com/google/osv-scanner",
+ "appearances": [
+  {
+   "date": "2027-01-02",
+   "rank": 5,
+   "stars": 12715,
+   "starsToday": 144,
+   "headSha": "b480ca7ea5bb4f5fcc155cdb7195fce44191ddb6",
+   "sources": 700,
+   "lines": 272975,
+   "clones": 1936,
+   "duplicatedLines": 99127,
+   "percentage": 36.31,
+   "codePercentage": 3.69,
+   "codeSources": 125,
+   "healthScore": 43.6,
+   "healthGrade": "D"
+  }
+ ],
+ "latest": {
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T05:21:53.536Z",
+  "name": "google/osv-scanner",
+  "url": "https://github.com/google/osv-scanner",
+  "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+  "language": "Go",
+  "stars": 12715,
+  "starsToday": 144,
+  "defaultBranch": "main",
+  "headSha": "b480ca7ea5bb4f5fcc155cdb7195fce44191ddb6",
+  "durationMs": 1214,
+  "total": {
+   "sources": 700,
+   "lines": 272975,
+   "tokens": 1533640,
+   "clones": 1936,
+   "duplicatedLines": 99127,
+   "duplicatedTokens": 430476,
+   "percentage": 36.31,
+   "percentageTokens": 28.07
+  },
+  "formats": [
+   {
+    "format": "yaml",
+    "sources": 242,
+    "lines": 143341,
+    "clones": 786,
+    "duplicatedLines": 71261,
+    "percentage": 49.71
+   },
+   {
+    "format": "go",
+    "sources": 201,
+    "lines": 44074,
+    "clones": 440,
+    "duplicatedLines": 5957,
+    "percentage": 13.52
+   },
+   {
+    "format": "markup",
+    "sources": 24,
+    "lines": 9740,
+    "clones": 367,
+    "duplicatedLines": 6614,
+    "percentage": 67.91
+   },
+   {
+    "format": "c",
+    "sources": 27,
+    "lines": 16050,
+    "clones": 179,
+    "duplicatedLines": 1632,
+    "percentage": 10.17
+   },
+   {
+    "format": "json",
+    "sources": 87,
+    "lines": 33113,
+    "clones": 101,
+    "duplicatedLines": 11495,
+    "percentage": 34.71
+   },
+   {
+    "format": "c-header",
+    "sources": 13,
+    "lines": 13336,
+    "clones": 30,
+    "duplicatedLines": 1598,
+    "percentage": 11.98
+   },
+   {
+    "format": "python",
+    "sources": 6,
+    "lines": 1165,
+    "clones": 18,
+    "duplicatedLines": 418,
+    "percentage": 35.88
+   },
+   {
+    "format": "markdown",
+    "sources": 27,
+    "lines": 5601,
+    "clones": 5,
+    "duplicatedLines": 60,
+    "percentage": 1.07
+   },
+   {
+    "format": "bash",
+    "sources": 19,
+    "lines": 1655,
+    "clones": 5,
+    "duplicatedLines": 40,
+    "percentage": 2.42
+   },
+   {
+    "format": "makefile",
+    "sources": 4,
+    "lines": 283,
+    "clones": 2,
+    "duplicatedLines": 27,
+    "percentage": 9.54
+   }
+  ],
+  "topClones": [
+   {
+    "format": "yaml",
+    "lines": 3853,
+    "tokens": 22139,
+    "first": {
+     "name": "cmd/osv-scanner/fix/testdata/cassettes/TestCommand_fix_non-interactive_relax_package.json.yaml",
+     "start": 445,
+     "end": 4297
+    },
+    "others": [
+     {
+      "name": "cmd/osv-scanner/fix/testdata/cassettes/TestCommand_fix_non-interactive_relax_package.json.yaml",
+      "start": 872,
+      "end": 4724
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "      Content-Type:",
+      "        - application/json",
+      "    status: 200 OK",
+      "    code: 200",
+      "    duration: 0s",
+      "- request:",
+      "    proto: HTTP/1.1",
+      "    proto_major: 1",
+      "    proto_minor: 1",
+      "    content_length: 9624"
+     ],
+     "total": 3853
+    },
+    "kind": "tests"
+   },
+   {
+    "format": "yaml",
+    "lines": 3801,
+    "tokens": 10934,
+    "first": {
+     "name": "cmd/osv-scanner/scan/source/testdata/cassettes/TestCommand_Transitive_pom.xml_offline_vulnerabilities_keeps_transitive_grpc.yaml",
+     "start": 1,
+     "end": 3801
+    },
+    "others": [
+     {
+      "name": "cmd/osv-scanner/scan/source/testdata/cassettes/TestCommand_Transitive_pom.xml_transitive_default_grpc.yaml",
+      "start": 1,
+      "end": 3801
+     },
+     {
+      "name": "cmd/osv-scanner/scan/source/testdata/cassettes/TestCommand_Transitive_pom.xml_transitive_explicit_lockfile_grpc.yaml",
+      "start": 1,
+      "end": 3801
+     }
+    ],
+    "copies": 3,
+    "excerpt": {
+     "lines": [
+      "interactions:",
+      "    - method: /deps_dev.v3.Insights/GetRequirements",
+      "      request: |-",
+      "        {",
+      "          \"versionKey\": {",
+      "            \"name\": \"org.apache.logging.log4j:log4j\",",
+      "            \"system\": \"MAVEN\",",
+      "            \"version\": \"2.14.1\"",
+      "          }",
+      "        }"
+     ],
+     "total": 3801
+    },
+    "kind": "tests"
+   },
+   {
+    "format": "yaml",
+    "lines": 2775,
+    "tokens": 15519,
+    "first": {
+     "name": "cmd/osv-scanner/fix/testdata/cassettes/TestCommand_fix_non-interactive_relax_package.json.yaml",
+     "start": 4715,
+     "end": 7489
+    },
+    "others": [
+     {
+      "name": "cmd/osv-scanner/fix/testdata/cassettes/TestCommand_fix_non-interactive_relax_package.json.yaml",
+      "start": 5110,
+      "end": 7884
+     }
+    ],
+    "copies": 2,
+    "excerpt": {
+     "lines": [
+      "      Content-Type:",
+      "        - application/json",
+      "    status: 200 OK",
+      "    code: 200",
+      "    duration: 0s",
+      "- request:",
+      "    proto: HTTP/1.1",
+      "    proto_major: 1",
+      "    proto_minor: 1",
+      "    content_length: 8729"
+     ],
+     "total": 2775
+    },
+    "kind": "tests"
+   },
+   {
+    "format": "markup",
+    "lines": 572,
+    "tokens": 7742,
+    "first": {
+     "name": "cmd/osv-scanner/scan/source/testdata/locks-many-with-insecure/alpine.cdx.xml",
+     "start": 1,
+     "end": 572
+    },
+    "others": [
+     {
+      "name": "cmd/osv-scanner/scan/testdata/locks-many/alpine.cdx.xml",
+      "start": 1,
+      "end": 572
+     },
+     {
+      "name": "cmd/osv-scanner/testdata/locks-many/alpine.cdx.xml",
+      "start": 1,
+      "end": 572
+     }
+    ],
+    "copies": 3,
+    "kind": "tests"
+   },
+   {
+    "format": "yaml",
+    "lines": 2519,
+    "tokens": 14251,
+    "first": {
+     "name": "cmd/osv-scanner/fix/testdata/cassettes/TestCommand_fix_non-interactive_relax_package.json.yaml",
+     "start": 7875,
+     "end": 10393
+    },
+    "others": [
+     {
+      "name": "cmd/osv-scanner/fix/testdata/cassettes/TestCommand_fix_non-interactive_relax_package.json.yaml",
+      "start": 8294,
+      "end": 10812
+     }
+    ],
+    "copies": 2,
+    "kind": "tests"
+   },
+   {
+    "format": "yaml",
+    "lines": 3639,
+    "tokens": 10525,
+    "first": {
+     "name": "cmd/osv-scanner/scan/source/testdata/cassettes/TestCommand_Transitive_pom.xml_multiple_registries_grpc.yaml",
+     "start": 2577,
+     "end": 6215
+    },
+    "others": [
+     {
+      "name": "cmd/osv-scanner/scan/source/testdata/cassettes/TestCommand_Transitive_pom.xml_offline_vulnerabilities_keeps_transitive_grpc.yaml",
+      "start": 2,
+      "end": 3640
+     }
+    ],
+    "copies": 2,
+    "kind": "tests"
+   },
+   {
+    "format": "yaml",
+    "lines": 3961,
+    "tokens": 10374,
+    "first": {
+     "name": "cmd/osv-scanner/scan/source/testdata/cassettes/TestCommand_Transitive_requirements.txt_resolution_fallback_grpc.yaml",
+     "start": 5185,
+     "end": 9145
+    },
+    "others": [
+     {
+      "name": "cmd/osv-scanner/scan/source/testdata/cassettes/TestCommand_Transitive_requirements.txt_transitive_default_grpc.yaml",
+      "start": 6984,
+      "end": 10944
+     }
+    ],
+    "copies": 2,
+    "kind": "tests"
+   },
+   {
+    "format": "yaml",
+    "lines": 3273,
+    "tokens": 9014,
+    "first": {
+     "name": "cmd/osv-scanner/update/testdata/cassettes/TestCommand_update_pom.xml_with_in-place_changes_grpc.yaml",
+     "start": 1,
+     "end": 3273
+    },
+    "others": [
+     {
+      "name": "cmd/osv-scanner/update/testdata/cassettes/TestCommand_update_pom_with_in_place_changes_using_deps_dev_data_source_grpc.yaml",
+      "start": 1,
+      "end": 3273
+     }
+    ],
+    "copies": 2,
+    "kind": "tests"
+   },
+   {
+    "format": "yaml",
+    "lines": 2523,
+    "tokens": 7968,
+    "first": {
+     "name": "cmd/osv-scanner/scan/image/testdata/cassettes/TestCommand_OCIImage_Empty_Ubuntu_22.04_image_tar.yaml",
+     "start": 1,
+     "end": 2523
+    },
+    "others": [
+     {
+      "name": "cmd/osv-scanner/scan/image/testdata/cassettes/TestCommand_OCIImage_JSONFormat_scanning_ubuntu_image.yaml",
+      "start": 1,
+      "end": 2523
+     }
+    ],
+    "copies": 2,
+    "kind": "tests"
+   },
+   {
+    "format": "markup",
+    "lines": 520,
+    "tokens": 7253,
+    "first": {
+     "name": "cmd/osv-scanner/scan/source/testdata/locks-many-with-insecure/alpine.cdx.xml",
+     "start": 1,
+     "end": 520
+    },
+    "others": [
+     {
+      "name": "cmd/osv-scanner/scan/source/testdata/sbom-insecure/alpine.cdx.xml",
+      "start": 1,
+      "end": 520
+     }
+    ],
+    "copies": 2,
+    "kind": "tests"
+   }
+  ],
+  "code": {
+   "sources": 125,
+   "lines": 18217,
+   "tokens": 86194,
+   "clones": 35,
+   "duplicatedLines": 673,
+   "duplicatedTokens": 2981,
+   "percentage": 3.69,
+   "percentageTokens": 3.46,
+   "formats": [
+    {
+     "format": "python",
+     "sources": 5,
+     "lines": 1006,
+     "clones": 18,
+     "duplicatedLines": 418,
+     "percentage": 41.55
+    },
+    {
+     "format": "go",
+     "sources": 111,
+     "lines": 15627,
+     "clones": 17,
+     "duplicatedLines": 255,
+     "percentage": 1.63
+    },
+    {
+     "format": "javascript",
+     "sources": 1,
+     "lines": 560,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "java",
+     "sources": 1,
+     "lines": 291,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "php",
+     "sources": 1,
+     "lines": 231,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "r",
+     "sources": 1,
+     "lines": 187,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "bash",
+     "sources": 4,
+     "lines": 168,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    },
+    {
+     "format": "ruby",
+     "sources": 1,
+     "lines": 147,
+     "clones": 0,
+     "duplicatedLines": 0,
+     "percentage": 0
+    }
+   ],
+   "topClones": [
+    {
+     "format": "python",
+     "lines": 48,
+     "tokens": 183,
+     "first": {
+      "name": "scripts/generators/generate-alpine-versions.py",
+      "start": 206,
+      "end": 253
+     },
+     "others": [
+      {
+       "name": "scripts/generators/generate-debian-versions.py",
+       "start": 163,
+       "end": 210
+      },
+      {
+       "name": "scripts/generators/generate-redhat-versions.py",
+       "start": 206,
+       "end": 253
+      }
+     ],
+     "copies": 3,
+     "excerpt": {
+      "lines": [
+       "r = compare(AlpineVersion(v1), op, AlpineVersion(v2))",
+       "",
+       "if not r:",
+       "  has_any_failed = r",
+       "",
+       "if select == 'failures' and r:",
+       "  continue",
+       "",
+       "if select == 'successes' and not r:",
+       "  continue"
+      ],
+      "total": 48
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 24,
+     "tokens": 133,
+     "first": {
+      "name": "scripts/generators/generate-alpine-versions.py",
+      "start": 183,
+      "end": 206
+     },
+     "others": [
+      {
+       "name": "scripts/generators/generate-debian-versions.py",
+       "start": 140,
+       "end": 163
+      },
+      {
+       "name": "scripts/generators/generate-redhat-versions.py",
+       "start": 183,
+       "end": 206
+      }
+     ],
+     "copies": 3,
+     "excerpt": {
+      "lines": [
+       "    return alpine_comparer.compare(self.version, '=', other.version)",
+       "",
+       "",
+       "def compare(v1, relate, v2):",
+       "  ops = {'<': operator.lt, '=': operator.eq, '>': operator.gt}",
+       "  return ops[relate](v1, v2)",
+       "",
+       "",
+       "def compare_versions(lines, select='all'):",
+       "  has_any_failed = False"
+      ],
+      "total": 24
+     },
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 13,
+     "tokens": 61,
+     "first": {
+      "name": "scripts/generators/generate-alpine-versions.py",
+      "start": 267,
+      "end": 279
+     },
+     "others": [
+      {
+       "name": "scripts/generators/generate-debian-versions.py",
+       "start": 224,
+       "end": 236
+      },
+      {
+       "name": "scripts/generators/generate-pypi-versions.py",
+       "start": 146,
+       "end": 158
+      },
+      {
+       "name": "scripts/generators/generate-redhat-versions.py",
+       "start": 267,
+       "end": 279
+      }
+     ],
+     "copies": 4,
+     "excerpt": {
+      "lines": [
+       "packs = fetch_packages_versions()",
+       "with open(outfile, 'w') as f:",
+       "  f.writelines(generate_package_compares(packs))",
+       "  f.write('\\n')",
+       "",
+       "# set this to either \"failures\" or \"successes\" to only have those comparison results",
+       "# printed; setting it to anything else will have all comparison results printed",
+       "show = os.environ.get('VERSION_GENERATOR_PRINT', 'failures')",
+       "",
+       "did_any_fail = compare_versions_in_file(outfile, show)"
+      ],
+      "total": 13
+     },
+     "kind": "code"
+    },
+    {
+     "format": "go",
+     "lines": 80,
+     "tokens": 174,
+     "first": {
+      "name": "internal/scalibrenricher/govulncheck/source/result.go",
+      "start": 7,
+      "end": 86
+     },
+     "others": [
+      {
+       "name": "internal/sourceanalysis/govulncheck/result.go",
+       "start": 7,
+       "end": 86
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 43,
+     "tokens": 172,
+     "first": {
+      "name": "scripts/generators/generate-alpine-versions.py",
+      "start": 211,
+      "end": 253
+     },
+     "others": [
+      {
+       "name": "scripts/generators/generate-pypi-versions.py",
+       "start": 90,
+       "end": 132
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 34,
+     "tokens": 172,
+     "first": {
+      "name": "scripts/generators/generate-debian-versions.py",
+      "start": 69,
+      "end": 102
+     },
+     "others": [
+      {
+       "name": "scripts/generators/generate-redhat-versions.py",
+       "start": 80,
+       "end": 113
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 9,
+     "tokens": 50,
+     "first": {
+      "name": "scripts/generators/generate-alpine-versions.py",
+      "start": 257,
+      "end": 265
+     },
+     "others": [
+      {
+       "name": "scripts/generators/generate-debian-versions.py",
+       "start": 214,
+       "end": 222
+      },
+      {
+       "name": "scripts/generators/generate-pypi-versions.py",
+       "start": 136,
+       "end": 144
+      },
+      {
+       "name": "scripts/generators/generate-redhat-versions.py",
+       "start": 257,
+       "end": 265
+      }
+     ],
+     "copies": 4,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 29,
+     "tokens": 145,
+     "first": {
+      "name": "scripts/generators/generate-alpine-versions.py",
+      "start": 112,
+      "end": 140
+     },
+     "others": [
+      {
+       "name": "scripts/generators/generate-debian-versions.py",
+       "start": 74,
+       "end": 102
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 21,
+     "tokens": 128,
+     "first": {
+      "name": "scripts/generators/generate-alpine-versions.py",
+      "start": 186,
+      "end": 206
+     },
+     "others": [
+      {
+       "name": "scripts/generators/generate-pypi-versions.py",
+       "start": 65,
+       "end": 85
+      }
+     ],
+     "copies": 2,
+     "kind": "code"
+    },
+    {
+     "format": "python",
+     "lines": 22,
+     "tokens": 57,
+     "first": {
+      "name": "scripts/generators/generate-alpine-versions.py",
+      "start": 25,
+      "end": 46
+     },
+     "others": [
+      {
+       "name": "scripts/generators/generate-debian-versions.py",
+       "start": 21,
+       "end": 42
+      },
+      {
+       "name": "scripts/generators/generate-pypi-versions.py",
+       "start": 14,
+       "end": 35
+      }
+     ],
+     "copies": 3,
+     "kind": "code"
+    }
+   ],
+   "generated": {
+    "files": 2,
+    "minified": 0,
+    "sample": [
+     "internal/scalibrextract/language/osv/osvscannerjson/proto/metadata.pb.go",
+     "internal/spdx/licenses.go"
+    ]
+   }
+  },
+  "health": {
+   "score": 43.6,
+   "grade": "D",
+   "size": {
+    "lines": 78487,
+    "files": 281,
+    "class": "M"
+   },
+   "dimensions": [
+    {
+     "id": "duplication",
+     "source": "jscpd",
+     "value": 12.3,
+     "adjusted": 12.1,
+     "lines": 9677,
+     "halfLife": 8.5,
+     "formats": [
+      "go",
+      "c",
+      "c-header",
+      "bash",
+      "python",
+      "javascript",
+      "docker",
+      "java",
+      "makefile",
+      "ruby",
+      "php",
+      "cmake",
+      "r",
+      "sas"
+     ],
+     "excluded": [
+      "markup",
+      "text",
+      "data"
+     ],
+     "weight": 1,
+     "score": 37.2
+    },
+    {
+     "id": "complexity",
+     "source": "jscpd",
+     "value": 49.1,
+     "adjusted": 48.4,
+     "lines": 38515,
+     "halfLife": 50,
+     "weight": 1,
+     "score": 51.1
+    }
+   ],
+   "skipped": [
+    {
+     "id": "dead-code",
+     "reason": "the languages dead code reads are under 5% of the code"
+    }
+   ]
+  },
+  "complexity": {
+   "total": 8628,
+   "mean": 30.7,
+   "files": [
+    {
+     "path": "internal/scalibrextract/filesystem/vendored/testdata/thirdparty/zlib/deflate.c",
+     "complexity": 445,
+     "lines": 2114,
+     "bytes": 80985
+    },
+    {
+     "path": "internal/thirdparty/xml/xml.go",
+     "complexity": 358,
+     "lines": 2129,
+     "bytes": 50244
+    },
+    {
+     "path": "internal/scalibrextract/filesystem/vendored/testdata/thirdparty/zlib/inflate.c",
+     "complexity": 337,
+     "lines": 1526,
+     "bytes": 55519
+    },
+    {
+     "path": "internal/thirdparty/xml/marshal.go",
+     "complexity": 285,
+     "lines": 1157,
+     "bytes": 32486
+    },
+    {
+     "path": "internal/thirdparty/xml/xml_test.go",
+     "complexity": 270,
+     "lines": 1488,
+     "bytes": 39767
+    },
+    {
+     "path": "cmd/osv-scanner/internal/testcmd/vcr.go",
+     "complexity": 212,
+     "lines": 1163,
+     "bytes": 35926
+    },
+    {
+     "path": "internal/thirdparty/xml/read.go",
+     "complexity": 174,
+     "lines": 777,
+     "bytes": 22947
+    },
+    {
+     "path": "internal/scalibrextract/filesystem/vendored/testdata/thirdparty/zlib/crc32.c",
+     "complexity": 168,
+     "lines": 1049,
+     "bytes": 31605
+    },
+    {
+     "path": "internal/scalibrextract/filesystem/vendored/testdata/thirdparty/zlib/examples/gzlog.c",
+     "complexity": 150,
+     "lines": 1061,
+     "bytes": 41541
+    },
+    {
+     "path": "internal/scalibrextract/filesystem/vendored/testdata/thirdparty/zlib/trees.c",
+     "complexity": 150,
+     "lines": 1103,
+     "bytes": 40639
+    }
+   ]
+  },
+  "deadCode": {
+   "percentage": 32.37,
+   "findings": 1,
+   "files": 8,
+   "byCategory": [
+    {
+     "category": "unused-file",
+     "count": 1
+    }
+   ],
+   "largest": [
+    {
+     "category": "unused-file",
+     "path": "internal/output/html/script.js",
+     "name": "",
+     "line": 1,
+     "lines": 560
+    }
+   ]
+  }
+ }
+}
